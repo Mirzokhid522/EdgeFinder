@@ -2,9 +2,10 @@ import base64
 import json
 import os
 import re
+import threading
 import time
 from contextlib import contextmanager
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import numpy as np
@@ -587,6 +588,174 @@ def fetch_dukascopy():
     return out
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# Crowd sentiment: Myfxbook first, Dukascopy fills the gaps. Refreshed at 10:00 and 16:00 Nairobi time.
+# ---------------------------------------------------------------------------------------------------------------
+MYFXBOOK_URL = "https://www.myfxbook.com/community/outlook"
+MYFXBOOK_NAME = {"XAUUSD": "GOLD", "XAGUSD": "SILVER", "XTIUSD": "USOIL", "WTIUSD": "USOIL", "USOIL": "USOIL",
+                 "XBRUSD": "UKOIL", "UKOIL": "UKOIL", "US30": "DOW", "US500": "SPX500", "SPX500": "SPX500",
+                 "NAS100": "NASDAQ", "US100": "NASDAQ", "US2000": "RUSSELL", "JPN225": "NIKKEI", "JP225": "NIKKEI",
+                 "GER30": "DAX", "GER40": "DAX", "DE30": "DAX", "DE40": "DAX", "UK100": "FTSE100"}
+MYFXBOOK_MIN_SYMBOLS = 5          # fewer than this means a blocked or half-loaded page
+NAIROBI = timezone(timedelta(hours=3))   # Kenya has no daylight saving
+REFRESH_HOURS = (10, 16)
+RETRY_SECONDS = 900               # after a failed refresh, try again 15 minutes later
+SENTIMENT_MAX_AGE_DAYS = 4        # saved readings older than this are not used
+SENTIMENT_CACHE = HERE / "sentiment_cache.json"
+
+
+def _myfxbook_row(tr):
+    text = " ".join(c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"]))
+    known = set(PAIRS) | set(MYFXBOOK_NAME)
+    tokens = re.findall(r"\b[A-Z0-9]{4,7}\b", text.upper().replace("/", ""))
+    symbol = next((t for t in tokens if t in known), None)
+    if not symbol:
+        return None
+    low = text.lower()
+    longs = re.search(r"(\d+(?:\.\d+)?)\s*%\s*(?:long|bullish)", low)
+    shorts = re.search(r"(\d+(?:\.\d+)?)\s*%\s*(?:short|bearish)", low)
+    if longs or shorts:
+        value = float(longs[1]) if longs else 100 - float(shorts[1])
+    else:
+        # the Community Trend bar: first segment is short, second is long
+        widths = [float(m[1]) for tag in tr.find_all(True)
+                  if (m := re.search(r"(?<![\w-])width\s*:\s*(\d+(?:\.\d+)?)\s*%", (tag.get("style") or "").lower()))]
+        if len(widths) < 2 or abs(widths[0] + widths[1] - 100) > 2:
+            return None
+        value = widths[1]
+    return (MYFXBOOK_NAME.get(symbol, symbol), value) if 0 <= value <= 100 else None
+
+
+def _parse_myfxbook(html):
+    from bs4 import BeautifulSoup
+    out = {}
+    for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
+        got = _myfxbook_row(tr)
+        if got:
+            out.setdefault(*got)
+    return out
+
+
+def fetch_myfxbook():
+    """Headless Chrome first, plain request second. Raises if neither gives a usable table."""
+    errors = []
+    try:
+        from selenium import webdriver
+        options = webdriver.ChromeOptions()
+        for arg in ("--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu",
+                    "--disable-blink-features=AutomationControlled", "--window-size=1600,2400"):
+            options.add_argument(arg)
+        options.add_argument("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                             "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+        options.page_load_strategy = "eager"
+        driver = webdriver.Chrome(options=options)
+        try:
+            driver.set_page_load_timeout(30)
+            try:
+                driver.get(MYFXBOOK_URL)
+            except Exception:
+                pass                      # a slow page can still have the table
+            out, end = {}, time.time() + 20
+            while len(out) < MYFXBOOK_MIN_SYMBOLS and time.time() < end:
+                time.sleep(2)
+                out = _parse_myfxbook(driver.page_source)
+        finally:
+            driver.quit()
+        if len(out) >= MYFXBOOK_MIN_SYMBOLS:
+            return out
+        errors.append(f"browser read {len(out)} symbols")
+    except Exception as exc:
+        errors.append(f"browser: {type(exc).__name__}")
+    try:
+        r = requests.get(MYFXBOOK_URL, timeout=20, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en"})
+        r.raise_for_status()
+        out = _parse_myfxbook(r.text)
+        if len(out) >= MYFXBOOK_MIN_SYMBOLS:
+            return out
+        errors.append(f"request read {len(out)} symbols")
+    except Exception as exc:
+        errors.append(f"request: {type(exc).__name__}")
+    raise RuntimeError("; ".join(errors))
+
+
+def _current_slot(now):
+    """The latest 10:00 or 16:00 (Nairobi) that has already passed."""
+    slots = [now.replace(hour=h, minute=0, second=0, microsecond=0) - timedelta(days=back)
+             for back in (0, 1) for h in REFRESH_HOURS]
+    return max(t for t in slots if t <= now).isoformat()
+
+
+@st.cache_resource
+def _sentiment_lock():
+    return threading.Lock()
+
+
+def _myfxbook_readings():
+    stamp = datetime.now(NAIROBI).strftime("%b %d %H:%M")
+    return {k: [v, stamp, "Myfxbook"] for k, v in fetch_myfxbook().items()}
+
+
+def _dukascopy_readings():
+    fetch_dukascopy.clear()
+    stamp = datetime.now(NAIROBI).strftime("%b %d %H:%M")
+    return {k: [v[0], stamp, v[2]] for k, v in fetch_dukascopy().items()}
+
+
+def refresh_sentiment():
+    """Scrape each source once per 10:00 / 16:00 slot. A failure keeps the readings saved earlier."""
+    lock = _sentiment_lock()
+    # if another visitor is already refreshing, show saved readings instead of waiting
+    if not lock.acquire(blocking=not SENTIMENT_CACHE.is_file()):
+        return _read_json(SENTIMENT_CACHE)
+    try:
+        cache = _read_json(SENTIMENT_CACHE)
+        for key, fetch in (("myfxbook", _myfxbook_readings), ("dukascopy", _dukascopy_readings)):
+            now = datetime.now(NAIROBI)
+            slot = _current_slot(now)
+            entry = cache.get(key, {})
+            if entry.get("slot") == slot or now.timestamp() - entry.get("tried", 0) < RETRY_SECONDS:
+                continue
+            entry["tried"] = now.timestamp()
+            try:
+                got = fetch()
+                if not got:
+                    raise RuntimeError("no data returned")
+                data = entry.get("data", {})
+                data.update({k: v + [now.timestamp()] for k, v in got.items()})
+                entry.update(slot=slot, data=data, error="")
+            except Exception as exc:
+                entry["error"] = f"{type(exc).__name__}: {str(exc)[:150]}"
+            cache[key] = entry
+            _write_json(SENTIMENT_CACHE, cache)
+        return cache
+    finally:
+        lock.release()
+
+
+def saved_sentiment(cache):
+    """Myfxbook wins; Dukascopy only supplies symbols Myfxbook has no recent reading for."""
+    oldest = time.time() - SENTIMENT_MAX_AGE_DAYS * 86400
+    out = {}
+    for key in ("dukascopy", "myfxbook"):
+        out.update({k: (v[0], v[1], v[2]) for k, v in cache.get(key, {}).get("data", {}).items() if v[3] >= oldest})
+    return out
+
+
+@st.cache_resource
+def _start_sentiment_scheduler():
+    """Runs the 10:00 / 16:00 refresh even when nobody has the page open (while the app itself is running)."""
+    def loop():
+        while True:
+            time.sleep(60)
+            try:
+                refresh_sentiment()
+            except Exception:
+                pass
+    thread = threading.Thread(target=loop, daemon=True, name="sentiment-refresh")
+    thread.start()
+    return thread
+
+
 def crowd_score(long_pct):
     if long_pct > CROWD_MILD:
         return -1
@@ -925,7 +1094,7 @@ def build_rows(data, cot, prices, today=None, retail=None):
                 score = -score
             cells["crowd"] = (score, f"{source} {long:.1f}% long, index {2 * long - 100:+.1f}% ({as_of})")
         else:
-            cells["crowd"] = (0, "not listed on Dukascopy or FXBankForecast")
+            cells["crowd"] = (0, "not listed on Myfxbook, Dukascopy or FXBankForecast")
         score = sum(cells[k][0] for k, _, _ in COLUMNS if cells[k][0] is not None)
         rows.append({"symbol": symbol, "category": CATEGORY[group], "score": score, "bias": bias(score),
                      "cells": [cells[k][0] for k, _, _ in COLUMNS], "tips": [cells[k][1] for k, _, _ in COLUMNS]})
@@ -1175,14 +1344,13 @@ def main():
                 "iframe{border:0;color-scheme:dark}" + SPINNER_CSS + "</style>", unsafe_allow_html=True)
 
     # No auto refresh: every page load starts from fresh downloads.
-    for f in (fetch_cot, fetch_retail, fetch_dukascopy, load_yields):
+    for f in (fetch_cot, fetch_retail, load_yields):
         f.clear()
 
     problems, results = [], {}
     with dot_spinner():
         for key, label, fetch, empty in (("cot", "CFTC COT", fetch_cot, []), ("prices", "Yahoo prices", lambda: fetch_prices(tuple(tickers().items())), {}),
-                                         ("retail", "FXBankForecast retail", fetch_retail, {}),
-                                         ("dukascopy", "Dukascopy sentiment", fetch_dukascopy, {})):
+                                         ("retail", "FXBankForecast retail", fetch_retail, {})):
             try:
                 results[key] = fetch()
                 if not results[key]:
@@ -1191,6 +1359,9 @@ def main():
             except Exception as exc:
                 results[key] = empty
                 problems.append(f"{label}: {type(exc).__name__}: {str(exc)[:150]}")
+
+        sentiment = refresh_sentiment()
+    _start_sentiment_scheduler()
 
     state, missing = _read_state(), [s for s in tickers() if s not in results["prices"]]
     if results["prices"] and missing:
@@ -1207,7 +1378,11 @@ def main():
     us2y = yields.get("USD", [])
     if not us2y:
         problems.append(f"{YIELD_FOLDER}: no yield_2y_usa.json found (US 2-year yield missing)")
-    retail = {**results["retail"], **results["dukascopy"]}
+    crowd = saved_sentiment(sentiment)
+    if not crowd:
+        errors = " | ".join(f"{k}: {v.get('error')}" for k, v in sentiment.items() if v.get("error"))
+        problems.append(f"Myfxbook and Dukascopy sentiment: no recent readings ({errors or 'still loading'})")
+    retail = {**results["retail"], **crowd}
     save_crowd(retail)
     cot = cot_on(results["cot"])
     rows = build_rows(data, cot, results["prices"], retail=retail)
@@ -1228,7 +1403,10 @@ def main():
     if cot:
         parts.append("COT " + date.fromisoformat(max(v["date"] for v in cot.values())).strftime("%b %d"))
     if retail:
-        parts.append("Crowd " + str(next(iter(retail.values()))[1]))
+        best = next((v for name in ("Myfxbook", "Dukascopy", "FXBankForecast") for v in retail.values()
+                     if v[2].startswith(name)), None)
+        if best:
+            parts.append(f"Crowd {best[2].split()[0]} {best[1]}")
     last_price = max((c.index[-1] for c in results["prices"].values() if len(c)), default=None)
     if last_price is not None:
         parts.append("Prices " + last_price.strftime("%b %d"))

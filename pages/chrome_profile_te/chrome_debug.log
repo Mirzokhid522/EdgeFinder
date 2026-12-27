@@ -1,100 +1,72 @@
-[8816:10444:1227/063521.419:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
-[8816:10444:1227/063526.213:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063531.217:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063539.632:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063544.652:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063549.653:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[3360:5752:1227/063551.054:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 1
-[3360:5752:1227/063551.056:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 3
-[8816:10444:1227/063551.522:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+[4940:3704:1227/124916.103:ERROR:base\metrics\persistent_memory_allocator.cc:873] Corruption detected in shared-memory segment.
+[4940:3704:1227/124916.384:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
+[4940:3704:1227/124921.430:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
 https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063552.532:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063554.656:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063556.009:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
+[4940:3704:1227/124922.522:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124922.768:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
 https://goo.gle/gpt-message#218", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063557.651:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063559.664:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063602.909:INFO:CONSOLE:1] "IO Connect Error 3 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063604.677:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063607.226:INFO:CONSOLE:1] "IO Connect Error 4 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063609.687:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063615.040:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063616.161:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+[4940:3704:1227/124924.624:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[7068:4924:1227/124928.143:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 5
+[4940:3704:1227/124928.566:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
 https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[3360:5752:1227/063616.971:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 1
-[3360:5752:1227/063616.971:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 5
-[8816:10444:1227/063618.964:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+[4940:3704:1227/124930.008:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124931.921:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124935.543:INFO:CONSOLE:1] "IO Connect Error 3 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124936.673:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
 https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[3360:8960:1227/063619.315:WARNING:net\disk_cache\blockfile\backend_impl.cc:1685] Messed up entry found.
-[8816:10444:1227/063619.765:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
+[7068:4924:1227/124937.591:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 1
+[4940:3704:1227/124938.130:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
+[4940:3704:1227/124938.890:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
 https://goo.gle/gpt-message#218", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063620.034:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063622.046:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063622.282:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063624.006:INFO:CONSOLE:1] "IO Connect Error 3 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063624.834:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+[4940:3704:1227/124939.815:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124941.817:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124942.193:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
+[4940:10096:1227/124943.510:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
+[4940:12208:1227/124943.509:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
+[4940:10096:1227/124943.910:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
+[4940:3704:1227/124944.385:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
 https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[3360:5752:1227/063625.113:WARNING:net\spdy\spdy_session.cc:3153] Received WINDOW_UPDATE for invalid stream 3
-[3360:5752:1227/063625.114:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 3
-[3360:5752:1227/063625.238:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 7
-[8816:10444:1227/063625.330:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
-https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[3360:5752:1227/063625.346:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 13
-[3360:5752:1227/063625.346:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 15
-[3360:5752:1227/063625.346:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 17
-[8816:10444:1227/063626.149:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
+[4940:3704:1227/124945.624:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124945.947:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
 https://goo.gle/gpt-message#218", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063626.722:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063627.283:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063628.347:INFO:CONSOLE:11] "Permissions policy violation: unload is not allowed in this document.", source: https://pagead2.googlesyndication.com/pagead/js/lidar.js?fcd=true (11)
-[8816:10444:1227/063628.675:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:9608:1227/063629.737:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[8816:11512:1227/063629.737:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[8816:11512:1227/063629.814:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[8816:11512:1227/063629.815:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[8816:11512:1227/063629.815:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[8816:11512:1227/063629.815:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[8816:10444:1227/063631.668:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+[4940:7224:1227/124946.109:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
+[4940:3704:1227/124946.957:INFO:CONSOLE:1] "Manifest: Line: 1, column: 1, Syntax error.", source: https://tradingeconomics.com/manifest.json (1)
+[4940:3704:1227/124947.280:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
 https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[3360:5752:1227/063631.854:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 5
-[3360:5752:1227/063631.932:WARNING:net\spdy\spdy_session.cc:3153] Received WINDOW_UPDATE for invalid stream 7
-[3360:5752:1227/063631.933:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 7
-[3360:5752:1227/063632.066:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 11
-[3360:5752:1227/063632.082:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 25
-[3360:5752:1227/063632.082:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 29
-[3360:5752:1227/063632.087:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 27
-[8816:10444:1227/063632.244:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
-https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063632.268:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063633.554:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063634.228:INFO:CONSOLE:11] "Permissions policy violation: unload is not allowed in this document.", source: https://pagead2.googlesyndication.com/pagead/js/lidar.js?fcd=true (11)
-[8816:10444:1227/063635.047:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:8928:1227/063636.378:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[8816:10444:1227/063637.168:INFO:CONSOLE:23] "[GPT] Detected slot with DOM ID: anchor-ad-slot and ad unit path: /23288354674/anchor-bottom using a format similar to BOTTOM_ANCHOR. Consider using Ad Manager's BOTTOM_ANCHOR for best results. See https://support.google.com/admanager/answer/10452255 for more information.
-https://goo.gle/gpt-message#199", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063637.282:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063639.128:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
-https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063639.912:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
+[4940:3704:1227/124948.123:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
 https://goo.gle/gpt-message#218", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063641.558:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+[4940:3704:1227/124948.585:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124950.423:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124952.224:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
+[4940:3704:1227/124954.604:INFO:CONSOLE:1] "IO Connect Error 3 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124955.411:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
 https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063642.218:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
+[4940:3704:1227/124956.770:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/124957.018:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
 https://goo.gle/gpt-message#218", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063642.286:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063643.541:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:10444:1227/063646.524:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+[4940:3704:1227/124957.914:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
 https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[3360:5752:1227/063646.903:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 19
-[8816:10444:1227/063647.062:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
-https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[3360:5752:1227/063647.122:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 53
-[3360:5752:1227/063647.122:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 49
-[3360:5752:1227/063647.140:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 51
-[8816:10444:1227/063647.288:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
-[8816:10444:1227/063647.719:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
+[4940:3704:1227/124958.601:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
 https://goo.gle/gpt-message#218", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
-[8816:10444:1227/063651.037:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
-[8816:3964:1227/063651.379:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
-[3360:4836:1227/063654.073:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:182] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:232 to client_task_runner_.
-[3360:4836:1227/063654.073:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:182] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:232 to client_task_runner_.
+[4940:3704:1227/124959.545:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/125000.263:INFO:CONSOLE:11] "Permissions policy violation: unload is not allowed in this document.", source: https://pagead2.googlesyndication.com/pagead/js/lidar.js?fcd=true (11)
+[4940:7224:1227/125001.115:ERROR:components\system_cpu\cpu_probe_win.cc:112] PdhAddEnglishCounter failed for '\Processor(_Total)\% Processor Time': Error (0x13D) while retrieving error. (0xC0000BB8)
+[4940:3704:1227/125001.849:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/125004.260:WARNING:chrome\browser\performance_manager\policies\page_discarding_helper.cc:158] Discarding multiple pages with target (kb): 0, discard_protected_tabs: 0
+[4940:3704:1227/125004.891:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
+[7068:4924:1227/125005.149:WARNING:net\spdy\spdy_session.cc:3153] Received WINDOW_UPDATE for invalid stream 17
+[7068:4924:1227/125005.154:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 17
+[7068:4924:1227/125005.206:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 17
+[7068:4924:1227/125005.349:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 37
+[7068:4924:1227/125005.349:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 41
+[7068:4924:1227/125005.349:WARNING:net\spdy\spdy_session.cc:3198] Received HEADERS for invalid stream 39
+[4940:3704:1227/125005.498:INFO:CONSOLE:23] "[GPT] PubAdsService.collapseEmptyDivs is deprecated, use googletag.setConfig({collapseDiv: ...}) instead.
+https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
+[4940:3704:1227/125006.333:INFO:CONSOLE:23] "[GPT] Could not determine ad location for slot anchor-ad-slot because the element is hidden (e.g., via display: none on the slot or an ancestor). Avoid requesting ads for hidden slots, or keep pre-render wrappers in layout (e.g., visibility: hidden) before requesting.
+https://goo.gle/gpt-message#218", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js (23)
+[4940:3704:1227/125008.870:INFO:CONSOLE:1] "IO Connect Error 1 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[4940:3704:1227/125014.137:INFO:CONSOLE:1] "IO Connect Error 2 websocket error", source: https://tradingeconomics.com/_next/static/chunks/37s83jsk6qekw.js (1)
+[7068:3532:1227/125017.732:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:182] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:232 to client_task_runner_.
+[7068:3532:1227/125017.732:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:182] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:232 to client_task_runner_.

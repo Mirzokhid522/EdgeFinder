@@ -57,8 +57,8 @@ _CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 :root {
-    --bg: #0a0a0a;  --panel: #111113;  --card: #131316;  --line: #222226;
-    --text: #ececf0;  --muted: #8b8f98;  --accent: #ff5a52;  --accent-soft: rgba(255, 90, 82, .13);
+    --bg: #0d0d0d;  --panel: #131313;  --card: #111113;  --line: #2b2b2e;
+    --text: #ececf0;  --muted: #8b8f98;  --accent: #a86bf5;  --accent-soft: #2a0752;
 }
 html, body, .stApp, .stApp button, .stApp input, .stApp textarea, .stApp select {
     font-family: Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -78,17 +78,15 @@ h2, h3 { color: #fff !important; font-weight: 600 !important; letter-spacing: -0
 ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
 
 /* ---------- Sidebar ---------- */
-[data-testid="stSidebar"] { background-color: #141414; border: 1px solid #262626; border-radius: 18px;
-    margin: 10px 0 10px 10px; height: calc(100vh - 20px) !important; overflow: hidden; }
-[data-testid="stSidebar"] > div:first-child { background-color: #141414; }
-[data-testid="stSidebar"] > div:first-child { padding-left: 4px; padding-right: 4px; }
-[data-testid="stSidebarHeader"] { padding: 16px 16px 8px 16px !important; }
-[data-testid="stSidebarHeader"] img, [data-testid="stSidebarHeader"] [data-testid="stLogo"] { height: 3rem !important; width: auto !important; }
+[data-testid="stSidebar"] { background-color: #131313; border-right: 1px solid var(--line); }
+[data-testid="stSidebar"] > div:first-child { background-color: #131313; }
+[data-testid="stSidebarHeader"] { padding: 14px 16px !important; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+[data-testid="stSidebarHeader"] img, [data-testid="stSidebarHeader"] [data-testid="stLogo"] { height: 2.6rem !important; width: auto !important; }
 
 /* menu rows */
 [data-testid="stSidebarNav"] a, [data-testid="stSidebarNavLink"] {
     color: #e4e5e9 !important;
-    border-radius: 999px !important;
+    border-radius: 4px !important;
     padding: 0.5rem 0.9rem !important;
     margin: 1px 10px !important;
     border: 1px solid transparent !important;
@@ -108,11 +106,9 @@ h2, h3 { color: #fff !important; font-weight: 600 !important; letter-spacing: -0
 }
 /* the open page: soft tint, accent bar on the left */
 [data-testid="stSidebarNav"] a[aria-current="page"], [data-testid="stSidebarNavLink"][aria-current="page"] {
-    background-color: transparent !important;
+    background-color: var(--accent-soft) !important;
     color: #fff !important;
     font-weight: 500 !important;
-    border: 1px solid #3a3d44 !important;
-    border-radius: 999px !important;
 }
 
 /* group titles: small muted capitals (the dividers are added by the script at the bottom of this file) */
@@ -141,16 +137,16 @@ __SUB__ {
     font-size: 13px !important;
     font-weight: 400 !important;
     border-left: 1px solid #2a2a30 !important;
-    border-radius: 0 10px 10px 0 !important;
+    border-radius: 0 4px 4px 0 !important;
 }
 __SUB_ACTIVE__ { border-left-color: var(--accent) !important; box-shadow: none !important; }
 
 /* ---------- Collapse to an icon-only rail (button at the bottom of the panel) ---------- */
 [data-testid="stSidebarCollapseButton"], [data-testid="stSidebarCollapsedControl"] { display: none !important; }
 [data-testid="stSidebar"] { transition: width .2s ease, min-width .2s ease; }
-[data-testid="stSidebarContent"] { padding-bottom: 56px; }
+[data-testid="stSidebarContent"] { height: calc(100% - 56px) !important; }
 .nav-toggle { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 10; background: #1f1f22;
-    color: #cfd2d8; border: 1px solid #2a2a2e; border-radius: 999px; padding: 5px 14px; font-size: 13px; line-height: 1;
+    color: #cfd2d8; border: 1px solid #2a2a2e; border-radius: 4px; padding: 5px 14px; font-size: 13px; line-height: 1;
     cursor: pointer; white-space: nowrap; }
 .nav-toggle:hover { background: #2a2a2e; color: #fff; }
 [data-testid="stSidebar"].nav-rail { width: 76px !important; min-width: 76px !important; max-width: 76px !important; }
@@ -159,7 +155,7 @@ __SUB_ACTIVE__ { border-left-color: var(--accent) !important; box-shadow: none !
 .nav-rail [data-testid="stSidebarNavLink"] { display: flex !important; box-sizing: border-box !important;
     width: 40px !important; min-width: 40px !important; max-width: 40px !important;
     height: 40px !important; min-height: 40px !important; max-height: 40px !important; margin: 4px auto !important;
-    padding: 0 !important; gap: 0 !important; justify-content: center; align-items: center; border-radius: 12px !important; }
+    padding: 0 !important; gap: 0 !important; justify-content: center; align-items: center; border-radius: 4px !important; }
 .nav-rail [data-testid="stSidebarNavLink"], .nav-rail [data-testid="stSidebarNavLink"][aria-current="page"] {
     border: 0 !important; outline: 0 !important; box-shadow: none !important; background: transparent !important; }
 .nav-rail [data-testid="stNavSectionHeader"], .nav-rail [data-testid="stSidebarNav"] header { height: 0 !important; padding: 0 !important;
@@ -169,26 +165,75 @@ __SUB_ACTIVE__ { border-left-color: var(--accent) !important; box-shadow: none !
 
 /* ---------- Content widgets ---------- */
 .stButton > button, .stDownloadButton > button {
-    background: #17171a; color: var(--text); border: 1px solid #2a2a30; border-radius: 10px; font-weight: 500;
+    background: #17171a; color: var(--text); border: 1px solid #2a2a30; border-radius: 4px; font-weight: 500;
     transition: border-color .15s ease, background-color .15s ease;
 }
 .stButton > button:hover, .stDownloadButton > button:hover { border-color: var(--accent); color: #fff; background: #1c1c20; }
 [data-baseweb="select"] > div, [data-baseweb="input"], .stTextInput input, .stNumberInput input, .stDateInput input {
-    background-color: #131316 !important; border-color: #2a2a30 !important; border-radius: 10px !important;
+    background-color: #131316 !important; border-color: #2a2a30 !important; border-radius: 4px !important;
 }
-[data-testid="stMetric"] { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+[data-testid="stMetric"] { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px; }
 [data-testid="stMetricLabel"] { color: var(--muted); }
-[data-testid="stDataFrame"], [data-testid="stTable"] { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-[data-testid="stAlert"] { border-radius: 12px; }
-[data-testid="stExpander"] { border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+[data-testid="stDataFrame"], [data-testid="stTable"] { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+[data-testid="stAlert"] { border-radius: 4px; }
+[data-testid="stExpander"] { border: 1px solid var(--line); border-radius: 4px; background: var(--card); }
 .stTabs [data-baseweb="tab-list"] { gap: 6px; border-bottom: 1px solid var(--line); }
 .stTabs [data-baseweb="tab"] { color: var(--muted); border-radius: 8px 8px 0 0; }
 .stTabs [aria-selected="true"] { color: #fff; }
 .stTabs [data-baseweb="tab-highlight"] { background-color: var(--accent); }
 hr { border-color: var(--line) !important; }
+
+[data-testid="stElementContainer"][height="0px"]:has(iframe) { display: none !important; }
+/* ================= Sidebar: Render layout ================= */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap');
+[data-testid="stSidebar"]:not(.nav-rail) { width: 298px !important; min-width: 298px !important; max-width: 298px !important; }
+[data-testid="stSidebar"] { background: #131313 !important; }
+[data-testid="stSidebarContent"] { padding: 0 !important; }
+[data-testid="stSidebarHeader"] { margin: 0 0 12px 0 !important; padding: 0 !important; height: 62px !important; width: 100% !important;
+    justify-content: flex-start !important; align-items: stretch !important; border-bottom: 1px solid #3a3a3d; }
+/* logo cell, then a divider, then the app name (like "My Workspace") */
+[data-testid="stSidebarHeader"] > div:first-child { width: 60px !important; flex: none !important; display: flex; align-items: center;
+    justify-content: center; border-right: 1px solid #3a3a3d; }
+[data-testid="stSidebarHeader"] > div:first-child > * { display: flex; justify-content: center; }
+[data-testid="stSidebarHeader"] img, [data-testid="stSidebarHeader"] [data-testid="stLogo"] { height: 30px !important; margin: 0 !important; }
+.nav-brand { display: flex; align-items: center; gap: 10px; padding-left: 16px; font-size: 16px; color: #e4e4e7; white-space: nowrap; }
+.nav-brand i { width: 26px; height: 26px; border-radius: 50%; background: #c6ecff; color: #0b3b57; font: 600 12px/26px Inter, sans-serif; text-align: center; }
+.nav-rail [data-testid="stSidebarHeader"] > div:first-child { border-right: 0; width: 100% !important; }
+.nav-rail .nav-brand { display: none; }
+.nav-rail [data-testid="stSidebarNavLinkContainer"] { display: flex; justify-content: center; }
+.nav-rail [data-testid="stSidebarNavLink"] > span:not(:first-child) { display: none !important; }
+[data-testid="stSidebarNavLink"] .nav-chev { padding: 0 !important; }
+
+[data-testid="stSidebarNav"], [data-testid="stSidebarNavItems"] { padding: 0 !important; margin: 0 !important; max-height: none !important; }
+[data-testid="stSidebar"]:not(.nav-rail) [data-testid="stSidebarNavLink"] { margin: 0 11px !important; padding: 0 11px !important;
+    height: 36px !important; min-height: 36px !important; gap: 10px !important; border: 0 !important; border-radius: 0 !important; }
+[data-testid="stSidebar"]:not(.nav-rail) [data-testid="stSidebarNavLink"] p { font-size: 16px !important; font-weight: 400 !important; color: inherit !important; }
+[data-testid="stSidebarNavLink"], [data-testid="stSidebarNavLink"] [data-testid="stIconMaterial"] { color: #d4d4d8 !important; }
+[data-testid="stSidebarNavLink"][aria-current="page"], [data-testid="stSidebarNavLink"][aria-current="page"] [data-testid="stIconMaterial"] { color: #fff !important; }
+[data-testid="stSidebar"]:not(.nav-rail) [data-testid="stSidebarNavLink"][aria-current="page"] { background: #2a0050 !important; }
+/* sub-pages sit under the parent's text */
+__SUBSEL__ { padding-left: 37px !important; height: 32px !important; min-height: 32px !important; border-left: 0 !important; }
+__SUBSEL_P__ { font-size: 14px !important; }
+
+/* section titles: spaced monospace capitals */
+[data-testid="stSidebar"]:not(.nav-rail) [data-testid="stNavSectionHeader"] { margin: 0 !important; padding: 12px 22px 8px 22px !important;
+    height: auto !important; min-height: 0 !important; }
+[data-testid="stSidebar"]:not(.nav-rail) [data-testid="stNavSectionHeader"] p { font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace !important;
+    font-size: 13px !important; letter-spacing: .07em !important; color: #8e8e93 !important; }
+[data-testid="stSidebarContent"] { scrollbar-width: auto; scrollbar-color: #4a4a4e transparent; }
+
+/* footer with the Collapse row */
+.nav-toggle { left: 0; right: 0; bottom: 0; transform: none; height: 55px; display: flex; align-items: center; gap: 10px; padding: 0 22px;
+    background: #131313; border: 0; border-top: 1px solid #3a3a3d; border-radius: 0; font-size: 14px; color: #c4c4c8; }
+.nav-toggle:hover { background: #1c1c1f; }
+.nav-rail .nav-toggle { justify-content: center; padding: 0; }
+.nav-rail .nav-toggle span { display: none; }
 </style>
 """
 _SUB_ACTIVE = ",\n".join(f'[data-testid="stSidebarNavLink"][href$="/{k}"][aria-current="page"]' for g in _COLLAPSIBLE for k in g["kids"])
+_SIDE = '[data-testid="stSidebar"]:not(.nav-rail) [data-testid="stSidebarNavLink"][href$="/'
+_CSS = _CSS.replace("__SUBSEL_P__", ", ".join(f'{_SIDE}{k}"] p' for g in _COLLAPSIBLE for k in g["kids"]))
+_CSS = _CSS.replace("__SUBSEL__", ", ".join(f'{_SIDE}{k}"]' for g in _COLLAPSIBLE for k in g["kids"]))
 st.markdown(_CSS.replace("__SUB_ACTIVE__", _SUB_ACTIVE).replace("__SUB__", _SUB), unsafe_allow_html=True)
 
 # Define native multi-page navigation pointing to your actual page files
@@ -289,7 +334,17 @@ _components.html("""
       });
       side.appendChild(b);
     }
-    b.textContent = on ? '\u2022\u2022\u2022' : '\u2039 Collapse';
+    if (b.dataset.on !== String(on)) {
+      b.dataset.on = String(on);
+      b.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3">' +
+        '<rect x="1.5" y="2.5" width="13" height="11"/><path d="M5.5 2.5v11M12 8H8M9.5 6L7.5 8l2 2"/></svg><span>Collapse</span>';
+    }
+    var head = side.querySelector('[data-testid="stSidebarHeader"]');
+    if (head && !head.querySelector('.nav-brand')) {
+      var brand = doc.createElement('div'); brand.className = 'nav-brand';
+      brand.innerHTML = '<i>F</i>Forex Hub';
+      head.appendChild(brand);
+    }
     b.title = on ? 'Expand menu' : 'Collapse menu';
   }
 
@@ -304,8 +359,6 @@ _components.html("""
       var box = el.closest('[data-testid="stNavSectionHeader"], header') ||
                 (el.parentElement && (el.parentElement.textContent || '').trim() === (el.textContent || '').trim() ? el.parentElement : el);
       box.style.borderTop = '0';
-      box.style.marginTop = '10px';
-      box.style.paddingTop = '14px';
     });
   }
 

@@ -37,15 +37,6 @@
    "previous_text": "6.8"
   },
   {
-   "title": "2-Year Note Auction",
-   "time": "2026-12-28T19:30:00",
-   "period": "",
-   "forecast": null,
-   "previous": 4.7,
-   "forecast_text": "",
-   "previous_text": "4.700%"
-  },
-  {
    "title": "6-Month Bill Auction",
    "time": "2026-12-28T19:30:00",
    "period": "",
@@ -53,6 +44,15 @@
    "previous": 4.5,
    "forecast_text": "",
    "previous_text": "4.500%"
+  },
+  {
+   "title": "2-Year Note Auction",
+   "time": "2026-12-28T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.7,
+   "forecast_text": "",
+   "previous_text": "4.700%"
   },
   {
    "title": "3-Month Bill Auction",
@@ -775,6 +775,33 @@
    "previous": null,
    "forecast_text": "",
    "previous_text": ""
+  },
+  {
+   "title": "S&P Global Composite PMI Flash",
+   "time": "2027-01-22T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P Global Manufacturing PMI Flash",
+   "time": "2027-01-22T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P Global Services PMI Flash",
+   "time": "2027-01-22T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
   }
  ],
  "GBP": [
@@ -1405,33 +1432,6 @@
   }
  ],
  "NZD": [
-  {
-   "title": "1-Year Bill Auction",
-   "time": "2026-12-29T00:00:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
-  },
-  {
-   "title": "3-Month Bill Auction",
-   "time": "2026-12-29T00:00:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
-  },
-  {
-   "title": "6-Month Bill Auction",
-   "time": "2026-12-29T00:00:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
-  },
   {
    "title": "Global Dairy Trade Price Index",
    "time": "2027-01-05T00:00:00",

@@ -1,5 +1,5 @@
 {
- "read": "2026-12-27T06:37:04",
+ "read": "2026-12-27T12:50:42",
  "events": {
   "USD": {
    "Fed Bowman Speech|None": {
@@ -4042,6 +4042,51 @@
    "Consumer Confidence Flash|2027-01-01": {
     "title": "Consumer Confidence Flash",
     "time": "2027-01-21T18:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "S&P Global Composite PMI Flash|2027-01-01": {
+    "title": "S&P Global Composite PMI Flash",
+    "time": "2027-01-22T12:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "S&P Global Manufacturing PMI Flash|2027-01-01": {
+    "title": "S&P Global Manufacturing PMI Flash",
+    "time": "2027-01-22T12:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "S&P Global Services PMI Flash|2027-01-01": {
+    "title": "S&P Global Services PMI Flash",
+    "time": "2027-01-22T12:00:00",
     "country": "EU",
     "actual": null,
     "month": 1,

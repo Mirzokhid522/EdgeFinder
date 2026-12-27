@@ -1,5 +1,5 @@
-2026/12/27-06:35:24.694 11fc Recovering log #633
-2026/12/27-06:35:24.694 11fc Level-0 table #635: started
-2026/12/27-06:35:25.090 11fc Level-0 table #635: 124 bytes OK
-2026/12/27-06:35:26.229 11fc Delete type=0 #633
-2026/12/27-06:35:26.229 11fc Delete type=3 #631
+2026/12/27-12:49:16.838 cd8 Recovering log #646
+2026/12/27-12:49:16.838 cd8 Level-0 table #648: started
+2026/12/27-12:49:17.518 cd8 Level-0 table #648: 124 bytes OK
+2026/12/27-12:49:18.729 cd8 Delete type=0 #646
+2026/12/27-12:49:18.729 cd8 Delete type=3 #644

@@ -1,2 +1,5 @@
-2026/12/27-06:35:26.309 27ac Creating DB C:\Users\victo\Downloads\ANV Dashboard\pages\chrome_profile_te\Default\Session Storage since it was missing.
-2026/12/27-06:35:32.745 27ac Delete type=3 #1
+2026/12/27-12:49:20.059 644 Recovering log #3
+2026/12/27-12:49:20.059 644 Level-0 table #5: started
+2026/12/27-12:49:20.537 644 Level-0 table #5: 257 bytes OK
+2026/12/27-12:49:21.284 644 Delete type=0 #3
+2026/12/27-12:49:21.284 644 Delete type=3 #2
