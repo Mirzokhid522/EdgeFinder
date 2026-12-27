@@ -1,0 +1,601 @@
+{
+  "AUD/USD": {
+    "bias": "Bearish",
+    "confidence": "High",
+    "summary": "Latest news leans towards selling for AUD/USD (wording score -5.0; needs +2 or -2). AUD reads mixed (+1) and USD reads hawkish / strengthening (+6). This is a keyword read of real headlines from the last 72h, not forecasts. Open the links below to see what was actually said.",
+    "developments": [
+      {
+        "when": "Sun 22 Nov 01:17 EAT",
+        "who": "The Nightly",
+        "what": "AUD: Chalmers says he won\u2019t resign after latest rate hike",
+        "impact": "Wording reads positive for AUD (hawkish)",
+        "favours": "AUD"
+      },
+      {
+        "when": "Fri 20 Nov 21:22 EAT",
+        "who": "American Banker",
+        "what": "USD: Fed\u2019s Cook questions whether one rate hike is enough",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 20:19 EAT",
+        "who": "Reuters",
+        "what": "USD: Fed's Cook says rate hikes needed to lower high inflation",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 20:18 EAT",
+        "who": "Yahoo Finance",
+        "what": "USD: Lisa Cook warns the Fed could get behind the curve if it doesn't raise rates now",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 13:00 EAT",
+        "who": "Bloomberg",
+        "what": "USD: A \u2018Shock\u2019 Rate Hike by the Fed? In This Economy?",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 08:05 EAT",
+        "who": "CNBC",
+        "what": "USD: Gold's slide deepens as AI rout, rate hike bets hurt bullion",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      }
+    ],
+    "currencies": [
+      {
+        "name": "AUD",
+        "stance": "mixed",
+        "note": "RBA / economy headlines tilt +1 from 30 headlines"
+      },
+      {
+        "name": "USD",
+        "stance": "hawkish / strengthening",
+        "note": "Federal Reserve / economy headlines tilt +6 from 29 headlines"
+      }
+    ],
+    "risks": [
+      "AUD: Chalmers says he won\u2019t resign after latest rate hike (The Nightly)",
+      "USD: US Stocks' Sixth Straight Loss Echoes 2018 Playbook as Goldman Sachs Warns of Liquidity Contraction Risk (BigGo Finance)"
+    ],
+    "upcoming": [],
+    "sources": [
+      {
+        "title": "USD: US Stocks' Sixth Straight Loss Echoes 2018 Playbook as Goldman Sachs Warns of Liquidity Contraction Risk (BigGo Finance)",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YV3N0NGFyX1Q0dXlXcG90U2xvRTFNVWgxTlV5N3JybFl3c1JFVUgwdFdKdGdvWkRrTzlvUFlqQ0c4bFhBMUJiWUhNYUtUdWM2Rk43eTFCam9vYWk3WGEwNVlHZmVqOVVJVVM3Q0xIMFVaQWtkRUE?oc=5"
+      },
+      {
+        "title": "AUD: Confused about the economy? So is the divided RBA board (The Nightly)",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNei0xWGxTRU92SnBtQV8xLTN1cGFsWndJc1JhdUdyQWJHVmVBR1BiN3VuMlNQU3ZlRWxTTzlSSUtxSDVka3YxZXF5R2pBajJyUXpMSnZiMV8tVko4MXZFaTFUR2xRZXhLNWpoLWJuamlHMmpvQTQ4dlpWTnRVQjV0cW5TU0ZHdDNuV0lHZ0N0V3pPQUthRE50ajU0TjJ6cVBpU2dnV2Y4cHd5dEd2YjBrZFpaUktBel93TkRXVXVsT05NQWFXMEhRdThrRTBzc2pqT0Iyc2RobndGXzA1V2Qw?oc=5"
+      },
+      {
+        "title": "AUD: When (RBA) Moves Investors should Listen (RBA:CA) (Stock Traders Daily)",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSk5LUjFxdm03LUJjakFSYk9UVDUxRS02RGpMcWM1Mnd4VHF4UktpZUFxeFlmRlZQU3RMeXBjZWppdmZPdm5NSU85aU84SmpWeVY1dnVTUlUySVFXazViVWdTOEc3M183cVE5eWs4YWRnNV94by1hMGExN3VCaXJtaW9pcS1yTDNRUERSYjJMVGpwamxKNzRXempBWDg?oc=5"
+      },
+      {
+        "title": "USD: 29+ Black Friday Statistics 2026 [Sales & Forecast Data] (DemandSage)",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95b1QtdlBuWVZmejdjSXp2ak92SDZlbm03bXM3d0R5Nnd4X3hUb3BlejVod3BaQlJMNXk0UnNyNjZ6bmJZTVBuNjZPLTdJc0FQcHhJU0VZRUhMVmJFU2ZFaA?oc=5"
+      },
+      {
+        "title": "AUD: Chalmers says he won\u2019t resign after latest rate hike (The Nightly)",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd2FLUmNyUEhodnVKSXVTNkE2TkVfMmxlbEVVRGk2Q1FRTDFENUFCVnBMNlhtS0VVRFptODRzWVN4VGVQZ2ZUWGZ4SlVId1V6NXIzc1M3eER1WFE4YzZrT2s2dGdWcjhWX3ZRWlVLV2JVaTgtSV9PY2xrMmxmMU9nQVRlUTUzaXZSNXg4d1NPdnBnOVppWC1VZ01NcWxLM19SdGozWXNtMWJyNFRHd0t1a0lMUnZRdkNmaWlzN1ZUM3pZWGZvenpoeG5aa3R6T3lYdThRbFItWDBiTEtjMHEwbw?oc=5"
+      },
+      {
+        "title": "AUD: RBA chief admits Australia feels like it\u2019s in recession (The Nightly)",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGMtRWVZSVhMeW9MNVJiRlBsZ3pKNXVLVXp5M2pmejZEZ3Z2SGhHWXVobEF2N1dQeWZnblJleWVYX2MxRElwRGxSXzVCdFJsSDhmWmZFZDRsZ2c4SEhubkM4aThMbVNZUkI0T0RFdDNENFlaRDdZSkVzbkJUVG9kMWlOdkx6dEJnOW1LRkZET0N0XzF3czNVYVUzTG81ZDNUbEJwUFE5d1NTbzdzUG5xZ2pLVkdmX3JwUzJPOS0tc0VFX013eXlVQmtjcnpzdVFyMWt4UmhoYnppX2xB?oc=5"
+      },
+      {
+        "title": "USD: Letters to the Editor: White House hearing on Fed governor seems to be nothing more than kangaroo court (Los Angeles Times)",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjZ1WGZVamhkd0MxRC1ST1dWeWN1bXpZeUVRWHUtRER0N0FSRjc1eDNoQ0lfZGpzWnlZMWFndjJXNUVObGtoTE55NnJjSk13MmVTaVRZTU9DODlkOXVGMnYzcjJQLXc3UlNKTWJzWjc3d29xcFdGSFM1ZVZuWXVJMkxDbTdtaWYwUjVzMV9HQ0tiVS1rSFRycjNxQ1o?oc=5"
+      },
+      {
+        "title": "USD: Nissan Sales Are Up For The 19th Straight Month In The US (Motor1.com)",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3aWc2ZUJoZ0pDVEhwRVZ3OXRKUHR0Q0hteE9wV21TMGNPT19qZjlvUi1PWDFFRlUyVEhvTEpNbnVxWHJLVUY1T3lqcXVrX19YRjNNWThfQXFBbGtoTTgxYS1YeFZod2RUbmN6ZVB2dUJUT1dD?oc=5"
+      },
+      {
+        "title": "USD: Strong sales point to happy holiday season for US retailers (Financial Times)",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV1JMZVdlMENtbUxMWnVoLTJKcmpmWmM2TkRRVHZtSDlsX2pnQmN6Yzl1T1dSckhrT2NrZXVzY2QyWExfV0NYSTdQNjZfbF93d0RuQm1nNDFlbzVpaG9zd2YtODNmeHo4YUUyMThWcGxhMW1iWDdxa245eHNzc1pjRzR4NHg?oc=5"
+      },
+      {
+        "title": "USD: Fed\u2019s Schmid Warns Against Viewing Oil Shock as Transitory (EnergyNow.com)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0dkQlJ3Nm5XZEI5OHRFVEUyQ2xrWFJUR3lYSERGSTgzMXd4ejhxVjVJQmFDSThkQWliQXlSOTZ6QVpaVEFZUUtYU3hLaDB0VklwdG1FQjdvZ3gxTVJ6Z0Z5aU1BNlFfd1dEd2lRMmFSYVBIdUdGQndyOEVOZ0ZNdnhPTFk2ZnU5N1ZfazZWWnI0dw?oc=5"
+      },
+      {
+        "title": "AUD: GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history (BBC)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNm95ZEIzSWJPaVhFUkE1dVRVTDJoTFUxOGV2WUUzRjRYRkktMFoyU0N1Sk4tcnpoOHVvMEV0X2FRckVKV0pZdFd5SW42QWs2M0RlbV81am8yNW8?oc=5"
+      },
+      {
+        "title": "AUD: Grand Theft Auto VI banks $5.7 billion in a day in the biggest entertainment launch ever (Forbes Australia)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX1B2c3NVS0xFS0htVFVFcUZ0bnpSTnFGUjN1TS1hSFRQZEt3dEJadzh4YmZwa3JMNDJscmpDN3JvM2tjaWt2NHE1MVEzQktjRDFKUXdiTzBtcnFERGE0b0g1dk1FUnNEYkVQd2YyOEdIcnRRUVp5em9WUGJ4clRmTFpTTUVyeWVXbHlLUC1ObGZXV1RRaVZoTHA2S1VZZW5wYVg2cmpmZDFwemJvc3llMk5LRmpaeXR0R3VEbjhXd04?oc=5"
+      }
+    ],
+    "notes": [],
+    "method": "free Google News headlines, keyword wording read",
+    "ts": "2026-11-22T05:46:04"
+  },
+  "USD/JPY": {
+    "bias": "Neutral",
+    "confidence": "Low",
+    "summary": "No clear edge in the latest news for USD/JPY (wording score +0.0; needs +2 or -2). USD reads hawkish / strengthening (+6) and JPY reads hawkish / strengthening (+6). This is a keyword read of real headlines from the last 72h, not forecasts. Open the links below to see what was actually said.",
+    "developments": [
+      {
+        "when": "Thu 19 Nov 12:37 EAT",
+        "who": "Bloomberg.com",
+        "what": "USD: Gold Steadies Near 14-Month Low as Fed Signals More Rate Hikes",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Thu 19 Nov 06:45 EAT",
+        "who": "Bloomberg.com",
+        "what": "JPY: BOJ\u2019s Ueda Unfazed by Consumption Drop, Stays Open to Rate Hike",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      },
+      {
+        "when": "Thu 19 Nov 06:34 EAT",
+        "who": "The Lufkin Daily News",
+        "what": "JPY: BOJ chief plays down soft consumption data, signals near-term rate hike",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      },
+      {
+        "when": "Thu 19 Nov 05:31 EAT",
+        "who": "Moomoo",
+        "what": "JPY: The Bank of Japan Governor issued hawkish signals, stating that interest rate hikes will continue to advance policy normalization.",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      },
+      {
+        "when": "Thu 19 Nov 05:05 EAT",
+        "who": "BigGo Finance",
+        "what": "JPY: Ueda Signals More BOJ Rate Hikes, Says Japan's Financial Conditions Still Loose",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      },
+      {
+        "when": "Thu 19 Nov 04:35 EAT",
+        "who": "Yahoo Finance",
+        "what": "JPY: BOJ Governor Ueda says financial conditions loose despite rate hikes",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      }
+    ],
+    "currencies": [
+      {
+        "name": "USD",
+        "stance": "hawkish / strengthening",
+        "note": "Federal Reserve / economy headlines tilt +6 from 26 headlines"
+      },
+      {
+        "name": "JPY",
+        "stance": "hawkish / strengthening",
+        "note": "Bank of Japan / economy headlines tilt +6 from 29 headlines"
+      }
+    ],
+    "risks": [
+      "JPY: BOJ\u2019s Ueda Unfazed by Consumption Drop, Stays Open to Rate Hike (Bloomberg.com)",
+      "JPY: BOJ chief plays down soft consumption data, signals near-term rate hike (The Lufkin Daily News)",
+      "JPY: The Bank of Japan Governor issued hawkish signals, stating that interest rate hikes will continue to advance policy normalization. (Moomoo)"
+    ],
+    "upcoming": [],
+    "sources": [
+      {
+        "title": "JPY: Japan\u2019s central bank plans to continue raising interest rates (Nation Thailand)",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVllyOXBDVE9XbGF3MkQ5TWlyY1VZNnhxSTczdjRBS1AtalhFMlo5V3lsOVhweFFCQkR5OTRTU1MxdFR5LU9WbWFXOW1CQ1YxN3FGRmJQc0MwbkhMNjhF?oc=5"
+      },
+      {
+        "title": "JPY: Aeon Vietnam posts record H1 profit as Japan retailer accelerates expansion (Theinvestor)",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeEgzX0Mwb1FKWE9mR3BVNlFFbkZ6TkRFOEozdzltdm5kaEt4V3hIMm9aSlFWbnJFa3haek81aDRldnc0QkJobHFwckpiSXVnaVNoTTI3ZXBJXy03dV9Gdnk0eTRDMU1mRjhySHFhNjM0S2I3Z2RxMDhLQjFQTFBwVFdPR1lqRlFsOEp5UnR1azZLcGdoVVk5M29OZ1Ffa0V4U3N4MTl3a2tjdlVaVWZz?oc=5"
+      },
+      {
+        "title": "USD: Gold Steadies Near 14-Month Low as Fed Signals More Rate Hikes (Bloomberg.com)",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXdmV3hhblFoX2xZNXU1UVFXemNQdDJXUlpqV3o3bmxiNUVxNTFWRkVRektBa1o0d1N2LWhFcWJYZ0VYWWUydHhnVjFrQ3VYOUI1Z25abXdHV0JucmhFcTFBZTNKSjR6WXB1MnFVanVTekJxY2cyNG9HdzB4NlkyTUtaM3N5bFQwSVd5UGQwaHJNNlRNUU5KU2tCOU5uaEVoRXY5cUhEMHBtZEtxY1B2VkRtRQ?oc=5"
+      },
+      {
+        "title": "USD: Federal Reserve's Cook declines to participate in White House hearing (TelegraphHerald.com)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjVrZlpuM0UwT2x5TVdyTF94eVR6WUt6WVF4SFBKYUFZMFdsQTk0c2RzVHFqdGpXeEJJZWxWR0J2OE0xQXlMQklSdDRxLTgwaHdPYTNhN09nN2QtT25tWnJtU1A1NXZUeGNmTGljZ29XWVFtOFBvRUlfVTFvT0pUVktrYUtQU1hLMm9CY2hOaUliZnVKU3RjYQ?oc=5"
+      },
+      {
+        "title": "JPY: Bank of Japan\u2019s Ueda Vows to Keep Careful Eye on Fed Moves (WSJ)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnNza2NNRXZGYWpkOFZlTS1qYV9TRUQyMTFnSWxTQVlIQW01R0tzTm41dVhsa2VUZHRkcHJkbko1NjNVZ0I4emgwdXcxcElXa3ViRnA5NWZDWndSeExsQk5CQTJ0NS1JX1duQ0dORTZ6MVludnFYOFBKM2h1aWNyXzk2SG9JVDlwU0YxUkVpdzhtVENLSmgzZnlvbFRVdXhCeW5naU5TSHhOcjdmLWptUVRXT1A?oc=5"
+      },
+      {
+        "title": "USD: Almost every Federal Reserve official raised concerns last month about what could happen to the financial system if the AI boom disappoints investors, according to minutes of the Fed\u2019s October meeting. (Facebook)",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWHZVX3h6bHRqb0VJVGdSVFVWVnpUQWlDdDljb1dYR3czQmpzUDNGVW9aNndxUmp1X3FSdURfRGVwLVAwTFAyNDF2Rk1CdjhHWm5SNzZPbDljcFhUUmJnd1VyYmpJMUJmeERKbmZ0NTRFT0haR3FPS3J6Wjk5eHpnODA0V3lXd1VjSDBHWm5rY3FielFEWkY3aXRwMWV0bUNwaG5ZQzlzU2NRVEdHeFQzQkRKeFZoX244ejZTV0xCQXBlMnE5ZVREbEtRN1Eza2ZRMnpFRlNyOUJrM2FL?oc=5"
+      },
+      {
+        "title": "JPY: BOJ\u2019s Ueda Unfazed by Consumption Drop, Stays Open to Rate Hike (Bloomberg.com)",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSG1JU2I1SGpEeHlsWVZicXVlMFZ2d3ZYNzBBSHZFRDBPU0UxR19YZ29Wbzg3cnMtM0U1QlpyZVJQNlpUYjFLSUVGQW9KSkRFTE4ydUQxRlJNTWk1TF9ERWtyQngyb0lGdW5xNE9DNHFuckREdmxxajd5dnFQSnRURXpRcExSSHRrOUp6UjF2QXBVal8zelgtS045TW4tcndlVHMyRnB2RW02ZXNUd0JPbHd3OA?oc=5"
+      },
+      {
+        "title": "USD: Nissan Sales Are Up For The 19th Straight Month In The US (Motor1.com)",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3aWc2ZUJoZ0pDVEhwRVZ3OXRKUHR0Q0hteE9wV21TMGNPT19qZjlvUi1PWDFFRlUyVEhvTEpNbnVxWHJLVUY1T3lqcXVrX19YRjNNWThfQXFBbGtoTTgxYS1YeFZod2RUbmN6ZVB2dUJUT1dD?oc=5"
+      },
+      {
+        "title": "JPY: BOJ chief plays down soft consumption data, signals near-term rate hike (The Lufkin Daily News)",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZkxzTURXa2psNWwwTUJjbGlpMXhVeWhUZGZmaURxd2RNUUNTNHV6X0hGMnlwQ2M3aThXOXhVZ2RKYmJvb0Z6UWlnOEdfczkxNHhMUkNmdmlkVWZITFlpTUt1U05BUXVjQU43UTNXdkgyejJNM2RqcE1tVlkwbFI2UWtvTnpjZFo4Q2t1NzZKRk1MYnUyX2NoaGZUbDYtN3dvTzJMMndxNDF4eTNuWUkyY1V0SThuMGNKLWJjZy1QY3FaYlpkQWFpenZ2c0ZnRjZIMEtoRzBJMlpUdGt4dXk2SW5LaDZ5bDU5MWdqV1JVckh4Z0U3dDRnUTF1T3lUWWc?oc=5"
+      },
+      {
+        "title": "USD: Fed Chair Kevin Warsh Vowed to Hit the Fed's 2% Inflation Target After October's Rate Hold, Even as JPMorgan Warns Democratic Control of the Senate Could Make Him a One-Term Chair. Here's Why That Political Risk Matters for Markets. (The Motley Fool)",
+        "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQdGRMc0x2SllJRzJ4YWlQN0NPYmNaMU9ZelRCZWVCSVBNQWtiUHpJWVMwd2R3cy1IQzNnNFRKR2tBMDh3MXV3QzR5cFF0ZmVRV1hqQTJ3X0lkU2I3UVFBQ0QxTnpoWGtVQUFLSGQ2YkUxdk9SSnhib0xlUDNFd0xPRWRZaXdQY2t3LUhDU2FaZ1huNHl0RTN3RlR0ejNpcEdGT3BjVDNLN1ZVNXdYeFpSdFNLSUp1MUhubUhhcDMwNmtOa1dKanNWMDhsYnBZWFJWMmI2dXZCdDNuNVhTWGc3MWFhZTFFLXhjTUxtVnhoWW1RTFBVTllHSkNRUGFsa1g4LWJUcFc4SjZDZGlQTWF4NnhBcHo2cnpmQk9tbVllSXkyQkJVQ2dMckF0RUIwclAzSkRFRmd6dTlobjE1MGVfQ3BqRHoySVhVODRzNWxxbEFvRXBSa1IzcjNKTWRqVjJDT1lGZWlQSWlhanlLRktKNzRjNGpfUExESWZxSk1PVE5IdS1ZQTIyR0VaMnhKOUFpRlNXeHE5aVEtMzk1RHo0?oc=5"
+      },
+      {
+        "title": "JPY: The Bank of Japan Governor issued hawkish signals, stating that interest rate hikes will continue to advance policy normalization. (Moomoo)",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSXpFdlB0RnNaNTd3ampELXFpUUd3SjB5X3E4dHlVWGwzeEctVVVCS1ZFMGZNZWNNQ2l4Q3RpZnlZTGJhaVF3RkRrODlNcTRUTVd3WGFrazJ3aV9iU3cxcGVDa1JLcHRjVXlNbnY4MDhEd2ZTNW9tai1lVm4wWGZ5a2FxakU2RkZ4ejdtX1FsaE81OGYxV1BOdXZzbVE5LVQtdWNxc0R0djNQQQ?oc=5"
+      },
+      {
+        "title": "JPY: Ueda Signals More BOJ Rate Hikes, Says Japan's Financial Conditions Still Loose (BigGo Finance)",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iNjNGcnlyWHhRNUNXeEZBcVJJaHYyZUxkYTdZdUFCbUVFUmxuLUVqWEE2YlRtZmtpUUlkTTE0ZnlNbExtTTFaNXZxVGpFZHhYR3lKS3oxWTNuSzZIYUFYTXY0RkZBa0c4OVU0WmM0bVFDZnhmT1E?oc=5"
+      }
+    ],
+    "notes": [],
+    "method": "free Google News headlines, keyword wording read",
+    "ts": "2026-11-19T13:00:10"
+  },
+  "GBP/USD": {
+    "bias": "Neutral",
+    "confidence": "Low",
+    "summary": "No clear edge in the latest news for GBP/USD (wording score +0.0; needs +2 or -2). GBP reads hawkish / strengthening (+6) and USD reads hawkish / strengthening (+6). This is a keyword read of real headlines from the last 72h, not forecasts. Open the links below to see what was actually said.",
+    "developments": [
+      {
+        "when": "Thu 19 Nov 02:20 EAT",
+        "who": "\uc870\uc120\uc77c\ubcf4",
+        "what": "USD: Federal Reserve Signals Further Rate Hikes Likely in December",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Wed 18 Nov 23:51 EAT",
+        "who": "Mortgage Professional America",
+        "what": "GBP: What the Bank of England\u2019s latest comments signal about a rate hike",
+        "impact": "Wording reads positive for GBP (hawkish)",
+        "favours": "GBP"
+      },
+      {
+        "when": "Wed 18 Nov 23:17 EAT",
+        "who": "Mortgage Professional America",
+        "what": "USD: Supersized December rate hike could be ahead: Fed governor",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Wed 18 Nov 23:10 EAT",
+        "who": "The Hill",
+        "what": "USD: Fed\u2019s Waller says officials may need to \u2018shock\u2019 with half-point rate hike",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Wed 18 Nov 22:00 EAT",
+        "who": "CNBC",
+        "what": "USD: Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Wed 18 Nov 19:00 EAT",
+        "who": "Yahoo Finance",
+        "what": "USD: Dollar higher as hawkish Waller backs aggressive Fed action",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      }
+    ],
+    "currencies": [
+      {
+        "name": "GBP",
+        "stance": "hawkish / strengthening",
+        "note": "Bank of England / economy headlines tilt +6 from 30 headlines"
+      },
+      {
+        "name": "USD",
+        "stance": "hawkish / strengthening",
+        "note": "Federal Reserve / economy headlines tilt +6 from 15 headlines"
+      }
+    ],
+    "risks": [
+      "USD: Federal Reserve Signals Further Rate Hikes Likely in December (\uc870\uc120\uc77c\ubcf4)",
+      "USD: Supersized December rate hike could be ahead: Fed governor (Mortgage Professional America)",
+      "USD: Fed\u2019s Waller says officials may need to \u2018shock\u2019 with half-point rate hike (The Hill)"
+    ],
+    "upcoming": [],
+    "sources": [
+      {
+        "title": "GBP: UK finance sector cyber incidents hit second-highest level in five years (KFGO)",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXEySGxOS2xXWDlRWWFyNFJFR3N4YzF5ZW5DN3EtUTVTWnhNeGFYTmdYNVB3a2o0b2RHZjdIWnRqT3BKbzRpajJlTkdpSF9kVlhyUm94Yzh5dmlzazlCT2t5cXpyVFRtY2publVscXF6bnlOTi1sUlI4c2ZoU1BfOC1LOFVwX0F4enhfUXJ2NDVoRS1JRFV2U2lBWVlKNmQ5T1Vz?oc=5"
+      },
+      {
+        "title": "USD: Federal Reserve Signals Further Rate Hikes Likely in December (\uc870\uc120\uc77c\ubcf4)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnBCRjdSR2NzUjhhRXREVktrdm14RUJGRFZ0UkR4SXE3a1d6YkJQV3FTMlZFelBicGJ2dXU0LUZyMXZ6MXpMMzIzTHVoZk9mOXJjOXhQcGlJcDN6MG9ZVDlHa2o0cXZwQ1FyZDJXVkdVRm8zTFc2c1JIZTI2VnFVbm5LZ2E0eXNvTUg3UUlR?oc=5"
+      },
+      {
+        "title": "GBP: UK Retail Sales Preview: Consensus Sees Flat October (AskTraders.com)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmVTbXRVd0pYYzZMeTdtYVhVSTRLXzR6SFJCVXFZR2dTWC1OejVYcTI4a0ZabWpIWGpWUFdfVzNPY1Z5SEJETVVrTW1sMTc1djVsR0xDY0poT0xSVkNDUXR6ejlBOVRkNHVPaGEySzY5ckNyUEhkZ3JRczAxbHp6SkRNcWxPU1J4WGU2VWNIdUhqUQ?oc=5"
+      },
+      {
+        "title": "GBP: Britain's long wait for 2% inflation tests public faith in Bank of England (Reuters)",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkRJb3hBX2dpMzUtNm1SbGRmQ3ZmX1ZEUi12Q2NqSy1ZX29RLVU2bkFDSEJZbElUSDE5eDhCRnNKdElKYzZHQUtrUGhnVVF5aWFKUDM3RnlpZmRReHJ4c0Y0ZzZrMU9UUzBnQm9STEhsQWhIYy1YYkRqdUZuM2F5NEFVelNfWEZ3R1RKS3VoalpCRjNrOHE4cExQQy03d25qRTJMN2R0V1hXMlE?oc=5"
+      },
+      {
+        "title": "GBP: What the Bank of England\u2019s latest comments signal about a rate hike (Mortgage Professional America)",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMndCbmZFV1V1OWVGZXpqQWF2ZHk0cHczNzRxYXdyV01rbHhsUjg3dE96V2hiXzN0RUZvOWhkLVVqMW9YeVd3VWRMU2pYYUl5a0JtbURsQTMyX2Y3VUZBeHdUc2cxNS1WcnZvUHhhQ2hKaVlocE1Ld3VRMTJTWHc4bE1saW9Wbk05M1l3U01SR0lVSl9CTW5RZ0w3cjdMS2k0NHJhUlphSFZaTVRqWVI0X09B?oc=5"
+      },
+      {
+        "title": "USD: Supersized December rate hike could be ahead: Fed governor (Mortgage Professional America)",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3pNTWRldnFMS3YxUnptN0dmNHI2LW1iUnVLclE2c2xCUzVvdVhsbTU1YlhPQl9NSW9UVnNUNzV4VDltblR6cjFfUjhrdDNaX09mR3hWMmh2LVFMZF9ReUdYUGlURXFmZHBPTFhSWjVpSGdwcHJZMzhYY3ZlbkdvcGExT1hlY0JqZjRSbVU3cnVBSGE2T1AwelpuRkdZQnptNms1UFViOHNTU3o0eXh6ekg2V2hMQlE3OW1mT1hqWEIwdw?oc=5"
+      },
+      {
+        "title": "USD: Fed\u2019s Waller says officials may need to \u2018shock\u2019 with half-point rate hike (The Hill)",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56MzFOekFrVXJIek1aZU85UGZhODU0T056cDY0c3FrOG5HaE9pV3dUVTNxQTJHZFRVY3p6YVJjWHAyRnZ3NWJWaU5KN1NjY1hWdEZjSkU0SkJydXdBcHFpUDBnWTQ3M1lEQ3g3ZDhzZHjSAXZBVV95cUxNSEdoRmMxXzBYczExWUl6RkpiTFZSbDN1Q0xZV0dpWmxDMHlJMlh6MDVaNFQ2cmdFVDR4WmVaQUdpYjM0bWozRUN0ZmwzUUFOdkdvdk8zc2dOTGxMT1NRNVF0Wk1UUy1IX2ZMTmdVa0xOYnNJNUxB?oc=5"
+      },
+      {
+        "title": "USD: Fed officials expect to hike rates in December after last meeting marked by dissension: minutes (New York Post)",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaW9FTDBETnpkRHJHMU1PWEJMdWxaOWtFMXRQUHpsdmkyRWdISzNiZmZGLTR4TjlPZTdFZi0zZmRvQmxaaGRhOU1sV3JqM3U3QVdHQ09PUmJ4M0NiVnRIMEpaN09OV0xQMENWaVRDRm1RN2lVbG5sMkhfX2ZBUDNseXl5UXhJVm5PRjhKTVIwT1NyMVBIZnpNM0E5RHpxclVEZFBNM3RJMnJQM09UTU50RGZoUzdmM2gwTE12SlZKbE5aTVpia0E?oc=5"
+      },
+      {
+        "title": "USD: Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show (CNBC)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91OXNXQ0tPMEw4dmRsaGVzS2ZoSXNmS1pOMWxRbWpMRlhPR0h6bHdVWWZaQS0xeXJZNTV4RUlFMTdHNFpyaEY1bkFHYTN1RWV2WTNXOG9KTDNzTTZCbDFIZzF6aDd6Zm5McGJtS09R0gFzQVVfeXFMTW1hd2NYMG1mYzRnUUxHVHBLMXNVT0dyQTVVUHM2LUpsOWdHYXdfRDRKM2UweUdDbUlaNzZnQ2YxU19ha1o2R3BsUHA5MUFkQ1JwTGpwb0d0Z2hjNDZ3Rk44OVZUbVE3clJrT2VmenhEQjBfUQ?oc=5"
+      },
+      {
+        "title": "USD: Fed's Barr says rate rises likely lie ahead for economy (Reuters)",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSm12UHZCU3VxTVdaUEZkTFVrcllfdGw3ejc3STVZM3U0cXByUWR5Y1R3ZDRhZmxQVjNiWXI0Qm9hTURNNlE4YTAxU2hYZVNNSm1JNENPd0tPYlE4VWtNNHZTQTZ5Q1JJMVE2SzYyNTE1UFVjSWRHUlpEZVB0dmhYbzlEdkNzc1dFUmJyaFEtNE42djVKTU5sN1RvZw?oc=5"
+      },
+      {
+        "title": "GBP: Bank of England warns of further interest rate rises (The Telegraph)",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2tEZ2FWRW94OEI5R0p5RHlIQTJJaUViOTVQcnZSLWpVTVF6R1lJZTI5c1NNdG1FRTU2RFVTMmRqOTF2czBMLUpTQno2UTJxVDZPY2ZfY0M1YVlNUlI1OXp2UlF3VkpUUVUxQl9KRjRPd3RUTER1anpySzFWZG9XaTNHZlllaFQ4c3Nzbi12NEgwWnk0elR5S19rNmQ5WU8xeElMd0ZuRHR5SGM?oc=5"
+      },
+      {
+        "title": "USD: Lisa Cook refuses to participate in Trump administration's latest effort to remove her from Fed (TheGrio)",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ3dyNXpMMHBmdDd4a0xFczZKcHpDU2xWVnpKSTJXOHBONUxjSVdyWHhjSk1FR2FUbGdDVWhndzhKUnM5czhJV1ZfdlRwY1hTYWNSV0dzSHc2SUNHSERWVmVkUjdONk5qLXpOMTQ4OV93Znd3ZFpERU9Wa3ZfTDVqYnA1NA?oc=5"
+      }
+    ],
+    "notes": [
+      "USD news search failed (HTTPError)"
+    ],
+    "method": "free Google News headlines, keyword wording read",
+    "ts": "2026-11-19T02:57:02"
+  },
+  "USD/CHF": {
+    "bias": "Bullish",
+    "confidence": "High",
+    "summary": "Latest news leans towards buying for USD/CHF (wording score +6.0; needs +2 or -2). USD reads hawkish / strengthening (+6) and CHF reads mixed (+0). This is a keyword read of real headlines from the last 72h, not forecasts. Open the links below to see what was actually said.",
+    "developments": [
+      {
+        "when": "Fri 20 Nov 21:22 EAT",
+        "who": "American Banker",
+        "what": "USD: Fed\u2019s Cook questions whether one rate hike is enough",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 20:19 EAT",
+        "who": "Reuters",
+        "what": "USD: Fed's Cook says rate hikes needed to lower high inflation",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 20:18 EAT",
+        "who": "Yahoo Finance",
+        "what": "USD: Lisa Cook warns the Fed could get behind the curve if it doesn't raise rates now",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 13:00 EAT",
+        "who": "Bloomberg",
+        "what": "USD: A \u2018Shock\u2019 Rate Hike by the Fed? In This Economy?",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 08:05 EAT",
+        "who": "CNBC",
+        "what": "USD: Gold's slide deepens as AI rout, rate hike bets hurt bullion",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      },
+      {
+        "when": "Fri 20 Nov 02:48 EAT",
+        "who": "Yahoo Finance",
+        "what": "USD: Federal Reserve Official Admits \u2018Inflation Is Too High,\u2019 Signals More Interest Rate Hikes Are Coming",
+        "impact": "Wording reads positive for USD (hawkish)",
+        "favours": "USD"
+      }
+    ],
+    "currencies": [
+      {
+        "name": "USD",
+        "stance": "hawkish / strengthening",
+        "note": "Federal Reserve / economy headlines tilt +6 from 29 headlines"
+      },
+      {
+        "name": "CHF",
+        "stance": "mixed",
+        "note": "SNB / economy headlines tilt +0 from 0 headlines"
+      }
+    ],
+    "risks": [
+      "USD: US Stocks' Sixth Straight Loss Echoes 2018 Playbook as Goldman Sachs Warns of Liquidity Contraction Risk (BigGo Finance)"
+    ],
+    "upcoming": [],
+    "sources": [
+      {
+        "title": "USD: US Stocks' Sixth Straight Loss Echoes 2018 Playbook as Goldman Sachs Warns of Liquidity Contraction Risk (BigGo Finance)",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YV3N0NGFyX1Q0dXlXcG90U2xvRTFNVWgxTlV5N3JybFl3c1JFVUgwdFdKdGdvWkRrTzlvUFlqQ0c4bFhBMUJiWUhNYUtUdWM2Rk43eTFCam9vYWk3WGEwNVlHZmVqOVVJVVM3Q0xIMFVaQWtkRUE?oc=5"
+      },
+      {
+        "title": "USD: 29+ Black Friday Statistics 2026 [Sales & Forecast Data] (DemandSage)",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95b1QtdlBuWVZmejdjSXp2ak92SDZlbm03bXM3d0R5Nnd4X3hUb3BlejVod3BaQlJMNXk0UnNyNjZ6bmJZTVBuNjZPLTdJc0FQcHhJU0VZRUhMVmJFU2ZFaA?oc=5"
+      },
+      {
+        "title": "USD: Letters to the Editor: White House hearing on Fed governor seems to be nothing more than kangaroo court (Los Angeles Times)",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjZ1WGZVamhkd0MxRC1ST1dWeWN1bXpZeUVRWHUtRER0N0FSRjc1eDNoQ0lfZGpzWnlZMWFndjJXNUVObGtoTE55NnJjSk13MmVTaVRZTU9DODlkOXVGMnYzcjJQLXc3UlNKTWJzWjc3d29xcFdGSFM1ZVZuWXVJMkxDbTdtaWYwUjVzMV9HQ0tiVS1rSFRycjNxQ1o?oc=5"
+      },
+      {
+        "title": "USD: Nissan Sales Are Up For The 19th Straight Month In The US (Motor1.com)",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3aWc2ZUJoZ0pDVEhwRVZ3OXRKUHR0Q0hteE9wV21TMGNPT19qZjlvUi1PWDFFRlUyVEhvTEpNbnVxWHJLVUY1T3lqcXVrX19YRjNNWThfQXFBbGtoTTgxYS1YeFZod2RUbmN6ZVB2dUJUT1dD?oc=5"
+      },
+      {
+        "title": "USD: Strong sales point to happy holiday season for US retailers (Financial Times)",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV1JMZVdlMENtbUxMWnVoLTJKcmpmWmM2TkRRVHZtSDlsX2pnQmN6Yzl1T1dSckhrT2NrZXVzY2QyWExfV0NYSTdQNjZfbF93d0RuQm1nNDFlbzVpaG9zd2YtODNmeHo4YUUyMThWcGxhMW1iWDdxa245eHNzc1pjRzR4NHg?oc=5"
+      },
+      {
+        "title": "USD: Fed\u2019s Schmid Warns Against Viewing Oil Shock as Transitory (EnergyNow.com)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0dkQlJ3Nm5XZEI5OHRFVEUyQ2xrWFJUR3lYSERGSTgzMXd4ejhxVjVJQmFDSThkQWliQXlSOTZ6QVpaVEFZUUtYU3hLaDB0VklwdG1FQjdvZ3gxTVJ6Z0Z5aU1BNlFfd1dEd2lRMmFSYVBIdUdGQndyOEVOZ0ZNdnhPTFk2ZnU5N1ZfazZWWnI0dw?oc=5"
+      },
+      {
+        "title": "USD: GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history (BBC)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNm95ZEIzSWJPaVhFUkE1dVRVTDJoTFUxOGV2WUUzRjRYRkktMFoyU0N1Sk4tcnpoOHVvMEV0X2FRckVKV0pZdFd5SW42QWs2M0RlbV81am8yNW8?oc=5"
+      },
+      {
+        "title": "USD: Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales (Take-Two Interactive Software, Inc.)",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWZqYVN1ZTMtVDlFWjBUclI5SHd2T2tKUVFUOU85RDhsam84NDdwREpScWYtMVpCVEgtakV3bm1TR0R0S28xeGttTFFaQklabmVnMVBBdy1RRkxWWEVsVHY1YjJWM2NwNWJ2Mm1YcTZTRFhRdHpmNW5yUnFpTHNnMURmcWVjMXkwRHc1YXZzb0ZuZTktcmU4Z09TaGs?oc=5"
+      },
+      {
+        "title": "USD: Fed's Cook says central bank watching AI industry financing (Centre Daily Times)",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYlVfWTBZTUlwVzM2cVR4MmlaZDA1YU5tUFVKUjVFNTE1YjV3Wi05dzFKQlpQS0gxNXJKUFNnVV9iYlZCOVhkcml5UW9aQ2JvdE81dlRuQ2lMZU5GSnVmWENsdEpHOGZGU2otcjNON2JiOXRPSmh0b0NJU1RiQTYyT2RR?oc=5"
+      },
+      {
+        "title": "USD: Fed\u2019s Cook questions whether one rate hike is enough (American Banker)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY0tKMDNCS1VrWi1YQ2g2d1BHZ09rTF8zSC0wY09oOWpCYzk3VjVESVZlemxIMWVYOUJlZ1R5VjduUWtNaHQydUVha1FlQWdCa1NlQTdPZFBtXy1FNlczdVhHbzJUa1BwazJLaUY3YWt3WXFzLTlZOFdPaldOdVNLaW5QQ1NjWXdEQVVWS1kwaFhUdw?oc=5"
+      },
+      {
+        "title": "USD: Federal Reserve officials sound alarm over AI boom\u2019s growing inflation risks (Baltimore Sun)",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNekpEOHBNVnNWRWxHQnBqVmNxTzdHMXZvSGRCQWVoc0lxYXp6Q2lCRkdxZzNnV1Y5TWZwRXdMS0NzdnVrU2VpMGkycU5qWVUzaE4ya05CbmNsOGVwcTMwSGswcnRfbms1ZlEyVF93b2diZFpBNG81Zy1TenozdUtsbWhiNkZ2LS1UZ3NoNjloYVg0bWNyVlFqSWFGanI2SC1ZZ1ZoaDdmbGRVSkloTm1iaUJMZ2RlS1E?oc=5"
+      },
+      {
+        "title": "USD: Fed's Cook says rate hikes needed to lower high inflation (Reuters)",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0pwMURCc1diYXRGTmtCaC0tNnZac3RIMEtTT1BCMGxpZ093OTRFdVJpRGx4TW5YRENNTWxpN0dYLTZpQ0ZXOC1sby1jNUtYbVNseHFWN2J3MGFuQjNwa3lOR2F4S1JicENRMzQ1ZWlDMkRyRzk5eG5IcVFpQXkyS0kzYU15a1RCWXNwWERBVFRmbUFZbE80WHhKUmVoejA?oc=5"
+      }
+    ],
+    "notes": [
+      "CHF news search failed (HTTPError)"
+    ],
+    "method": "free Google News headlines, keyword wording read",
+    "ts": "2026-11-22T05:46:15"
+  },
+  "CAD/JPY": {
+    "bias": "Bearish",
+    "confidence": "Medium",
+    "summary": "Latest news leans towards selling for CAD/JPY (wording score -3.0; needs +2 or -2). CAD reads mixed (+0) and JPY reads hawkish / strengthening (+3). This is a keyword read of real headlines from the last 72h, not forecasts. Open the links below to see what was actually said.",
+    "developments": [
+      {
+        "when": "Wed 18 Nov 05:26 EAT",
+        "who": "Bloomberg.com",
+        "what": "JPY: BOJ\u2019s Ueda Says Food Sales Tax Cut Likely to Help Spur Growth",
+        "impact": "No clear hawkish or dovish wording. Open the link to read what was said",
+        "favours": "Neutral"
+      },
+      {
+        "when": "Wed 18 Nov 05:04 EAT",
+        "who": "The Lufkin Daily News",
+        "what": "JPY: Bank of Japan governor says central bank should keep raising rates",
+        "impact": "No clear hawkish or dovish wording. Open the link to read what was said",
+        "favours": "Neutral"
+      },
+      {
+        "when": "Wed 18 Nov 04:25 EAT",
+        "who": "investingLive",
+        "what": "JPY: Ueda keeps December hike in play as BOJ wants inflation anchored around 2%",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      },
+      {
+        "when": "Mon 16 Nov 10:20 EAT",
+        "who": "Japan Wire by Kyodo News",
+        "what": "JPY: Japan's economy shrinks 0.1% in July-Sept., 1st contraction in 4 quarters",
+        "impact": "Wording reads negative for JPY (dovish)",
+        "favours": "against JPY"
+      },
+      {
+        "when": "Mon 16 Nov 08:11 EAT",
+        "who": "WSJ",
+        "what": "JPY: Hawkish Bank of Japan Member Urges Nimble Rate Hikes",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      },
+      {
+        "when": "Mon 16 Nov 07:47 EAT",
+        "who": "Fresno Bee",
+        "what": "JPY: BOJ's Takata calls for swift hike in rates to 'good' position",
+        "impact": "Wording reads positive for JPY (hawkish)",
+        "favours": "JPY"
+      }
+    ],
+    "currencies": [
+      {
+        "name": "CAD",
+        "stance": "mixed",
+        "note": "Bank of Canada / economy headlines tilt +0 from 27 headlines"
+      },
+      {
+        "name": "JPY",
+        "stance": "hawkish / strengthening",
+        "note": "Bank of Japan / economy headlines tilt +3 from 25 headlines"
+      }
+    ],
+    "risks": [
+      "JPY: Japan's economy shrinks 0.1% in July-Sept., 1st contraction in 4 quarters (Japan Wire by Kyodo News)"
+    ],
+    "upcoming": [],
+    "sources": [
+      {
+        "title": "JPY: BOJ\u2019s Ueda Says Food Sales Tax Cut Likely to Help Spur Growth (Bloomberg.com)",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi00M2pTWUlNZENsZ25nbmM5YVFhVk10YnkybHFUZDRLNWltczRLZTdnRjBrVUhsTFBNQ1hWZ0hTR2lRSHpPOVR0amZWaXRjMTZfN1lzNE9fWmNNdFlzWTlGQy0tOGFJYlFuWkpMdWdxQUVXMnpRRE1QNl92S2Jsa2FRbi0xVWVrcHFCWFFIeHktMVdnYnVTX2lEbkNmY01FTXJMZ205ZnRBVG02bDlYay1B?oc=5"
+      },
+      {
+        "title": "JPY: Bank of Japan governor says central bank should keep raising rates (The Lufkin Daily News)",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMDluOHp3SFRpemZuQXMzSzEyXzJmb2JHeW9WYWFXWkcwS1JBcVJmUTNhb0VmZE5Hcmk0Mm1sT2dkZ0RnaWZ0RDlUeUJSemNrUUpOcy1xRWwxSXAxbVRjUEd2dXhFbFNlUHVKSzcwTXhlUEgtNlhGNUxTLTlfdzVrY3lxVUNQdlVyNC1JT1dsdGtwNXJkRWU3bGdWQnRxdVZVUGhKTExZX1JzZjJjcjJqcTZMM3I2TVcwd2tIUGdQYWFpRUJhN242NGJoWUZZb29YM3YyUEFDZkFfZ3pmOUxEUmRuQndnMkhaOWlPeUFrelNUQU0waW1FWUd3?oc=5"
+      },
+      {
+        "title": "JPY: Ueda says BOJ will weigh if underlying inflation becomes anchored (Yahoo Finance)",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmU3c25OeFc0MVdGUHpELV84VFBNWlRseWlzd2k4eldGSXJVeXdMQk1vZWludFhyZ0xyYU93TzFzX1NtTnVUNEFqbE9xN0duODNFVEtXU1BlZzUyd01FdFdzbzFJcVhpSGpOUGxoMHZ5VVg3d0ZnLWJYTldnXzBUSWZlQjFZRmdsUlhEUW1KelUzcl9nWGI0TDMwYw?oc=5"
+      },
+      {
+        "title": "JPY: Ueda keeps December hike in play as BOJ wants inflation anchored around 2% (investingLive)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGdjcEFBbEEwWmEzbTVRVTdqazVSd19yRUlzMkE0Mk5rYUN1bGdtTWR0UGVkeW53SUQ3b0FVRkVDTzZEOFBiYmdaYk9WU2dQS2VRS3NyWmYxaDQtZTQ2RU9IZHhVUDRUeUM5NmVHX1EzYjlzYmFnTURZNWE5ZWpjN2ExOThjcjRoMEt1OVYzS0UwaVZKY2tpdVBuaTFZUnM4dERJcG51bWFGZzhXM2JFUGlkMHc?oc=5"
+      },
+      {
+        "title": "CAD: US Retail Sales and Manufacturing Suggest Strong Momentum (Investing.com Canada)",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUVUOHZiSUlRc0pIWFh1WW5nX3cxT0dBTS1vUDJlZkxUR09WOXhacVd5ZFR1Uk5wNUk2NzQyQUdXRGk4bnU4RHFLOWtpS05TaXlOX3o1RWFDazhRM1h2ZzdFSkVHWExOVEp3eElNRWc1Y2gxUGxvRmZjUHQ5QzYwZVQ5ZWMxMW9RMVpGWERYNVVHS1d5WTJVazdxQUl3c3o3a2VB?oc=5"
+      },
+      {
+        "title": "CAD: USD/CAD Forecast: Canadian Dollar Remains Under Pressure After Inflation Data (StoneX)",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajdUeldQYXN3MnN0LWtGczM0c3BscjY2UTUwZXBjelFKcjduVGk2TlRfVDJPQWRRQnhJUUI2ZjREYkVhNFRaWVNsVzhYVFY5SVNrdXJyb1gzOThCVF9DZnVYZ2ZvMmJNSDhpUzZkWDVhdUcwZ3RycUZLaExEbGVEbnFaT1Qtb3VRczVsWXVNX2wxLU94bERYakhuTXhMc2ZEU0wtUFl0TW5BdzE1NWdlNEZZQldUdHh5OHktelR3TEFaY3FXWlBnY3BMdm51LTRw?oc=5"
+      },
+      {
+        "title": "CAD: More From Retail Insider (Retail Insider)",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4ZGFiQ0UteGNUdDZnbUNJNlNMM2dpRWJWZ2l2SmdLeGRHOTBlaWVoaWdac3pPMmxKZkxrd3BmMzhYMDRYQ3dZ?oc=5"
+      },
+      {
+        "title": "CAD: Leon's Eyes Further Appliance Canada Expansion in Western Canada as Commercial Sales Grow (Retail Insider)",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQnp6empRWkNEcG9XQ3BUR1VyQ0RHR2hzQVF3d3RfSnJiUEFjNUFBTVFtNjNaNkRrZlRUcHFISzY2WGlpSUlJM2tPdGpsTzM1ZDJ6SXJ5dXRmNks0SXppeG1uUXRTZHBpVGdwX1E2QjVHaHBmZkNzTXdJSVdnaG1RWnFYR01ZX1QzQnBlWms1dWMwVVRvNlZGc2ludWZKVjUwdlRCdHNOVUQ5WEZYRTVEeEpvOWpLaW5KR2YxaTM4WnNDTkhnVlRkelRNQzdvWm1vS3BOejl3?oc=5"
+      },
+      {
+        "title": "CAD: Retail's $1.013 Trillion Holiday Forecast Meets Its First Earnings Test (Yahoo! Finance Canada)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcklQZGFvclZpOFAycTdzNVhEU2hrUFBzaldVTEE2MVhwcmZnVDBoOUkxeEVMekdNSHBQZE5EM0hMRDViQzlBVEEzQ1E3RzRoSWRvclkxME5takV1S3NKTWMxM040X3NWemk0XzJTZ3pjNmtZT3VNaUVobnE4a2VxcDVLQ29EZw?oc=5"
+      },
+      {
+        "title": "CAD: Bank of Canada governor to step down in June 2027 (Canadian Coin News)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNnloNHpYdDRPUXpGU0V1aFVqSC04ZkNSQUM1RmJ4VzVaLXhQcmEwWlNPbU9rUG5YQThCX180LXZ3d2tBc3JRa0pqT3FRQUg1VXM1R2JoQjIyWl9ZMU9lSHR4ZlkxUEdmcE8xSzJiRHVBX1dMZTQ0WjNoN2kwLVJUaUR2NWNWUQ?oc=5"
+      },
+      {
+        "title": "CAD: Pet Valu Sees Early Recovery as Canadian Shoppers Balance Premium Products and Value (Retail Insider)",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHRHN3ZSSkdNQ002V2E0bzctcDFCQllJTzc0MmJ2NFh1Y0MtX0pPMDVuUEVZVE8xMV9TdU1fUTBOalBRSjRlZ0dPZTd6QXpYWkV1UnNfNE9vYXZKLUYzSS1oTzdJeWFmMGZ2am5LeVZOeXd0TUtfMHV6blJfZGE4UllWOUJOMlpGeWl1ZHF4NjI5TVlyMkRPTUFQYjFtckEwbXRXSjk2clBJUmdrdlZ1bUY5bmJDRVJKZTJBa3E3YnVCa2M2dExGVHdNQ0Z4YlpL?oc=5"
+      },
+      {
+        "title": "CAD: Chip stocks fell again ahead of Nvidia\u2019s first results without Huang (FXStreet)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2IxdkFwSXdMT0VhQ29BczQ2V0R4eEZwOF9WOTNOVFlCLTZzN25pZ1JYTXkxbVZBMWN1WU5ucDJsUG91RGNjTUgzWFZ3MUVNWWNtTUZwU0o3YklodWpLdlBuSFNaODZzYnhJX2xtbmVCblNTcmxSY3RNRFVhT0JybktiVnB0RVZyRlpzUll6c1JPTVBZUVR5WUhOY095Sk5INXJJdjVScEZKRWloUFJtTnY5SVM?oc=5"
+      }
+    ],
+    "notes": [],
+    "method": "free Google News headlines, keyword wording read",
+    "ts": "2026-11-18T02:49:11"
+  }
+}

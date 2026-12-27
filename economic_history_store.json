@@ -1,0 +1,980 @@
+{
+    "USD": {
+        "Retail Sales YoY": {
+            "Oct 15, 26": {
+                "Actual": 6.3,
+                "Forecast": 5.6
+            }
+        },
+        "Trade Balance": {
+            "Nov 4, 26": {
+                "Actual": -105.0,
+                "Forecast": -108.0
+            }
+        },
+        "Housing Starts": {
+            "Oct 20, 26": {
+                "Actual": 1.221,
+                "Forecast": 1.3
+            }
+        },
+        "CB Consumer Confidence": {
+            "Sep 29, 26": {
+                "Actual": 81.9,
+                "Forecast": 89.2
+            }
+        },
+        "Retail Sales MoM": {
+            "Oct 15, 26": {
+                "Actual": 0.8,
+                "Forecast": 0.3
+            }
+        },
+        "ISM Services PMI": {
+            "Nov 4, 26": {
+                "Actual": 54.5,
+                "Forecast": 54.8
+            }
+        },
+        "Retail Sales Ex Autos MoM": {
+            "Oct 15, 26": {
+                "Actual": 0.9,
+                "Forecast": 0.5
+            }
+        },
+        "ISM Manufacturing PMI": {
+            "Nov 3, 26": {
+                "Actual": 55.5,
+                "Forecast": 54.6
+            }
+        },
+        "GDP Growth Rate QoQ": {
+            "Oct 29, 26": {
+                "Actual": 3.2,
+                "Forecast": 3.4
+            }
+        },
+        "Producer Price Index (PPI) MoM": {
+            "Oct 15, 26": {
+                "Actual": 1.3,
+                "Forecast": 0.5
+            }
+        },
+        "Core Producer Price Index (PPI) YoY": {
+            "Oct 15, 26": {
+                "Actual": 5.0,
+                "Forecast": 4.4
+            }
+        },
+        "Producer Price Index (PPI) YoY": {
+            "Oct 15, 26": {
+                "Actual": 6.3,
+                "Forecast": 5.3
+            }
+        },
+        "Inflation Rate MoM": {
+            "Oct 14, 26": {
+                "Actual": 0.6,
+                "Forecast": 0.6
+            },
+            "Nov 10, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.3
+            }
+        },
+        "Core Producer Prices MoM": {
+            "Oct 15, 26": {
+                "Actual": 0.7,
+                "Forecast": 0.3
+            }
+        },
+        "Inflation Rate YoY": {
+            "Oct 14, 26": {
+                "Actual": 3.7,
+                "Forecast": 3.6
+            }
+        },
+        "Core Inflation Rate MoM": {
+            "Oct 14, 26": {
+                "Actual": 0.3,
+                "Forecast": 0.2
+            },
+            "Nov 10, 26": {
+                "Actual": 0.3,
+                "Forecast": 0.2
+            }
+        },
+        "Core PCE Price Index YoY": {
+            "Oct 29, 26": {
+                "Actual": 3.1,
+                "Forecast": 3.1
+            }
+        },
+        "Core PCE Price Index MoM": {
+            "Oct 29, 26": {
+                "Actual": 0.3,
+                "Forecast": 0.3
+            }
+        },
+        "PCE Price Index YoY": {
+            "Oct 29, 26": {
+                "Actual": 3.6,
+                "Forecast": 3.6
+            }
+        },
+        "PCE Price Index MoM": {
+            "Oct 29, 26": {
+                "Actual": 0.5,
+                "Forecast": 0.5
+            }
+        },
+        "Core Inflation Rate YoY": {
+            "Oct 14, 26": {
+                "Actual": 2.6,
+                "Forecast": 2.5
+            }
+        },
+        "Average Hourly Earnings YoY": {
+            "Oct 2, 26": {
+                "Actual": 3.0,
+                "Forecast": 3.2
+            },
+            "Nov 6, 26": {
+                "Actual": 3.1,
+                "Forecast": 2.9
+            }
+        },
+        "ADP Non-Farm Employment Change": {
+            "Nov 4, 26": {
+                "Actual": 86.0,
+                "Forecast": 69.0
+            }
+        },
+        "Initial Jobless Claims": {
+            "Oct 29, 26": {
+                "Actual": 194.0,
+                "Forecast": 199.0
+            },
+            "Nov 5, 26": {
+                "Actual": 189.0,
+                "Forecast": 197.0
+            }
+        },
+        "Average Hourly Earnings MoM": {
+            "Oct 2, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.3
+            }
+        },
+        "JOLTS Job Opening": {
+            "Nov 4, 26": {
+                "Actual": 7.52,
+                "Forecast": 7.1
+            }
+        },
+        "Unemployment Rate": {
+            "Oct 2, 26": {
+                "Actual": 4.2,
+                "Forecast": 4.1
+            },
+            "Nov 6, 26": {
+                "Actual": 4.1,
+                "Forecast": 4.2
+            }
+        },
+        "Non Farm Payrolls": {
+            "Oct 2, 26": {
+                "Actual": 29.0,
+                "Forecast": 90.0
+            },
+            "Nov 6, 26": {
+                "Actual": 165.0,
+                "Forecast": 65.0
+            }
+        }
+    },
+    "AUD": {
+        "Household Spending MoM": {
+            "Nov 4, 26": {
+                "Actual": 0.6,
+                "Forecast": 0.2
+            }
+        },
+        "Household Spending YoY": {
+            "Nov 4, 26": {
+                "Actual": 6.8,
+                "Forecast": 6.5
+            }
+        },
+        "GDP Growth Rate YoY": {
+            "Sep 2, 26": {
+                "Actual": 2.1,
+                "Forecast": 1.8
+            }
+        },
+        "Balance of Trade": {
+            "Nov 4, 26": {
+                "Actual": 2.83,
+                "Forecast": 0.94
+            }
+        },
+        "Consumer Confidence": {
+            "Oct 6, 26": {
+                "Actual": 80.4,
+                "Forecast": 84.4
+            },
+            "Nov 10, 26": {
+                "Actual": 78.2,
+                "Forecast": 80.4
+            }
+        },
+        "Manufacturing PMI": {
+            "Nov 2, 26": {
+                "Actual": 49.6,
+                "Forecast": 49.7
+            }
+        },
+        "Service PMI": {
+            "Nov 4, 26": {
+                "Actual": 48.5,
+                "Forecast": 47.8
+            }
+        },
+        "GDP QoQ": {
+            "Sep 2, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.3
+            }
+        },
+        "Weighted Median CPI YoY": {
+            "Oct 28, 26": {
+                "Actual": 3.4,
+                "Forecast": 3.6
+            }
+        },
+        "Weighted Median CPI MoM": {
+            "Oct 28, 26": {
+                "Actual": 0.2,
+                "Forecast": 0.3
+            }
+        },
+        "PPI YoY": {
+            "Oct 30, 26": {
+                "Actual": 1.1,
+                "Forecast": 1.0
+            }
+        },
+        "Trimmed Mean CPI YoY": {
+            "Oct 28, 26": {
+                "Actual": 3.6,
+                "Forecast": 3.6
+            }
+        },
+        "Trimmed Mean CPI MoM": {
+            "Oct 28, 26": {
+                "Actual": 0.3,
+                "Forecast": 0.3
+            }
+        },
+        "CPI YoY": {
+            "Oct 28, 26": {
+                "Actual": 4.3,
+                "Forecast": 4.2
+            }
+        },
+        "CPI MoM": {
+            "Oct 28, 26": {
+                "Actual": 0.8,
+                "Forecast": 0.7
+            }
+        },
+        "Labor Force Participation Rate": {
+            "Oct 15, 26": {
+                "Actual": 66.8,
+                "Forecast": 67.0
+            }
+        },
+        "Employment Change": {
+            "Oct 15, 26": {
+                "Actual": -39.3,
+                "Forecast": 20.0
+            }
+        },
+        "Unemployment Rate": {
+            "Oct 15, 26": {
+                "Actual": 4.7,
+                "Forecast": 4.6
+            }
+        }
+    },
+    "SWISS": {
+        "Retail Sales MoM": {
+            "Nov 2, 26": {
+                "Actual": -0.7,
+                "Forecast": 0.6
+            }
+        },
+        "Consumer Confidence": {
+            "Oct 9, 26": {
+                "Actual": -36.0,
+                "Forecast": -31.0
+            }
+        },
+        "Retail Sales YoY": {
+            "Nov 2, 26": {
+                "Actual": 1.6,
+                "Forecast": 3.0
+            }
+        },
+        "Service PMI": {
+            "Oct 5, 26": {
+                "Actual": 59.8,
+                "Forecast": 58.3
+            }
+        },
+        "Manufacturing PMI": {
+            "Nov 2, 26": {
+                "Actual": 56.7,
+                "Forecast": 55.3
+            }
+        },
+        "GDP Growth Rate QoQ": {
+            "Sep 3, 26": {
+                "Actual": 1.5,
+                "Forecast": 1.6
+            }
+        },
+        "Core CPI YoY": {
+            "Sep 30, 26": {
+                "Actual": 0.5,
+                "Forecast": 0.5
+            }
+        },
+        "PPI MoM": {
+            "Oct 15, 26": {
+                "Actual": 0.3,
+                "Forecast": 0.5
+            }
+        },
+        "CPI YoY": {
+            "Nov 3, 26": {
+                "Actual": 1.5,
+                "Forecast": 1.3
+            }
+        },
+        "CPI MoM": {
+            "Nov 3, 26": {
+                "Actual": 0.2,
+                "Forecast": 0.0
+            }
+        },
+        "Unemployment Rate": {
+            "Oct 6, 26": {
+                "Actual": 3.0,
+                "Forecast": 3.0
+            },
+            "Nov 5, 26": {
+                "Actual": 3.0,
+                "Forecast": 3.0
+            }
+        }
+    },
+    "CAD": {
+        "Service PMI": {
+            "Nov 4, 26": {
+                "Actual": 48.1,
+                "Forecast": 48.3
+            }
+        },
+        "Manufacturing PMI": {
+            "Nov 3, 26": {
+                "Actual": 49.6,
+                "Forecast": 51.5
+            }
+        },
+        "Retail Sales YoY": {
+            "Sep 24, 26": {
+                "Actual": 5.4,
+                "Forecast": 5.1
+            }
+        },
+        "Housing Starts": {
+            "Oct 16, 26": {
+                "Actual": 248.0,
+                "Forecast": 232.5
+            }
+        },
+        "Consumer Confidence": {
+            "Sep 30, 26": {
+                "Actual": 47.3,
+                "Forecast": 48.2
+            }
+        },
+        "Trade Balance": {
+            "Nov 4, 26": {
+                "Actual": 5.35,
+                "Forecast": 4.1
+            }
+        },
+        "Core Retail Sales MoM": {
+            "Oct 23, 26": {
+                "Actual": 1.2,
+                "Forecast": 1.0
+            }
+        },
+        "Ivey PMI": {
+            "Oct 6, 26": {
+                "Actual": 58.2,
+                "Forecast": 65.2
+            },
+            "Nov 6, 26": {
+                "Actual": 58.3,
+                "Forecast": 58.0
+            }
+        },
+        "Retail Sales MoM": {
+            "Oct 23, 26": {
+                "Actual": 1.2,
+                "Forecast": 1.3
+            }
+        },
+        "GDP MoM": {
+            "Oct 30, 26": {
+                "Actual": 0.0,
+                "Forecast": 0.2
+            }
+        },
+        "PPI Mom": {
+            "Oct 22, 26": {
+                "Actual": 2.0,
+                "Forecast": 0.9
+            }
+        },
+        "PPI YoY": {
+            "Oct 22, 26": {
+                "Actual": 14.5,
+                "Forecast": 13.2
+            }
+        },
+        "CPI MoM": {
+            "Oct 19, 26": {
+                "Actual": 0.1,
+                "Forecast": 0.2
+            }
+        },
+        "CPI YoY": {
+            "Oct 19, 26": {
+                "Actual": 3.1,
+                "Forecast": 3.2
+            }
+        },
+        "Core CPI YoY": {
+            "Oct 19, 26": {
+                "Actual": 2.2,
+                "Forecast": 2.4
+            }
+        },
+        "Core CPI MoM": {
+            "Oct 19, 26": {
+                "Actual": 0.0,
+                "Forecast": 0.1
+            }
+        },
+        "Common CPI y/y": {
+            "Oct 19, 26": {
+                "Actual": 2.4,
+                "Forecast": 2.6
+            }
+        },
+        "Trimmed CPI y/y": {
+            "Oct 19, 26": {
+                "Actual": 1.8,
+                "Forecast": 1.9
+            }
+        },
+        "Median CPI y/y": {
+            "Oct 19, 26": {
+                "Actual": 1.9,
+                "Forecast": 2.0
+            }
+        },
+        "Average Weekly Earnings": {
+            "Sep 24, 26": {
+                "Actual": 3.2,
+                "Forecast": 3.39
+            },
+            "Nov 6, 26": {
+                "Actual": 2.0,
+                "Forecast": 2.3
+            }
+        },
+        "Labor Force Participation Rate": {
+            "Oct 9, 26": {
+                "Actual": 64.8,
+                "Forecast": 64.8
+            }
+        },
+        "Employment Change": {
+            "Oct 9, 26": {
+                "Actual": -4.7,
+                "Forecast": 13.6
+            }
+        },
+        "Unemployment Rate": {
+            "Oct 9, 26": {
+                "Actual": 6.5,
+                "Forecast": 6.5
+            },
+            "Nov 6, 26": {
+                "Actual": 6.7,
+                "Forecast": 6.5
+            }
+        }
+    },
+    "EUR": {
+        "Consumer Confidence": {
+            "Oct 29, 26": {
+                "Actual": -17.9,
+                "Forecast": -17.9
+            }
+        },
+        "GDP Growth Rate YoY": {
+            "Oct 30, 26": {
+                "Actual": 1.3,
+                "Forecast": 1.1
+            }
+        },
+        "Trade Balance": {
+            "Oct 16, 26": {
+                "Actual": -16.1,
+                "Forecast": 10.7
+            }
+        },
+        "Retail Sales YoY": {
+            "Oct 6, 26": {
+                "Actual": 0.8,
+                "Forecast": 1.0
+            },
+            "Nov 6, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.6
+            }
+        },
+        "Retail Sales MoM": {
+            "Oct 6, 26": {
+                "Actual": 0.1,
+                "Forecast": 0.2
+            },
+            "Nov 6, 26": {
+                "Actual": -0.7,
+                "Forecast": -0.1
+            }
+        },
+        "Services PMI": {
+            "Nov 4, 26": {
+                "Actual": 51.4,
+                "Forecast": 51.7
+            }
+        },
+        "Manufacturing PMI": {
+            "Nov 2, 26": {
+                "Actual": 52.7,
+                "Forecast": 52.4
+            }
+        },
+        "GDP Growth Rate QoQ": {
+            "Oct 30, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.2
+            }
+        },
+        "Core CPI MoM": {
+            "Oct 5, 26": {
+                "Actual": 0.2,
+                "Forecast": 0.2
+            }
+        },
+        "PPI MoM": {
+            "Oct 5, 26": {
+                "Actual": 1.9,
+                "Forecast": 1.9
+            },
+            "Nov 5, 26": {
+                "Actual": 2.5,
+                "Forecast": 2.5
+            }
+        },
+        "CPI MoM": {
+            "Nov 4, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.6
+            }
+        },
+        "PPI YoY": {
+            "Oct 5, 26": {
+                "Actual": 8.2,
+                "Forecast": 8.1
+            },
+            "Nov 5, 26": {
+                "Actual": 11.1,
+                "Forecast": 10.9
+            }
+        },
+        "CPI YoY": {
+            "Nov 4, 26": {
+                "Actual": 4.0,
+                "Forecast": 4.0
+            }
+        },
+        "Core CPI YoY": {
+            "Nov 4, 26": {
+                "Actual": 2.5,
+                "Forecast": 2.5
+            }
+        },
+        "Negotiated Wages YoY": {
+            "Sep 16, 26": {
+                "Actual": 3.0,
+                "Forecast": 3.4
+            }
+        },
+        "Employment Change QoQ": {
+            "Sep 7, 26": {
+                "Actual": 0.1,
+                "Forecast": 0.1
+            }
+        },
+        "Unemployment Rate": {
+            "Oct 30, 26": {
+                "Actual": 6.5,
+                "Forecast": 6.4
+            }
+        }
+    },
+    "GBP": {
+        "Core Retail Sales YoY": {
+            "Oct 23, 26": {
+                "Actual": 0.8,
+                "Forecast": 1.5
+            }
+        },
+        "Core Retail Sales MoM": {
+            "Oct 23, 26": {
+                "Actual": -0.7,
+                "Forecast": -0.1
+            }
+        },
+        "Retail Sales YoY": {
+            "Oct 23, 26": {
+                "Actual": 0.8,
+                "Forecast": 1.0
+            }
+        },
+        "GDP Growth Rate QoQ": {
+            "Sep 30, 26": {
+                "Actual": 0.5,
+                "Forecast": 0.4
+            }
+        },
+        "GDP Growth Rate YoY": {
+            "Sep 30, 26": {
+                "Actual": 1.4,
+                "Forecast": 1.2
+            }
+        },
+        "Retail Sales MoM": {
+            "Oct 23, 26": {
+                "Actual": -0.4,
+                "Forecast": -0.1
+            }
+        },
+        "GfK Consumer Confidence": {
+            "Oct 23, 26": {
+                "Actual": -24.0,
+                "Forecast": -15.0
+            }
+        },
+        "Services PMI": {
+            "Nov 4, 26": {
+                "Actual": 52.8,
+                "Forecast": 53.1
+            }
+        },
+        "Manufacturing PMI": {
+            "Nov 2, 26": {
+                "Actual": 52.8,
+                "Forecast": 52.8
+            }
+        },
+        "PPI MoM": {
+            "Oct 21, 26": {
+                "Actual": 0.8,
+                "Forecast": 0.7
+            }
+        },
+        "PPI YoY": {
+            "Oct 21, 26": {
+                "Actual": 4.6,
+                "Forecast": 4.3
+            }
+        },
+        "Core PPI MoM": {
+            "Oct 21, 26": {
+                "Actual": 0.2,
+                "Forecast": 0.2
+            }
+        },
+        "Core PPI YoY": {
+            "Oct 21, 26": {
+                "Actual": 2.9,
+                "Forecast": 2.8
+            }
+        },
+        "Core CPI MoM": {
+            "Oct 21, 26": {
+                "Actual": 0.2,
+                "Forecast": 0.2
+            }
+        },
+        "Core CPI YoY": {
+            "Oct 21, 26": {
+                "Actual": 2.8,
+                "Forecast": 2.7
+            }
+        },
+        "CPI YoY": {
+            "Oct 21, 26": {
+                "Actual": 3.5,
+                "Forecast": 3.4
+            }
+        },
+        "CPI MoM": {
+            "Sep 16, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.3
+            }
+        },
+        "Employment Change": {
+            "Oct 20, 26": {
+                "Actual": 102.0,
+                "Forecast": 20.0
+            }
+        },
+        "Average Weekly Earnings (ex-bonus) YoY": {
+            "Oct 20, 26": {
+                "Actual": 3.7,
+                "Forecast": 3.8
+            }
+        },
+        "Claimant Count Change": {
+            "Aug 18, 26": {
+                "Actual": 30.3,
+                "Forecast": 19.4
+            }
+        },
+        "Unemployment Rate": {
+            "Oct 20, 26": {
+                "Actual": 4.7,
+                "Forecast": 4.9
+            }
+        }
+    },
+    "NZD": {
+        "Service PMI": {
+            "Oct 19, 26": {
+                "Actual": 50.9,
+                "Forecast": 51.0
+            }
+        },
+        "Manufacturing PMI": {
+            "Oct 16, 26": {
+                "Actual": 56.5,
+                "Forecast": 53.3
+            }
+        },
+        "Retail Sales YoY": {
+            "Aug 24, 26": {
+                "Actual": 3.3,
+                "Forecast": 4.5
+            }
+        },
+        "Retail Sales QoQ": {
+            "Aug 24, 26": {
+                "Actual": -0.5,
+                "Forecast": 0.1
+            }
+        },
+        "Consumer Confidence": {
+            "Sep 16, 26": {
+                "Actual": 89.5,
+                "Forecast": 80.4
+            }
+        },
+        "Balance of Trade": {
+            "Oct 19, 26": {
+                "Actual": -1.97,
+                "Forecast": -0.78
+            }
+        },
+        "GDP Growth Rate YoY": {
+            "Sep 17, 26": {
+                "Actual": 2.6,
+                "Forecast": 2.3
+            }
+        },
+        "GDP Growth Rate QoQ": {
+            "Sep 17, 26": {
+                "Actual": 0.2,
+                "Forecast": 0.1
+            }
+        },
+        "Core CPI": {
+            "Jul 30, 26": {
+                "Actual": 3.2,
+                "Forecast": 3.2
+            }
+        },
+        "PPI QoQ": {
+            "Aug 19, 26": {
+                "Actual": 1.6,
+                "Forecast": 0.8
+            }
+        },
+        "CPI YoY": {
+            "Oct 22, 26": {
+                "Actual": 3.7,
+                "Forecast": 3.8
+            }
+        },
+        "CPI QoQ": {
+            "Oct 22, 26": {
+                "Actual": 0.7,
+                "Forecast": 0.8
+            }
+        },
+        "Unemployment Rate": {
+            "Nov 4, 26": {
+                "Actual": 5.7,
+                "Forecast": 5.5
+            }
+        },
+        "Labor Participation Rate QoQ": {
+            "Nov 4, 26": {
+                "Actual": 70.4,
+                "Forecast": 70.7
+            }
+        },
+        "Employment Change QoQ": {
+            "Nov 4, 26": {
+                "Actual": -0.1,
+                "Forecast": 0.4
+            }
+        },
+        "Wage Growth YoY": {
+            "Nov 4, 26": {
+                "Actual": 2.0,
+                "Forecast": 2.1
+            }
+        }
+    },
+    "JPY": {
+        "Retail Sales YoY": {
+            "Oct 30, 26": {
+                "Actual": 2.3,
+                "Forecast": 3.3
+            }
+        },
+        "Household Spending YoY": {
+            "Oct 9, 26": {
+                "Actual": -3.1,
+                "Forecast": -3.6
+            },
+            "Nov 10, 26": {
+                "Actual": -6.8,
+                "Forecast": -3.1
+            }
+        },
+        "Services PMI": {
+            "Nov 5, 26": {
+                "Actual": 51.7,
+                "Forecast": 52.0
+            }
+        },
+        "Consumer Confidence": {
+            "Oct 29, 26": {
+                "Actual": 35.0,
+                "Forecast": 35.1
+            }
+        },
+        "Household Spending MoM": {
+            "Oct 9, 26": {
+                "Actual": 0.1,
+                "Forecast": 0.5
+            },
+            "Nov 10, 26": {
+                "Actual": -2.8,
+                "Forecast": 0.3
+            }
+        },
+        "Retail Sales MoM": {
+            "Oct 30, 26": {
+                "Actual": -0.7,
+                "Forecast": -0.9
+            }
+        },
+        "Manufacturing PMI": {
+            "Nov 2, 26": {
+                "Actual": 53.3,
+                "Forecast": 53.3
+            }
+        },
+        "GDP QoQ": {
+            "Sep 8, 26": {
+                "Actual": 0.4,
+                "Forecast": 0.4
+            }
+        },
+        "PPI YoY": {
+            "Oct 13, 26": {
+                "Actual": 6.8,
+                "Forecast": 7.6
+            }
+        },
+        "CPI MoM": {
+            "Oct 23, 26": {
+                "Actual": 0.0,
+                "Forecast": 0.1
+            }
+        },
+        "PPI MoM": {
+            "Oct 13, 26": {
+                "Actual": -0.3,
+                "Forecast": 0.5
+            }
+        },
+        "Core CPI YoY": {
+            "Oct 23, 26": {
+                "Actual": 2.1,
+                "Forecast": 2.1
+            }
+        },
+        "CPI YoY": {
+            "Oct 23, 26": {
+                "Actual": 2.1,
+                "Forecast": 1.9
+            }
+        },
+        "Labor Participation Rate": {
+            "Aug 31, 26": {
+                "Actual": 64.5,
+                "Forecast": 64.2
+            }
+        },
+        "Unemployment Rate": {
+            "Oct 30, 26": {
+                "Actual": 2.4,
+                "Forecast": 2.5
+            }
+        }
+    }
+}

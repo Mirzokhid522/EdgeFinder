@@ -1,0 +1,19 @@
+the chart is there but its values could not be read
+
+Base date:
+28-Nov-26
+Start date:
+21-Nov-26
+Number of days:
+Scale:
+18-Dec-26
+CHF
+NaN
+EUR
+NaN
+GBP
+99.36
+JPY
+100.91
+USD
+102.50

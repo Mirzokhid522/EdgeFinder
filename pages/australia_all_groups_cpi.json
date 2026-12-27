@@ -1,0 +1,128 @@
+{
+  "source": "Australian Bureau of Statistics (ABS), TABLE 1. CPI: All Groups, Index numbers and Percentage change",
+  "release_page": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+  "downloaded_at": "2026-11-11T07:44:36",
+  "period": {
+    "months": 12,
+    "start": "Apr-2026",
+    "end": "Sep-2026"
+  },
+  "index_numbers": {
+    "series_type": "Index Numbers",
+    "series_name": "All groups CPI",
+    "geography": "Australia",
+    "series_id": "A130393720C",
+    "unit": "Index Numbers",
+    "data_type": "INDEX",
+    "frequency": "Month",
+    "observations": [
+      {
+        "period": "Oct-2025",
+        "value": 99.99
+      },
+      {
+        "period": "Nov-2025",
+        "value": 100.01
+      },
+      {
+        "period": "Dec-2025",
+        "value": 100.97
+      },
+      {
+        "period": "Jan-2026",
+        "value": 101.33
+      },
+      {
+        "period": "Feb-2026",
+        "value": 101.31
+      },
+      {
+        "period": "Mar-2026",
+        "value": 102.44
+      },
+      {
+        "period": "Apr-2026",
+        "value": 102.8
+      },
+      {
+        "period": "May-2026",
+        "value": 102.09
+      },
+      {
+        "period": "Jun-2026",
+        "value": 102.03
+      },
+      {
+        "period": "Jul-2026",
+        "value": 103.07
+      },
+      {
+        "period": "Aug-2026",
+        "value": 103.5
+      },
+      {
+        "period": "Sep-2026",
+        "value": 104.34
+      }
+    ],
+    "source_sheet": "Data1"
+  },
+  "annual_percentage_change": {
+    "series_type": "Percentage Change from Corresponding Month of Previous Year",
+    "series_name": "All groups CPI",
+    "geography": "Australia",
+    "unit": "Percentage change (%)",
+    "frequency": "Month",
+    "observations": [
+      {
+        "period": "Oct-2025",
+        "value": 3.8
+      },
+      {
+        "period": "Nov-2025",
+        "value": 3.4
+      },
+      {
+        "period": "Dec-2025",
+        "value": 3.8
+      },
+      {
+        "period": "Jan-2026",
+        "value": 3.8
+      },
+      {
+        "period": "Feb-2026",
+        "value": 3.7
+      },
+      {
+        "period": "Mar-2026",
+        "value": 4.6
+      },
+      {
+        "period": "Apr-2026",
+        "value": 4.2
+      },
+      {
+        "period": "May-2026",
+        "value": 4.0
+      },
+      {
+        "period": "Jun-2026",
+        "value": 3.8
+      },
+      {
+        "period": "Jul-2026",
+        "value": 3.5
+      },
+      {
+        "period": "Aug-2026",
+        "value": 4.0
+      },
+      {
+        "period": "Sep-2026",
+        "value": 4.3
+      }
+    ],
+    "source_sheet": "Data1"
+  }
+}

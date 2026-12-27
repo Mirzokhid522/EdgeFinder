@@ -1,0 +1,287 @@
+{
+ "country": "New Zealand",
+ "match": {
+  "Mar 2020": {
+   "RBNZ": 2.2,
+   "used": 2.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Jun 2020": {
+   "RBNZ": 1.5,
+   "used": 1.5,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Sep 2020": {
+   "RBNZ": 0.1,
+   "used": 0.1,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Dec 2020": {
+   "RBNZ": 0.1,
+   "used": 0.1,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Mar 2021": {
+   "RBNZ": 1.2,
+   "used": 1.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Jun 2021": {
+   "RBNZ": 4.0,
+   "used": 4.0,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Sep 2021": {
+   "RBNZ": 6.2,
+   "used": 6.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Dec 2021": {
+   "RBNZ": 7.3,
+   "used": 7.3,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Mar 2022": {
+   "RBNZ": 8.7,
+   "used": 8.7,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Jun 2022": {
+   "RBNZ": 8.5,
+   "used": 8.5,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Sep 2022": {
+   "RBNZ": 8.4,
+   "used": 8.4,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Dec 2022": {
+   "RBNZ": 7.7,
+   "used": 7.7,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Mar 2023": {
+   "RBNZ": 5.2,
+   "used": 5.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Jun 2023": {
+   "RBNZ": 3.0,
+   "used": 3.0,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Sep 2023": {
+   "RBNZ": 2.1,
+   "used": 2.1,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Dec 2023": {
+   "RBNZ": 2.0,
+   "used": 2.0,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Mar 2024": {
+   "RBNZ": 2.5,
+   "used": 2.5,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Jun 2024": {
+   "RBNZ": 3.4,
+   "used": 3.4,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Sep 2024": {
+   "RBNZ": 4.2,
+   "used": 4.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Dec 2024": {
+   "RBNZ": 3.3,
+   "used": 3.3,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Mar 2025": {
+   "RBNZ": 4.7,
+   "used": 4.7,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Jun 2025": {
+   "RBNZ": 4.2,
+   "used": 4.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Sep 2025": {
+   "RBNZ": 3.3,
+   "used": 3.3,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Dec 2025": {
+   "RBNZ": 3.5,
+   "used": 3.5,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "RBNZ": 2.2,
+   "used": 2.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "RBNZ": 3.2,
+   "used": 3.2,
+   "used_from": "RBNZ",
+   "status": "single source"
+  }
+ },
+ "sources": {
+  "FRED": {},
+  "Official": {},
+  "RBNZ": {
+   "Mar 2020": [
+    2.2,
+    null
+   ],
+   "Jun 2020": [
+    1.5,
+    null
+   ],
+   "Sep 2020": [
+    0.1,
+    null
+   ],
+   "Dec 2020": [
+    0.1,
+    null
+   ],
+   "Mar 2021": [
+    1.2,
+    null
+   ],
+   "Jun 2021": [
+    4.0,
+    null
+   ],
+   "Sep 2021": [
+    6.2,
+    null
+   ],
+   "Dec 2021": [
+    7.3,
+    null
+   ],
+   "Mar 2022": [
+    8.7,
+    null
+   ],
+   "Jun 2022": [
+    8.5,
+    null
+   ],
+   "Sep 2022": [
+    8.4,
+    null
+   ],
+   "Dec 2022": [
+    7.7,
+    null
+   ],
+   "Mar 2023": [
+    5.2,
+    null
+   ],
+   "Jun 2023": [
+    3.0,
+    null
+   ],
+   "Sep 2023": [
+    2.1,
+    null
+   ],
+   "Dec 2023": [
+    2.0,
+    null
+   ],
+   "Mar 2024": [
+    2.5,
+    null
+   ],
+   "Jun 2024": [
+    3.4,
+    null
+   ],
+   "Sep 2024": [
+    4.2,
+    null
+   ],
+   "Dec 2024": [
+    3.3,
+    null
+   ],
+   "Mar 2025": [
+    4.7,
+    null
+   ],
+   "Jun 2025": [
+    4.2,
+    null
+   ],
+   "Sep 2025": [
+    3.3,
+    null
+   ],
+   "Dec 2025": [
+    3.5,
+    null
+   ],
+   "Mar 2026": [
+    2.2,
+    null
+   ],
+   "Jun 2026": [
+    3.2,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1796910535.4488854,
+   "FRED": 1796910535.4488854,
+   "Official": 1796910535.4488854
+  },
+  "errors": {
+   "Trading Economics": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://tradingeconomics.com/new-zealand/producer-prices-change\", waiting until "
+  },
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

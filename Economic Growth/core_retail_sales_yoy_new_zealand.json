@@ -1,0 +1,19 @@
+{
+ "country": "New Zealand",
+ "match": {},
+ "sources": {},
+ "sync": {
+  "format": "cr-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1796971178.827459
+  },
+  "errors": {
+   "Stats NZ": "RuntimeError: retail trade CSV link not found on the Stats NZ download page"
+  },
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

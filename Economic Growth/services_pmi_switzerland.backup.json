@@ -1,0 +1,140 @@
+{
+ "country": "Switzerland",
+ "match": {
+  "Feb 2026": {
+   "TradingEconomics": 54.2,
+   "used": 54.2,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "TradingEconomics": 57.2,
+   "used": 57.2,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Apr 2026": {
+   "TradingEconomics": 54.8,
+   "used": 54.8,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "May 2026": {
+   "TradingEconomics": 56.0,
+   "used": 56.0,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "TradingEconomics": 59.8,
+   "used": 59.8,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Jul 2026": {
+   "TradingEconomics": 63.9,
+   "used": 63.9,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Aug 2026": {
+   "TradingEconomics": 58.3,
+   "used": 58.3,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Sep 2026": {
+   "TradingEconomics": 59.8,
+   "used": 59.8,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Oct 2026": {
+   "TradingEconomics": 59.9,
+   "used": 59.9,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Nov 2026": {
+   "Cbonds": 57.7,
+   "TradingEconomics": 57.7,
+   "used": 57.7,
+   "used_from": "TradingEconomics",
+   "status": "match"
+  }
+ },
+ "sources": {
+  "FRED": {},
+  "Official": {},
+  "Cbonds": {
+   "Nov 2026": [
+    57.7,
+    null
+   ]
+  },
+  "TradingEconomics": {
+   "Feb 2026": [
+    54.2,
+    null
+   ],
+   "Mar 2026": [
+    57.2,
+    null
+   ],
+   "Apr 2026": [
+    54.8,
+    null
+   ],
+   "May 2026": [
+    56.0,
+    null
+   ],
+   "Jun 2026": [
+    59.8,
+    null
+   ],
+   "Jul 2026": [
+    63.9,
+    null
+   ],
+   "Aug 2026": [
+    58.3,
+    null
+   ],
+   "Sep 2026": [
+    59.8,
+    null
+   ],
+   "Oct 2026": [
+    59.9,
+    null
+   ],
+   "Nov 2026": [
+    57.7,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1796962535.6126735,
+   "FRED": 1796942334.086267,
+   "Official": 1796942334.086267,
+   "Eulerpool": 1796955671.2428026,
+   "Cbonds": 1796962535.6126735,
+   "Eulerpool API": 1796959363.2485502,
+   "TradingEconomics": 1796962535.6126735
+  },
+  "errors": {
+   "Investing.com": "TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed",
+   "Eulerpool API": "RuntimeError: https://api.eulerpool.com/v1/macro/switzerland/services-pmi -> 404; https://api.eulerpool.com/v1/macro/switzerland/services_pmi -> 404; https://api.eulerpool.com/v1/macro/CH/services-pmi -> 404; https://api.eulerpool.com/v1/macro/CH/services_pmi -> 404; https://api.eulerpool.com/api/1/",
+   "Eulerpool": "HTTPError: 403 Client Error: Forbidden for url: https://eulerpool.com/macro/switzerland/services-pmi"
+  },
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

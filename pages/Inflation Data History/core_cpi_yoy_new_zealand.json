@@ -1,0 +1,433 @@
+{
+ "country": "New Zealand",
+ "match": {
+  "Mar 2020": {
+   "TradingView symbol": 2.5,
+   "RBNZ": 2.1,
+   "used": 2.5,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Jun 2020": {
+   "TradingView symbol": 2.2,
+   "RBNZ": 2.0,
+   "used": 2.2,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Sep 2020": {
+   "TradingView symbol": 2.0,
+   "RBNZ": 2.0,
+   "used": 2.0,
+   "used_from": "TradingView symbol",
+   "status": "match"
+  },
+  "Dec 2020": {
+   "TradingView symbol": 2.1,
+   "RBNZ": 2.2,
+   "used": 2.1,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Mar 2021": {
+   "TradingView symbol": 1.7,
+   "RBNZ": 2.4,
+   "used": 1.7,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Jun 2021": {
+   "TradingView symbol": 2.9,
+   "RBNZ": 2.9,
+   "used": 2.9,
+   "used_from": "TradingView symbol",
+   "status": "match"
+  },
+  "Sep 2021": {
+   "TradingView symbol": 4.4,
+   "RBNZ": 3.5,
+   "used": 4.4,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Dec 2021": {
+   "TradingView symbol": 5.0,
+   "RBNZ": 4.0,
+   "used": 5.0,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Mar 2022": {
+   "TradingView symbol": 6.0,
+   "RBNZ": 4.5,
+   "used": 6.0,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Jun 2022": {
+   "TradingView symbol": 6.2,
+   "RBNZ": 5.0,
+   "used": 6.2,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Sep 2022": {
+   "TradingView symbol": 6.7,
+   "RBNZ": 5.5,
+   "used": 6.7,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Dec 2022": {
+   "TradingView symbol": 7.4,
+   "RBNZ": 5.8,
+   "used": 7.4,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Mar 2023": {
+   "TradingView symbol": 7.3,
+   "RBNZ": 5.9,
+   "used": 7.3,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Jun 2023": {
+   "TradingView symbol": 7.1,
+   "RBNZ": 5.9,
+   "used": 7.1,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Sep 2023": {
+   "TradingView symbol": 5.8,
+   "RBNZ": 5.4,
+   "used": 5.8,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Dec 2023": {
+   "TradingView symbol": 4.4,
+   "RBNZ": 4.7,
+   "used": 4.4,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Mar 2024": {
+   "TradingView symbol": 3.7,
+   "RBNZ": 4.2,
+   "used": 3.7,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Jun 2024": {
+   "TradingView symbol": 2.8,
+   "RBNZ": 3.5,
+   "used": 2.8,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Sep 2024": {
+   "TradingView symbol": 2.7,
+   "RBNZ": 3.2,
+   "used": 2.7,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Dec 2024": {
+   "TradingView symbol": 2.7,
+   "RBNZ": 3.0,
+   "used": 2.7,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Mar 2025": {
+   "TradingView symbol": 2.8,
+   "RBNZ": 2.8,
+   "used": 2.8,
+   "used_from": "TradingView symbol",
+   "status": "match"
+  },
+  "Jun 2025": {
+   "TradingView symbol": 3.2,
+   "RBNZ": 2.7,
+   "used": 3.2,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Sep 2025": {
+   "TradingView symbol": 3.1,
+   "RBNZ": 2.7,
+   "used": 3.1,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Dec 2025": {
+   "TradingView symbol": 3.2,
+   "RBNZ": 2.7,
+   "used": 3.2,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Mar 2026": {
+   "TradingView symbol": 3.2,
+   "RBNZ": 2.7,
+   "used": 3.2,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Jun 2026": {
+   "TradingView symbol": 3.2,
+   "RBNZ": 2.8,
+   "used": 3.2,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  },
+  "Sep 2026": {
+   "TradingView symbol": 3.2,
+   "RBNZ": 2.8,
+   "used": 3.2,
+   "used_from": "TradingView symbol",
+   "status": "differ"
+  }
+ },
+ "sources": {
+  "FRED": {},
+  "Official": {},
+  "TradingView symbol": {
+   "Mar 2020": [
+    2.5,
+    null
+   ],
+   "Jun 2020": [
+    2.2,
+    null
+   ],
+   "Sep 2020": [
+    2.0,
+    null
+   ],
+   "Dec 2020": [
+    2.1,
+    null
+   ],
+   "Mar 2021": [
+    1.7,
+    null
+   ],
+   "Jun 2021": [
+    2.9,
+    null
+   ],
+   "Sep 2021": [
+    4.4,
+    null
+   ],
+   "Dec 2021": [
+    5.0,
+    null
+   ],
+   "Mar 2022": [
+    6.0,
+    null
+   ],
+   "Jun 2022": [
+    6.2,
+    null
+   ],
+   "Sep 2022": [
+    6.7,
+    null
+   ],
+   "Dec 2022": [
+    7.4,
+    null
+   ],
+   "Mar 2023": [
+    7.3,
+    null
+   ],
+   "Jun 2023": [
+    7.1,
+    null
+   ],
+   "Sep 2023": [
+    5.8,
+    null
+   ],
+   "Dec 2023": [
+    4.4,
+    null
+   ],
+   "Mar 2024": [
+    3.7,
+    null
+   ],
+   "Jun 2024": [
+    2.8,
+    null
+   ],
+   "Sep 2024": [
+    2.7,
+    null
+   ],
+   "Dec 2024": [
+    2.7,
+    null
+   ],
+   "Mar 2025": [
+    2.8,
+    null
+   ],
+   "Jun 2025": [
+    3.2,
+    null
+   ],
+   "Sep 2025": [
+    3.1,
+    null
+   ],
+   "Dec 2025": [
+    3.2,
+    null
+   ],
+   "Mar 2026": [
+    3.2,
+    null
+   ],
+   "Jun 2026": [
+    3.2,
+    null
+   ],
+   "Sep 2026": [
+    3.2,
+    null
+   ]
+  },
+  "RBNZ": {
+   "Mar 2020": [
+    2.1,
+    null
+   ],
+   "Jun 2020": [
+    2.0,
+    null
+   ],
+   "Sep 2020": [
+    2.0,
+    null
+   ],
+   "Dec 2020": [
+    2.2,
+    null
+   ],
+   "Mar 2021": [
+    2.4,
+    null
+   ],
+   "Jun 2021": [
+    2.9,
+    null
+   ],
+   "Sep 2021": [
+    3.5,
+    null
+   ],
+   "Dec 2021": [
+    4.0,
+    null
+   ],
+   "Mar 2022": [
+    4.5,
+    null
+   ],
+   "Jun 2022": [
+    5.0,
+    null
+   ],
+   "Sep 2022": [
+    5.5,
+    null
+   ],
+   "Dec 2022": [
+    5.8,
+    null
+   ],
+   "Mar 2023": [
+    5.9,
+    null
+   ],
+   "Jun 2023": [
+    5.9,
+    null
+   ],
+   "Sep 2023": [
+    5.4,
+    null
+   ],
+   "Dec 2023": [
+    4.7,
+    null
+   ],
+   "Mar 2024": [
+    4.2,
+    null
+   ],
+   "Jun 2024": [
+    3.5,
+    null
+   ],
+   "Sep 2024": [
+    3.2,
+    null
+   ],
+   "Dec 2024": [
+    3.0,
+    null
+   ],
+   "Mar 2025": [
+    2.8,
+    null
+   ],
+   "Jun 2025": [
+    2.7,
+    null
+   ],
+   "Sep 2025": [
+    2.7,
+    null
+   ],
+   "Dec 2025": [
+    2.7,
+    null
+   ],
+   "Mar 2026": [
+    2.7,
+    null
+   ],
+   "Jun 2026": [
+    2.8,
+    null
+   ],
+   "Sep 2026": [
+    2.8,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797197652.466204,
+   "FRED": 1797197652.466204,
+   "Official": 1797197652.466204,
+   "TradingView symbol": 1797197652.466204
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

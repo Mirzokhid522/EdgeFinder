@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: transparent !important;
+    color: #f3f4f6;
+    font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .panel {
+    background: #0F0F0F;
+    border-radius: 8px;
+    padding: 14px 18px 18px 18px;
+    border: 1px solid #1e1e24;
+  }
+
+  /* Top bar */
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #222229;
+  }
+  .page-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+  }
+  .meta-group {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .refresh-btn {
+    background: transparent;
+    border: 0;
+    border-radius: 4px;
+    color: #d1d5db;
+    cursor: pointer;
+    padding: 5px;
+    margin-left: -22px;
+    display: inline-flex;
+  }
+  .refresh-btn:hover { color: #ffffff; background: #222228; }
+  .refresh-btn:disabled { cursor: wait; color: #3b82f6; }
+  .refresh-btn:disabled svg { animation: spin 1s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .meta-box {
+    text-align: center;
+    line-height: 1.25;
+  }
+  .meta-lbl {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #d1d5db;
+  }
+  .meta-val {
+    font-size: 11px;
+    color: #9ca3af;
+    font-variant-numeric: tabular-nums;
+  }
+  .actions-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .action-btn {
+    background: #222228;
+    color: #e5e7eb;
+    border: 1px solid #35353f;
+    border-radius: 4px;
+    height: 30px;
+    padding: 0 11px;
+    font-size: 11.5px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .action-btn:hover {
+    background: #2f2f38;
+    color: #ffffff;
+  }
+  .action-btn.active {
+    background: #22375c;
+    border-color: #3b82f6;
+    color: #ffffff;
+  }
+  .symbol-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #222228;
+    border: 1px solid #35353f;
+    border-radius: 4px;
+    height: 30px;
+    padding: 0 8px;
+    font-size: 11.5px;
+    color: #d1d5db;
+  }
+  .symbol-wrap select {
+    background: transparent;
+    color: #ffffff;
+    border: none;
+    outline: none;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    max-width: 260px;
+  }
+  .symbol-wrap select option,
+  .symbol-wrap select optgroup {
+    background: #18181d;
+    color: #ffffff;
+  }
+
+  /* Sub-bar: Legend & latest yield badges */
+  .sub-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 10px 4px 6px 4px;
+    font-size: 12px;
+  }
+  .legend-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    color: #f3f4f6;
+  }
+  .legend-btn {
+    background: transparent;
+    border: 1px solid #2b2b34;
+    border-radius: 4px;
+    color: #e5e7eb;
+    font-size: 11.5px;
+    padding: 3px 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .legend-btn.off {
+    opacity: 0.4;
+  }
+  .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  .right-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 11px;
+    color: #9ca3af;
+    font-variant-numeric: tabular-nums;
+  }
+  .badge-pill {
+    background: #1a1a20;
+    border: 1px solid #2b2b34;
+    border-radius: 4px;
+    padding: 3px 8px;
+    color: #e5e7eb;
+  }
+
+  /* Help banner */
+  .info-banner {
+    display: none;
+    background: #17171d;
+    border-left: 3px solid #2563eb;
+    color: #d1d5db;
+    font-size: 11.5px;
+    padding: 8px 12px;
+    margin: 6px 0 8px 0;
+    border-radius: 0 4px 4px 0;
+  }
+
+  /* Chart area */
+  .chart-wrap {
+    position: relative;
+    height: 365px;
+    width: 100%;
+    padding-top: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="panel">
+  <div class="top-bar">
+    <div class="page-title">2-Year Bond Yields</div>
+
+    <div class="meta-group">
+      <div class="meta-box">
+        <div class="meta-lbl">Last Update</div>
+        <div class="meta-val" id="lastUpdateVal">--</div>
+      </div>
+      <button class="refresh-btn" id="refreshBtn" type="button" onclick="requestRefresh()"
+              title="Fetch fresh 2-year yields for all currencies now (opens the browser)" aria-label="Refresh yields">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.65 6.35A7.958 7.958 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+      </button>
+      <div class="meta-box">
+        <div class="meta-lbl">Update interval</div>
+        <div class="meta-val">Click refresh · all currencies · EOD close</div>
+      </div>
+    </div>
+
+    <div class="actions-group">
+      <button class="action-btn" id="helpBtn" type="button" onclick="toggleHelp()">Help</button>
+      <button class="action-btn" id="rangeBtn" type="button" onclick="toggleRange()">Window: 3Y</button>
+      <label class="symbol-wrap" for="symbolSelect">
+        <span>Symbol:</span>
+        <select id="symbolSelect" onchange="onSymbolChange(this.value)"></select>
+      </label>
+    </div>
+  </div>
+
+  <div class="info-banner" id="infoBanner">
+    Plots stored <strong>2-Year Government Bond Yields (%)</strong> directly from saved JSON files in <code>2 Year Yield History</code>.
+    Updates run only when you click the <strong>refresh icon</strong>: each currency opens in its own tab, saves and closes (up to <strong>15s</strong> each, no Apply click), and use the <strong>end-of-day closing price</strong> after local market close on weekdays.
+  </div>
+
+  <div class="sub-bar">
+    <div class="legend-row" id="legendRow"></div>
+    <div class="right-status">
+      <span class="badge-pill" id="latestPrimaryBadge">--</span>
+      <span id="contractMeta">--</span>
+    </div>
+  </div>
+
+  <div class="chart-wrap">
+    <canvas id="yield2yCanvas"></canvas>
+  </div>
+</div>
+
+<script>
+let CFG = {};
+const CHART_URLS = ["https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js", "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"];
+
+let currentSymbol = null;
+const RANGE_ORDER = ["all", "52w", "6m"];
+let rangeIdx = 0; // "all" (3Y), "52w" (1Y), "6m" (6M)
+let visible = {};
+let yieldChart = null;
+
+function currentRangeMode() {
+  return RANGE_ORDER[rangeIdx] || "all";
+}
+
+function loadScript(urls, idx = 0) {
+  return new Promise((resolve, reject) => {
+    if (window.Chart) return resolve();
+    if (idx >= urls.length) return reject(new Error("Chart.js failed to load"));
+    const s = document.createElement("script");
+    s.src = urls[idx];
+    s.onload = () => resolve();
+    s.onerror = () => loadScript(urls, idx + 1).then(resolve).catch(reject);
+    document.head.appendChild(s);
+  });
+}
+
+function fmtPct(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return "N/A";
+  return Number(v).toFixed(2) + "%";
+}
+
+function initControls() {
+  const lu = document.getElementById("lastUpdateVal");
+  const dt = new Date(CFG.loaded_at_ms || Date.now());
+  lu.textContent = dt.toLocaleString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+    second: "2-digit"
+  });
+
+  const sel = document.getElementById("symbolSelect");
+  const groups = {};
+  (CFG.symbols || []).forEach(sym => {
+    const info = CFG.by_symbol[sym] || { symbol: sym, name: sym, group: "Markets" };
+    const g = info.group || "Markets";
+    if (!groups[g]) groups[g] = [];
+    groups[g].push(info);
+  });
+
+  sel.innerHTML = Object.entries(groups).map(([grp, items]) => {
+    const opts = items.map(it =>
+      `<option value="${it.symbol}" ${it.symbol === currentSymbol ? "selected" : ""}>${it.symbol} — ${it.name}</option>`
+    ).join("");
+    return `<optgroup label="${grp}">${opts}</optgroup>`;
+  }).join("");
+
+  const legRow = document.getElementById("legendRow");
+  legRow.innerHTML = (CFG.symbols || []).map(sym => {
+    const info = CFG.by_symbol[sym] || {};
+    const color = info.color || "#3b82f6";
+    return `<button class="legend-btn" id="leg_${sym}" type="button" onclick="toggleSeries('${sym}')">
+      <span class="dot" style="background:${color};"></span>${sym} 2Y
+    </button>`;
+  }).join("");
+}
+
+function syncLegendButtons() {
+  (CFG.symbols || []).forEach(sym => {
+    const btn = document.getElementById("leg_" + sym);
+    if (btn) btn.classList.toggle("off", !visible[sym]);
+  });
+}
+
+function renderChart() {
+  syncLegendButtons();
+  const mode = currentRangeMode();
+  const symObj = CFG.by_symbol[currentSymbol] || {};
+  document.getElementById("latestPrimaryBadge").textContent =
+    `${currentSymbol} 2Y: ${fmtPct(symObj.latest_yield)}`;
+  document.getElementById("contractMeta").textContent =
+    `${symObj.name || currentSymbol} · Latest: ${symObj.latest_date || "N/A"}`;
+
+  if (yieldChart) {
+    yieldChart.destroy();
+    yieldChart = null;
+  }
+
+  const dateSet = new Set();
+  const activeSyms = (CFG.symbols || []).filter(sym => visible[sym]);
+  activeSyms.forEach(sym => {
+    const ser = (CFG.by_symbol[sym] && CFG.by_symbol[sym].series && CFG.by_symbol[sym].series[mode]) || {};
+    (ser.full_dates || []).forEach(d => dateSet.add(d));
+  });
+  const sortedDates = Array.from(dateSet).sort();
+  const labels = sortedDates.map(d => {
+    const parts = d.split("-");
+    if (parts.length === 3) {
+      return `${Number(parts[1])}/${Number(parts[2])}/${parts[0].slice(2)}`;
+    }
+    return d;
+  });
+
+  const datasets = activeSyms.map(sym => {
+    const info = CFG.by_symbol[sym] || {};
+    const ser = (info.series && info.series[mode]) || {};
+    const fDates = ser.full_dates || [];
+    const fVals = ser.values || [];
+    const mapByDate = {};
+    fDates.forEach((d, i) => { mapByDate[d] = fVals[i]; });
+    const color = info.color || "#3b82f6";
+    return {
+      label: `${sym} 2Y`,
+      data: sortedDates.map(d => (d in mapByDate ? mapByDate[d] : null)),
+      borderColor: color,
+      backgroundColor: color,
+      borderWidth: 2,
+      pointRadius: 2,
+      pointHoverRadius: 4,
+      spanGaps: true,
+      tension: 0.1
+    };
+  });
+
+  const ctx = document.getElementById("yield2yCanvas").getContext("2d");
+  yieldChart = new Chart(ctx, {
+    type: "line",
+    data: {
+      labels,
+      datasets
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: { mode: "index", intersect: false },
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: "#141419",
+          titleColor: "#ffffff",
+          bodyColor: "#e5e7eb",
+          borderColor: "#2f2f3a",
+          borderWidth: 1,
+          callbacks: {
+            title(items) {
+              const i = items[0]?.dataIndex ?? 0;
+              const fd = sortedDates[i] || labels[i] || "";
+              return `${fd}`;
+            },
+            label(c) {
+              const v = c.parsed.y;
+              if (v === null || v === undefined) return null;
+              return `${c.dataset.label}: ${Number(v).toFixed(2)}%`;
+            }
+          }
+        }
+      },
+      scales: {
+        x: {
+          grid: {
+            color: "rgba(255, 255, 255, 0.06)"
+          },
+          ticks: {
+            color: "#9ca3af",
+            maxTicksLimit: 18,
+            maxRotation: 35,
+            minRotation: 0,
+            font: { size: 10.5 }
+          }
+        },
+        y: {
+          grid: {
+            color: "rgba(255, 255, 255, 0.08)"
+          },
+          ticks: {
+            color: "#9ca3af",
+            callback: v => Number(v).toFixed(2) + "%",
+            font: { size: 11 }
+          }
+        }
+      }
+    }
+  });
+}
+
+function toggleSeries(key) {
+  const activeCount = Object.values(visible).filter(Boolean).length;
+  if (visible[key] && activeCount === 1) return;
+  visible[key] = !visible[key];
+  renderChart();
+}
+
+function onSymbolChange(sym) {
+  currentSymbol = sym;
+  visible[sym] = true;
+  renderChart();
+}
+
+function toggleRange() {
+  rangeIdx = (rangeIdx + 1) % RANGE_ORDER.length;
+  const mode = currentRangeMode();
+  const btn = document.getElementById("rangeBtn");
+  if (mode === "52w") {
+    btn.textContent = "Window: 1Y (52W)";
+    btn.classList.add("active");
+  } else if (mode === "6m") {
+    btn.textContent = "Window: 6M";
+    btn.classList.add("active");
+  } else {
+    btn.textContent = "Window: 3Y";
+    btn.classList.remove("active");
+  }
+  renderChart();
+}
+
+function toggleHelp() {
+  const banner = document.getElementById("infoBanner");
+  const btn = document.getElementById("helpBtn");
+  const open = banner.style.display === "block";
+  banner.style.display = open ? "none" : "block";
+  btn.classList.toggle("active", !open);
+}
+
+// ---- link to Streamlit: receive data, send refresh clicks ----
+function sendToStreamlit(type, data) {
+  window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type }, data), "*");
+}
+
+function requestRefresh() {
+  document.getElementById("refreshBtn").disabled = true;
+  sendToStreamlit("streamlit:setComponentValue", { value: Date.now(), dataType: "json" });
+}
+
+window.addEventListener("message", event => {
+  if (!event.data || event.data.type !== "streamlit:render") return;
+  CFG = JSON.parse(event.data.args.payload);
+  document.getElementById("refreshBtn").disabled = Boolean(event.data.args.busy);
+  if (currentSymbol === null) {
+    currentSymbol = CFG.default_symbol;
+    visible[currentSymbol] = true;
+  }
+  initControls();
+  loadScript(CHART_URLS).then(renderChart);
+});
+
+new ResizeObserver(() => {
+  sendToStreamlit("streamlit:setFrameHeight", { height: Math.ceil(document.body.getBoundingClientRect().height) });
+}).observe(document.body);
+sendToStreamlit("streamlit:componentReady", { apiVersion: 1 });
+</script>
+</body>
+</html>

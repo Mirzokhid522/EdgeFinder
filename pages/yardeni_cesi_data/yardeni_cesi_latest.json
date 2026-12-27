@@ -1,0 +1,58 @@
+{
+  "source": "Yardeni Research / Citigroup Economic Surprise Index",
+  "source_page": "https://yardeni.com/charts/us-economy/us-economic-indicators/citigroup-economic-surprise",
+  "updated_at": "2026-12-26T14:15:12+03:00",
+  "indices": {
+    "USD": {
+      "currency": "USD",
+      "country": "United States",
+      "status": "unavailable",
+      "last_error": "RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+    },
+    "EUR": {
+      "currency": "EUR",
+      "country": "Eurozone",
+      "status": "unavailable",
+      "last_error": "RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+    },
+    "JPY": {
+      "currency": "JPY",
+      "country": "Japan",
+      "status": "unavailable",
+      "last_error": "RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+    },
+    "GBP": {
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "status": "unavailable",
+      "last_error": "RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+    },
+    "AUD": {
+      "currency": "AUD",
+      "country": "Australia",
+      "status": "unavailable",
+      "last_error": "RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+    },
+    "CAD": {
+      "currency": "CAD",
+      "country": "Canada",
+      "status": "unavailable",
+      "last_error": "RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+    },
+    "CHF": {
+      "currency": "CHF",
+      "country": "Switzerland",
+      "status": "unavailable",
+      "last_error": "RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+    }
+  },
+  "errors": [
+    "USD: RuntimeError: RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime",
+    "EUR: RuntimeError: RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime",
+    "JPY: RuntimeError: RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime",
+    "GBP: RuntimeError: RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime",
+    "AUD: RuntimeError: RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime",
+    "CAD: RuntimeError: RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime",
+    "CHF: RuntimeError: RapidOCR is missing. Install it with: python -m pip install rapidocr-onnxruntime"
+  ]
+}

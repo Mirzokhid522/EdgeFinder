@@ -1,0 +1,6386 @@
+{
+    "USD": [
+        {
+            "close": 98.02,
+            "color": "Bearish",
+            "date": "Dec 23, 25",
+            "high": 98.73,
+            "index": 0,
+            "low": 97.75,
+            "oi": null,
+            "open": 98.67
+        },
+        {
+            "close": 98.42,
+            "color": "Bullish",
+            "date": "Dec 30, 25",
+            "high": 98.5,
+            "index": 1,
+            "low": 97.92,
+            "oi": null,
+            "open": 98.05
+        },
+        {
+            "close": 99.13,
+            "color": "Bullish",
+            "date": "Jan 06, 26",
+            "high": 99.26,
+            "index": 2,
+            "low": 98.16,
+            "oi": null,
+            "open": 98.48
+        },
+        {
+            "close": 99.39,
+            "color": "Bullish",
+            "date": "Jan 13, 26",
+            "high": 99.49,
+            "index": 3,
+            "low": 98.67,
+            "oi": null,
+            "open": 99.17
+        },
+        {
+            "close": 97.6,
+            "color": "Bearish",
+            "date": "Jan 20, 26",
+            "high": 99.14,
+            "index": 4,
+            "low": 97.43,
+            "oi": null,
+            "open": 99.14
+        },
+        {
+            "close": 96.99,
+            "color": "Bearish",
+            "date": "Jan 27, 26",
+            "high": 97.33,
+            "index": 5,
+            "low": 95.55,
+            "oi": null,
+            "open": 97.03
+        },
+        {
+            "close": 97.63,
+            "color": "Bullish",
+            "date": "Feb 03, 26",
+            "high": 97.99,
+            "index": 6,
+            "low": 97.01,
+            "oi": null,
+            "open": 97.19
+        },
+        {
+            "close": 96.88,
+            "color": "Bearish",
+            "date": "Feb 10, 26",
+            "high": 97.76,
+            "index": 7,
+            "low": 96.49,
+            "oi": null,
+            "open": 97.7
+        },
+        {
+            "close": 97.8,
+            "color": "Bullish",
+            "date": "Feb 17, 26",
+            "high": 98.08,
+            "index": 8,
+            "low": 96.88,
+            "oi": null,
+            "open": 96.88
+        },
+        {
+            "close": 97.61,
+            "color": "Bearish",
+            "date": "Feb 24, 26",
+            "high": 98,
+            "index": 9,
+            "low": 97.36,
+            "oi": null,
+            "open": 97.7
+        },
+        {
+            "close": 98.99,
+            "color": "Bullish",
+            "date": "Mar 03, 26",
+            "high": 99.68,
+            "index": 10,
+            "low": 97.77,
+            "oi": null,
+            "open": 97.87
+        },
+        {
+            "close": 100.36,
+            "color": "Bullish",
+            "date": "Mar 10, 26",
+            "high": 100.54,
+            "index": 11,
+            "low": 98.49,
+            "oi": null,
+            "open": 98.86
+        },
+        {
+            "close": 99.65,
+            "color": "Bearish",
+            "date": "Mar 17, 26",
+            "high": 100.48,
+            "index": 12,
+            "low": 98.98,
+            "oi": null,
+            "open": 100.43
+        },
+        {
+            "close": 100.15,
+            "color": "Bullish",
+            "date": "Mar 24, 26",
+            "high": 100.21,
+            "index": 13,
+            "low": 98.88,
+            "oi": null,
+            "open": 99.68
+        },
+        {
+            "close": 100.03,
+            "color": "Bearish",
+            "date": "Mar 31, 26",
+            "high": 100.64,
+            "index": 14,
+            "low": 99.3,
+            "oi": null,
+            "open": 100.22
+        },
+        {
+            "close": 98.65,
+            "color": "Bearish",
+            "date": "Apr 07, 26",
+            "high": 100.29,
+            "index": 15,
+            "low": 98.53,
+            "oi": null,
+            "open": 100.18
+        },
+        {
+            "close": 98.1,
+            "color": "Bearish",
+            "date": "Apr 14, 26",
+            "high": 99.18,
+            "index": 16,
+            "low": 97.63,
+            "oi": null,
+            "open": 99.05
+        },
+        {
+            "close": 98.51,
+            "color": "Bullish",
+            "date": "Apr 21, 26",
+            "high": 98.94,
+            "index": 17,
+            "low": 98.01,
+            "oi": null,
+            "open": 98.28
+        },
+        {
+            "close": 98.21,
+            "color": "Bearish",
+            "date": "Apr 28, 26",
+            "high": 99.34,
+            "index": 18,
+            "low": 97.72,
+            "oi": null,
+            "open": 99.33
+        },
+        {
+            "close": 97.84,
+            "color": "Bearish",
+            "date": "May 05, 26",
+            "high": 98.58,
+            "index": 19,
+            "low": 97.63,
+            "oi": null,
+            "open": 98.05
+        },
+        {
+            "close": 99.27,
+            "color": "Bullish",
+            "date": "May 12, 26",
+            "high": 99.32,
+            "index": 20,
+            "low": 97.85,
+            "oi": null,
+            "open": 98.04
+        },
+        {
+            "close": 99.32,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 99.52,
+            "index": 21,
+            "low": 98.95,
+            "oi": null,
+            "open": 99.28
+        },
+        {
+            "close": 98.91,
+            "color": "Bearish",
+            "date": "May 26, 26",
+            "high": 99.54,
+            "index": 22,
+            "low": 98.75,
+            "oi": null,
+            "open": 99.12
+        },
+        {
+            "close": 100.07,
+            "color": "Bullish",
+            "date": "Jun 02, 26",
+            "high": 100.11,
+            "index": 23,
+            "low": 98.92,
+            "oi": null,
+            "open": 98.96
+        },
+        {
+            "close": 99.75,
+            "color": "Bearish",
+            "date": "Jun 09, 26",
+            "high": 100.31,
+            "index": 24,
+            "low": 99.59,
+            "oi": null,
+            "open": 100.15
+        },
+        {
+            "close": 100.85,
+            "color": "Bullish",
+            "date": "Jun 16, 26",
+            "high": 100.92,
+            "index": 25,
+            "low": 99.38,
+            "oi": null,
+            "open": 99.54
+        },
+        {
+            "close": 101.36,
+            "color": "Bullish",
+            "date": "Jun 23, 26",
+            "high": 101.8,
+            "index": 26,
+            "low": 100.76,
+            "oi": null,
+            "open": 100.84
+        },
+        {
+            "close": 100.86,
+            "color": "Bearish",
+            "date": "Jun 30, 26",
+            "high": 101.6,
+            "index": 27,
+            "low": 100.56,
+            "oi": null,
+            "open": 101.37
+        },
+        {
+            "close": 100.97,
+            "color": "Bullish",
+            "date": "Jul 07, 26",
+            "high": 101.28,
+            "index": 28,
+            "low": 100.6,
+            "oi": null,
+            "open": 100.86
+        },
+        {
+            "close": 100.75,
+            "color": "Bearish",
+            "date": "Jul 14, 26",
+            "high": 101.33,
+            "index": 29,
+            "low": 100.35,
+            "oi": null,
+            "open": 101.04
+        },
+        {
+            "close": 101.47,
+            "color": "Bullish",
+            "date": "Jul 21, 26",
+            "high": 101.54,
+            "index": 30,
+            "low": 100.65,
+            "oi": null,
+            "open": 100.81
+        },
+        {
+            "close": 99.8,
+            "color": "Bearish",
+            "date": "Jul 28, 26",
+            "high": 101.64,
+            "index": 31,
+            "low": 99.69,
+            "oi": null,
+            "open": 101.32
+        },
+        {
+            "close": 99.6,
+            "color": "Bearish",
+            "date": "Aug 04, 26",
+            "high": 100.06,
+            "index": 32,
+            "low": 99.4,
+            "oi": null,
+            "open": 99.69
+        },
+        {
+            "close": 99.67,
+            "color": "Bullish",
+            "date": "Aug 11, 26",
+            "high": 100.08,
+            "index": 33,
+            "low": 99.48,
+            "oi": null,
+            "open": 99.59
+        },
+        {
+            "close": 98.8,
+            "color": "Bearish",
+            "date": "Aug 18, 26",
+            "high": 99.69,
+            "index": 34,
+            "low": 98.56,
+            "oi": null,
+            "open": 99.66
+        },
+        {
+            "close": 99.7,
+            "color": "Bullish",
+            "date": "Aug 25, 26",
+            "high": 99.73,
+            "index": 35,
+            "low": 98.76,
+            "oi": null,
+            "open": 98.86
+        },
+        {
+            "close": 99.16,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 99.86,
+            "index": 36,
+            "low": 98.83,
+            "oi": null,
+            "open": 99.7
+        },
+        {
+            "close": 99.12,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 99.37,
+            "index": 37,
+            "low": 98.6,
+            "oi": null,
+            "open": 99.17
+        },
+        {
+            "close": 100.22,
+            "color": "Bullish",
+            "date": "Sep 15, 26",
+            "high": 100.56,
+            "index": 38,
+            "low": 99.07,
+            "oi": null,
+            "open": 99.1
+        },
+        {
+            "close": 100.97,
+            "color": "Bullish",
+            "date": "Sep 22, 26",
+            "high": 101.4,
+            "index": 39,
+            "low": 100.18,
+            "oi": null,
+            "open": 100.25
+        },
+        {
+            "close": 101.93,
+            "color": "Bullish",
+            "date": "Sep 29, 26",
+            "high": 102.21,
+            "index": 40,
+            "low": 100.98,
+            "oi": null,
+            "open": 101.1
+        },
+        {
+            "close": 102.21,
+            "color": "Bullish",
+            "date": "Oct 06, 26",
+            "high": 102.54,
+            "index": 41,
+            "low": 101.75,
+            "oi": null,
+            "open": 101.92
+        },
+        {
+            "close": 101.84,
+            "color": "Bearish",
+            "date": "Oct 13, 26",
+            "high": 102.95,
+            "index": 42,
+            "low": 101.58,
+            "oi": null,
+            "open": 102.3
+        },
+        {
+            "close": 101.81,
+            "color": "Bearish",
+            "date": "Oct 20, 26",
+            "high": 102.08,
+            "index": 43,
+            "low": 101.45,
+            "oi": null,
+            "open": 102.01
+        },
+        {
+            "close": 101.88,
+            "color": "Bullish",
+            "date": "Oct 27, 26",
+            "high": 102.49,
+            "index": 44,
+            "low": 101.54,
+            "oi": null,
+            "open": 101.78
+        },
+        {
+            "close": 102.3,
+            "color": "Bullish",
+            "date": "Nov 03, 26",
+            "high": 102.36,
+            "index": 45,
+            "low": 101.1,
+            "oi": null,
+            "open": 101.97
+        },
+        {
+            "close": 103.41,
+            "color": "Bullish",
+            "date": "Nov 10, 26",
+            "high": 103.44,
+            "index": 46,
+            "low": 101.49,
+            "oi": null,
+            "open": 102.24
+        },
+        {
+            "close": 103.81,
+            "color": "Bullish",
+            "date": "Nov 17, 26",
+            "high": 103.97,
+            "index": 47,
+            "low": 103.33,
+            "oi": null,
+            "open": 103.41
+        },
+        {
+            "close": 104.01,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 104.53,
+            "index": 48,
+            "low": 103.48,
+            "oi": null,
+            "open": 103.84
+        },
+        {
+            "close": 104.9,
+            "color": "Bullish",
+            "date": "Dec 01, 26",
+            "high": 105.31,
+            "index": 49,
+            "low": 103.94,
+            "oi": null,
+            "open": 104.04
+        },
+        {
+            "close": 105.51,
+            "color": "Bullish",
+            "date": "Dec 08, 26",
+            "high": 105.76,
+            "index": 50,
+            "low": 104.44,
+            "oi": null,
+            "open": 104.95
+        },
+        {
+            "close": 0,
+            "color": "Bullish",
+            "date": "Dec 14, 26",
+            "high": 0,
+            "index": 51,
+            "low": 0,
+            "oi": null,
+            "open": 0
+        },
+        {
+            "close": 0,
+            "color": "Bullish",
+            "date": "Dec 16, 26",
+            "high": 0,
+            "index": 52,
+            "low": 0,
+            "oi": null,
+            "open": 0
+        }
+    ],
+    "EUR": [
+        {
+            "close": 1.1741,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 1.1764,
+            "index": 0,
+            "low": 1.1618,
+            "oi": null,
+            "open": 1.1648
+        },
+        {
+            "close": 1.17415,
+            "color": "Bullish",
+            "date": "Dec 16, 25",
+            "high": 1.1824,
+            "index": 1,
+            "low": 1.172,
+            "oi": null,
+            "open": 1.1741
+        },
+        {
+            "close": 1.1789,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 1.1821,
+            "index": 2,
+            "low": 1.17295,
+            "oi": null,
+            "open": 1.17295
+        },
+        {
+            "close": 1.17315,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 1.18015,
+            "index": 3,
+            "low": 1.17215,
+            "oi": null,
+            "open": 1.17825
+        },
+        {
+            "close": 1.1639,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 1.1748,
+            "index": 4,
+            "low": 1.16235,
+            "oi": null,
+            "open": 1.17185
+        },
+        {
+            "close": 1.1628,
+            "color": "Bearish",
+            "date": "Jan 13, 26",
+            "high": 1.17,
+            "index": 5,
+            "low": 1.15935,
+            "oi": null,
+            "open": 1.1635
+        },
+        {
+            "close": 1.1824,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 1.18455,
+            "index": 6,
+            "low": 1.15905,
+            "oi": null,
+            "open": 1.1595
+        },
+        {
+            "close": 1.1877,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 1.20755,
+            "index": 7,
+            "low": 1.18485,
+            "oi": null,
+            "open": 1.1864
+        },
+        {
+            "close": 1.1824,
+            "color": "Bearish",
+            "date": "Feb 03, 26",
+            "high": 1.18815,
+            "index": 8,
+            "low": 1.1774,
+            "oi": null,
+            "open": 1.18555
+        },
+        {
+            "close": 1.18715,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 1.1929,
+            "index": 9,
+            "low": 1.18155,
+            "oi": null,
+            "open": 1.18155
+        },
+        {
+            "close": 1.1793,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 1.1886,
+            "index": 10,
+            "low": 1.17535,
+            "oi": null,
+            "open": 1.1885
+        },
+        {
+            "close": 1.1828,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 1.1847,
+            "index": 11,
+            "low": 1.1777,
+            "oi": null,
+            "open": 1.1803
+        },
+        {
+            "close": 1.16055,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 1.1804,
+            "index": 12,
+            "low": 1.15375,
+            "oi": null,
+            "open": 1.17775
+        },
+        {
+            "close": 1.14365,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 1.16705,
+            "index": 13,
+            "low": 1.14115,
+            "oi": null,
+            "open": 1.15555
+        },
+        {
+            "close": 1.15625,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 1.16275,
+            "index": 14,
+            "low": 1.14155,
+            "oi": null,
+            "open": 1.14215
+        },
+        {
+            "close": 1.15225,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 1.1651,
+            "index": 15,
+            "low": 1.14975,
+            "oi": null,
+            "open": 1.15645
+        },
+        {
+            "close": 1.1525,
+            "color": "Bullish",
+            "date": "Mar 31, 26",
+            "high": 1.1631,
+            "index": 16,
+            "low": 1.1451,
+            "oi": null,
+            "open": 1.15095
+        },
+        {
+            "close": 1.17315,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 1.17385,
+            "index": 17,
+            "low": 1.1511,
+            "oi": null,
+            "open": 1.1511
+        },
+        {
+            "close": 1.1797,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 1.1864,
+            "index": 18,
+            "low": 1.16665,
+            "oi": null,
+            "open": 1.1673
+        },
+        {
+            "close": 1.17295,
+            "color": "Bearish",
+            "date": "Apr 21, 26",
+            "high": 1.1804,
+            "index": 19,
+            "low": 1.1684,
+            "oi": null,
+            "open": 1.176
+        },
+        {
+            "close": 1.17365,
+            "color": "Bullish",
+            "date": "Apr 28, 26",
+            "high": 1.1793,
+            "index": 20,
+            "low": 1.1665,
+            "oi": null,
+            "open": 1.172
+        },
+        {
+            "close": 1.1783,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 1.1803,
+            "index": 21,
+            "low": 1.1686,
+            "oi": null,
+            "open": 1.17445
+        },
+        {
+            "close": 1.16215,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 1.1791,
+            "index": 22,
+            "low": 1.162,
+            "oi": null,
+            "open": 1.1768
+        },
+        {
+            "close": 1.1624,
+            "color": "Bearish",
+            "date": "May 19, 26",
+            "high": 1.1677,
+            "index": 23,
+            "low": 1.15885,
+            "oi": null,
+            "open": 1.1627
+        },
+        {
+            "close": 1.1673,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 1.1694,
+            "index": 24,
+            "low": 1.15945,
+            "oi": null,
+            "open": 1.1641
+        },
+        {
+            "close": 1.15275,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 1.16725,
+            "index": 25,
+            "low": 1.1522,
+            "oi": null,
+            "open": 1.1668
+        },
+        {
+            "close": 1.1575,
+            "color": "Bullish",
+            "date": "Jun 09, 26",
+            "high": 1.15915,
+            "index": 26,
+            "low": 1.15035,
+            "oi": null,
+            "open": 1.15195
+        },
+        {
+            "close": 1.14765,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 1.16305,
+            "index": 27,
+            "low": 1.14315,
+            "oi": null,
+            "open": 1.16005
+        },
+        {
+            "close": 1.13935,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 1.14775,
+            "index": 28,
+            "low": 1.13345,
+            "oi": null,
+            "open": 1.1473
+        },
+        {
+            "close": 1.14405,
+            "color": "Bullish",
+            "date": "Jun 30, 26",
+            "high": 1.1472,
+            "index": 29,
+            "low": 1.1367,
+            "oi": null,
+            "open": 1.13895
+        },
+        {
+            "close": 1.14165,
+            "color": "Bearish",
+            "date": "Jul 07, 26",
+            "high": 1.146,
+            "index": 30,
+            "low": 1.13945,
+            "oi": null,
+            "open": 1.14355
+        },
+        {
+            "close": 1.1449,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 1.1496,
+            "index": 31,
+            "low": 1.1393,
+            "oi": null,
+            "open": 1.1393
+        },
+        {
+            "close": 1.138,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 1.1458,
+            "index": 32,
+            "low": 1.1377,
+            "oi": null,
+            "open": 1.14395
+        },
+        {
+            "close": 1.1537,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 1.15505,
+            "index": 33,
+            "low": 1.1365,
+            "oi": null,
+            "open": 1.14075
+        },
+        {
+            "close": 1.1568,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 1.1582,
+            "index": 34,
+            "low": 1.1508,
+            "oi": null,
+            "open": 1.1565
+        },
+        {
+            "close": 1.1566,
+            "color": "Bullish",
+            "date": "Aug 11, 26",
+            "high": 1.1585,
+            "index": 35,
+            "low": 1.15135,
+            "oi": null,
+            "open": 1.1558
+        },
+        {
+            "close": 1.1693,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 1.1722,
+            "index": 36,
+            "low": 1.15795,
+            "oi": null,
+            "open": 1.16065
+        },
+        {
+            "close": 1.15875,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 1.1697,
+            "index": 37,
+            "low": 1.15845,
+            "oi": null,
+            "open": 1.16895
+        },
+        {
+            "close": 1.1614,
+            "color": "Bullish",
+            "date": "Sep 01, 26",
+            "high": 1.16445,
+            "index": 38,
+            "low": 1.1572,
+            "oi": null,
+            "open": 1.1585
+        },
+        {
+            "close": 1.1596,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 1.16565,
+            "index": 39,
+            "low": 1.1567,
+            "oi": null,
+            "open": 1.16145
+        },
+        {
+            "close": 1.14965,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 1.15975,
+            "index": 40,
+            "low": 1.14695,
+            "oi": null,
+            "open": 1.15975
+        },
+        {
+            "close": 1.1409,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 1.1508,
+            "index": 41,
+            "low": 1.13695,
+            "oi": null,
+            "open": 1.1492
+        },
+        {
+            "close": 1.1258,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 1.13985,
+            "index": 42,
+            "low": 1.12245,
+            "oi": null,
+            "open": 1.1393
+        },
+        {
+            "close": 1.12055,
+            "color": "Bearish",
+            "date": "Oct 06, 26",
+            "high": 1.128,
+            "index": 43,
+            "low": 1.117,
+            "oi": null,
+            "open": 1.12665
+        },
+        {
+            "close": 1.12335,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 1.12685,
+            "index": 44,
+            "low": 1.1117,
+            "oi": null,
+            "open": 1.12025
+        },
+        {
+            "close": 1.1203,
+            "color": "Bearish",
+            "date": "Oct 20, 26",
+            "high": 1.1272,
+            "index": 45,
+            "low": 1.11905,
+            "oi": null,
+            "open": 1.1219
+        },
+        {
+            "close": 1.11735,
+            "color": "Bearish",
+            "date": "Oct 27, 26",
+            "high": 1.12355,
+            "index": 46,
+            "low": 1.1114,
+            "oi": null,
+            "open": 1.12215
+        },
+        {
+            "close": 1.11435,
+            "color": "Bearish",
+            "date": "Nov 03, 26",
+            "high": 1.1276,
+            "index": 47,
+            "low": 1.11365,
+            "oi": null,
+            "open": 1.11715
+        },
+        {
+            "close": 1.1024,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 1.1248,
+            "index": 48,
+            "low": 1.10225,
+            "oi": null,
+            "open": 1.1151
+        },
+        {
+            "close": 1.098,
+            "color": "Bearish",
+            "date": "Nov 17, 26",
+            "high": 1.1036,
+            "index": 49,
+            "low": 1.0965,
+            "oi": null,
+            "open": 1.10215
+        },
+        {
+            "close": 1.0944,
+            "color": "Bearish",
+            "date": "Nov 24, 26",
+            "high": 1.1015,
+            "index": 50,
+            "low": 1.0891,
+            "oi": null,
+            "open": 1.09805
+        },
+        {
+            "close": 1.08345,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 1.0947,
+            "index": 51,
+            "low": 1.0794,
+            "oi": null,
+            "open": 1.09425
+        },
+        {
+            "close": 1.08275,
+            "color": "Bearish",
+            "date": "Dec 08, 26",
+            "high": 1.08995,
+            "index": 52,
+            "low": 1.07555,
+            "oi": null,
+            "open": 1.083
+        }
+    ],
+    "GC": [
+        {
+            "close": 4243,
+            "color": "Bearish",
+            "date": "Dec 02, 25",
+            "high": 4299.6,
+            "index": 0,
+            "low": 4194,
+            "oi": null,
+            "open": 4258.5
+        },
+        {
+            "close": 4328.3,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 4387.8,
+            "index": 1,
+            "low": 4197.8,
+            "oi": null,
+            "open": 4228.1
+        },
+        {
+            "close": 4387.3,
+            "color": "Bullish",
+            "date": "Dec 16, 25",
+            "high": 4409.5,
+            "index": 2,
+            "low": 4297.4,
+            "oi": null,
+            "open": 4330
+        },
+        {
+            "close": 4552.7,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 4584,
+            "index": 3,
+            "low": 4367.9,
+            "oi": null,
+            "open": 4369.9
+        },
+        {
+            "close": 4329.6,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 4581.3,
+            "index": 4,
+            "low": 4284.3,
+            "oi": null,
+            "open": 4568
+        },
+        {
+            "close": 4500.9,
+            "color": "Bullish",
+            "date": "Jan 06, 26",
+            "high": 4527,
+            "index": 5,
+            "low": 4354.6,
+            "oi": null,
+            "open": 4368.3
+        },
+        {
+            "close": 4595.4,
+            "color": "Bullish",
+            "date": "Jan 13, 26",
+            "high": 4650.5,
+            "index": 6,
+            "low": 4520.8,
+            "oi": null,
+            "open": 4529.1
+        },
+        {
+            "close": 4979.7,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 4991.4,
+            "index": 7,
+            "low": 4622.2,
+            "oi": null,
+            "open": 4633.7
+        },
+        {
+            "close": 4745.1,
+            "color": "Bearish",
+            "date": "Jan 27, 26",
+            "high": 5586.2,
+            "index": 8,
+            "low": 4700.4,
+            "oi": null,
+            "open": 5013.4
+        },
+        {
+            "close": 4979.8,
+            "color": "Bullish",
+            "date": "Feb 03, 26",
+            "high": 5113.9,
+            "index": 9,
+            "low": 4423.2,
+            "oi": null,
+            "open": 4816
+        },
+        {
+            "close": 5046.3,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 5144.5,
+            "index": 10,
+            "low": 4900,
+            "oi": null,
+            "open": 5003.6
+        },
+        {
+            "close": 5080.9,
+            "color": "Bullish",
+            "date": "Feb 17, 26",
+            "high": 5131,
+            "index": 11,
+            "low": 4854.2,
+            "oi": null,
+            "open": 5050
+        },
+        {
+            "close": 5247.9,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 5299,
+            "index": 12,
+            "low": 5109.5,
+            "oi": null,
+            "open": 5128.8
+        },
+        {
+            "close": 5158.7,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 5434.1,
+            "index": 13,
+            "low": 5005,
+            "oi": null,
+            "open": 5360
+        },
+        {
+            "close": 5061.7,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 5248.7,
+            "index": 14,
+            "low": 5014.1,
+            "oi": null,
+            "open": 5186.7
+        },
+        {
+            "close": 4574.9,
+            "color": "Bearish",
+            "date": "Mar 17, 26",
+            "high": 5049.4,
+            "index": 15,
+            "low": 4478.4,
+            "oi": null,
+            "open": 5010
+        },
+        {
+            "close": 4492.5,
+            "color": "Bullish",
+            "date": "Mar 24, 26",
+            "high": 4601,
+            "index": 16,
+            "low": 4100,
+            "oi": null,
+            "open": 4450
+        },
+        {
+            "close": 4679.7,
+            "color": "Bullish",
+            "date": "Mar 31, 26",
+            "high": 4825.9,
+            "index": 17,
+            "low": 4413.4,
+            "oi": null,
+            "open": 4482.8
+        },
+        {
+            "close": 4787.4,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 4888,
+            "index": 18,
+            "low": 4626.2,
+            "oi": null,
+            "open": 4675
+        },
+        {
+            "close": 4879.6,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 4917.7,
+            "index": 19,
+            "low": 4626,
+            "oi": null,
+            "open": 4710
+        },
+        {
+            "close": 4740.9,
+            "color": "Bearish",
+            "date": "Apr 21, 26",
+            "high": 4854.8,
+            "index": 20,
+            "low": 4672.2,
+            "oi": null,
+            "open": 4811.8
+        },
+        {
+            "close": 4644.5,
+            "color": "Bearish",
+            "date": "Apr 28, 26",
+            "high": 4745.8,
+            "index": 21,
+            "low": 4522.2,
+            "oi": null,
+            "open": 4713.1
+        },
+        {
+            "close": 4730.7,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 4775.2,
+            "index": 22,
+            "low": 4510.1,
+            "oi": null,
+            "open": 4644
+        },
+        {
+            "close": 4561.9,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 4783.4,
+            "index": 23,
+            "low": 4513.8,
+            "oi": null,
+            "open": 4690
+        },
+        {
+            "close": 4523.2,
+            "color": "Bearish",
+            "date": "May 19, 26",
+            "high": 4593.2,
+            "index": 24,
+            "low": 4455,
+            "oi": null,
+            "open": 4547.6
+        },
+        {
+            "close": 4593,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 4627.1,
+            "index": 25,
+            "low": 4363.5,
+            "oi": null,
+            "open": 4532
+        },
+        {
+            "close": 4365.3,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 4577.3,
+            "index": 26,
+            "low": 4336.6,
+            "oi": null,
+            "open": 4575.2
+        },
+        {
+            "close": 4238.8,
+            "color": "Bearish",
+            "date": "Jun 09, 26",
+            "high": 4388.6,
+            "index": 27,
+            "low": 4046.2,
+            "oi": null,
+            "open": 4354
+        },
+        {
+            "close": 4172.9,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 4403.6,
+            "index": 28,
+            "low": 4138.7,
+            "oi": null,
+            "open": 4289.4
+        },
+        {
+            "close": 4096.3,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 4238.1,
+            "index": 29,
+            "low": 3975.7,
+            "oi": null,
+            "open": 4163.9
+        },
+        {
+            "close": 4187.3,
+            "color": "Bullish",
+            "date": "Jun 30, 26",
+            "high": 4208.3,
+            "index": 30,
+            "low": 3955.4,
+            "oi": null,
+            "open": 4101.1
+        },
+        {
+            "close": 4113.7,
+            "color": "Bearish",
+            "date": "Jul 07, 26",
+            "high": 4215.5,
+            "index": 31,
+            "low": 4032.5,
+            "oi": null,
+            "open": 4187.5
+        },
+        {
+            "close": 4018.8,
+            "color": "Bearish",
+            "date": "Jul 14, 26",
+            "high": 4112.5,
+            "index": 32,
+            "low": 3963,
+            "oi": null,
+            "open": 4106.6
+        },
+        {
+            "close": 4070.8,
+            "color": "Bullish",
+            "date": "Jul 21, 26",
+            "high": 4171.4,
+            "index": 33,
+            "low": 3986.5,
+            "oi": null,
+            "open": 4005.6
+        },
+        {
+            "close": 4107,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 4170.7,
+            "index": 34,
+            "low": 3993.8,
+            "oi": null,
+            "open": 4097.5
+        },
+        {
+            "close": 4399.7,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 4432.3,
+            "index": 35,
+            "low": 4074,
+            "oi": null,
+            "open": 4135.2
+        },
+        {
+            "close": 4437.3,
+            "color": "Bullish",
+            "date": "Aug 11, 26",
+            "high": 4509.1,
+            "index": 36,
+            "low": 4365.5,
+            "oi": null,
+            "open": 4400
+        },
+        {
+            "close": 4680.6,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 4690.4,
+            "index": 37,
+            "low": 4378,
+            "oi": null,
+            "open": 4440
+        },
+        {
+            "close": 4529.9,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 4755,
+            "index": 38,
+            "low": 4495,
+            "oi": null,
+            "open": 4673.4
+        },
+        {
+            "close": 4476.6,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 4558.5,
+            "index": 39,
+            "low": 4329.2,
+            "oi": null,
+            "open": 4483.2
+        },
+        {
+            "close": 4408.9,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 4488.8,
+            "index": 40,
+            "low": 4333,
+            "oi": null,
+            "open": 4466.5
+        },
+        {
+            "close": 4424.9,
+            "color": "Bullish",
+            "date": "Sep 15, 26",
+            "high": 4439.8,
+            "index": 41,
+            "low": 4273.3,
+            "oi": null,
+            "open": 4375
+        },
+        {
+            "close": 4321.2,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 4422.1,
+            "index": 42,
+            "low": 4278.3,
+            "oi": null,
+            "open": 4413
+        },
+        {
+            "close": 4162.3,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 4315.6,
+            "index": 43,
+            "low": 4143.1,
+            "oi": null,
+            "open": 4315
+        },
+        {
+            "close": 4216.3,
+            "color": "Bullish",
+            "date": "Oct 06, 26",
+            "high": 4233.7,
+            "index": 44,
+            "low": 4091.2,
+            "oi": null,
+            "open": 4169.4
+        },
+        {
+            "close": 4181.1,
+            "color": "Bearish",
+            "date": "Oct 13, 26",
+            "high": 4242.3,
+            "index": 45,
+            "low": 4095,
+            "oi": null,
+            "open": 4220.8
+        },
+        {
+            "close": 4007.9,
+            "color": "Bearish",
+            "date": "Oct 20, 26",
+            "high": 4211.2,
+            "index": 46,
+            "low": 3989.1,
+            "oi": null,
+            "open": 4185
+        },
+        {
+            "close": 3898.9,
+            "color": "Bearish",
+            "date": "Oct 27, 26",
+            "high": 4097.2,
+            "index": 47,
+            "low": 3879.3,
+            "oi": null,
+            "open": 4012.2
+        },
+        {
+            "close": 4074.9,
+            "color": "Bullish",
+            "date": "Nov 03, 26",
+            "high": 4155.8,
+            "index": 48,
+            "low": 3889,
+            "oi": null,
+            "open": 3890
+        },
+        {
+            "close": 3886.3,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 4157.7,
+            "index": 49,
+            "low": 3856.7,
+            "oi": null,
+            "open": 4074.3
+        },
+        {
+            "close": 3515.4,
+            "color": "Bearish",
+            "date": "Nov 17, 26",
+            "high": 3904.3,
+            "index": 50,
+            "low": 3502.9,
+            "oi": null,
+            "open": 3869.7
+        },
+        {
+            "close": 3639.6,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 3691,
+            "index": 51,
+            "low": 3425.2,
+            "oi": null,
+            "open": 3570.5
+        },
+        {
+            "close": 3783.3,
+            "color": "Bullish",
+            "date": "Dec 01, 26",
+            "high": 3821.8,
+            "index": 52,
+            "low": 3594.8,
+            "oi": null,
+            "open": 3684.1
+        }
+    ],
+    "JPY": [
+        {
+            "close": 0.006415,
+            "color": "Bearish",
+            "date": "Dec 09, 25",
+            "high": 0.00646,
+            "index": 0,
+            "low": 0.006375,
+            "oi": null,
+            "open": 0.00645
+        },
+        {
+            "close": 0.006365,
+            "color": "Bearish",
+            "date": "Dec 16, 25",
+            "high": 0.006497,
+            "index": 1,
+            "low": 0.006357,
+            "oi": null,
+            "open": 0.00642
+        },
+        {
+            "close": 0.006403,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 0.00644,
+            "index": 2,
+            "low": 0.006362,
+            "oi": null,
+            "open": 0.006363
+        },
+        {
+            "close": 0.006383,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 0.006427,
+            "index": 3,
+            "low": 0.006378,
+            "oi": null,
+            "open": 0.006403
+        },
+        {
+            "close": 0.006338,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 0.006413,
+            "index": 4,
+            "low": 0.006325,
+            "oi": null,
+            "open": 0.00638
+        },
+        {
+            "close": 0.006336,
+            "color": "Bullish",
+            "date": "Jan 13, 26",
+            "high": 0.00635,
+            "index": 5,
+            "low": 0.006276,
+            "oi": null,
+            "open": 0.006326
+        },
+        {
+            "close": 0.006428,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 0.006437,
+            "index": 6,
+            "low": 0.006294,
+            "oi": null,
+            "open": 0.006362
+        },
+        {
+            "close": 0.006478,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 0.006583,
+            "index": 7,
+            "low": 0.00645,
+            "oi": null,
+            "open": 0.00645
+        },
+        {
+            "close": 0.00637,
+            "color": "Bearish",
+            "date": "Feb 03, 26",
+            "high": 0.006475,
+            "index": 8,
+            "low": 0.006365,
+            "oi": null,
+            "open": 0.00644
+        },
+        {
+            "close": 0.006536,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 0.006567,
+            "index": 9,
+            "low": 0.006349,
+            "oi": null,
+            "open": 0.006354
+        },
+        {
+            "close": 0.006458,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 0.006571,
+            "index": 10,
+            "low": 0.006437,
+            "oi": null,
+            "open": 0.006568
+        },
+        {
+            "close": 0.006418,
+            "color": "Bearish",
+            "date": "Feb 24, 26",
+            "high": 0.006506,
+            "index": 11,
+            "low": 0.006387,
+            "oi": null,
+            "open": 0.006467
+        },
+        {
+            "close": 0.006339,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 0.006412,
+            "index": 12,
+            "low": 0.00633,
+            "oi": null,
+            "open": 0.006411
+        },
+        {
+            "close": 0.006264,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 0.006363,
+            "index": 13,
+            "low": 0.006259,
+            "oi": null,
+            "open": 0.006323
+        },
+        {
+            "close": 0.006288,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 0.00636,
+            "index": 14,
+            "low": 0.006259,
+            "oi": null,
+            "open": 0.006271
+        },
+        {
+            "close": 0.006248,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 0.006339,
+            "index": 15,
+            "low": 0.006243,
+            "oi": null,
+            "open": 0.006286
+        },
+        {
+            "close": 0.00627,
+            "color": "Bullish",
+            "date": "Mar 31, 26",
+            "high": 0.006324,
+            "index": 16,
+            "low": 0.00624,
+            "oi": null,
+            "open": 0.006241
+        },
+        {
+            "close": 0.006279,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 0.006336,
+            "index": 17,
+            "low": 0.006252,
+            "oi": null,
+            "open": 0.006269
+        },
+        {
+            "close": 0.006327,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 0.00636,
+            "index": 18,
+            "low": 0.006256,
+            "oi": null,
+            "open": 0.006256
+        },
+        {
+            "close": 0.006285,
+            "color": "Bearish",
+            "date": "Apr 21, 26",
+            "high": 0.006321,
+            "index": 19,
+            "low": 0.006268,
+            "oi": null,
+            "open": 0.006304
+        },
+        {
+            "close": 0.006375,
+            "color": "Bullish",
+            "date": "Apr 28, 26",
+            "high": 0.006434,
+            "index": 20,
+            "low": 0.00623,
+            "oi": null,
+            "open": 0.006279
+        },
+        {
+            "close": 0.006386,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 0.006454,
+            "index": 21,
+            "low": 0.00634,
+            "oi": null,
+            "open": 0.006384
+        },
+        {
+            "close": 0.006301,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 0.006379,
+            "index": 22,
+            "low": 0.006297,
+            "oi": null,
+            "open": 0.006379
+        },
+        {
+            "close": 0.006296,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 0.00632,
+            "index": 23,
+            "low": 0.006286,
+            "oi": null,
+            "open": 0.006291
+        },
+        {
+            "close": 0.006287,
+            "color": "Bearish",
+            "date": "May 26, 26",
+            "high": 0.00631,
+            "index": 24,
+            "low": 0.006272,
+            "oi": null,
+            "open": 0.006301
+        },
+        {
+            "close": 0.006248,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 0.006286,
+            "index": 25,
+            "low": 0.006241,
+            "oi": null,
+            "open": 0.006285
+        },
+        {
+            "close": 0.006242,
+            "color": "Bearish",
+            "date": "Jun 09, 26",
+            "high": 0.006269,
+            "index": 26,
+            "low": 0.006227,
+            "oi": null,
+            "open": 0.006243
+        },
+        {
+            "close": 0.006214,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 0.00626,
+            "index": 27,
+            "low": 0.006192,
+            "oi": null,
+            "open": 0.006259
+        },
+        {
+            "close": 0.006191,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 0.006219,
+            "index": 28,
+            "low": 0.006184,
+            "oi": null,
+            "open": 0.006205
+        },
+        {
+            "close": 0.006204,
+            "color": "Bullish",
+            "date": "Jun 30, 26",
+            "high": 0.006232,
+            "index": 29,
+            "low": 0.006149,
+            "oi": null,
+            "open": 0.006189
+        },
+        {
+            "close": 0.006185,
+            "color": "Bearish",
+            "date": "Jul 07, 26",
+            "high": 0.0062,
+            "index": 30,
+            "low": 0.00615,
+            "oi": null,
+            "open": 0.006196
+        },
+        {
+            "close": 0.006169,
+            "color": "Bearish",
+            "date": "Jul 14, 26",
+            "high": 0.006201,
+            "index": 31,
+            "low": 0.006161,
+            "oi": null,
+            "open": 0.006173
+        },
+        {
+            "close": 0.006114,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 0.006178,
+            "index": 32,
+            "low": 0.00611,
+            "oi": null,
+            "open": 0.006167
+        },
+        {
+            "close": 0.006301,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 0.006361,
+            "index": 33,
+            "low": 0.00611,
+            "oi": null,
+            "open": 0.006121
+        },
+        {
+            "close": 0.006351,
+            "color": "Bearish",
+            "date": "Aug 04, 26",
+            "high": 0.006449,
+            "index": 34,
+            "low": 0.006313,
+            "oi": null,
+            "open": 0.006361
+        },
+        {
+            "close": 0.006275,
+            "color": "Bearish",
+            "date": "Aug 11, 26",
+            "high": 0.006339,
+            "index": 35,
+            "low": 0.006269,
+            "oi": null,
+            "open": 0.006339
+        },
+        {
+            "close": 0.006299,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 0.00634,
+            "index": 36,
+            "low": 0.006272,
+            "oi": null,
+            "open": 0.006287
+        },
+        {
+            "close": 0.006252,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 0.006312,
+            "index": 37,
+            "low": 0.006249,
+            "oi": null,
+            "open": 0.006302
+        },
+        {
+            "close": 0.006405,
+            "color": "Bullish",
+            "date": "Sep 01, 26",
+            "high": 0.006444,
+            "index": 38,
+            "low": 0.006241,
+            "oi": null,
+            "open": 0.006249
+        },
+        {
+            "close": 0.006506,
+            "color": "Bullish",
+            "date": "Sep 08, 26",
+            "high": 0.006544,
+            "index": 39,
+            "low": 0.006401,
+            "oi": null,
+            "open": 0.006406
+        },
+        {
+            "close": 0.006395,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 0.006519,
+            "index": 40,
+            "low": 0.006342,
+            "oi": null,
+            "open": 0.006512
+        },
+        {
+            "close": 0.006375,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 0.006399,
+            "index": 41,
+            "low": 0.006301,
+            "oi": null,
+            "open": 0.006392
+        },
+        {
+            "close": 0.006345,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 0.006403,
+            "index": 42,
+            "low": 0.00632,
+            "oi": null,
+            "open": 0.006354
+        },
+        {
+            "close": 0.006325,
+            "color": "Bearish",
+            "date": "Oct 06, 26",
+            "high": 0.006357,
+            "index": 43,
+            "low": 0.006316,
+            "oi": null,
+            "open": 0.006351
+        },
+        {
+            "close": 0.006327,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 0.006346,
+            "index": 44,
+            "low": 0.006296,
+            "oi": null,
+            "open": 0.006324
+        },
+        {
+            "close": 0.006386,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 0.006418,
+            "index": 45,
+            "low": 0.006312,
+            "oi": null,
+            "open": 0.006329
+        },
+        {
+            "close": 0.006362,
+            "color": "Bearish",
+            "date": "Oct 27, 26",
+            "high": 0.00639,
+            "index": 46,
+            "low": 0.006326,
+            "oi": null,
+            "open": 0.006379
+        },
+        {
+            "close": 0.006313,
+            "color": "Bearish",
+            "date": "Nov 03, 26",
+            "high": 0.006357,
+            "index": 47,
+            "low": 0.006305,
+            "oi": null,
+            "open": 0.00635
+        },
+        {
+            "close": 0.006259,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 0.006344,
+            "index": 48,
+            "low": 0.006246,
+            "oi": null,
+            "open": 0.006322
+        },
+        {
+            "close": 0.006321,
+            "color": "Bullish",
+            "date": "Nov 17, 26",
+            "high": 0.006323,
+            "index": 49,
+            "low": 0.00626,
+            "oi": null,
+            "open": 0.006263
+        },
+        {
+            "close": 0.006277,
+            "color": "Bearish",
+            "date": "Nov 24, 26",
+            "high": 0.00632,
+            "index": 50,
+            "low": 0.006273,
+            "oi": null,
+            "open": 0.00632
+        },
+        {
+            "close": 0.006228,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 0.006282,
+            "index": 51,
+            "low": 0.006199,
+            "oi": null,
+            "open": 0.006277
+        },
+        {
+            "close": 0.0062455,
+            "color": "Bullish",
+            "date": "Dec 08, 26",
+            "high": 0.0062615,
+            "index": 52,
+            "low": 0.006184,
+            "oi": null,
+            "open": 0.006226
+        }
+    ],
+    "CAD": [
+        {
+            "close": 0.723,
+            "color": "Bullish",
+            "date": "Dec 02, 25",
+            "high": 0.72425,
+            "index": 0,
+            "low": 0.714,
+            "oi": null,
+            "open": 0.71615
+        },
+        {
+            "close": 0.7265,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 0.7272,
+            "index": 1,
+            "low": 0.7211,
+            "oi": null,
+            "open": 0.72365
+        },
+        {
+            "close": 0.7265,
+            "color": "Bearish",
+            "date": "Dec 16, 25",
+            "high": 0.72775,
+            "index": 2,
+            "low": 0.7255,
+            "oi": null,
+            "open": 0.7268
+        },
+        {
+            "close": 0.7323,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 0.73255,
+            "index": 3,
+            "low": 0.72585,
+            "oi": null,
+            "open": 0.72585
+        },
+        {
+            "close": 0.72865,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 0.73255,
+            "index": 4,
+            "low": 0.7279,
+            "oi": null,
+            "open": 0.73255
+        },
+        {
+            "close": 0.71915,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 0.7283,
+            "index": 5,
+            "low": 0.71915,
+            "oi": null,
+            "open": 0.7278
+        },
+        {
+            "close": 0.71855,
+            "color": "Bearish",
+            "date": "Jan 13, 26",
+            "high": 0.72135,
+            "index": 6,
+            "low": 0.718,
+            "oi": null,
+            "open": 0.7202
+        },
+        {
+            "close": 0.7303,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 0.7309,
+            "index": 7,
+            "low": 0.7204,
+            "oi": null,
+            "open": 0.7204
+        },
+        {
+            "close": 0.7364,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 0.742,
+            "index": 8,
+            "low": 0.72855,
+            "oi": null,
+            "open": 0.73095
+        },
+        {
+            "close": 0.73245,
+            "color": "Bearish",
+            "date": "Feb 03, 26",
+            "high": 0.73415,
+            "index": 9,
+            "low": 0.73035,
+            "oi": null,
+            "open": 0.7333
+        },
+        {
+            "close": 0.7342,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 0.74035,
+            "index": 10,
+            "low": 0.7326,
+            "oi": null,
+            "open": 0.7326
+        },
+        {
+            "close": 0.73125,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 0.7344,
+            "index": 11,
+            "low": 0.72995,
+            "oi": null,
+            "open": 0.73375
+        },
+        {
+            "close": 0.73405,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 0.73445,
+            "index": 12,
+            "low": 0.7292,
+            "oi": null,
+            "open": 0.7317
+        },
+        {
+            "close": 0.73635,
+            "color": "Bullish",
+            "date": "Mar 03, 26",
+            "high": 0.7378,
+            "index": 13,
+            "low": 0.7275,
+            "oi": null,
+            "open": 0.7334
+        },
+        {
+            "close": 0.7288,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 0.7396,
+            "index": 14,
+            "low": 0.7278,
+            "oi": null,
+            "open": 0.73595
+        },
+        {
+            "close": 0.72925,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 0.7324,
+            "index": 15,
+            "low": 0.72845,
+            "oi": null,
+            "open": 0.72845
+        },
+        {
+            "close": 0.7206,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 0.73195,
+            "index": 16,
+            "low": 0.7204,
+            "oi": null,
+            "open": 0.7302
+        },
+        {
+            "close": 0.71725,
+            "color": "Bearish",
+            "date": "Mar 31, 26",
+            "high": 0.7213,
+            "index": 17,
+            "low": 0.7168,
+            "oi": null,
+            "open": 0.7194
+        },
+        {
+            "close": 0.7232,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 0.7244,
+            "index": 18,
+            "low": 0.7176,
+            "oi": null,
+            "open": 0.7177
+        },
+        {
+            "close": 0.73195,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 0.73305,
+            "index": 19,
+            "low": 0.721,
+            "oi": null,
+            "open": 0.721
+        },
+        {
+            "close": 0.73235,
+            "color": "Bullish",
+            "date": "Apr 21, 26",
+            "high": 0.7344,
+            "index": 20,
+            "low": 0.73025,
+            "oi": null,
+            "open": 0.73045
+        },
+        {
+            "close": 0.73655,
+            "color": "Bullish",
+            "date": "Apr 28, 26",
+            "high": 0.7381,
+            "index": 21,
+            "low": 0.73,
+            "oi": null,
+            "open": 0.7325
+        },
+        {
+            "close": 0.73125,
+            "color": "Bearish",
+            "date": "May 05, 26",
+            "high": 0.73635,
+            "index": 22,
+            "low": 0.7299,
+            "oi": null,
+            "open": 0.73635
+        },
+        {
+            "close": 0.7271,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 0.73215,
+            "index": 23,
+            "low": 0.727,
+            "oi": null,
+            "open": 0.73075
+        },
+        {
+            "close": 0.7248,
+            "color": "Bearish",
+            "date": "May 19, 26",
+            "high": 0.7291,
+            "index": 24,
+            "low": 0.72395,
+            "oi": null,
+            "open": 0.7271
+        },
+        {
+            "close": 0.72535,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 0.72675,
+            "index": 25,
+            "low": 0.72155,
+            "oi": null,
+            "open": 0.7246
+        },
+        {
+            "close": 0.71715,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 0.72565,
+            "index": 26,
+            "low": 0.71705,
+            "oi": null,
+            "open": 0.72525
+        },
+        {
+            "close": 0.7154,
+            "color": "Bearish",
+            "date": "Jun 09, 26",
+            "high": 0.71965,
+            "index": 27,
+            "low": 0.71325,
+            "oi": null,
+            "open": 0.71745
+        },
+        {
+            "close": 0.70615,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 0.7168,
+            "index": 28,
+            "low": 0.70585,
+            "oi": null,
+            "open": 0.71575
+        },
+        {
+            "close": 0.7051,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 0.707,
+            "index": 29,
+            "low": 0.70275,
+            "oi": null,
+            "open": 0.70595
+        },
+        {
+            "close": 0.70435,
+            "color": "Bearish",
+            "date": "Jun 30, 26",
+            "high": 0.70665,
+            "index": 30,
+            "low": 0.7029,
+            "oi": null,
+            "open": 0.7049
+        },
+        {
+            "close": 0.70665,
+            "color": "Bullish",
+            "date": "Jul 07, 26",
+            "high": 0.70795,
+            "index": 31,
+            "low": 0.7035,
+            "oi": null,
+            "open": 0.7036
+        },
+        {
+            "close": 0.71465,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 0.7147,
+            "index": 32,
+            "low": 0.70575,
+            "oi": null,
+            "open": 0.70575
+        },
+        {
+            "close": 0.7101,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 0.71425,
+            "index": 33,
+            "low": 0.70925,
+            "oi": null,
+            "open": 0.71425
+        },
+        {
+            "close": 0.7138,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 0.71515,
+            "index": 34,
+            "low": 0.70865,
+            "oi": null,
+            "open": 0.7111
+        },
+        {
+            "close": 0.7178,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 0.7179,
+            "index": 35,
+            "low": 0.71105,
+            "oi": null,
+            "open": 0.713
+        },
+        {
+            "close": 0.7207,
+            "color": "Bullish",
+            "date": "Aug 11, 26",
+            "high": 0.72115,
+            "index": 36,
+            "low": 0.7164,
+            "oi": null,
+            "open": 0.7169
+        },
+        {
+            "close": 0.7274,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 0.72895,
+            "index": 37,
+            "low": 0.71985,
+            "oi": null,
+            "open": 0.7218
+        },
+        {
+            "close": 0.71955,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 0.72625,
+            "index": 38,
+            "low": 0.71935,
+            "oi": null,
+            "open": 0.7249
+        },
+        {
+            "close": 0.72285,
+            "color": "Bullish",
+            "date": "Sep 01, 26",
+            "high": 0.72685,
+            "index": 39,
+            "low": 0.71775,
+            "oi": null,
+            "open": 0.7195
+        },
+        {
+            "close": 0.72135,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 0.72695,
+            "index": 40,
+            "low": 0.71995,
+            "oi": null,
+            "open": 0.723
+        },
+        {
+            "close": 0.71565,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 0.7212,
+            "index": 41,
+            "low": 0.7148,
+            "oi": null,
+            "open": 0.721
+        },
+        {
+            "close": 0.70775,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 0.71595,
+            "index": 42,
+            "low": 0.7077,
+            "oi": null,
+            "open": 0.71595
+        },
+        {
+            "close": 0.70185,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 0.7075,
+            "index": 43,
+            "low": 0.70185,
+            "oi": null,
+            "open": 0.70725
+        },
+        {
+            "close": 0.7012,
+            "color": "Bullish",
+            "date": "Oct 06, 26",
+            "high": 0.70435,
+            "index": 44,
+            "low": 0.69965,
+            "oi": null,
+            "open": 0.7007
+        },
+        {
+            "close": 0.70665,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 0.70725,
+            "index": 45,
+            "low": 0.69965,
+            "oi": null,
+            "open": 0.70135
+        },
+        {
+            "close": 0.7149,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 0.7165,
+            "index": 46,
+            "low": 0.7082,
+            "oi": null,
+            "open": 0.7083
+        },
+        {
+            "close": 0.71705,
+            "color": "Bullish",
+            "date": "Oct 27, 26",
+            "high": 0.7174,
+            "index": 47,
+            "low": 0.71175,
+            "oi": null,
+            "open": 0.7143
+        },
+        {
+            "close": 0.70785,
+            "color": "Bearish",
+            "date": "Nov 03, 26",
+            "high": 0.71815,
+            "index": 48,
+            "low": 0.70765,
+            "oi": null,
+            "open": 0.716
+        },
+        {
+            "close": 0.701,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 0.70945,
+            "index": 49,
+            "low": 0.70075,
+            "oi": null,
+            "open": 0.70895
+        },
+        {
+            "close": 0.6985,
+            "color": "Bearish",
+            "date": "Nov 17, 26",
+            "high": 0.7007,
+            "index": 50,
+            "low": 0.69725,
+            "oi": null,
+            "open": 0.70045
+        },
+        {
+            "close": 0.70245,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 0.70535,
+            "index": 51,
+            "low": 0.69585,
+            "oi": null,
+            "open": 0.69775
+        },
+        {
+            "close": 0.70395,
+            "color": "Bullish",
+            "date": "Dec 01, 26",
+            "high": 0.7057,
+            "index": 52,
+            "low": 0.70015,
+            "oi": null,
+            "open": 0.7025
+        }
+    ],
+    "GBP": [
+        {
+            "close": 1.3366,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 1.3438,
+            "index": 0,
+            "low": 1.3287,
+            "oi": null,
+            "open": 1.3335
+        },
+        {
+            "close": 1.3391,
+            "color": "Bullish",
+            "date": "Dec 16, 25",
+            "high": 1.3446,
+            "index": 1,
+            "low": 1.3312,
+            "oi": null,
+            "open": 1.3368
+        },
+        {
+            "close": 1.3501,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 1.3524,
+            "index": 2,
+            "low": 1.3381,
+            "oi": null,
+            "open": 1.3381
+        },
+        {
+            "close": 1.3454,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 1.3525,
+            "index": 3,
+            "low": 1.3404,
+            "oi": null,
+            "open": 1.3506
+        },
+        {
+            "close": 1.3407,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 1.3567,
+            "index": 4,
+            "low": 1.3405,
+            "oi": null,
+            "open": 1.3444
+        },
+        {
+            "close": 1.3402,
+            "color": "Bearish",
+            "date": "Jan 13, 26",
+            "high": 1.3488,
+            "index": 5,
+            "low": 1.3374,
+            "oi": null,
+            "open": 1.3434
+        },
+        {
+            "close": 1.3624,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 1.3642,
+            "index": 6,
+            "low": 1.3399,
+            "oi": null,
+            "open": 1.3399
+        },
+        {
+            "close": 1.3698,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 1.3857,
+            "index": 7,
+            "low": 1.3647,
+            "oi": null,
+            "open": 1.365
+        },
+        {
+            "close": 1.3616,
+            "color": "Bearish",
+            "date": "Feb 03, 26",
+            "high": 1.3719,
+            "index": 8,
+            "low": 1.3524,
+            "oi": null,
+            "open": 1.369
+        },
+        {
+            "close": 1.3642,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 1.3696,
+            "index": 9,
+            "low": 1.359,
+            "oi": null,
+            "open": 1.359
+        },
+        {
+            "close": 1.3485,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 1.3662,
+            "index": 10,
+            "low": 1.3434,
+            "oi": null,
+            "open": 1.3652
+        },
+        {
+            "close": 1.348,
+            "color": "Bearish",
+            "date": "Feb 24, 26",
+            "high": 1.3575,
+            "index": 11,
+            "low": 1.3439,
+            "oi": null,
+            "open": 1.3491
+        },
+        {
+            "close": 1.3387,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 1.3456,
+            "index": 12,
+            "low": 1.3253,
+            "oi": null,
+            "open": 1.3413
+        },
+        {
+            "close": 1.3242,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 1.3484,
+            "index": 13,
+            "low": 1.322,
+            "oi": null,
+            "open": 1.3349
+        },
+        {
+            "close": 1.3326,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 1.3455,
+            "index": 14,
+            "low": 1.3231,
+            "oi": null,
+            "open": 1.3232
+        },
+        {
+            "close": 1.327,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 1.347,
+            "index": 15,
+            "low": 1.3261,
+            "oi": null,
+            "open": 1.3314
+        },
+        {
+            "close": 1.3203,
+            "color": "Bearish",
+            "date": "Mar 31, 26",
+            "high": 1.3334,
+            "index": 16,
+            "low": 1.3174,
+            "oi": null,
+            "open": 1.325
+        },
+        {
+            "close": 1.3469,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 1.348,
+            "index": 17,
+            "low": 1.318,
+            "oi": null,
+            "open": 1.318
+        },
+        {
+            "close": 1.3536,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 1.3589,
+            "index": 18,
+            "low": 1.3401,
+            "oi": null,
+            "open": 1.3401
+        },
+        {
+            "close": 1.3528,
+            "color": "Bullish",
+            "date": "Apr 21, 26",
+            "high": 1.3538,
+            "index": 19,
+            "low": 1.3447,
+            "oi": null,
+            "open": 1.35
+        },
+        {
+            "close": 1.3582,
+            "color": "Bullish",
+            "date": "Apr 28, 26",
+            "high": 1.3657,
+            "index": 20,
+            "low": 1.3466,
+            "oi": null,
+            "open": 1.3515
+        },
+        {
+            "close": 1.3622,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 1.3633,
+            "index": 21,
+            "low": 1.3533,
+            "oi": null,
+            "open": 1.3585
+        },
+        {
+            "close": 1.3321,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 1.3653,
+            "index": 22,
+            "low": 1.3321,
+            "oi": null,
+            "open": 1.3578
+        },
+        {
+            "close": 1.3447,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 1.3463,
+            "index": 23,
+            "low": 1.3323,
+            "oi": null,
+            "open": 1.3323
+        },
+        {
+            "close": 1.3461,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 1.3509,
+            "index": 24,
+            "low": 1.3367,
+            "oi": null,
+            "open": 1.3449
+        },
+        {
+            "close": 1.3336,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 1.3484,
+            "index": 25,
+            "low": 1.333,
+            "oi": null,
+            "open": 1.345
+        },
+        {
+            "close": 1.3415,
+            "color": "Bullish",
+            "date": "Jun 09, 26",
+            "high": 1.3433,
+            "index": 26,
+            "low": 1.3306,
+            "oi": null,
+            "open": 1.333
+        },
+        {
+            "close": 1.3233,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 1.3457,
+            "index": 27,
+            "low": 1.3182,
+            "oi": null,
+            "open": 1.3439
+        },
+        {
+            "close": 1.32,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 1.3271,
+            "index": 28,
+            "low": 1.3144,
+            "oi": null,
+            "open": 1.3206
+        },
+        {
+            "close": 1.3356,
+            "color": "Bullish",
+            "date": "Jun 30, 26",
+            "high": 1.3382,
+            "index": 29,
+            "low": 1.3197,
+            "oi": null,
+            "open": 1.3198
+        },
+        {
+            "close": 1.3399,
+            "color": "Bullish",
+            "date": "Jul 07, 26",
+            "high": 1.345,
+            "index": 30,
+            "low": 1.3331,
+            "oi": null,
+            "open": 1.3353
+        },
+        {
+            "close": 1.3455,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 1.3555,
+            "index": 31,
+            "low": 1.3347,
+            "oi": null,
+            "open": 1.3379
+        },
+        {
+            "close": 1.3325,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 1.3466,
+            "index": 32,
+            "low": 1.33,
+            "oi": null,
+            "open": 1.3442
+        },
+        {
+            "close": 1.3482,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 1.3489,
+            "index": 33,
+            "low": 1.3281,
+            "oi": null,
+            "open": 1.3357
+        },
+        {
+            "close": 1.35,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 1.3508,
+            "index": 34,
+            "low": 1.342,
+            "oi": null,
+            "open": 1.3492
+        },
+        {
+            "close": 1.3534,
+            "color": "Bullish",
+            "date": "Aug 11, 26",
+            "high": 1.3555,
+            "index": 35,
+            "low": 1.3484,
+            "oi": null,
+            "open": 1.3488
+        },
+        {
+            "close": 1.3651,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 1.3676,
+            "index": 36,
+            "low": 1.3519,
+            "oi": null,
+            "open": 1.3552
+        },
+        {
+            "close": 1.353,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 1.3656,
+            "index": 37,
+            "low": 1.3526,
+            "oi": null,
+            "open": 1.3635
+        },
+        {
+            "close": 1.3514,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 1.3566,
+            "index": 38,
+            "low": 1.3475,
+            "oi": null,
+            "open": 1.3534
+        },
+        {
+            "close": 1.3525,
+            "color": "Bullish",
+            "date": "Sep 08, 26",
+            "high": 1.3568,
+            "index": 39,
+            "low": 1.3451,
+            "oi": null,
+            "open": 1.352
+        },
+        {
+            "close": 1.3392,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 1.3528,
+            "index": 40,
+            "low": 1.3345,
+            "oi": null,
+            "open": 1.3528
+        },
+        {
+            "close": 1.3253,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 1.3396,
+            "index": 41,
+            "low": 1.3213,
+            "oi": null,
+            "open": 1.3395
+        },
+        {
+            "close": 1.324,
+            "color": "Bullish",
+            "date": "Sep 29, 26",
+            "high": 1.3306,
+            "index": 42,
+            "low": 1.3186,
+            "oi": null,
+            "open": 1.3235
+        },
+        {
+            "close": 1.3241,
+            "color": "Bullish",
+            "date": "Oct 06, 26",
+            "high": 1.3286,
+            "index": 43,
+            "low": 1.3187,
+            "oi": null,
+            "open": 1.324
+        },
+        {
+            "close": 1.332,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 1.3367,
+            "index": 44,
+            "low": 1.3145,
+            "oi": null,
+            "open": 1.3239
+        },
+        {
+            "close": 1.3372,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 1.3411,
+            "index": 45,
+            "low": 1.3307,
+            "oi": null,
+            "open": 1.3327
+        },
+        {
+            "close": 1.3395,
+            "color": "Bullish",
+            "date": "Oct 27, 26",
+            "high": 1.3431,
+            "index": 46,
+            "low": 1.3289,
+            "oi": null,
+            "open": 1.3384
+        },
+        {
+            "close": 1.3352,
+            "color": "Bearish",
+            "date": "Nov 03, 26",
+            "high": 1.3494,
+            "index": 47,
+            "low": 1.3349,
+            "oi": null,
+            "open": 1.3384
+        },
+        {
+            "close": 1.3209,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 1.3456,
+            "index": 48,
+            "low": 1.3209,
+            "oi": null,
+            "open": 1.3356
+        },
+        {
+            "close": 1.3088,
+            "color": "Bearish",
+            "date": "Nov 17, 26",
+            "high": 1.3228,
+            "index": 49,
+            "low": 1.3076,
+            "oi": null,
+            "open": 1.321
+        },
+        {
+            "close": 1.3099,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 1.3144,
+            "index": 50,
+            "low": 1.3011,
+            "oi": null,
+            "open": 1.3089
+        },
+        {
+            "close": 1.2994,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 1.3106,
+            "index": 51,
+            "low": 1.2919,
+            "oi": null,
+            "open": 1.3099
+        },
+        {
+            "close": 1.2923,
+            "color": "Bearish",
+            "date": "Dec 08, 26",
+            "high": 1.3063,
+            "index": 52,
+            "low": 1.2899,
+            "oi": null,
+            "open": 1.2981
+        }
+    ],
+    "AUD": [
+        {
+            "close": 0.66525,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 0.6686,
+            "index": 0,
+            "low": 0.66085,
+            "oi": null,
+            "open": 0.66375
+        },
+        {
+            "close": 0.662,
+            "color": "Bearish",
+            "date": "Dec 16, 25",
+            "high": 0.66595,
+            "index": 1,
+            "low": 0.65965,
+            "oi": null,
+            "open": 0.6645
+        },
+        {
+            "close": 0.6712,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 0.6722,
+            "index": 2,
+            "low": 0.6613,
+            "oi": null,
+            "open": 0.6613
+        },
+        {
+            "close": 0.669,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 0.6728,
+            "index": 3,
+            "low": 0.66655,
+            "oi": null,
+            "open": 0.6715
+        },
+        {
+            "close": 0.6687,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 0.6762,
+            "index": 4,
+            "low": 0.6662,
+            "oi": null,
+            "open": 0.66895
+        },
+        {
+            "close": 0.6694,
+            "color": "Bullish",
+            "date": "Jan 13, 26",
+            "high": 0.672,
+            "index": 5,
+            "low": 0.6678,
+            "oi": null,
+            "open": 0.6689
+        },
+        {
+            "close": 0.68875,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 0.69,
+            "index": 6,
+            "low": 0.667,
+            "oi": null,
+            "open": 0.667
+        },
+        {
+            "close": 0.69725,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 0.7092,
+            "index": 7,
+            "low": 0.6904,
+            "oi": null,
+            "open": 0.69185
+        },
+        {
+            "close": 0.70165,
+            "color": "Bullish",
+            "date": "Feb 03, 26",
+            "high": 0.7048,
+            "index": 8,
+            "low": 0.68975,
+            "oi": null,
+            "open": 0.693
+        },
+        {
+            "close": 0.70675,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 0.7146,
+            "index": 9,
+            "low": 0.7018,
+            "oi": null,
+            "open": 0.70335
+        },
+        {
+            "close": 0.7078,
+            "color": "Bullish",
+            "date": "Feb 17, 26",
+            "high": 0.70955,
+            "index": 10,
+            "low": 0.7015,
+            "oi": null,
+            "open": 0.70665
+        },
+        {
+            "close": 0.7114,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 0.7136,
+            "index": 11,
+            "low": 0.7026,
+            "oi": null,
+            "open": 0.7084
+        },
+        {
+            "close": 0.7025,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 0.7123,
+            "index": 12,
+            "low": 0.6944,
+            "oi": null,
+            "open": 0.70565
+        },
+        {
+            "close": 0.70035,
+            "color": "Bullish",
+            "date": "Mar 10, 26",
+            "high": 0.7187,
+            "index": 13,
+            "low": 0.6956,
+            "oi": null,
+            "open": 0.6988
+        },
+        {
+            "close": 0.70085,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 0.71195,
+            "index": 14,
+            "low": 0.6987,
+            "oi": null,
+            "open": 0.6991
+        },
+        {
+            "close": 0.6871,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 0.7055,
+            "index": 15,
+            "low": 0.6865,
+            "oi": null,
+            "open": 0.70095
+        },
+        {
+            "close": 0.6892,
+            "color": "Bullish",
+            "date": "Mar 31, 26",
+            "high": 0.6955,
+            "index": 16,
+            "low": 0.6837,
+            "oi": null,
+            "open": 0.685
+        },
+        {
+            "close": 0.70795,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 0.70905,
+            "index": 17,
+            "low": 0.6878,
+            "oi": null,
+            "open": 0.6878
+        },
+        {
+            "close": 0.71705,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 0.72125,
+            "index": 18,
+            "low": 0.7016,
+            "oi": null,
+            "open": 0.7016
+        },
+        {
+            "close": 0.71495,
+            "color": "Bullish",
+            "date": "Apr 21, 26",
+            "high": 0.71775,
+            "index": 19,
+            "low": 0.71165,
+            "oi": null,
+            "open": 0.7117
+        },
+        {
+            "close": 0.7208,
+            "color": "Bullish",
+            "date": "Apr 28, 26",
+            "high": 0.72255,
+            "index": 20,
+            "low": 0.71085,
+            "oi": null,
+            "open": 0.71395
+        },
+        {
+            "close": 0.72415,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 0.7265,
+            "index": 21,
+            "low": 0.7138,
+            "oi": null,
+            "open": 0.7212
+        },
+        {
+            "close": 0.71525,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 0.72665,
+            "index": 22,
+            "low": 0.71405,
+            "oi": null,
+            "open": 0.7223
+        },
+        {
+            "close": 0.71355,
+            "color": "Bearish",
+            "date": "May 19, 26",
+            "high": 0.71795,
+            "index": 23,
+            "low": 0.70755,
+            "oi": null,
+            "open": 0.7143
+        },
+        {
+            "close": 0.71805,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 0.71985,
+            "index": 24,
+            "low": 0.7096,
+            "oi": null,
+            "open": 0.71485
+        },
+        {
+            "close": 0.70425,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 0.71885,
+            "index": 25,
+            "low": 0.70365,
+            "oi": null,
+            "open": 0.7177
+        },
+        {
+            "close": 0.70475,
+            "color": "Bullish",
+            "date": "Jun 09, 26",
+            "high": 0.7077,
+            "index": 26,
+            "low": 0.6979,
+            "oi": null,
+            "open": 0.70365
+        },
+        {
+            "close": 0.70055,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 0.7089,
+            "index": 27,
+            "low": 0.7,
+            "oi": null,
+            "open": 0.708
+        },
+        {
+            "close": 0.68925,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 0.70145,
+            "index": 28,
+            "low": 0.6876,
+            "oi": null,
+            "open": 0.7013
+        },
+        {
+            "close": 0.6936,
+            "color": "Bullish",
+            "date": "Jun 30, 26",
+            "high": 0.69455,
+            "index": 29,
+            "low": 0.6869,
+            "oi": null,
+            "open": 0.68905
+        },
+        {
+            "close": 0.6952,
+            "color": "Bullish",
+            "date": "Jul 07, 26",
+            "high": 0.6963,
+            "index": 30,
+            "low": 0.69205,
+            "oi": null,
+            "open": 0.6936
+        },
+        {
+            "close": 0.69795,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 0.70165,
+            "index": 31,
+            "low": 0.69135,
+            "oi": null,
+            "open": 0.6934
+        },
+        {
+            "close": 0.698,
+            "color": "Bullish",
+            "date": "Jul 21, 26",
+            "high": 0.7023,
+            "index": 32,
+            "low": 0.6962,
+            "oi": null,
+            "open": 0.69635
+        },
+        {
+            "close": 0.70355,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 0.7039,
+            "index": 33,
+            "low": 0.69215,
+            "oi": null,
+            "open": 0.7003
+        },
+        {
+            "close": 0.7067,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 0.70765,
+            "index": 34,
+            "low": 0.6988,
+            "oi": null,
+            "open": 0.70455
+        },
+        {
+            "close": 0.7082,
+            "color": "Bullish",
+            "date": "Aug 11, 26",
+            "high": 0.7092,
+            "index": 35,
+            "low": 0.70485,
+            "oi": null,
+            "open": 0.70665
+        },
+        {
+            "close": 0.71755,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 0.71775,
+            "index": 36,
+            "low": 0.70635,
+            "oi": null,
+            "open": 0.71065
+        },
+        {
+            "close": 0.7157,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 0.72075,
+            "index": 37,
+            "low": 0.71355,
+            "oi": null,
+            "open": 0.7167
+        },
+        {
+            "close": 0.7203,
+            "color": "Bullish",
+            "date": "Sep 01, 26",
+            "high": 0.72135,
+            "index": 38,
+            "low": 0.71205,
+            "oi": null,
+            "open": 0.71565
+        },
+        {
+            "close": 0.71735,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 0.7237,
+            "index": 39,
+            "low": 0.71475,
+            "oi": null,
+            "open": 0.72005
+        },
+        {
+            "close": 0.71225,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 0.71685,
+            "index": 40,
+            "low": 0.70795,
+            "oi": null,
+            "open": 0.71685
+        },
+        {
+            "close": 0.7026,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 0.7136,
+            "index": 41,
+            "low": 0.70055,
+            "oi": null,
+            "open": 0.7125
+        },
+        {
+            "close": 0.6949,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 0.7027,
+            "index": 42,
+            "low": 0.6911,
+            "oi": null,
+            "open": 0.701
+        },
+        {
+            "close": 0.69825,
+            "color": "Bullish",
+            "date": "Oct 06, 26",
+            "high": 0.69845,
+            "index": 43,
+            "low": 0.6935,
+            "oi": null,
+            "open": 0.69495
+        },
+        {
+            "close": 0.694,
+            "color": "Bearish",
+            "date": "Oct 13, 26",
+            "high": 0.70105,
+            "index": 44,
+            "low": 0.69105,
+            "oi": null,
+            "open": 0.6975
+        },
+        {
+            "close": 0.70325,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 0.70325,
+            "index": 45,
+            "low": 0.6965,
+            "oi": null,
+            "open": 0.69655
+        },
+        {
+            "close": 0.70285,
+            "color": "Bearish",
+            "date": "Oct 27, 26",
+            "high": 0.70575,
+            "index": 46,
+            "low": 0.701,
+            "oi": null,
+            "open": 0.7036
+        },
+        {
+            "close": 0.68635,
+            "color": "Bearish",
+            "date": "Nov 03, 26",
+            "high": 0.7018,
+            "index": 47,
+            "low": 0.68635,
+            "oi": null,
+            "open": 0.7018
+        },
+        {
+            "close": 0.6775,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 0.69285,
+            "index": 48,
+            "low": 0.6774,
+            "oi": null,
+            "open": 0.6896
+        },
+        {
+            "close": 0.6616,
+            "color": "Bearish",
+            "date": "Nov 17, 26",
+            "high": 0.6777,
+            "index": 49,
+            "low": 0.66055,
+            "oi": null,
+            "open": 0.6777
+        },
+        {
+            "close": 0.66445,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 0.66795,
+            "index": 50,
+            "low": 0.65565,
+            "oi": null,
+            "open": 0.66195
+        },
+        {
+            "close": 0.65835,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 0.66605,
+            "index": 51,
+            "low": 0.6553,
+            "oi": null,
+            "open": 0.66405
+        },
+        {
+            "close": 0.6515,
+            "color": "Bearish",
+            "date": "Dec 08, 26",
+            "high": 0.66115,
+            "index": 52,
+            "low": 0.6476,
+            "oi": null,
+            "open": 0.65805
+        }
+    ],
+    "CHF": [
+        {
+            "close": 1.2443,
+            "color": "Bearish",
+            "date": "Dec 02, 25",
+            "high": 1.25295,
+            "index": 0,
+            "low": 1.24245,
+            "oi": null,
+            "open": 1.2462
+        },
+        {
+            "close": 1.25665,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 1.2622,
+            "index": 1,
+            "low": 1.2377,
+            "oi": null,
+            "open": 1.244
+        },
+        {
+            "close": 1.27005,
+            "color": "Bullish",
+            "date": "Dec 16, 25",
+            "high": 1.274,
+            "index": 2,
+            "low": 1.2549,
+            "oi": null,
+            "open": 1.2565
+        },
+        {
+            "close": 1.27795,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 1.28275,
+            "index": 3,
+            "low": 1.26805,
+            "oi": null,
+            "open": 1.2686
+        },
+        {
+            "close": 1.27215,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 1.2807,
+            "index": 4,
+            "low": 1.26865,
+            "oi": null,
+            "open": 1.27785
+        },
+        {
+            "close": 1.257,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 1.2741,
+            "index": 5,
+            "low": 1.2552,
+            "oi": null,
+            "open": 1.27085
+        },
+        {
+            "close": 1.25225,
+            "color": "Bearish",
+            "date": "Jan 13, 26",
+            "high": 1.2655,
+            "index": 6,
+            "low": 1.25115,
+            "oi": null,
+            "open": 1.25615
+        },
+        {
+            "close": 1.28475,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 1.2908,
+            "index": 7,
+            "low": 1.2528,
+            "oi": null,
+            "open": 1.2531
+        },
+        {
+            "close": 1.3015,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 1.3219,
+            "index": 8,
+            "low": 1.2898,
+            "oi": null,
+            "open": 1.2961
+        },
+        {
+            "close": 1.29465,
+            "color": "Bearish",
+            "date": "Feb 03, 26",
+            "high": 1.3021,
+            "index": 9,
+            "low": 1.2849,
+            "oi": null,
+            "open": 1.29915
+        },
+        {
+            "close": 1.30575,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 1.3155,
+            "index": 10,
+            "low": 1.29145,
+            "oi": null,
+            "open": 1.29385
+        },
+        {
+            "close": 1.2925,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 1.3073,
+            "index": 11,
+            "low": 1.2896,
+            "oi": null,
+            "open": 1.3066
+        },
+        {
+            "close": 1.30385,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 1.3056,
+            "index": 12,
+            "low": 1.2902,
+            "oi": null,
+            "open": 1.2934
+        },
+        {
+            "close": 1.288,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 1.3052,
+            "index": 13,
+            "low": 1.27105,
+            "oi": null,
+            "open": 1.3049
+        },
+        {
+            "close": 1.2652,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 1.2915,
+            "index": 14,
+            "low": 1.26325,
+            "oi": null,
+            "open": 1.285
+        },
+        {
+            "close": 1.2797,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 1.28745,
+            "index": 15,
+            "low": 1.26205,
+            "oi": null,
+            "open": 1.26445
+        },
+        {
+            "close": 1.263,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 1.28835,
+            "index": 16,
+            "low": 1.26175,
+            "oi": null,
+            "open": 1.2805
+        },
+        {
+            "close": 1.25995,
+            "color": "Bearish",
+            "date": "Mar 31, 26",
+            "high": 1.2748,
+            "index": 17,
+            "low": 1.2525,
+            "oi": null,
+            "open": 1.26175
+        },
+        {
+            "close": 1.2766,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 1.28195,
+            "index": 18,
+            "low": 1.2564,
+            "oi": null,
+            "open": 1.2601
+        },
+        {
+            "close": 1.2888,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 1.2942,
+            "index": 19,
+            "low": 1.2689,
+            "oi": null,
+            "open": 1.2716
+        },
+        {
+            "close": 1.28025,
+            "color": "Bearish",
+            "date": "Apr 21, 26",
+            "high": 1.29375,
+            "index": 20,
+            "low": 1.27645,
+            "oi": null,
+            "open": 1.2855
+        },
+        {
+            "close": 1.2862,
+            "color": "Bullish",
+            "date": "Apr 28, 26",
+            "high": 1.29145,
+            "index": 21,
+            "low": 1.26775,
+            "oi": null,
+            "open": 1.28085
+        },
+        {
+            "close": 1.2927,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 1.29335,
+            "index": 22,
+            "low": 1.27985,
+            "oi": null,
+            "open": 1.2851
+        },
+        {
+            "close": 1.27465,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 1.29275,
+            "index": 23,
+            "low": 1.274,
+            "oi": null,
+            "open": 1.29275
+        },
+        {
+            "close": 1.2777,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 1.2794,
+            "index": 24,
+            "low": 1.2681,
+            "oi": null,
+            "open": 1.2748
+        },
+        {
+            "close": 1.2824,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 1.2849,
+            "index": 25,
+            "low": 1.26795,
+            "oi": null,
+            "open": 1.2785
+        },
+        {
+            "close": 1.25695,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 1.28195,
+            "index": 26,
+            "low": 1.25605,
+            "oi": null,
+            "open": 1.2814
+        },
+        {
+            "close": 1.25525,
+            "color": "Bearish",
+            "date": "Jun 09, 26",
+            "high": 1.2594,
+            "index": 27,
+            "low": 1.2482,
+            "oi": null,
+            "open": 1.25655
+        },
+        {
+            "close": 1.2498,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 1.276,
+            "index": 28,
+            "low": 1.2473,
+            "oi": null,
+            "open": 1.26045
+        },
+        {
+            "close": 1.2456,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 1.25055,
+            "index": 29,
+            "low": 1.23965,
+            "oi": null,
+            "open": 1.2499
+        },
+        {
+            "close": 1.25405,
+            "color": "Bullish",
+            "date": "Jun 30, 26",
+            "high": 1.25825,
+            "index": 30,
+            "low": 1.2416,
+            "oi": null,
+            "open": 1.2452
+        },
+        {
+            "close": 1.2455,
+            "color": "Bearish",
+            "date": "Jul 07, 26",
+            "high": 1.25445,
+            "index": 31,
+            "low": 1.2425,
+            "oi": null,
+            "open": 1.25385
+        },
+        {
+            "close": 1.2461,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 1.25295,
+            "index": 32,
+            "low": 1.2351,
+            "oi": null,
+            "open": 1.2447
+        },
+        {
+            "close": 1.22895,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 1.248,
+            "index": 33,
+            "low": 1.2284,
+            "oi": null,
+            "open": 1.24505
+        },
+        {
+            "close": 1.243,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 1.2498,
+            "index": 34,
+            "low": 1.22475,
+            "oi": null,
+            "open": 1.23105
+        },
+        {
+            "close": 1.243,
+            "color": "Bearish",
+            "date": "Aug 04, 26",
+            "high": 1.2469,
+            "index": 35,
+            "low": 1.234,
+            "oi": null,
+            "open": 1.2442
+        },
+        {
+            "close": 1.23375,
+            "color": "Bearish",
+            "date": "Aug 11, 26",
+            "high": 1.244,
+            "index": 36,
+            "low": 1.23145,
+            "oi": null,
+            "open": 1.2425
+        },
+        {
+            "close": 1.2516,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 1.261,
+            "index": 37,
+            "low": 1.2328,
+            "oi": null,
+            "open": 1.23365
+        },
+        {
+            "close": 1.23715,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 1.2533,
+            "index": 38,
+            "low": 1.2367,
+            "oi": null,
+            "open": 1.25095
+        },
+        {
+            "close": 1.23525,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 1.2429,
+            "index": 39,
+            "low": 1.22755,
+            "oi": null,
+            "open": 1.23655
+        },
+        {
+            "close": 1.22465,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 1.2402,
+            "index": 40,
+            "low": 1.2234,
+            "oi": null,
+            "open": 1.235
+        },
+        {
+            "close": 1.22845,
+            "color": "Bullish",
+            "date": "Sep 15, 26",
+            "high": 1.2372,
+            "index": 41,
+            "low": 1.22115,
+            "oi": null,
+            "open": 1.226
+        },
+        {
+            "close": 1.21845,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 1.2339,
+            "index": 42,
+            "low": 1.21625,
+            "oi": null,
+            "open": 1.22855
+        },
+        {
+            "close": 1.21655,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 1.2255,
+            "index": 43,
+            "low": 1.20305,
+            "oi": null,
+            "open": 1.2178
+        },
+        {
+            "close": 1.21405,
+            "color": "Bearish",
+            "date": "Oct 06, 26",
+            "high": 1.21785,
+            "index": 44,
+            "low": 1.20705,
+            "oi": null,
+            "open": 1.21645
+        },
+        {
+            "close": 1.22135,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 1.22495,
+            "index": 45,
+            "low": 1.1997,
+            "oi": null,
+            "open": 1.21275
+        },
+        {
+            "close": 1.2189,
+            "color": "Bearish",
+            "date": "Oct 20, 26",
+            "high": 1.228,
+            "index": 46,
+            "low": 1.217,
+            "oi": null,
+            "open": 1.2212
+        },
+        {
+            "close": 1.2203,
+            "color": "Bullish",
+            "date": "Oct 27, 26",
+            "high": 1.2265,
+            "index": 47,
+            "low": 1.20955,
+            "oi": null,
+            "open": 1.21905
+        },
+        {
+            "close": 1.2238,
+            "color": "Bullish",
+            "date": "Nov 03, 26",
+            "high": 1.2362,
+            "index": 48,
+            "low": 1.2176,
+            "oi": null,
+            "open": 1.2184
+        },
+        {
+            "close": 1.19525,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 1.22815,
+            "index": 49,
+            "low": 1.195,
+            "oi": null,
+            "open": 1.2239
+        },
+        {
+            "close": 1.19535,
+            "color": "Bearish",
+            "date": "Nov 17, 26",
+            "high": 1.1982,
+            "index": 50,
+            "low": 1.1874,
+            "oi": null,
+            "open": 1.19675
+        },
+        {
+            "close": 1.19805,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 1.2097,
+            "index": 51,
+            "low": 1.1877,
+            "oi": null,
+            "open": 1.1934
+        },
+        {
+            "close": 1.17495,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 1.19835,
+            "index": 52,
+            "low": 1.1714,
+            "oi": null,
+            "open": 1.19735
+        }
+    ],
+    "NZD": [
+        {
+            "close": 0.5779,
+            "color": "Bullish",
+            "date": "Dec 02, 25",
+            "high": 0.5789,
+            "index": 0,
+            "low": 0.57145,
+            "oi": null,
+            "open": 0.5733
+        },
+        {
+            "close": 0.58035,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 0.5832,
+            "index": 1,
+            "low": 0.5761,
+            "oi": null,
+            "open": 0.5778
+        },
+        {
+            "close": 0.5784,
+            "color": "Bearish",
+            "date": "Dec 16, 25",
+            "high": 0.5827,
+            "index": 2,
+            "low": 0.5755,
+            "oi": null,
+            "open": 0.5803
+        },
+        {
+            "close": 0.5847,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 0.58705,
+            "index": 3,
+            "low": 0.577,
+            "oi": null,
+            "open": 0.5775
+        },
+        {
+            "close": 0.57815,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 0.5851,
+            "index": 4,
+            "low": 0.57565,
+            "oi": null,
+            "open": 0.58455
+        },
+        {
+            "close": 0.5744,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 0.5826,
+            "index": 5,
+            "low": 0.5725,
+            "oi": null,
+            "open": 0.5778
+        },
+        {
+            "close": 0.5765,
+            "color": "Bullish",
+            "date": "Jan 13, 26",
+            "high": 0.5798,
+            "index": 6,
+            "low": 0.57385,
+            "oi": null,
+            "open": 0.57465
+        },
+        {
+            "close": 0.59525,
+            "color": "Bullish",
+            "date": "Jan 20, 26",
+            "high": 0.59625,
+            "index": 7,
+            "low": 0.57545,
+            "oi": null,
+            "open": 0.57615
+        },
+        {
+            "close": 0.6043,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 0.6103,
+            "index": 8,
+            "low": 0.59635,
+            "oi": null,
+            "open": 0.59675
+        },
+        {
+            "close": 0.6026,
+            "color": "Bullish",
+            "date": "Feb 03, 26",
+            "high": 0.60715,
+            "index": 9,
+            "low": 0.59365,
+            "oi": null,
+            "open": 0.6
+        },
+        {
+            "close": 0.6046,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 0.60825,
+            "index": 10,
+            "low": 0.60055,
+            "oi": null,
+            "open": 0.602
+        },
+        {
+            "close": 0.5978,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 0.6059,
+            "index": 11,
+            "low": 0.5943,
+            "oi": null,
+            "open": 0.60465
+        },
+        {
+            "close": 0.59995,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 0.60165,
+            "index": 12,
+            "low": 0.5947,
+            "oi": null,
+            "open": 0.5981
+        },
+        {
+            "close": 0.59025,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 0.59975,
+            "index": 13,
+            "low": 0.5839,
+            "oi": null,
+            "open": 0.5957
+        },
+        {
+            "close": 0.57925,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 0.59665,
+            "index": 14,
+            "low": 0.57735,
+            "oi": null,
+            "open": 0.5869
+        },
+        {
+            "close": 0.584,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 0.59105,
+            "index": 15,
+            "low": 0.57825,
+            "oi": null,
+            "open": 0.57845
+        },
+        {
+            "close": 0.57575,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 0.5905,
+            "index": 16,
+            "low": 0.57535,
+            "oi": null,
+            "open": 0.584
+        },
+        {
+            "close": 0.5708,
+            "color": "Bearish",
+            "date": "Mar 31, 26",
+            "high": 0.57925,
+            "index": 17,
+            "low": 0.57075,
+            "oi": null,
+            "open": 0.57555
+        },
+        {
+            "close": 0.58575,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 0.58865,
+            "index": 18,
+            "low": 0.5695,
+            "oi": null,
+            "open": 0.57095
+        },
+        {
+            "close": 0.59025,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 0.5941,
+            "index": 19,
+            "low": 0.5808,
+            "oi": null,
+            "open": 0.583
+        },
+        {
+            "close": 0.58905,
+            "color": "Bullish",
+            "date": "Apr 21, 26",
+            "high": 0.5934,
+            "index": 20,
+            "low": 0.58505,
+            "oi": null,
+            "open": 0.58675
+        },
+        {
+            "close": 0.59135,
+            "color": "Bullish",
+            "date": "Apr 28, 26",
+            "high": 0.59335,
+            "index": 21,
+            "low": 0.58245,
+            "oi": null,
+            "open": 0.5885
+        },
+        {
+            "close": 0.59665,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 0.59985,
+            "index": 22,
+            "low": 0.58645,
+            "oi": null,
+            "open": 0.592
+        },
+        {
+            "close": 0.58465,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 0.5976,
+            "index": 23,
+            "low": 0.5841,
+            "oi": null,
+            "open": 0.5965
+        },
+        {
+            "close": 0.58625,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 0.58925,
+            "index": 24,
+            "low": 0.582,
+            "oi": null,
+            "open": 0.58445
+        },
+        {
+            "close": 0.59875,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 0.5997,
+            "index": 25,
+            "low": 0.58355,
+            "oi": null,
+            "open": 0.58705
+        },
+        {
+            "close": 0.57985,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 0.599,
+            "index": 26,
+            "low": 0.57915,
+            "oi": null,
+            "open": 0.5988
+        },
+        {
+            "close": 0.58335,
+            "color": "Bullish",
+            "date": "Jun 09, 26",
+            "high": 0.5849,
+            "index": 27,
+            "low": 0.577,
+            "oi": null,
+            "open": 0.57905
+        },
+        {
+            "close": 0.5752,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 0.5864,
+            "index": 28,
+            "low": 0.57385,
+            "oi": null,
+            "open": 0.5862
+        },
+        {
+            "close": 0.56525,
+            "color": "Bearish",
+            "date": "Jun 23, 26",
+            "high": 0.57565,
+            "index": 29,
+            "low": 0.56415,
+            "oi": null,
+            "open": 0.5752
+        },
+        {
+            "close": 0.5723,
+            "color": "Bullish",
+            "date": "Jun 30, 26",
+            "high": 0.574,
+            "index": 30,
+            "low": 0.56465,
+            "oi": null,
+            "open": 0.56525
+        },
+        {
+            "close": 0.57755,
+            "color": "Bullish",
+            "date": "Jul 07, 26",
+            "high": 0.58035,
+            "index": 31,
+            "low": 0.5684,
+            "oi": null,
+            "open": 0.5723
+        },
+        {
+            "close": 0.58525,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 0.5874,
+            "index": 32,
+            "low": 0.57555,
+            "oi": null,
+            "open": 0.5776
+        },
+        {
+            "close": 0.57985,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 0.58815,
+            "index": 33,
+            "low": 0.57715,
+            "oi": null,
+            "open": 0.58445
+        },
+        {
+            "close": 0.58975,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 0.5904,
+            "index": 34,
+            "low": 0.577,
+            "oi": null,
+            "open": 0.58065
+        },
+        {
+            "close": 0.5902,
+            "color": "Bearish",
+            "date": "Aug 04, 26",
+            "high": 0.59155,
+            "index": 35,
+            "low": 0.58675,
+            "oi": null,
+            "open": 0.59025
+        },
+        {
+            "close": 0.58935,
+            "color": "Bearish",
+            "date": "Aug 11, 26",
+            "high": 0.59055,
+            "index": 36,
+            "low": 0.5827,
+            "oi": null,
+            "open": 0.5901
+        },
+        {
+            "close": 0.5987,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 0.59915,
+            "index": 37,
+            "low": 0.58655,
+            "oi": null,
+            "open": 0.58955
+        },
+        {
+            "close": 0.5911,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 0.59865,
+            "index": 38,
+            "low": 0.5907,
+            "oi": null,
+            "open": 0.5977
+        },
+        {
+            "close": 0.5882,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 0.59305,
+            "index": 39,
+            "low": 0.5804,
+            "oi": null,
+            "open": 0.59145
+        },
+        {
+            "close": 0.5814,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 0.589,
+            "index": 40,
+            "low": 0.5794,
+            "oi": null,
+            "open": 0.5879
+        },
+        {
+            "close": 0.57375,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 0.58165,
+            "index": 41,
+            "low": 0.5718,
+            "oi": null,
+            "open": 0.58115
+        },
+        {
+            "close": 0.5681,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 0.57635,
+            "index": 42,
+            "low": 0.5664,
+            "oi": null,
+            "open": 0.5732
+        },
+        {
+            "close": 0.56245,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 0.5701,
+            "index": 43,
+            "low": 0.5599,
+            "oi": null,
+            "open": 0.56725
+        },
+        {
+            "close": 0.56245,
+            "color": "Bearish",
+            "date": "Oct 06, 26",
+            "high": 0.564,
+            "index": 44,
+            "low": 0.55925,
+            "oi": null,
+            "open": 0.5628
+        },
+        {
+            "close": 0.5657,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 0.56845,
+            "index": 45,
+            "low": 0.5576,
+            "oi": null,
+            "open": 0.562
+        },
+        {
+            "close": 0.5707,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 0.57185,
+            "index": 46,
+            "low": 0.5659,
+            "oi": null,
+            "open": 0.56625
+        },
+        {
+            "close": 0.5642,
+            "color": "Bearish",
+            "date": "Oct 27, 26",
+            "high": 0.57155,
+            "index": 47,
+            "low": 0.55915,
+            "oi": null,
+            "open": 0.5707
+        },
+        {
+            "close": 0.55495,
+            "color": "Bearish",
+            "date": "Nov 03, 26",
+            "high": 0.56655,
+            "index": 48,
+            "low": 0.55345,
+            "oi": null,
+            "open": 0.5636
+        },
+        {
+            "close": 0.55295,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 0.56565,
+            "index": 49,
+            "low": 0.55265,
+            "oi": null,
+            "open": 0.55625
+        },
+        {
+            "close": 0.54795,
+            "color": "Bearish",
+            "date": "Nov 17, 26",
+            "high": 0.5538,
+            "index": 50,
+            "low": 0.5467,
+            "oi": null,
+            "open": 0.55295
+        },
+        {
+            "close": 0.54665,
+            "color": "Bearish",
+            "date": "Nov 24, 26",
+            "high": 0.5508,
+            "index": 51,
+            "low": 0.54375,
+            "oi": null,
+            "open": 0.54795
+        },
+        {
+            "close": 0.53835,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 0.54695,
+            "index": 52,
+            "low": 0.53625,
+            "oi": null,
+            "open": 0.5467
+        }
+    ],
+    "ZB": [
+        {
+            "close": 116.125,
+            "color": "Bearish",
+            "date": "Dec 02, 25",
+            "high": 117.875,
+            "index": 0,
+            "low": 116.094,
+            "oi": null,
+            "open": 117.875
+        },
+        {
+            "close": 115.281,
+            "color": "Bearish",
+            "date": "Dec 09, 25",
+            "high": 116.688,
+            "index": 1,
+            "low": 115.281,
+            "oi": null,
+            "open": 116.031
+        },
+        {
+            "close": 115.938,
+            "color": "Bullish",
+            "date": "Dec 16, 25",
+            "high": 116.469,
+            "index": 2,
+            "low": 115.188,
+            "oi": null,
+            "open": 115.531
+        },
+        {
+            "close": 115.531,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 116.062,
+            "index": 3,
+            "low": 114.75,
+            "oi": null,
+            "open": 115.344
+        },
+        {
+            "close": 115.062,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 116.25,
+            "index": 4,
+            "low": 114.875,
+            "oi": null,
+            "open": 115.594
+        },
+        {
+            "close": 115.781,
+            "color": "Bullish",
+            "date": "Jan 06, 26",
+            "high": 116.031,
+            "index": 5,
+            "low": 114.812,
+            "oi": null,
+            "open": 115
+        },
+        {
+            "close": 115.438,
+            "color": "Bearish",
+            "date": "Jan 13, 26",
+            "high": 116.594,
+            "index": 6,
+            "low": 115.156,
+            "oi": null,
+            "open": 115.75
+        },
+        {
+            "close": 115.344,
+            "color": "Bearish",
+            "date": "Jan 20, 26",
+            "high": 115.719,
+            "index": 7,
+            "low": 113.875,
+            "oi": null,
+            "open": 115.656
+        },
+        {
+            "close": 115.125,
+            "color": "Bearish",
+            "date": "Jan 27, 26",
+            "high": 116.031,
+            "index": 8,
+            "low": 114.375,
+            "oi": null,
+            "open": 115.625
+        },
+        {
+            "close": 115.5,
+            "color": "Bullish",
+            "date": "Feb 03, 26",
+            "high": 116.094,
+            "index": 9,
+            "low": 114.219,
+            "oi": null,
+            "open": 114.938
+        },
+        {
+            "close": 117.781,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 117.938,
+            "index": 10,
+            "low": 114.844,
+            "oi": null,
+            "open": 115.312
+        },
+        {
+            "close": 117.406,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 118.375,
+            "index": 11,
+            "low": 117.031,
+            "oi": null,
+            "open": 117.812
+        },
+        {
+            "close": 118.875,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 119.094,
+            "index": 12,
+            "low": 117.188,
+            "oi": null,
+            "open": 117.406
+        },
+        {
+            "close": 116.594,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 119.594,
+            "index": 13,
+            "low": 115.875,
+            "oi": null,
+            "open": 119.375
+        },
+        {
+            "close": 114.188,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 117.219,
+            "index": 14,
+            "low": 114.094,
+            "oi": null,
+            "open": 116
+        },
+        {
+            "close": 113.312,
+            "color": "Bearish",
+            "date": "Mar 17, 26",
+            "high": 115.719,
+            "index": 15,
+            "low": 113.219,
+            "oi": null,
+            "open": 114.375
+        },
+        {
+            "close": 112.188,
+            "color": "Bullish",
+            "date": "Mar 24, 26",
+            "high": 113.781,
+            "index": 16,
+            "low": 111.719,
+            "oi": null,
+            "open": 112
+        },
+        {
+            "close": 113.562,
+            "color": "Bullish",
+            "date": "Mar 31, 26",
+            "high": 114.438,
+            "index": 17,
+            "low": 112.219,
+            "oi": null,
+            "open": 112.312
+        },
+        {
+            "close": 113.781,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 115,
+            "index": 18,
+            "low": 113.031,
+            "oi": null,
+            "open": 113.469
+        },
+        {
+            "close": 114.594,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 114.938,
+            "index": 19,
+            "low": 113.094,
+            "oi": null,
+            "open": 113.312
+        },
+        {
+            "close": 114,
+            "color": "Bearish",
+            "date": "Apr 21, 26",
+            "high": 114.844,
+            "index": 20,
+            "low": 113.438,
+            "oi": null,
+            "open": 114.281
+        },
+        {
+            "close": 113.094,
+            "color": "Bearish",
+            "date": "Apr 28, 26",
+            "high": 114.031,
+            "index": 21,
+            "low": 112.344,
+            "oi": null,
+            "open": 114
+        },
+        {
+            "close": 113.562,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 114.125,
+            "index": 22,
+            "low": 112,
+            "oi": null,
+            "open": 113.25
+        },
+        {
+            "close": 110.625,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 113.594,
+            "index": 23,
+            "low": 110.531,
+            "oi": null,
+            "open": 113.594
+        },
+        {
+            "close": 111.219,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 111.719,
+            "index": 24,
+            "low": 109.5,
+            "oi": null,
+            "open": 110.594
+        },
+        {
+            "close": 112.719,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 113.125,
+            "index": 25,
+            "low": 111.625,
+            "oi": null,
+            "open": 111.625
+        },
+        {
+            "close": 112.25,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 113.406,
+            "index": 26,
+            "low": 112.062,
+            "oi": null,
+            "open": 112.875
+        },
+        {
+            "close": 112.875,
+            "color": "Bullish",
+            "date": "Jun 09, 26",
+            "high": 113.312,
+            "index": 27,
+            "low": 111.688,
+            "oi": null,
+            "open": 112.188
+        },
+        {
+            "close": 112.781,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 114.375,
+            "index": 28,
+            "low": 112.75,
+            "oi": null,
+            "open": 113.344
+        },
+        {
+            "close": 114.156,
+            "color": "Bullish",
+            "date": "Jun 23, 26",
+            "high": 114.625,
+            "index": 29,
+            "low": 112.5,
+            "oi": null,
+            "open": 112.781
+        },
+        {
+            "close": 112.312,
+            "color": "Bearish",
+            "date": "Jun 30, 26",
+            "high": 114.375,
+            "index": 30,
+            "low": 112.156,
+            "oi": null,
+            "open": 114.094
+        },
+        {
+            "close": 111.156,
+            "color": "Bearish",
+            "date": "Jul 07, 26",
+            "high": 112.719,
+            "index": 31,
+            "low": 110.781,
+            "oi": null,
+            "open": 112.406
+        },
+        {
+            "close": 111.406,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 111.781,
+            "index": 32,
+            "low": 110.375,
+            "oi": null,
+            "open": 111.062
+        },
+        {
+            "close": 109.719,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 111.406,
+            "index": 33,
+            "low": 109.25,
+            "oi": null,
+            "open": 111.25
+        },
+        {
+            "close": 108.312,
+            "color": "Bearish",
+            "date": "Jul 28, 26",
+            "high": 110.969,
+            "index": 34,
+            "low": 108.25,
+            "oi": null,
+            "open": 110.062
+        },
+        {
+            "close": 109.375,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 110.406,
+            "index": 35,
+            "low": 108.719,
+            "oi": null,
+            "open": 108.875
+        },
+        {
+            "close": 108.844,
+            "color": "Bearish",
+            "date": "Aug 11, 26",
+            "high": 110.125,
+            "index": 36,
+            "low": 108.375,
+            "oi": null,
+            "open": 109.344
+        },
+        {
+            "close": 108.875,
+            "color": "Bearish",
+            "date": "Aug 18, 26",
+            "high": 110.281,
+            "index": 37,
+            "low": 107.906,
+            "oi": null,
+            "open": 108.906
+        },
+        {
+            "close": 109.688,
+            "color": "Bullish",
+            "date": "Aug 25, 26",
+            "high": 110.5,
+            "index": 38,
+            "low": 108.906,
+            "oi": null,
+            "open": 108.906
+        },
+        {
+            "close": 109.219,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 109.906,
+            "index": 39,
+            "low": 108.406,
+            "oi": null,
+            "open": 109.562
+        },
+        {
+            "close": 107.281,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 109.438,
+            "index": 40,
+            "low": 107.188,
+            "oi": null,
+            "open": 109.062
+        },
+        {
+            "close": 107.562,
+            "color": "Bullish",
+            "date": "Sep 15, 26",
+            "high": 108.344,
+            "index": 41,
+            "low": 107.156,
+            "oi": null,
+            "open": 107.219
+        },
+        {
+            "close": 104.562,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 108.125,
+            "index": 42,
+            "low": 104.031,
+            "oi": null,
+            "open": 108.062
+        },
+        {
+            "close": 102.75,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 104.531,
+            "index": 43,
+            "low": 101.906,
+            "oi": null,
+            "open": 104.5
+        },
+        {
+            "close": 103.125,
+            "color": "Bullish",
+            "date": "Oct 06, 26",
+            "high": 103.25,
+            "index": 44,
+            "low": 101.156,
+            "oi": null,
+            "open": 102.812
+        },
+        {
+            "close": 105.406,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 106.219,
+            "index": 45,
+            "low": 102.688,
+            "oi": null,
+            "open": 103.219
+        },
+        {
+            "close": 107.25,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 107.938,
+            "index": 46,
+            "low": 104.719,
+            "oi": null,
+            "open": 105.719
+        },
+        {
+            "close": 107.656,
+            "color": "Bullish",
+            "date": "Oct 27, 26",
+            "high": 108.406,
+            "index": 47,
+            "low": 106.531,
+            "oi": null,
+            "open": 107.156
+        },
+        {
+            "close": 108.469,
+            "color": "Bullish",
+            "date": "Nov 03, 26",
+            "high": 109.062,
+            "index": 48,
+            "low": 107.25,
+            "oi": null,
+            "open": 107.625
+        },
+        {
+            "close": 105.281,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 108.906,
+            "index": 49,
+            "low": 105,
+            "oi": null,
+            "open": 108.406
+        },
+        {
+            "close": 107.625,
+            "color": "Bullish",
+            "date": "Nov 17, 26",
+            "high": 107.844,
+            "index": 50,
+            "low": 105.156,
+            "oi": null,
+            "open": 105.281
+        },
+        {
+            "close": 107.469,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 109.094,
+            "index": 51,
+            "low": 107.031,
+            "oi": null,
+            "open": 107.219
+        },
+        {
+            "close": 106.125,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 107.812,
+            "index": 52,
+            "low": 105.156,
+            "oi": null,
+            "open": 107.25
+        }
+    ],
+    "ZN": [
+        {
+            "close": 112.641,
+            "color": "Bearish",
+            "date": "Dec 02, 25",
+            "high": 113.406,
+            "index": 0,
+            "low": 112.625,
+            "oi": null,
+            "open": 113.406
+        },
+        {
+            "close": 112.344,
+            "color": "Bearish",
+            "date": "Dec 09, 25",
+            "high": 112.812,
+            "index": 1,
+            "low": 112.047,
+            "oi": null,
+            "open": 112.688
+        },
+        {
+            "close": 112.703,
+            "color": "Bullish",
+            "date": "Dec 16, 25",
+            "high": 113.016,
+            "index": 2,
+            "low": 112.203,
+            "oi": null,
+            "open": 112.609
+        },
+        {
+            "close": 112.578,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 112.719,
+            "index": 3,
+            "low": 112.047,
+            "oi": null,
+            "open": 112.469
+        },
+        {
+            "close": 112.203,
+            "color": "Bearish",
+            "date": "Dec 30, 25",
+            "high": 112.797,
+            "index": 4,
+            "low": 112.141,
+            "oi": null,
+            "open": 112.578
+        },
+        {
+            "close": 112.219,
+            "color": "Bullish",
+            "date": "Jan 06, 26",
+            "high": 112.688,
+            "index": 5,
+            "low": 111.969,
+            "oi": null,
+            "open": 112.219
+        },
+        {
+            "close": 111.75,
+            "color": "Bearish",
+            "date": "Jan 13, 26",
+            "high": 112.562,
+            "index": 6,
+            "low": 111.734,
+            "oi": null,
+            "open": 112.156
+        },
+        {
+            "close": 111.672,
+            "color": "Bearish",
+            "date": "Jan 20, 26",
+            "high": 111.984,
+            "index": 7,
+            "low": 111.281,
+            "oi": null,
+            "open": 111.953
+        },
+        {
+            "close": 111.828,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 111.938,
+            "index": 8,
+            "low": 111.484,
+            "oi": null,
+            "open": 111.828
+        },
+        {
+            "close": 112.109,
+            "color": "Bullish",
+            "date": "Feb 03, 26",
+            "high": 112.516,
+            "index": 9,
+            "low": 111.422,
+            "oi": null,
+            "open": 111.797
+        },
+        {
+            "close": 113.172,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 113.234,
+            "index": 10,
+            "low": 111.812,
+            "oi": null,
+            "open": 111.984
+        },
+        {
+            "close": 112.938,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 113.438,
+            "index": 11,
+            "low": 112.734,
+            "oi": null,
+            "open": 113.203
+        },
+        {
+            "close": 113.859,
+            "color": "Bullish",
+            "date": "Feb 24, 26",
+            "high": 113.953,
+            "index": 12,
+            "low": 112.859,
+            "oi": null,
+            "open": 112.922
+        },
+        {
+            "close": 112.562,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 114.375,
+            "index": 13,
+            "low": 112.188,
+            "oi": null,
+            "open": 114.203
+        },
+        {
+            "close": 111.562,
+            "color": "Bearish",
+            "date": "Mar 10, 26",
+            "high": 112.812,
+            "index": 14,
+            "low": 111.516,
+            "oi": null,
+            "open": 112.266
+        },
+        {
+            "close": 110.797,
+            "color": "Bearish",
+            "date": "Mar 17, 26",
+            "high": 112.25,
+            "index": 15,
+            "low": 110.672,
+            "oi": null,
+            "open": 111.609
+        },
+        {
+            "close": 110.156,
+            "color": "Bearish",
+            "date": "Mar 24, 26",
+            "high": 111.141,
+            "index": 16,
+            "low": 109.75,
+            "oi": null,
+            "open": 110.281
+        },
+        {
+            "close": 110.75,
+            "color": "Bullish",
+            "date": "Mar 31, 26",
+            "high": 111.453,
+            "index": 17,
+            "low": 110.125,
+            "oi": null,
+            "open": 110.172
+        },
+        {
+            "close": 111.094,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 111.656,
+            "index": 18,
+            "low": 110.547,
+            "oi": null,
+            "open": 110.719
+        },
+        {
+            "close": 111.719,
+            "color": "Bullish",
+            "date": "Apr 14, 26",
+            "high": 111.859,
+            "index": 19,
+            "low": 110.703,
+            "oi": null,
+            "open": 110.734
+        },
+        {
+            "close": 111.219,
+            "color": "Bearish",
+            "date": "Apr 21, 26",
+            "high": 111.703,
+            "index": 20,
+            "low": 110.828,
+            "oi": null,
+            "open": 111.547
+        },
+        {
+            "close": 110.641,
+            "color": "Bearish",
+            "date": "Apr 28, 26",
+            "high": 111.234,
+            "index": 21,
+            "low": 110.234,
+            "oi": null,
+            "open": 111.156
+        },
+        {
+            "close": 110.75,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 111.109,
+            "index": 22,
+            "low": 110.016,
+            "oi": null,
+            "open": 110.75
+        },
+        {
+            "close": 109.172,
+            "color": "Bearish",
+            "date": "May 12, 26",
+            "high": 110.719,
+            "index": 23,
+            "low": 109.109,
+            "oi": null,
+            "open": 110.719
+        },
+        {
+            "close": 109.25,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 109.609,
+            "index": 24,
+            "low": 108.562,
+            "oi": null,
+            "open": 109.062
+        },
+        {
+            "close": 110.078,
+            "color": "Bullish",
+            "date": "May 26, 26",
+            "high": 110.234,
+            "index": 25,
+            "low": 109.531,
+            "oi": null,
+            "open": 109.531
+        },
+        {
+            "close": 109.344,
+            "color": "Bearish",
+            "date": "Jun 02, 26",
+            "high": 110.188,
+            "index": 26,
+            "low": 109.266,
+            "oi": null,
+            "open": 109.969
+        },
+        {
+            "close": 109.781,
+            "color": "Bullish",
+            "date": "Jun 09, 26",
+            "high": 110.078,
+            "index": 27,
+            "low": 109.062,
+            "oi": null,
+            "open": 109.297
+        },
+        {
+            "close": 109.328,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 110.25,
+            "index": 28,
+            "low": 109.281,
+            "oi": null,
+            "open": 110.109
+        },
+        {
+            "close": 110.266,
+            "color": "Bullish",
+            "date": "Jun 23, 26",
+            "high": 110.328,
+            "index": 29,
+            "low": 109.188,
+            "oi": null,
+            "open": 109.281
+        },
+        {
+            "close": 109.547,
+            "color": "Bearish",
+            "date": "Jun 30, 26",
+            "high": 110.312,
+            "index": 30,
+            "low": 109.375,
+            "oi": null,
+            "open": 110.234
+        },
+        {
+            "close": 109.031,
+            "color": "Bearish",
+            "date": "Jul 07, 26",
+            "high": 109.781,
+            "index": 31,
+            "low": 108.797,
+            "oi": null,
+            "open": 109.578
+        },
+        {
+            "close": 109.266,
+            "color": "Bullish",
+            "date": "Jul 14, 26",
+            "high": 109.531,
+            "index": 32,
+            "low": 108.531,
+            "oi": null,
+            "open": 108.922
+        },
+        {
+            "close": 108.328,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 109.266,
+            "index": 33,
+            "low": 108.016,
+            "oi": null,
+            "open": 109.188
+        },
+        {
+            "close": 108,
+            "color": "Bearish",
+            "date": "Jul 28, 26",
+            "high": 108.938,
+            "index": 34,
+            "low": 107.984,
+            "oi": null,
+            "open": 108.5
+        },
+        {
+            "close": 108.641,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 109.047,
+            "index": 35,
+            "low": 108.266,
+            "oi": null,
+            "open": 108.359
+        },
+        {
+            "close": 108.578,
+            "color": "Bearish",
+            "date": "Aug 11, 26",
+            "high": 109.109,
+            "index": 36,
+            "low": 108.125,
+            "oi": null,
+            "open": 108.641
+        },
+        {
+            "close": 108.266,
+            "color": "Bearish",
+            "date": "Aug 18, 26",
+            "high": 108.938,
+            "index": 37,
+            "low": 108.234,
+            "oi": null,
+            "open": 108.578
+        },
+        {
+            "close": 108.109,
+            "color": "Bearish",
+            "date": "Aug 25, 26",
+            "high": 109,
+            "index": 38,
+            "low": 108.047,
+            "oi": null,
+            "open": 108.281
+        },
+        {
+            "close": 107.734,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 108.281,
+            "index": 39,
+            "low": 107.531,
+            "oi": null,
+            "open": 108.062
+        },
+        {
+            "close": 106.359,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 107.844,
+            "index": 40,
+            "low": 106.328,
+            "oi": null,
+            "open": 107.703
+        },
+        {
+            "close": 106.078,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 106.531,
+            "index": 41,
+            "low": 106,
+            "oi": null,
+            "open": 106.469
+        },
+        {
+            "close": 104.859,
+            "color": "Bearish",
+            "date": "Sep 22, 26",
+            "high": 106.609,
+            "index": 42,
+            "low": 104.453,
+            "oi": null,
+            "open": 106.312
+        },
+        {
+            "close": 104.359,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 105.25,
+            "index": 43,
+            "low": 103.891,
+            "oi": null,
+            "open": 104.875
+        },
+        {
+            "close": 104.594,
+            "color": "Bullish",
+            "date": "Oct 06, 26",
+            "high": 104.828,
+            "index": 44,
+            "low": 103.953,
+            "oi": null,
+            "open": 104.359
+        },
+        {
+            "close": 105.453,
+            "color": "Bullish",
+            "date": "Oct 13, 26",
+            "high": 105.906,
+            "index": 45,
+            "low": 103.906,
+            "oi": null,
+            "open": 104.594
+        },
+        {
+            "close": 106.156,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 106.516,
+            "index": 46,
+            "low": 105.047,
+            "oi": null,
+            "open": 105.609
+        },
+        {
+            "close": 106.641,
+            "color": "Bullish",
+            "date": "Oct 27, 26",
+            "high": 106.859,
+            "index": 47,
+            "low": 105.672,
+            "oi": null,
+            "open": 106.109
+        },
+        {
+            "close": 107.109,
+            "color": "Bullish",
+            "date": "Nov 03, 26",
+            "high": 107.5,
+            "index": 48,
+            "low": 106.375,
+            "oi": null,
+            "open": 106.641
+        },
+        {
+            "close": 105.188,
+            "color": "Bearish",
+            "date": "Nov 10, 26",
+            "high": 107.297,
+            "index": 49,
+            "low": 105.078,
+            "oi": null,
+            "open": 107.141
+        },
+        {
+            "close": 106.844,
+            "color": "Bullish",
+            "date": "Nov 17, 26",
+            "high": 106.891,
+            "index": 50,
+            "low": 105.141,
+            "oi": null,
+            "open": 105.203
+        },
+        {
+            "close": 106.656,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 107.531,
+            "index": 51,
+            "low": 106.297,
+            "oi": null,
+            "open": 106.562
+        },
+        {
+            "close": 105.875,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 106.703,
+            "index": 52,
+            "low": 105.281,
+            "oi": null,
+            "open": 106.594
+        }
+    ],
+    "ZQ": [
+        {
+            "close": 96.2625,
+            "color": "Bullish",
+            "date": "Dec 02, 25",
+            "high": 96.27,
+            "index": 0,
+            "low": 96.2575,
+            "oi": null,
+            "open": 96.26
+        },
+        {
+            "close": 96.2775,
+            "color": "Bullish",
+            "date": "Dec 09, 25",
+            "high": 96.28,
+            "index": 1,
+            "low": 96.2625,
+            "oi": null,
+            "open": 96.2625
+        },
+        {
+            "close": 96.275,
+            "color": "Bearish",
+            "date": "Dec 16, 25",
+            "high": 96.28,
+            "index": 2,
+            "low": 96.275,
+            "oi": null,
+            "open": 96.28
+        },
+        {
+            "close": 96.2775,
+            "color": "Bullish",
+            "date": "Dec 23, 25",
+            "high": 96.28,
+            "index": 3,
+            "low": 96.275,
+            "oi": null,
+            "open": 96.2775
+        },
+        {
+            "close": 96.3675,
+            "color": "Bullish",
+            "date": "Dec 30, 25",
+            "high": 96.37,
+            "index": 4,
+            "low": 96.2775,
+            "oi": null,
+            "open": 96.28
+        },
+        {
+            "close": 96.36,
+            "color": "Bearish",
+            "date": "Jan 06, 26",
+            "high": 96.37,
+            "index": 5,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.3675
+        },
+        {
+            "close": 96.36,
+            "color": "Bullish",
+            "date": "Jan 13, 26",
+            "high": 96.365,
+            "index": 6,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.36,
+            "color": "Bearish",
+            "date": "Jan 20, 26",
+            "high": 96.3625,
+            "index": 7,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.3625
+        },
+        {
+            "close": 96.36,
+            "color": "Bullish",
+            "date": "Jan 27, 26",
+            "high": 96.3625,
+            "index": 8,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.3625,
+            "color": "Bullish",
+            "date": "Feb 03, 26",
+            "high": 96.365,
+            "index": 9,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.3625
+        },
+        {
+            "close": 96.36,
+            "color": "Bullish",
+            "date": "Feb 10, 26",
+            "high": 96.3625,
+            "index": 10,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.36,
+            "color": "Bearish",
+            "date": "Feb 17, 26",
+            "high": 96.3625,
+            "index": 11,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.3625
+        },
+        {
+            "close": 96.36,
+            "color": "Bearish",
+            "date": "Feb 24, 26",
+            "high": 96.3625,
+            "index": 12,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.3625
+        },
+        {
+            "close": 96.3625,
+            "color": "Bearish",
+            "date": "Mar 03, 26",
+            "high": 96.375,
+            "index": 13,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.3725
+        },
+        {
+            "close": 96.3625,
+            "color": "Bullish",
+            "date": "Mar 10, 26",
+            "high": 96.3625,
+            "index": 14,
+            "low": 96.36,
+            "oi": null,
+            "open": 96.3625
+        },
+        {
+            "close": 96.36,
+            "color": "Bullish",
+            "date": "Mar 17, 26",
+            "high": 96.3625,
+            "index": 15,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.36,
+            "color": "Bullish",
+            "date": "Mar 24, 26",
+            "high": 96.36,
+            "index": 16,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.3575,
+            "color": "Bearish",
+            "date": "Mar 31, 26",
+            "high": 96.36,
+            "index": 17,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.36,
+            "color": "Bullish",
+            "date": "Apr 07, 26",
+            "high": 96.3625,
+            "index": 18,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.3575,
+            "color": "Bearish",
+            "date": "Apr 14, 26",
+            "high": 96.3625,
+            "index": 19,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.3575,
+            "color": "Bearish",
+            "date": "Apr 21, 26",
+            "high": 96.36,
+            "index": 20,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.3575,
+            "color": "Bearish",
+            "date": "Apr 28, 26",
+            "high": 96.36,
+            "index": 21,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.3675,
+            "color": "Bullish",
+            "date": "May 05, 26",
+            "high": 96.3675,
+            "index": 22,
+            "low": 96.3575,
+            "oi": null,
+            "open": 96.36
+        },
+        {
+            "close": 96.3725,
+            "color": "Bullish",
+            "date": "May 12, 26",
+            "high": 96.375,
+            "index": 23,
+            "low": 96.365,
+            "oi": null,
+            "open": 96.3675
+        },
+        {
+            "close": 96.3725,
+            "color": "Bullish",
+            "date": "May 19, 26",
+            "high": 96.375,
+            "index": 24,
+            "low": 96.37,
+            "oi": null,
+            "open": 96.3725
+        },
+        {
+            "close": 96.37,
+            "color": "Bearish",
+            "date": "May 26, 26",
+            "high": 96.375,
+            "index": 25,
+            "low": 96.37,
+            "oi": null,
+            "open": 96.375
+        },
+        {
+            "close": 96.3775,
+            "color": "Bullish",
+            "date": "Jun 02, 26",
+            "high": 96.3825,
+            "index": 26,
+            "low": 96.375,
+            "oi": null,
+            "open": 96.375
+        },
+        {
+            "close": 96.38,
+            "color": "Bullish",
+            "date": "Jun 09, 26",
+            "high": 96.38,
+            "index": 27,
+            "low": 96.3775,
+            "oi": null,
+            "open": 96.38
+        },
+        {
+            "close": 96.3725,
+            "color": "Bearish",
+            "date": "Jun 16, 26",
+            "high": 96.38,
+            "index": 28,
+            "low": 96.3725,
+            "oi": null,
+            "open": 96.38
+        },
+        {
+            "close": 96.3725,
+            "color": "Bullish",
+            "date": "Jun 23, 26",
+            "high": 96.375,
+            "index": 29,
+            "low": 96.3725,
+            "oi": null,
+            "open": 96.3725
+        },
+        {
+            "close": 96.37,
+            "color": "Bearish",
+            "date": "Jun 30, 26",
+            "high": 96.375,
+            "index": 30,
+            "low": 96.365,
+            "oi": null,
+            "open": 96.375
+        },
+        {
+            "close": 96.37,
+            "color": "Bullish",
+            "date": "Jul 07, 26",
+            "high": 96.375,
+            "index": 31,
+            "low": 96.365,
+            "oi": null,
+            "open": 96.37
+        },
+        {
+            "close": 96.37,
+            "color": "Bearish",
+            "date": "Jul 14, 26",
+            "high": 96.375,
+            "index": 32,
+            "low": 96.365,
+            "oi": null,
+            "open": 96.3725
+        },
+        {
+            "close": 96.3675,
+            "color": "Bearish",
+            "date": "Jul 21, 26",
+            "high": 96.3725,
+            "index": 33,
+            "low": 96.365,
+            "oi": null,
+            "open": 96.37
+        },
+        {
+            "close": 96.3725,
+            "color": "Bullish",
+            "date": "Jul 28, 26",
+            "high": 96.3725,
+            "index": 34,
+            "low": 96.365,
+            "oi": null,
+            "open": 96.3675
+        },
+        {
+            "close": 96.3675,
+            "color": "Bullish",
+            "date": "Aug 04, 26",
+            "high": 96.37,
+            "index": 35,
+            "low": 96.365,
+            "oi": null,
+            "open": 96.3675
+        },
+        {
+            "close": 96.3675,
+            "color": "Bullish",
+            "date": "Aug 11, 26",
+            "high": 96.37,
+            "index": 36,
+            "low": 96.3675,
+            "oi": null,
+            "open": 96.3675
+        },
+        {
+            "close": 96.37,
+            "color": "Bullish",
+            "date": "Aug 18, 26",
+            "high": 96.37,
+            "index": 37,
+            "low": 96.3675,
+            "oi": null,
+            "open": 96.37
+        },
+        {
+            "close": 96.37,
+            "color": "Bullish",
+            "date": "Aug 25, 26",
+            "high": 96.37,
+            "index": 38,
+            "low": 96.3675,
+            "oi": null,
+            "open": 96.37
+        },
+        {
+            "close": 96.3025,
+            "color": "Bearish",
+            "date": "Sep 01, 26",
+            "high": 96.37,
+            "index": 39,
+            "low": 96.2875,
+            "oi": null,
+            "open": 96.3675
+        },
+        {
+            "close": 96.2675,
+            "color": "Bearish",
+            "date": "Sep 08, 26",
+            "high": 96.3075,
+            "index": 40,
+            "low": 96.265,
+            "oi": null,
+            "open": 96.3075
+        },
+        {
+            "close": 96.2525,
+            "color": "Bearish",
+            "date": "Sep 15, 26",
+            "high": 96.2725,
+            "index": 41,
+            "low": 96.25,
+            "oi": null,
+            "open": 96.27
+        },
+        {
+            "close": 96.255,
+            "color": "Bullish",
+            "date": "Sep 22, 26",
+            "high": 96.255,
+            "index": 42,
+            "low": 96.25,
+            "oi": null,
+            "open": 96.2525
+        },
+        {
+            "close": 96.12,
+            "color": "Bearish",
+            "date": "Sep 29, 26",
+            "high": 96.255,
+            "index": 43,
+            "low": 96.11,
+            "oi": null,
+            "open": 96.2525
+        },
+        {
+            "close": 96.115,
+            "color": "Bearish",
+            "date": "Oct 06, 26",
+            "high": 96.12,
+            "index": 44,
+            "low": 96.1125,
+            "oi": null,
+            "open": 96.1175
+        },
+        {
+            "close": 96.115,
+            "color": "Bearish",
+            "date": "Oct 13, 26",
+            "high": 96.1175,
+            "index": 45,
+            "low": 96.1075,
+            "oi": null,
+            "open": 96.1175
+        },
+        {
+            "close": 96.1175,
+            "color": "Bullish",
+            "date": "Oct 20, 26",
+            "high": 96.12,
+            "index": 46,
+            "low": 96.115,
+            "oi": null,
+            "open": 96.1175
+        },
+        {
+            "close": 96.1175,
+            "color": "Bullish",
+            "date": "Oct 27, 26",
+            "high": 96.12,
+            "index": 47,
+            "low": 96.115,
+            "oi": null,
+            "open": 96.1175
+        },
+        {
+            "close": 96.1225,
+            "color": "Bullish",
+            "date": "Nov 03, 26",
+            "high": 96.125,
+            "index": 48,
+            "low": 96.1175,
+            "oi": null,
+            "open": 96.1175
+        },
+        {
+            "close": 96.1225,
+            "color": "Bullish",
+            "date": "Nov 10, 26",
+            "high": 96.1225,
+            "index": 49,
+            "low": 96.1175,
+            "oi": null,
+            "open": 96.12
+        },
+        {
+            "close": 96.12,
+            "color": "Bullish",
+            "date": "Nov 17, 26",
+            "high": 96.1225,
+            "index": 50,
+            "low": 96.1175,
+            "oi": null,
+            "open": 96.12
+        },
+        {
+            "close": 96.1225,
+            "color": "Bullish",
+            "date": "Nov 24, 26",
+            "high": 96.1225,
+            "index": 51,
+            "low": 96.1175,
+            "oi": null,
+            "open": 96.12
+        },
+        {
+            "close": 95.69,
+            "color": "Bearish",
+            "date": "Dec 01, 26",
+            "high": 96.12,
+            "index": 52,
+            "low": 95.645,
+            "oi": null,
+            "open": 96.12
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+ "country": "Australia",
+ "match": {},
+ "sources": {},
+ "sync": {
+  "format": "cr-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1796971345.5571806
+  },
+  "errors": {
+   "ABS": "RuntimeError: ABS columns not identified: 1 total, 0 transport"
+  },
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

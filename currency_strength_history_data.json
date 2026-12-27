@@ -1,0 +1,215 @@
+{
+    "source": "Notion currency scores",
+    "unit": "raw score",
+    "currencies": {
+        "AUD": {
+            "2026-11-06": {
+                "score": -0.298,
+                "strength_percent": 35.1
+            },
+            "2026-11-07": {
+                "score": -0.298,
+                "strength_percent": 35.1
+            },
+            "2026-11-08": {
+                "score": -0.298,
+                "strength_percent": 35.1
+            },
+            "2026-11-10": {
+                "score": -0.298,
+                "strength_percent": 35.1
+            },
+            "2026-11-11": {
+                "score": -0.298,
+                "strength_percent": 35.1
+            },
+            "2026-11-13": {
+                "score": -0.298,
+                "strength_percent": 35.1
+            }
+        },
+        "CAD": {
+            "2026-11-06": {
+                "score": 0.0,
+                "strength_percent": 50.0
+            },
+            "2026-11-07": {
+                "score": -0.5365,
+                "strength_percent": 23.18
+            },
+            "2026-11-08": {
+                "score": -0.5365,
+                "strength_percent": 23.18
+            },
+            "2026-11-10": {
+                "score": -0.5365,
+                "strength_percent": 23.18
+            },
+            "2026-11-11": {
+                "score": -0.4765,
+                "strength_percent": 26.18
+            },
+            "2026-11-13": {
+                "score": -0.4765,
+                "strength_percent": 26.18
+            }
+        },
+        "CHF": {
+            "2026-11-06": {
+                "score": 0.15,
+                "strength_percent": 57.5
+            },
+            "2026-11-07": {
+                "score": 0.15,
+                "strength_percent": 57.5
+            },
+            "2026-11-08": {
+                "score": 0.15,
+                "strength_percent": 57.5
+            },
+            "2026-11-10": {
+                "score": 0.15,
+                "strength_percent": 57.5
+            },
+            "2026-11-11": {
+                "score": 0.15,
+                "strength_percent": 57.5
+            },
+            "2026-11-13": {
+                "score": 0.15,
+                "strength_percent": 57.5
+            }
+        },
+        "EUR": {
+            "2026-11-06": {
+                "score": 0.046,
+                "strength_percent": 52.3
+            },
+            "2026-11-07": {
+                "score": -0.065,
+                "strength_percent": 46.75
+            },
+            "2026-11-08": {
+                "score": -0.065,
+                "strength_percent": 46.75
+            },
+            "2026-11-10": {
+                "score": -0.065,
+                "strength_percent": 46.75
+            },
+            "2026-11-11": {
+                "score": -0.065,
+                "strength_percent": 46.75
+            },
+            "2026-11-13": {
+                "score": -0.065,
+                "strength_percent": 46.75
+            }
+        },
+        "GBP": {
+            "2026-11-06": {
+                "score": 0.59,
+                "strength_percent": 79.5
+            },
+            "2026-11-07": {
+                "score": 0.59,
+                "strength_percent": 79.5
+            },
+            "2026-11-08": {
+                "score": 0.59,
+                "strength_percent": 79.5
+            },
+            "2026-11-10": {
+                "score": 0.59,
+                "strength_percent": 79.5
+            },
+            "2026-11-11": {
+                "score": 0.59,
+                "strength_percent": 79.5
+            },
+            "2026-11-13": {
+                "score": 0.59,
+                "strength_percent": 79.5
+            }
+        },
+        "JPY": {
+            "2026-11-06": {
+                "score": 0.3435,
+                "strength_percent": 67.18
+            },
+            "2026-11-07": {
+                "score": 0.3435,
+                "strength_percent": 67.18
+            },
+            "2026-11-08": {
+                "score": 0.3435,
+                "strength_percent": 67.18
+            },
+            "2026-11-10": {
+                "score": 0.3135,
+                "strength_percent": 65.67
+            },
+            "2026-11-11": {
+                "score": 0.3135,
+                "strength_percent": 65.67
+            },
+            "2026-11-13": {
+                "score": 0.3135,
+                "strength_percent": 65.67
+            }
+        },
+        "USD": {
+            "2026-11-06": {
+                "score": 0.204,
+                "strength_percent": 60.2
+            },
+            "2026-11-07": {
+                "score": 0.699,
+                "strength_percent": 84.95
+            },
+            "2026-11-08": {
+                "score": 0.699,
+                "strength_percent": 84.95
+            },
+            "2026-11-10": {
+                "score": 0.692,
+                "strength_percent": 84.6
+            },
+            "2026-11-11": {
+                "score": 0.692,
+                "strength_percent": 84.6
+            },
+            "2026-11-13": {
+                "score": 0.692,
+                "strength_percent": 84.6
+            }
+        },
+        "NZD": {
+            "2026-11-06": {
+                "score": -0.725,
+                "strength_percent": 13.75
+            },
+            "2026-11-07": {
+                "score": -0.725,
+                "strength_percent": 13.75
+            },
+            "2026-11-08": {
+                "score": -0.725,
+                "strength_percent": 13.75
+            },
+            "2026-11-10": {
+                "score": -0.725,
+                "strength_percent": 13.75
+            },
+            "2026-11-11": {
+                "score": -0.725,
+                "strength_percent": 13.75
+            },
+            "2026-11-13": {
+                "score": -0.725,
+                "strength_percent": 13.75
+            }
+        },
+        "2026-11-06": {}
+    }
+}

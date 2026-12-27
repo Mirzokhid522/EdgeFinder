@@ -1,0 +1,309 @@
+{
+ "country": "New Zealand",
+ "match": {
+  "Mar 2020": {
+   "TradingView": 104.2,
+   "used": 104.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Jun 2020": {
+   "TradingView": 97.2,
+   "used": 97.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Sep 2020": {
+   "TradingView": 95.1,
+   "used": 95.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Dec 2020": {
+   "TradingView": 106.0,
+   "used": 106.0,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Mar 2021": {
+   "TradingView": 105.2,
+   "used": 105.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Jun 2021": {
+   "TradingView": 107.1,
+   "used": 107.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Sep 2021": {
+   "TradingView": 102.7,
+   "used": 102.7,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Dec 2021": {
+   "TradingView": 99.1,
+   "used": 99.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Mar 2022": {
+   "TradingView": 92.1,
+   "used": 92.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Jun 2022": {
+   "TradingView": 78.7,
+   "used": 78.7,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Sep 2022": {
+   "TradingView": 87.6,
+   "used": 87.6,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Dec 2022": {
+   "TradingView": 75.6,
+   "used": 75.6,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Mar 2023": {
+   "TradingView": 77.7,
+   "used": 77.7,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Jun 2023": {
+   "TradingView": 83.1,
+   "used": 83.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Sep 2023": {
+   "TradingView": 80.2,
+   "used": 80.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Dec 2023": {
+   "TradingView": 88.9,
+   "used": 88.9,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Mar 2024": {
+   "TradingView": 93.2,
+   "used": 93.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Jun 2024": {
+   "TradingView": 82.2,
+   "used": 82.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Sep 2024": {
+   "TradingView": 90.8,
+   "used": 90.8,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Dec 2024": {
+   "TradingView": 97.5,
+   "used": 97.5,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Mar 2025": {
+   "TradingView": 89.2,
+   "used": 89.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Jun 2025": {
+   "TradingView": 91.2,
+   "used": 91.2,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Sep 2025": {
+   "TradingView": 90.9,
+   "used": 90.9,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Dec 2025": {
+   "TradingView": 96.5,
+   "used": 96.5,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "TradingView": 94.7,
+   "used": 94.7,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "TradingView": 80.4,
+   "used": 80.4,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Sep 2026": {
+   "TradingView": 89.5,
+   "used": 89.5,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Dec 2026": {
+   "TradingView": 91.4,
+   "used": 91.4,
+   "used_from": "TradingView",
+   "status": "single source"
+  }
+ },
+ "sources": {
+  "TradingView": {
+   "Mar 2020": [
+    104.2,
+    null
+   ],
+   "Jun 2020": [
+    97.2,
+    null
+   ],
+   "Sep 2020": [
+    95.1,
+    null
+   ],
+   "Dec 2020": [
+    106.0,
+    null
+   ],
+   "Mar 2021": [
+    105.2,
+    null
+   ],
+   "Jun 2021": [
+    107.1,
+    null
+   ],
+   "Sep 2021": [
+    102.7,
+    null
+   ],
+   "Dec 2021": [
+    99.1,
+    null
+   ],
+   "Mar 2022": [
+    92.1,
+    null
+   ],
+   "Jun 2022": [
+    78.7,
+    null
+   ],
+   "Sep 2022": [
+    87.6,
+    null
+   ],
+   "Dec 2022": [
+    75.6,
+    null
+   ],
+   "Mar 2023": [
+    77.7,
+    null
+   ],
+   "Jun 2023": [
+    83.1,
+    null
+   ],
+   "Sep 2023": [
+    80.2,
+    null
+   ],
+   "Dec 2023": [
+    88.9,
+    null
+   ],
+   "Mar 2024": [
+    93.2,
+    null
+   ],
+   "Jun 2024": [
+    82.2,
+    null
+   ],
+   "Sep 2024": [
+    90.8,
+    null
+   ],
+   "Dec 2024": [
+    97.5,
+    null
+   ],
+   "Mar 2025": [
+    89.2,
+    null
+   ],
+   "Jun 2025": [
+    91.2,
+    null
+   ],
+   "Sep 2025": [
+    90.9,
+    null
+   ],
+   "Dec 2025": [
+    96.5,
+    null
+   ],
+   "Mar 2026": [
+    94.7,
+    null
+   ],
+   "Jun 2026": [
+    80.4,
+    null
+   ],
+   "Sep 2026": [
+    89.5,
+    null
+   ],
+   "Dec 2026": [
+    91.4,
+    null
+   ]
+  },
+  "Trading Economics": {
+   "Dec 2026": [
+    null,
+    99.4
+   ]
+  }
+ },
+ "sync": {
+  "format": "cc-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797673489.3961654
+  },
+  "errors": {},
+  "dates": {
+   "latest": "2026-12-20",
+   "next": null
+  },
+  "prev": {},
+  "summary": ""
+ }
+}

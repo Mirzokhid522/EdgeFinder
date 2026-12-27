@@ -1,0 +1,115 @@
+2026-12-19 23:52:04  hidden update starting [edge]
+2026-12-19 23:58:28    USD: NOT UPDATED: no price/table within 15s
+2026-12-19 23:58:28    EUR: NOT UPDATED: no price/table within 15s
+2026-12-19 23:58:28    GBP: NOT UPDATED: no price/table within 15s
+2026-12-19 23:58:28    JPY: NOT UPDATED: no price/table within 15s
+2026-12-19 23:58:28    AUD: NOT UPDATED: no price/table within 15s
+2026-12-19 23:58:28    NZD: NOT UPDATED: no price/table within 15s
+2026-12-19 23:58:28    CAD: NOT UPDATED: no price/table within 15s
+2026-12-19 23:58:28    CHF: NOT UPDATED: no price/table within 15s
+2026-12-20 07:09:16  hidden update starting [edge]
+2026-12-20 07:15:19    USD: NOT UPDATED: no price/table within 15s
+2026-12-20 07:15:19    EUR: NOT UPDATED: no price/table within 15s
+2026-12-20 07:15:19    GBP: NOT UPDATED: no price/table within 15s
+2026-12-20 07:15:19    JPY: NOT UPDATED: no price/table within 15s
+2026-12-20 07:15:19    AUD: NOT UPDATED: no price/table within 15s
+2026-12-20 07:15:19    NZD: NOT UPDATED: no price/table within 15s
+2026-12-20 07:15:19    CAD: NOT UPDATED: no price/table within 15s
+2026-12-20 07:15:19    CHF: NOT UPDATED: no price/table within 15s
+2026-12-21 10:10:28  hidden update starting [edge]
+2026-12-21 10:26:08    USD: intraday (15s): price=N/A, new_days=+2, today_updated=True, latest=2026-12-21
+2026-12-21 10:26:08    EUR: intraday (15s): price=3.0500, new_days=+1, today_updated=True, latest=2026-12-21
+2026-12-21 10:26:08    GBP: intraday (15s): price=4.6551, new_days=+1, today_updated=True, latest=2026-12-21
+2026-12-21 10:26:08    JPY: intraday (15s): price=1.8600, new_days=+1, today_updated=True, latest=2026-12-21
+2026-12-21 10:26:08    AUD: NOT SAVED: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data", waiting until "domcontentloaded"
+
+2026-12-21 10:26:08    NZD: NOT SAVED: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data", waiting until "domcontentloaded"
+
+2026-12-21 10:26:08    CAD: intraday (15s): price=3.2590, new_days=+1, today_updated=True, latest=2026-12-21
+2026-12-21 10:26:08    CHF: intraday (15s): price=0.2210, new_days=+1, today_updated=True, latest=2026-12-21
+2026-12-21 12:12:15  hidden update starting [edge]
+2026-12-21 13:04:58    USD: NOT UPDATED: no price/table within 15s
+2026-12-21 13:04:59    EUR: NOT UPDATED: no price/table within 15s
+2026-12-21 13:04:59    GBP: NOT UPDATED: no price/table within 15s
+2026-12-21 13:04:59    JPY: NOT UPDATED: no price/table within 15s
+2026-12-21 13:04:59    AUD: NOT UPDATED: no price/table within 15s
+2026-12-21 13:04:59    NZD: NOT UPDATED: no price/table within 15s
+2026-12-21 13:04:59    CAD: NOT UPDATED: no price/table within 15s
+2026-12-21 13:04:59    CHF: NOT UPDATED: no price/table within 15s
+2026-12-21 14:54:46  hidden update starting [edge]
+2026-12-21 15:05:54    USD: NOT UPDATED: no price/table within 15s
+2026-12-21 15:05:54    EUR: NOT UPDATED: no price/table within 15s
+2026-12-21 15:05:54    GBP: NOT UPDATED: no price/table within 15s
+2026-12-21 15:05:54    JPY: NOT UPDATED: no price/table within 15s
+2026-12-21 15:05:54    AUD: NOT UPDATED: no price/table within 15s
+2026-12-21 15:05:54    NZD: NOT UPDATED: no price/table within 15s
+2026-12-21 15:05:54    CAD: NOT UPDATED: no price/table within 15s
+2026-12-21 15:05:54    CHF: NOT UPDATED: no price/table within 15s
+2026-12-22 06:14:46  hidden update starting [edge]
+2026-12-22 06:22:33    USD: NOT UPDATED: no price/table within 15s
+2026-12-22 06:22:33    EUR: NOT UPDATED: no price/table within 15s
+2026-12-22 06:22:33    GBP: NOT UPDATED: no price/table within 15s
+2026-12-22 06:22:33    JPY: NOT UPDATED: no price/table within 15s
+2026-12-22 06:22:33    AUD: NOT UPDATED: no price/table within 15s
+2026-12-22 06:22:33    NZD: NOT UPDATED: no price/table within 15s
+2026-12-22 06:22:33    CAD: NOT UPDATED: no price/table within 15s
+2026-12-22 06:22:33    CHF: NOT UPDATED: no price/table within 15s
+2026-12-22 08:15:10  hidden update starting [edge]
+2026-12-22 08:26:43    USD: NOT UPDATED: no price/table within 15s
+2026-12-22 08:26:44    EUR: NOT UPDATED: no price/table within 15s
+2026-12-22 08:26:45    GBP: NOT UPDATED: no price/table within 15s
+2026-12-22 08:26:45    JPY: NOT UPDATED: no price/table within 15s
+2026-12-22 08:26:45    AUD: NOT UPDATED: no price/table within 15s
+2026-12-22 08:26:45    NZD: NOT UPDATED: no price/table within 15s
+2026-12-22 08:26:45    CAD: NOT UPDATED: no price/table within 15s
+2026-12-22 08:26:45    CHF: NOT UPDATED: no price/table within 15s
+2026-12-22 10:16:22  hidden update starting [edge]
+2026-12-22 11:02:03    USD: NOT UPDATED: no price/table within 15s
+2026-12-22 11:02:03    EUR: NOT UPDATED: no price/table within 15s
+2026-12-22 11:02:03    GBP: NOT UPDATED: no price/table within 15s
+2026-12-22 11:02:03    JPY: NOT UPDATED: no price/table within 15s
+2026-12-22 11:02:03    AUD: NOT UPDATED: no price/table within 15s
+2026-12-22 11:02:03    NZD: NOT UPDATED: no price/table within 15s
+2026-12-22 11:02:03    CAD: NOT UPDATED: no price/table within 15s
+2026-12-22 11:02:03    CHF: NOT UPDATED: no price/table within 15s
+2026-12-22 12:24:44  hidden update starting [edge]
+2026-12-22 15:35:28  hidden update starting [edge]
+2026-12-22 15:42:29    USD: intraday (15s): price=4.8630, new_days=+1, today_updated=True, latest=2026-12-22
+2026-12-22 15:42:38    EUR: intraday (15s): price=3.0920, new_days=+0, today_updated=True, latest=2026-12-22
+2026-12-22 15:42:38    GBP: intraday (15s): price=4.6747, new_days=+0, today_updated=True, latest=2026-12-22
+2026-12-22 15:42:38    JPY: EOD close (15s): price=1.8800, new_days=+0, today_updated=True, latest=2026-12-22
+2026-12-22 15:42:38    AUD: EOD close (15s): price=4.5770, new_days=+0, today_updated=True, latest=2026-12-22
+2026-12-22 15:42:38    NZD: intraday (15s): price=3.9300, new_days=+1, today_updated=True, latest=2026-12-23
+2026-12-22 15:42:38    CAD: intraday (15s): price=3.2980, new_days=+1, today_updated=True, latest=2026-12-22
+2026-12-22 15:42:38    CHF: intraday (15s): price=0.2400, new_days=+0, today_updated=False, latest=2026-12-22
+2026-12-22 17:36:21  hidden update starting [edge]
+2026-12-22 17:54:26    USD: NOT UPDATED: no price/table within 15s
+2026-12-22 17:54:26    EUR: NOT UPDATED: no price/table within 15s
+2026-12-22 17:54:26    GBP: NOT UPDATED: no price/table within 15s
+2026-12-22 17:54:26    JPY: NOT UPDATED: no price/table within 15s
+2026-12-22 17:54:26    AUD: NOT UPDATED: no price/table within 15s
+2026-12-22 17:54:26    NZD: NOT UPDATED: no price/table within 15s
+2026-12-22 17:54:26    CAD: NOT UPDATED: no price/table within 15s
+2026-12-22 17:54:26    CHF: NOT UPDATED: no price/table within 15s
+2026-12-24 02:38:16  hidden update starting [edge]
+2026-12-24 02:49:45    USD: NOT UPDATED: no price/table within 15s
+2026-12-24 02:49:46    EUR: NOT UPDATED: no price/table within 15s
+2026-12-24 02:49:46    GBP: NOT UPDATED: no price/table within 15s
+2026-12-24 02:49:46    JPY: NOT UPDATED: no price/table within 15s
+2026-12-24 02:49:46    AUD: NOT UPDATED: no price/table within 15s
+2026-12-24 02:49:46    NZD: NOT UPDATED: no price/table within 15s
+2026-12-24 02:49:46    CAD: NOT UPDATED: no price/table within 15s
+2026-12-24 02:49:47    CHF: NOT UPDATED: no price/table within 15s
+2026-12-24 05:43:11  hidden update starting [edge]
+2026-12-24 05:52:32    USD: NOT UPDATED: no price/table within 15s
+2026-12-24 05:52:32    EUR: NOT UPDATED: no price/table within 15s
+2026-12-24 05:52:32    GBP: NOT UPDATED: no price/table within 15s
+2026-12-24 05:52:32    JPY: NOT UPDATED: no price/table within 15s
+2026-12-24 05:52:32    AUD: NOT UPDATED: no price/table within 15s
+2026-12-24 05:52:32    NZD: NOT UPDATED: no price/table within 15s
+2026-12-24 05:52:32    CAD: NOT UPDATED: no price/table within 15s
+2026-12-24 05:52:32    CHF: NOT UPDATED: no price/table within 15s

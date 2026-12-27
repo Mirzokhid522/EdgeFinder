@@ -1,0 +1,512 @@
+{
+ "country": "Japan",
+ "match": {
+  "Mar 2020": {
+   "TradingView (Flash)": -0.9,
+   "TradingView (Final)": 0.3,
+   "used": 0.3,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2020": {
+   "TradingView (Flash)": -7.8,
+   "TradingView (Final)": -7.2,
+   "used": -7.2,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2020": {
+   "TradingView (Flash)": 5.0,
+   "TradingView (Final)": 5.0,
+   "used": 5.0,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2020": {
+   "TradingView (Flash)": 3.0,
+   "TradingView (Final)": 1.7,
+   "used": 1.7,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2021": {
+   "TradingView (Flash)": -1.3,
+   "TradingView (Final)": 1.2,
+   "used": 1.2,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2021": {
+   "TradingView (Flash)": 0.3,
+   "TradingView (Final)": 0.6,
+   "used": 0.6,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2021": {
+   "TradingView (Flash)": -0.8,
+   "TradingView (Final)": -0.2,
+   "used": -0.2,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2021": {
+   "TradingView (Flash)": 1.3,
+   "TradingView (Final)": 1.2,
+   "used": 1.2,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2022": {
+   "TradingView (Flash)": -0.2,
+   "TradingView (Final)": -0.4,
+   "used": -0.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2022": {
+   "TradingView (Flash)": 0.5,
+   "TradingView (Final)": 1.0,
+   "used": 1.0,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2022": {
+   "TradingView (Flash)": -0.3,
+   "TradingView (Final)": -0.3,
+   "used": -0.3,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2022": {
+   "TradingView (Flash)": 0.2,
+   "TradingView (Final)": 0.5,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2023": {
+   "TradingView (Flash)": 0.4,
+   "TradingView (Final)": 0.9,
+   "used": 0.9,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2023": {
+   "TradingView (Flash)": 1.5,
+   "TradingView (Final)": 0.1,
+   "used": 0.1,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2023": {
+   "TradingView (Flash)": -0.5,
+   "TradingView (Final)": -1.3,
+   "used": -1.3,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2023": {
+   "TradingView (Flash)": -0.1,
+   "TradingView (Final)": 0.5,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2024": {
+   "TradingView (Flash)": -0.5,
+   "TradingView (Final)": -0.1,
+   "used": -0.1,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2024": {
+   "TradingView (Flash)": 0.8,
+   "TradingView (Final)": -0.1,
+   "used": -0.1,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2024": {
+   "TradingView (Flash)": 0.2,
+   "TradingView (Final)": 0.8,
+   "used": 0.8,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2024": {
+   "TradingView (Flash)": 0.7,
+   "TradingView (Final)": 0.4,
+   "used": 0.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2025": {
+   "TradingView (Flash)": -0.2,
+   "TradingView (Final)": 0.5,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2025": {
+   "TradingView (Flash)": 0.3,
+   "TradingView (Final)": 0.1,
+   "used": 0.1,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2025": {
+   "TradingView (Flash)": -0.4,
+   "TradingView (Final)": -0.2,
+   "used": -0.2,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2025": {
+   "TradingView (Flash)": 0.1,
+   "TradingView (Final)": 0.3,
+   "used": 0.3,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2026": {
+   "TradingView (Flash)": 0.5,
+   "TradingView (Final)": 0.5,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2026": {
+   "TradingView (Flash)": 0.3,
+   "TradingView (Final)": 0.6,
+   "used": 0.6,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2026": {
+   "TradingView (Flash)": 0.0,
+   "TradingView (Final)": -0.2,
+   "Trading Economics (Flash)": 0.0,
+   "Trading Economics (Final)": -0.2,
+   "used": -0.2,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  }
+ },
+ "sources": {
+  "TradingView (Flash)": {
+   "Mar 2020": [
+    -0.9,
+    -1.2
+   ],
+   "Jun 2020": [
+    -7.8,
+    -7.6
+   ],
+   "Sep 2020": [
+    5.0,
+    4.4
+   ],
+   "Dec 2020": [
+    3.0,
+    2.3
+   ],
+   "Mar 2021": [
+    -1.3,
+    -1.2
+   ],
+   "Jun 2021": [
+    0.3,
+    0.2
+   ],
+   "Sep 2021": [
+    -0.8,
+    -0.2
+   ],
+   "Dec 2021": [
+    1.3,
+    1.4
+   ],
+   "Mar 2022": [
+    -0.2,
+    -0.4
+   ],
+   "Jun 2022": [
+    0.5,
+    0.6
+   ],
+   "Sep 2022": [
+    -0.3,
+    0.3
+   ],
+   "Dec 2022": [
+    0.2,
+    0.5
+   ],
+   "Mar 2023": [
+    0.4,
+    0.1
+   ],
+   "Jun 2023": [
+    1.5,
+    0.8
+   ],
+   "Sep 2023": [
+    -0.5,
+    -0.1
+   ],
+   "Dec 2023": [
+    -0.1,
+    0.3
+   ],
+   "Mar 2024": [
+    -0.5,
+    -0.4
+   ],
+   "Jun 2024": [
+    0.8,
+    0.5
+   ],
+   "Sep 2024": [
+    0.2,
+    0.2
+   ],
+   "Dec 2024": [
+    0.7,
+    0.3
+   ],
+   "Mar 2025": [
+    -0.2,
+    -0.1
+   ],
+   "Jun 2025": [
+    0.3,
+    0.1
+   ],
+   "Sep 2025": [
+    -0.4,
+    -0.6
+   ],
+   "Dec 2025": [
+    0.1,
+    0.4
+   ],
+   "Mar 2026": [
+    0.5,
+    0.4
+   ],
+   "Jun 2026": [
+    0.3,
+    0.5
+   ],
+   "Sep 2026": [
+    0.0,
+    0.1
+   ]
+  },
+  "TradingView (Final)": {
+   "Mar 2020": [
+    0.3,
+    -0.7
+   ],
+   "Jun 2020": [
+    -7.2,
+    -8.1
+   ],
+   "Sep 2020": [
+    5.0,
+    5.0
+   ],
+   "Dec 2020": [
+    1.7,
+    3.0
+   ],
+   "Mar 2021": [
+    1.2,
+    -1.2
+   ],
+   "Jun 2021": [
+    0.6,
+    0.4
+   ],
+   "Sep 2021": [
+    -0.2,
+    -0.8
+   ],
+   "Dec 2021": [
+    1.2,
+    1.4
+   ],
+   "Mar 2022": [
+    -0.4,
+    -0.3
+   ],
+   "Jun 2022": [
+    1.0,
+    0.7
+   ],
+   "Sep 2022": [
+    -0.3,
+    -0.3
+   ],
+   "Dec 2022": [
+    0.5,
+    0.2
+   ],
+   "Mar 2023": [
+    0.9,
+    0.5
+   ],
+   "Jun 2023": [
+    0.1,
+    1.3
+   ],
+   "Sep 2023": [
+    -1.3,
+    -0.5
+   ],
+   "Dec 2023": [
+    0.5,
+    0.3
+   ],
+   "Mar 2024": [
+    -0.1,
+    -0.5
+   ],
+   "Jun 2024": [
+    -0.1,
+    0.8
+   ],
+   "Sep 2024": [
+    0.8,
+    0.2
+   ],
+   "Dec 2024": [
+    0.4,
+    0.7
+   ],
+   "Mar 2025": [
+    0.5,
+    -0.2
+   ],
+   "Jun 2025": [
+    0.1,
+    0.3
+   ],
+   "Sep 2025": [
+    -0.2,
+    -0.5
+   ],
+   "Dec 2025": [
+    0.3,
+    0.3
+   ],
+   "Mar 2026": [
+    0.5,
+    0.3
+   ],
+   "Jun 2026": [
+    0.6,
+    0.4
+   ],
+   "Sep 2026": [
+    -0.2,
+    0.0
+   ]
+  },
+  "Official": {},
+  "Trading Economics (Flash)": {
+   "Sep 2026": [
+    0.0,
+    0.1
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  },
+  "Trading Economics (Final)": {
+   "Sep 2026": [
+    -0.2,
+    0.0
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1798299086.1966236,
+   "Official": 1798298118.3504176,
+   "te_at": "2026-12-19T12:18"
+  },
+  "errors": {},
+  "dates": {
+   "latest": "2026-12-07",
+   "next": null,
+   "te_latest": "2026-12-07",
+   "te_next": "2027-02-14"
+  },
+  "prev": {
+   "Sep 2026": 0.6,
+   "Dec 2026": -0.2
+  },
+  "summary": "Japan\u2019s GDP contracted 0.2% qoq in Q3 2026, missing flash estimates of stagnation and reversing Q2's 0.6% growth. It marked the first decline in a year, amid a downward revision in private consumption (-0.2% vs -0.1% in the preliminary estimate, after a 0.4% decline in Q2), reflecting persistent inflation and the impact of recent natural disasters. Government spending edged up 0.1%, against initial estimates of stagnation and after a 1.1% gain in Q2. Meanwhile, net trade subtracted 0.7ppts, exceeding the expected 0.6-point drag, as exports fell for the first time in a year (-0.9% vs 2.4%) amid softer global demand, while imports rebounded (2.5% vs -1.4%), partly reflecting alternative crude oil procurement amid Middle East hostilities. Offsetting some weakness, business investment rose 1.8%, above the preliminary estimate of 1.6% and expectations of 1.7%, marking its first increase in three quarters. On an annualized basis, the economy shrank 0.8%, the first drop in four quarters. source: Cabinet Office, Japan",
+  "prev_tv": {
+   "Mar 2020": -2.9,
+   "Jun 2020": 0.3,
+   "Sep 2020": -7.2,
+   "Dec 2020": 5.0,
+   "Mar 2021": 1.7,
+   "Jun 2021": 1.2,
+   "Sep 2021": 0.6,
+   "Dec 2021": -0.2,
+   "Mar 2022": 1.2,
+   "Jun 2022": -0.4,
+   "Sep 2022": 1.0,
+   "Dec 2022": -0.3,
+   "Mar 2023": 0.5,
+   "Jun 2023": 0.9,
+   "Sep 2023": 0.1,
+   "Dec 2023": -1.3,
+   "Mar 2024": 0.5,
+   "Jun 2024": -0.1,
+   "Sep 2024": -0.1,
+   "Dec 2024": 0.8,
+   "Mar 2025": 0.4,
+   "Jun 2025": 0.5,
+   "Sep 2025": 0.6,
+   "Dec 2025": -0.2,
+   "Mar 2026": 0.3,
+   "Jun 2026": 0.5,
+   "Sep 2026": 0.6
+  }
+ }
+}

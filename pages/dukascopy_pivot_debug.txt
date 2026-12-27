@@ -1,0 +1,1448 @@
+GOLD: XAUUSD was not found in the instrument list
+
+<html lang="en" prefix="og: http://ogp.me/ns#" class=""><head>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pivot Point Levels widget provides information on reversal, resistance and support levels. There are four methods for computing pivot point levels: Pivot, Woddie, Fibonacci and Camarilla. It is also possible to calculate pivot point levels based on custom input data. The Pivot Point strategy includes...">
+    <meta name="keywords" content="forex, forex trading, currency trading, online trading, forex broker, managed accounts, SW">
+    <meta name="page-id" content="sectionID-6293">
+    <meta name="google-site-verification" content="1QuaQq39pKFhNYMKSre2Ym9KQhDy9B0dX_iQH_6x0ug">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:site_name" content="Dukascopy Bank SA">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en">
+    <meta property="og:title" content="Pivot Point Levels :: Dukascopy Bank SA ">
+    <meta property="og:description" content="Pivot Point Levels widget provides information on reversal, resistance and support levels. There are four methods for computing pivot point levels: Pivot, Woddie, Fibonacci and Camarilla. It is also possible to calculate pivot point levels based on custom input data. The Pivot Point strategy includes...">
+    <meta property="og:url" content="https://www.dukascopy.com/swiss/english/marketwatch/pivot/">
+    
+    
+    <meta property="og:image" content="https://www.dukascopy.com/static/images/og/4684-6293.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <link rel="canonical" href="https://www.dukascopy.com/swiss/english/marketwatch/pivot/">
+
+    <link rel="preconnect" href="//freeserv.dukascopy.com">
+
+    
+    
+    <link rel="icon" href="https://www.dukascopy.com/media/static/favicons/Regular/favicon_32x32.ico" type="image/x-icon">
+
+    <title>Pivot Point Levels :: Dukascopy Bank SA </title>
+
+    <link rel="preload" as="font" type="font/woff2" href="/static/common/fonts/inter-latin.woff2" crossorigin="">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <script type="text/javascript" async="" src="https://www.redditstatic.com/ads/pixel.js" nonce=""></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=AW-837643576&amp;cx=c&amp;gtm=4e6cg0" nonce=""></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=AW-993846370&amp;cx=c&amp;gtm=4e6cg0" nonce=""></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-E5V67SH0LM&amp;cx=c&amp;gtm=4e6cg0" nonce=""></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K7YWEJ4FF5&amp;cx=c&amp;gtm=4e6cg0" nonce=""></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TMQZPK" nonce=""></script><script nonce="">
+        (function () {
+            const sub = {
+                ru: 'inter-cyrillic',
+                pl: 'inter-latin-ext',
+                cs: 'inter-latin-ext',
+                sk: 'inter-latin-ext',
+                ar: 'noto-sans-arabic-arabic',
+                fa: 'noto-sans-arabic-arabic'
+            }[document.documentElement.lang];
+            if (!sub) return;
+            const l = document.createElement('link');
+            l.rel = 'preload';
+            l.as = 'font';
+            l.type = 'font/woff2';
+            l.crossOrigin = '';
+            l.href = '/static/common/fonts/' + sub + '.woff2';
+            document.head.appendChild(l);
+        })();
+
+        window.fileVersion = '5.0.49';
+        window.apiHost = /local|php-test-7\.site/.test(window.location.hostname) ? 'test' : 'prod';
+
+        window.versionedImport = function (url) {
+            const version = window.fileVersion || '5.0.49';
+            const separator = url.includes('?') ? '&' : '?';
+            return import(`${url}${separator}v=${version}`);
+        };
+
+        window.rootSectionID = '4684';
+        window.parentSectionID = '4684';
+        window.globalLang = 'en';
+        window.dscHost = 'https://chat.dukascopy.com/';
+        window.userCountry = '';
+        window.sectionId = Number.parseInt('6293');
+        window.buildVersion = '5.0.49';
+
+        window.getCurrentThemeScheme = function () {
+            const dark = document.documentElement.classList.contains('dark-theme')
+                || (document.body && document.body.classList.contains('dark-theme'));
+            return dark ? 'dark' : 'light';
+        };
+    </script>
+
+    <link rel="stylesheet" href="/static/swiss/css/styles26.min.css?v=5.0.49">
+
+
+
+    
+    
+    
+    <link rel="stylesheet" href="/static/common/css/components/land-header.min.css?c=5.0.49" data-custom="to-head">
+<link rel="stylesheet" href="/static/common/css/components/lang-switch.min.css?c=5.0.49" data-custom="to-head">
+<link rel="stylesheet" href="/static/swiss/css/layuot-inner-26.min.css?c=5.0.49" data-custom="to-head">
+<link rel="stylesheet" href="/static/common/css/components/contact-modal.min.css?c=5.0.49" data-custom="to-head">
+<link rel="stylesheet" href="/static/common/css/components/land-footer.min.css?c=5.0.49" data-custom="to-head">
+
+    
+    <link rel="alternate" hreflang="en" href="https://www.dukascopy.com/swiss/english/marketwatch/pivot/">
+<link rel="alternate" hreflang="fr" href="https://www.dukascopy.com/swiss/french/marketwatch/pivot/">
+<link rel="alternate" hreflang="de" href="https://www.dukascopy.com/swiss/deutsch/marketwatch/pivot/">
+<link rel="alternate" hreflang="ru" href="https://www.dukascopy.com/swiss/russian/marketwatch/pivot/">
+<link rel="alternate" hreflang="es" href="https://www.dukascopy.com/swiss/spanish/marketwatch/pivot/">
+<link rel="alternate" hreflang="zh" href="https://www.dukascopy.com/swiss/chinese/marketwatch/pivot/">
+<link rel="alternate" hreflang="pt" href="https://www.dukascopy.com/swiss/pt/marketwatch/pivot/">
+<link rel="alternate" hreflang="it" href="https://www.dukascopy.com/swiss/it/marketwatch/pivot/">
+<link rel="alternate" hreflang="pl" href="https://www.dukascopy.com/swiss/pl/marketwatch/pivot/">
+<link rel="alternate" hreflang="ar" href="https://www.dukascopy.com/swiss/arabic/marketwatch/pivot/">
+<link rel="alternate" hreflang="cs" href="https://www.dukascopy.com/swiss/cz/marketwatch/pivot/">
+<link rel="alternate" hreflang="sk" href="https://www.dukascopy.com/swiss/sk/marketwatch/pivot/">
+<link rel="alternate" hreflang="x-default" href="https://www.dukascopy.com/swiss/english/marketwatch/pivot/">
+
+    
+    
+    <style>.hide-for-6293{display: none;}</style>
+
+    <script type="application/ld+json" nonce="">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Pivot Point Levels",
+            "image": "https://www.dukascopy.com/static/images/og/4684-6293.jpg",
+            "description": "Pivot Point Levels widget provides information on reversal, resistance and support levels. There are four methods for computing pivot point levels: Pivot, Woddie, Fibonacci and Camarilla. It is also possible to calculate pivot point levels based on custom input data. The Pivot Point strategy includes...",
+            "url": "https://www.dukascopy.com/swiss/english/marketwatch/pivot/",
+            "datePublished": "2026-10-13T10:55:31+00:00",
+            "mainContentOfPage": {
+                "@type": "WebPageElement",
+                "cssSelector": "main"
+            },
+            "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://www.dukascopy.com/static/images/og/4684-6293.jpg"
+            },
+            "about": {
+                "@type": "Organization",
+                "name": "Dukascopy Bank SA",
+                "url": "https://www.dukascopy.com",
+                "logo": "https://www.dukascopy.com/static/common/images/logo/dukascopy-logo.png",
+                "sameAs": [
+                    "https://en.wikipedia.org/wiki/Dukascopy_Bank",
+                    "https://twitter.com/DukascopyBankSA",
+                    "https://www.youtube.com/@Dukascopy_Bank",
+                    "https://www.facebook.com/dukascopy",
+                    "https://www.linkedin.com/company/dukascopy-bank-sa/"
+                ]
+            }
+        }
+    </script>
+
+    
+    <script nonce="">window.pageLang = "en";</script>
+<script nonce="">
+(function () {
+    
+    var cfg = {"country":"KE","euCountries":["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IE","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","GB"],"cookie":"yummyCookieWidget_userData","privacySelector":"#open-privacy-settings","bannerEvent":"cookie_bnr_show_dur","dialogUrl":"/api/data/get/yummyCookieWidget?lang=en\u0026forJs=1\u0026branchId=1\u0026v=2.1.0","dialogScriptId":"ycw-script","emulated":false,"ibReverse":{"enabled":true,"mappings":[{"type":"L","id":176,"url":"https://kir.dukascopy.com/inc/ai/"},{"type":"B","id":1,"url":"https://www.dukascopy.com/land/trading/bank/forex/"},{"type":"B","id":4,"url":"https://www.dukascopy.com/land/trading/eu/forex/"},{"type":"B","id":7,"url":"https://www.dukascopy.com/land/trading/bank/platforms/"},{"type":"B","id":10,"url":"https://www.dukascopy.com/land/trading/eu/platforms/"},{"type":"B","id":869,"url":"https://www.dukascopy.com/land/trading/bank/crypto/"},{"type":"B","id":881,"url":"https://www.dukascopy.com/land/trading/eu/crypto/"},{"type":"B","id":1086,"url":"https://www.dukascopy.com/land/trading/bank/home/"},{"type":"B","id":1414,"url":"https://www.dukascopy.com/land/trading/bank/home/"},{"type":"L","id":190,"url":"https://www.dukascopy.com/land/open-live/eu/"},{"type":"L","id":189,"url":"https://www.dukascopy.com/land/try-demo/eu/"},{"type":"L","id":188,"url":"https://www.dukascopy.com/europe/english/platforms/mt5/ad-live/"},{"type":"L","id":187,"url":"https://www.dukascopy.com/europe/english/platforms/mt4/ad-live/"},{"type":"L","id":186,"url":"https://www.dukascopy.com/europe/english/platforms/jforex/"},{"type":"L","id":185,"url":"https://www.dukascopy.com/land/try-demo/"},{"type":"L","id":184,"url":"https://www.dukascopy.com/swiss/english/platforms/jforex/"},{"type":"L","id":183,"url":"https://www.dukascopy.com/land/open-live/"},{"type":"L","id":180,"url":"https://www.dukascopy.com/swiss/arabic/home/"},{"type":"L","id":179,"url":"https://www.dukascopy.ch/swiss/chinese/home/"},{"type":"L","id":178,"url":"https://www.dukascopy.com/swiss/pt/home/"},{"type":"L","id":177,"url":"https://www.dukascopy.com/swiss/spanish/home/"},{"type":"L","id":176,"url":"https://www.dukascopy.com/swiss/russian/home/"},{"type":"L","id":175,"url":"https://www.dukascopy.com/swiss/deutsch/home/"},{"type":"L","id":174,"url":"https://www.dukascopy.com/swiss/french/home/"},{"type":"L","id":173,"url":"https://www.dukascopy.com/swiss/english/home/"},{"type":"L","id":137,"url":"https://www.dukascopy.com/land/trading/eu/crypto/"},{"type":"L","id":127,"url":"https://www.dukascopy.com/land/trading/bank/crypto/"},{"type":"L","id":80,"url":"https://www.dukascopy.com/land/trading/bank/binaries/"},{"type":"L","id":68,"url":"https://www.dukascopy.com/land/trading/eu/platforms/"},{"type":"L","id":54,"url":"https://www.dukascopy.com/land/trading/bank/platforms/"},{"type":"L","id":41,"url":"https://www.dukascopy.com/land/trading/eu/forex/"}]}};
+
+    
+    (function redirectIbLanding() {
+        if (!cfg.ibReverse.enabled) { return; }
+        var params = new URLSearchParams(window.location.search);
+        var ibref = params.get('ibref');
+        if (!/^\d+$/.test(ibref || '') || params.has('clickid')) { return; }
+        var current = window.location.hostname.replace(/^www\./, '') + window.location.pathname + window.location.search;
+        for (var i = 0; i < cfg.ibReverse.mappings.length; i++) {
+            var mapping = cfg.ibReverse.mappings[i];
+            try {
+                var mapped = new URL(mapping.url);
+                var normalized = mapped.hostname.replace(/^www\./, '') + mapped.pathname + mapped.search;
+                if (current.indexOf(normalized) !== 0) { continue; }
+                params.delete('ibref');
+                var target = '/api/ib/' + ibref + '/type-' + mapping.type + '/target-id-' + mapping.id;
+                var tail = params.toString();
+                window.location.replace(target + (tail ? '?' + tail : ''));
+                return;
+            } catch (e) {}
+        }
+    })();
+
+    window.dataLayer = window.dataLayer || [];
+
+    if (typeof window.gtag !== 'function') {
+        window.gtag = function () { window.dataLayer.push(arguments); };
+    }
+
+    window.gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied'
+    });
+
+    function readCookie(name) {
+        try {
+            var search = name + '=';
+            var parts = decodeURIComponent(document.cookie).split('; ');
+            for (var i = 0; i < parts.length; i++) {
+                if (parts[i].indexOf(search) === 0) { return parts[i].substring(search.length); }
+            }
+        } catch (e) {}
+        return '';
+    }
+
+    function applyChoice(data) {
+        window.gtag('consent', 'update', {
+            ad_storage: data.advertising ? 'granted' : 'denied',
+            analytics_storage: data.performance ? 'granted' : 'denied',
+            ad_personalization: data.personalizedAdvertising ? 'granted' : 'denied',
+            ad_user_data: data.useDataForAdvertising ? 'granted' : 'denied'
+        });
+    }
+
+    function privacyLink() {
+        return document.querySelector(cfg.privacySelector);
+    }
+
+    if (cfg.euCountries.indexOf(cfg.country) === -1) {
+        
+        window.gtag('consent', 'update', {
+            ad_storage: 'granted',
+            ad_user_data: 'granted',
+            ad_personalization: 'granted',
+            analytics_storage: 'granted'
+        });
+
+        
+        var hide = function () {
+            var link = privacyLink();
+            if (!link) { return; }
+            var parent = link.parentElement;
+            var item = parent && parent.tagName === 'LI' && parent.children.length === 1 ? parent : link;
+            item.style.display = 'none';
+        };
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', hide);
+        } else {
+            hide();
+        }
+
+        return;
+    }
+
+    var saved = readCookie(cfg.cookie);
+
+    if (saved) {
+        try {
+            applyChoice(JSON.parse(saved));
+        } catch (e) {
+            
+        }
+    }
+
+    function loadDialog() {
+        var link = privacyLink();
+
+        if (link) {
+            link.addEventListener('click', function (event) {
+                event.preventDefault();
+                if (window.yummyCookieWidget) {
+                    window.yummyCookieWidget.setWidgetVisibility(true);
+                    window.yummyCookieWidget.setScreenVisibility(1);
+                }
+            });
+        }
+
+        if (document.getElementById(cfg.dialogScriptId)) { return; }
+
+        var script = document.createElement('script');
+        script.id = cfg.dialogScriptId;
+        script.async = true;
+        script.src = cfg.dialogUrl;
+        document.body.appendChild(script);
+
+        
+        if (!saved) {
+            try { window.dataLayer.push({ event: cfg.bannerEvent }); } catch (e) {}
+        }
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', loadDialog);
+    } else {
+        loadDialog();
+    }
+})();
+</script>
+
+
+    
+    
+
+    <script nonce="">(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        var n = d.querySelector('[nonce]');
+        n && j.setAttribute('nonce', n.nonce || n.getAttribute('nonce'));
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-TMQZPK');</script>
+<script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/993846370/?random=1797541313199&amp;cv=11&amp;fst=1797541313199&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6cg0v9116849137za20ozb6286758zd6286758xecxf1&amp;gcd=13r3r3r3r5l1&amp;dma=0&amp;tag_exp=115616985~115938466~115938468~119404697~120213116~120385423~123322201~125040403~125040411&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.dukascopy.com%2Fswiss%2Fenglish%2Fmarketwatch%2Fpivot%2F&amp;rcb=17&amp;frm=0&amp;tiba=Pivot%20Point%20Levels%20%3A%3A%20Dukascopy%20Bank%20SA&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1260339679.1797529986&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9" nonce=""></script><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/837643576/?random=1797541314288&amp;cv=11&amp;fst=1797541314288&amp;fmt=4&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be6cg0v9231385016za20ozb6286758zd6286758xecxf1&amp;gcd=13r3r3r3r5l1&amp;dma=0&amp;tag_exp=115616985~115938466~115938469~120213116~120385422~123322201~124411063~125040403~125040411&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.dukascopy.com%2Fswiss%2Fenglish%2Fmarketwatch%2Fpivot%2F&amp;rcb=12&amp;frm=0&amp;tiba=Pivot%20Point%20Levels%20%3A%3A%20Dukascopy%20Bank%20SA&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1260339679.1797529986&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9" nonce=""></script></head>
+
+
+<body class="main-body page-6293 parent-4684 iso-en ">
+
+<noscript>
+    <iframe src="//www.googletagmanager.com/ns.html?id=GTM-TMQZPK" height="0" width="0"
+            style="display: none; visibility: hidden;"></iframe>
+</noscript>
+
+
+<style>
+/* Hotfix 2026-11-06: the mobile language list and Sign in panel open upward and were clipped by .menu-wrapper (fixed, top 64px, overflow hidden), hiding the top items. Cap their height and let them scroll. Same rules are in land-header.scss from release 5.0.9. */
+header.header-top .menu-actions .lang-switch__list {
+  max-height: calc(100vh - 320px);
+  max-height: calc(100dvh - 320px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+header.header-top .menu-actions .signin-menu__panel {
+  max-height: calc(100vh - 288px);
+  max-height: calc(100dvh - 288px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+</style>
+<script nonce="">
+(function () {
+  var host = location.hostname.toLowerCase();
+  if (!/(^|\.)dukascopy\.eu$/.test(host)) return;
+  location.replace('https://www.dukascopy.com/europe/' + location.search + location.hash);
+})();
+</script>
+
+
+
+
+<header class="header-top onTop">
+    <div class="nav-wrapper">
+        <div class="container">
+            <div class="inner">
+                
+                <a href="/" class="logo" aria-label="Dukascopy">
+                    <svg width="178" height="40" aria-hidden="true" focusable="false">
+                        <use href="/static/common/images/logo/dukascopy.svg?c=5.0.49#logo"></use>
+                    </svg>
+                </a>
+
+                
+                
+                <nav class="header-nav hide-outside">
+                    
+                    
+                    
+                    <a class="item" href="/swiss/english/forex/trading/" data-menu="menu-trading">Trading</a>
+                    <a class="item" href="/swiss/english/cfd/what-are-cfds/" data-menu="menu-cfd">CFD</a>
+                    <a class="item hideForChi" href="/swiss/english/binary-options/what-are-binary-options/concept/" data-menu="menu-binaries">Binaries</a>
+                    <a class="item hideForChi" href="/swiss/english/crypto/cryptocurrency-services/" data-menu="menu-crypto">Crypto</a>
+                    <a class="item" href="/swiss/english/banking/general/" data-menu="menu-banking">Banking</a>
+                    <a class="item" href="/swiss/english/ia/cooperation/" data-menu="menu-b2b">B2B</a>
+                    
+                    <a class="item" href="/swiss/english/marketwatch/market-news/Market-News-and-Research/" data-menu="menu-market">Market info</a>
+                    <a class="item" href="/swiss/english/about/company/" data-menu="menu-about">About</a>
+                </nav>
+
+                <div class="header-actions">
+                    
+                    <div class="lang-switch" data-rom-lang-switch="">
+                        <button class="lang-switch__toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="rom-lang-menu" data-rom-lang-toggle="">
+                            <span data-rom-lang-current="">En</span>
+                        </button>
+                        
+                        <ul class="lang-switch__list" id="rom-lang-menu" role="listbox" data-rom-lang-list="" hidden="">
+                            <li><a data-rom-lang-option="english" href="/swiss/english/marketwatch/pivot/" class="selected" aria-current="true">English</a></li>
+                            <li><a data-rom-lang-option="deutsch" href="/swiss/deutsch/marketwatch/pivot/">Deutsch</a></li>
+                            <li><a data-rom-lang-option="french" href="/swiss/french/marketwatch/pivot/">Français</a></li>
+                            <li><a data-rom-lang-option="it" href="/swiss/it/marketwatch/pivot/">Italiano</a></li>
+                            <li><a data-rom-lang-option="cz" href="/swiss/cz/marketwatch/pivot/">Čeština</a></li>
+                            <li><a data-rom-lang-option="spanish" href="/swiss/spanish/marketwatch/pivot/">Español</a></li>
+                            <li><a data-rom-lang-option="pl" href="/swiss/pl/marketwatch/pivot/">Polski</a></li>
+                            <li><a data-rom-lang-option="pt" href="/swiss/pt/marketwatch/pivot/">Português</a></li>
+                            <li><a data-rom-lang-option="sk" href="/swiss/sk/marketwatch/pivot/">Slovenčina</a></li>
+                            <li><a data-rom-lang-option="russian" href="/swiss/russian/marketwatch/pivot/">Русский</a></li>
+                            <li><a data-rom-lang-option="arabic" href="/swiss/arabic/marketwatch/pivot/">الـعـربـيـة</a></li>
+                            
+                            <li><a href="https://www.dukascopy.jp/">日本語</a></li>
+                            <li><a data-rom-lang-option="chinese" href="/swiss/chinese/marketwatch/pivot/">中文</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="signin-menu" data-signin-menu="">
+                        <a class="btn signin" href="/swiss/english/forex/trading-login/" aria-haspopup="true" aria-expanded="false" aria-controls="signin-panel" data-signin-toggle="">
+                            Sign in
+                            <svg class="signin-menu__caret" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 6h10l-5 5z" fill="currentColor"></path></svg>
+                        </a>
+                        <div class="signin-menu__panel" id="signin-panel" data-signin-panel="" hidden="">
+                            <div class="signin-menu__group">
+                                <div class="signin-menu__title">Trade in browser</div>
+                                <a href="https://live-login.dukascopy.com/web-platform/">JForex Web</a>
+                                <a href="https://binary.dukascopy.com/">Binary Desktop</a>
+                                <a href="https://binary-mobile.dukascopy.com/">Binary Mobile</a>
+                                <div class="signin-menu__divider"></div>
+                                <a href="/swiss/english/forex/trading-login/">All platforms &amp; downloads</a>
+                            </div>
+                            <div class="signin-menu__group">
+                                <div class="signin-menu__title">Manage your account</div>
+                                <a href="https://live-login.dukascopy.com/cabinet/trader/?lang=en">Trading accounts</a>
+                                <a href="https://live-login.dukascopy.com/cabinet/client/?lang=en">Managed accounts</a>
+                                <a href="https://live-login.dukascopy.com/cabinet/binary/?lang=en">Binary options</a>
+                            </div>
+                            <div class="signin-menu__group">
+                                <div class="signin-menu__title">Banking</div>
+                                <a href="https://my.dukascopy.bank/#/login" target="_blank">E-banking</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/swiss/english/forex/demo-fx-account/?headerBar=main-nav-block" class="btn pink opnacc" data-category="demo_open_click">Try demo</a>
+                    <a href="https://live-login.dukascopy.com/rto3/#!/?lang=en" class="btn red opnacc" data-category="trading_open_click">Open account</a>
+                </div>
+
+                
+                <div class="mobile-menu-button-wrapper">
+                    <button type="button" class="mobile-menu-button" aria-label="Menu">
+                        <span class="open">
+                            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M28 7.75H4V6.25H28V7.75ZM28 16.75H4V15.25H28V16.75ZM28 25.75H4V24.25H28V25.75Z"></path></svg>
+                        </span>
+                        <span class="close">
+                            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M14.9393 16L6.98438 8.04504L8.04504 6.98438L16 14.9393L23.9549 6.98438L25.0156 8.04504L17.0606 16L25.0156 23.9549L23.9549 25.0156L16 17.0606L8.04504 25.0156L6.98438 23.9549L14.9393 16Z"></path></svg>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    
+    <div class="menu-wrapper hide-outside">
+        <div class="menu-components">
+            
+            <div class="menu-nav">
+                <div class="container">
+                    <div class="inner">
+                        <div class="item active" data-menu="menu-trading">Trading</div>
+                        <div class="item" data-menu="menu-cfd">CFD</div>
+                        <div class="item hideForChi" data-menu="menu-binaries">Binaries</div>
+                        <div class="item hideForChi" data-menu="menu-crypto">Crypto</div>
+                        <div class="item" data-menu="menu-banking">Banking</div>
+                        <div class="item" data-menu="menu-b2b">B2B</div>
+                        <div class="item" data-menu="menu-market">Market info</div>
+                        <div class="item" data-menu="menu-about">About</div>
+                    </div>
+                </div>
+            </div>
+            <div class="divider"><div class="container"><span></span></div></div>
+
+            <div class="menu-body">
+                <div class="container">
+                    <div class="inner">
+                        <div class="items">
+
+                            
+                            
+                            <div class="menu-item active" id="menu-trading">
+                                <div class="col">
+                                    <div class="links show">
+                                        <div class="header"><span class="title">JForex accounts</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body"><a href="/swiss/english/forex/trading/">Why Dukascopy?</a><a href="/swiss/english/forex/forex-trading-accounts/link/">General features</a><a href="/swiss/english/forex/forex-trading-accounts/margin/">Margin requirements</a><a href="/swiss/english/forex/forex-trading-accounts/overnight/">Overnight policy</a><a href="/swiss/english/about/fee-schedule/#tradingCommissions">Trading fees</a><a href="/swiss/english/forex/forex-trading-accounts/funding-facilities/">Funding methods</a><a href="/swiss/english/forex/management/solutions-for-money-managers/">Managed accounts</a></div>
+                                    </div>
+                                    <div class="links">
+                                        <div class="header"><span class="title">Bonus programs</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/fxchallenge/" target="_blank" rel="noopener">FX Challenge</a><a href="/swiss/english/forex/ecn-account-programs/volume-cashback/">High volume cashback</a><a href="/swiss/english/forex/ecn-account-programs/bonus-program/">Equity bonus</a><a href="/swiss/english/about/fee-schedule/trading-commission-discount-program/">Discount program</a><a href="/swiss/english/forex/ecn-account-programs/experience-sharing/">Experience sharing</a><a href="/swiss/english/forex/ecn-account-programs/anniversary-program/">Anniversary bonus</a><a href="/swiss/english/forex/change-your-broker/">Change your broker</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">MT4 and MT5 accounts</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/forex/mt4-accounts/">General features</a><a href="/swiss/english/forex/mt4-accounts/#trading-specifications">Trading specifications</a><a href="/swiss/english/forex/mt4-accounts/#trading-fees">Trading fees</a><a href="/swiss/english/forex/mt4-accounts/#margin-requirements">Margin requirements</a><a href="/swiss/english/forex/mt4-accounts/#overnight-policy">Overnight policy</a><a href="/swiss/english/forex/mt4-accounts/#trading-notices">Trading notices</a></div>
+                                    </div>
+                                    <div class="links">
+                                        <div class="header"><span class="title">Wealth management</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/forex/wealth-management/lp-pamm/">LP PAMM</a><a href="/swiss/english/forex/wealth-management/dukascoin-reward-programs/">Income generating programs</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Trading platforms</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        
+                                        <div class="body"><a href="/swiss/english/forex/dealstation/#JForex">JForex</a><a href="/swiss/english/forex/dealstation/#Web">Web</a><a href="/swiss/english/forex/dealstation/#iOS">iOS</a><a href="/swiss/english/forex/dealstation/#Android">Android</a><a href="/swiss/english/forex/dealstation/#MT4Platform">MetaTrader 4</a><a href="/swiss/english/forex/dealstation/#metatrader5">MetaTrader 5</a><a href="/swiss/english/platforms/stockcfd/">Stock Trading Platform</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Automated Trading</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body"><a href="/swiss/english/forex/api/jforex-api/">JForex API</a><a href="/swiss/english/forex/api/fix-api/">FIX API</a><a href="https://ai.dukascopy.com/" target="_blank">AI trading for JForex</a></div>
+                                    </div>
+                                    <div class="links">
+                                        <div class="header"><span class="title">Help</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="https://wiki.dukascopy.com/">Wiki</a><a href="https://wiki.dukascopy.com/en/video/jforex3">Video tutorials</a></div>
+                                    </div>
+                                    <div class="links">
+                                        <div class="header"><span class="title">Other info</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/forex/webinars/">Webinars</a><a href="/swiss/english/forex/forex-trading-accounts/sms-notification/">SMS notifications</a></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            
+                            <div class="menu-item" id="menu-cfd">
+                                <div class="col col--wide">
+                                    <div class="links">
+                                        <div class="header"><span class="title">About CFD</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body two-cols"><div class="body-col"><a href="/swiss/english/cfd/what-are-cfds/">What are CFDs?</a><a href="/swiss/english/cfd/range-of-markets/">Range of markets</a><a href="/swiss/english/cfd/cfd-monthly-adjustment/">CFD monthly adjustment</a><a href="/swiss/english/cfd/cfd-dividend-adjustment/">CFD dividend adjustment</a><a href="/swiss/english/cfd/cfd-corporate-actions/">Stock CFDs, ETFs corporate actions</a></div><div class="body-col"><a href="/swiss/english/cfd/cfd-overnight-policy/">Overnight policy</a><a href="/swiss/english/about/fee-schedule/#tradingCommissions">Trading fees</a><a href="/swiss/english/cfd/margin-requirements/">Margin requirements</a><a href="/swiss/english/forex/dealstation/">Trading platforms</a><a href="/swiss/english/cfd/us-withholding-tax/">US withholding tax</a><a href="/swiss/english/cfd/tobin-tax-on-italian-stock-index/">Tobin tax on italian stock, index </a></div></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="menu-item" id="menu-crypto">
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Trading in crypto CFD</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body"><a href="/swiss/english/crypto/cryptocurrency-services/">Cryptocurrency services</a><a href="/swiss/english/crypto/range-of-markets/">Range of markets</a><a href="/swiss/english/crypto/overnight-policy/">Overnight policy</a><a href="/swiss/english/about/fee-schedule/#tradingCommissions">Trading fees</a><a href="/swiss/english/crypto/margin-requirements/">Margin requirements</a><a href="/swiss/english/forex/dealstation/">Trading platforms</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Other crypto services</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body"><a href="https://www.dukas.io/?lang=en" target="_blank">All crypto services</a><a href="https://www.911p2p.io/?lang=en" target="_blank">Crypto P2P</a><a href="https://www.dukascoin.com/" target="_blank">Dukascoin</a><a href="https://www.dukas.io/crypto-lending-borrowing/" target="_blank">Crypto lending: borrow against your crypto</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Partner exchanges</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/crypto/crypto-global/how-it-works/">How it works?</a><a href="/swiss/english/crypto/crypto-global/getting-started/">How to get started?</a><a href="/swiss/english/crypto/crypto-global/how-to-unlink/">How to unlink?</a><a href="/swiss/english/crypto/crypto-global/range-of-markets/">Range of markets</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Other</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/crypto/sign-message/">Address verification</a><a href="/swiss/english/crypto/account-funding-in-crypto/">Account funding in crypto</a></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="menu-item hideForChi" id="menu-binaries">
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">What are binary options</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/binary-options/what-are-binary-options/concept/">Concept</a><a href="/swiss/english/binary-options/what-are-binary-options/up-down-binaries/">Up/down binaries</a><a href="/swiss/english/binary-options/what-are-binary-options/touch-binaries/">Touch binaries</a><a href="/swiss/english/binary-options/what-are-binary-options/chained-option-contracts/">Chained option contracts</a><a href="/swiss/english/binary-options/trading-platforms/">Binary Trading Platforms</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Conditions</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/about/fee-schedule/#boFees">Binaries fee structure</a><a href="/swiss/english/binary-options/range-of-markets/">Range of markets</a><a href="/swiss/english/binary-options/funding-facilities/">Funding facilities</a><a href="/swiss/english/binary-options/anniversary-bonus/">Binary anniversary bonus</a><a href="/swiss/english/binary-options/trading-conditions/">Trading conditions</a><a href="/swiss/english/binary-options/binaries-payout-concept/">Binaries payout concept</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Quick access</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="https://binary-demo.dukascopy.com/">Demo Desktop Platform</a><a href="https://binary-mobile-demo.dukascopy.com/">Demo Mobile Platform</a><a href="https://demo-login.dukascopy.com/cabinet/binary/login?lang=en">Demo reports</a><a href="https://binary.dukascopy.com/">Live Desktop Platform</a><a href="https://binary-mobile.dukascopy.com/">Live Mobile Platform</a><a href="https://live-login.dukascopy.com/cabinet/binary">Live reports</a></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="menu-item" id="menu-b2b">
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">White labels</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/ia/wl/white-label/">White label program</a><a href="/swiss/english/ia/wl/wl-prtners/">White label partners</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Partnership</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/ia/cooperation/">Cooperation with Dukascopy</a><a href="/swiss/english/ia/classicia/">Business introducer program</a><a href="/swiss/english/ia/external-service-providers/">External service providers</a></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="menu-item" id="menu-banking">
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Accounts</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body"><a href="https://www.dukascopy.bank/en/" target="_blank">Personal</a><a href="https://www.dukascopy.bank/en/corporate/" target="_blank">Corporate</a><a href="https://www.dukascopy.bank/en/entrepreneur/" target="_blank">Entrepreneur</a><a href="https://www.dukascopy.bank/en/private-banking/" target="_blank">Private Banking</a><a href="https://www.dukascopy.bank/en/fees/" target="_blank">Fees</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Services</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body"><a href="https://www.dukascopy.bank/en/services/cards/" target="_blank">Cards</a><a href="https://www.dukascopy.bank/en/services/#moneyTransfers" target="_blank">Transfers</a><a href="https://www.dukascopy.bank/en/investments/" target="_blank">Investments</a><a href="#">Crypto lending</a><a href="https://www.dukascopy.bank/en/currency-exchange/" target="_blank">Currency exchange</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Loyalty</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="https://www.dukascopy.bank/en/loyalty-program/" target="_blank">All loyalty programs</a><a href="https://www.dukascopy.bank/en/vcc/" target="_blank">Valued Clients Club</a><a href="https://www.dukascopy.bank/en/loyalty-program/#vip" target="_blank">VIP</a><a href="https://www.dukascopy.bank/en/loyalty-program/#frontalier" target="_blank">Swiss Frontalier</a></div>
+                                    </div>
+                                </div>
+                                <div class="note">
+                                    <svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M46 46H0V0H46V46Z" fill="#D92626"></path>
+                                        <path d="M18 38H28V28H38V18H28V8H18V18H8V28H18V38Z" fill="white"></path>
+                                    </svg>
+                                    
+                                    <span>Visit <a href="https://www.dukascopy.bank/en/" target="_blank">www.dukascopy.bank</a> to find the full range of services and conditions offered by Dukascopy retail banking service</span>
+                                </div>
+                            </div>
+
+                            
+                            
+                            <div class="menu-item" id="menu-market">
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Market news &amp; research</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/marketwatch/articles/">Articles</a><a href="/swiss/english/marketwatch/market-news/Trading-Ideas/">Trading ideas</a><a href="/swiss/english/marketwatch/market-news/Technical-Analysis/">Technical analysis</a><a href="/swiss/english/marketwatch/market-news/Fundamental-Analysis/">Fundamental analysis</a><a href="https://widgets.dukascopy.com/en/news-feed">Online news</a></div>
+                                    </div>
+                                    <div class="links">
+                                        <div class="header"><span class="title">Mobile Apps</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/marketwatch/swissforex/">Swiss Forex</a></div>
+                                    </div>
+                                </div>
+                                <div class="col col--wide">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Trading Tools</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body two-cols"><div class="body-col"><a href="https://widgets.dukascopy.com/en/">Data tools for webmasters</a><a href="/swiss/english/marketwatch/charts/">Online charts</a><a href="/swiss/english/marketwatch/online-news-widget/">Online news for webmasters</a><a href="/swiss/english/marketwatch/sentiment/">SWFX sentiment index</a><a href="/swiss/english/marketwatch/daily-hl-interbank/">Daily highs / lows</a><a href="/swiss/english/marketwatch/average-spreads/">Average spreads</a><a href="/swiss/english/marketwatch/calendars/eccalendar/">Calendars</a><a href="/swiss/english/marketwatch/converter/currency-exchange/">Currency exchange</a><a href="/swiss/english/marketwatch/forexcalc/">Forex calculators</a></div><div class="body-col"><a href="/swiss/english/marketwatch/trading-breaks-calendar/">Trading breaks calendar</a><a href="/swiss/english/marketwatch/movers-and-shakers-fx/">Movers &amp; shakers forex</a><a href="/swiss/english/marketwatch/currency-index/">Currency index</a><a href="/swiss/english/marketwatch/cot/">CoT charts</a><a href="/swiss/english/marketwatch/pivot/">Pivot point levels</a><a href="/swiss/english/marketwatch/marketsummary/">Market summary</a><a href="/swiss/english/marketwatch/technical-indicators/">Technical indicators</a><a href="/swiss/english/marketwatch/fx-market-hours/">FX market hours</a></div></div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+
+                            
+                            <div class="menu-item" id="menu-about">
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Company</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        
+                                        <div class="body"><a href="/swiss/english/about/company/">About Dukascopy</a><a href="/swiss/english/about/company-structure/">Company structure</a><a href="/swiss/english/about/philosophy-of-transparency/">SWFX philosophy of transparency</a><a href="/swiss/english/about/financial-reports/">Financial reports</a><a href="/swiss/english/about/awards/">Awards</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Other Info</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/about/fee-schedule/">Fee Schedule</a><a href="/swiss/english/about/client-protection/">Client protection</a><a href="/swiss/english/about/faq/">FAQ</a><a href="/swiss/english/about/ournews/">Company news</a><a href="/swiss/english/about/press-release/">In the press</a><a href="/swiss/english/about/links/">Links</a><a href="/swiss/english/about/docs/">Documents</a><a href="/swiss/english/about/about-fraud-and-scam/">Fraud awareness</a></div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="links">
+                                        <div class="header"><span class="title">Contact us</span><span class="arrow"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+                                        <div class="body"><a href="/swiss/english/about/contact/">Contact us</a><a href="/swiss/english/about/offices/">Worldwide offices</a><a href="/swiss/english/about/issues/">Report an issue</a><a href="/swiss/english/about/callback/">Call-back request</a><a href="/swiss/english/forex/webinars/">Webinars</a><a href="/swiss/english/about/reviews/">Reviews</a></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="menu-actions">
+                <div class="container">
+                    <div class="inner">
+                        
+                        <div class="lang-switch" data-rom-lang-switch="">
+                            <button class="lang-switch__toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="rom-lang-menu-m" data-rom-lang-toggle="">
+                                <span data-rom-lang-current="">En</span>
+                            </button>
+                            
+                            <ul class="lang-switch__list" id="rom-lang-menu-m" role="listbox" data-rom-lang-list="" hidden="">
+                                <li><a data-rom-lang-option="english" href="/swiss/english/marketwatch/pivot/" class="selected" aria-current="true">English</a></li>
+                                <li><a data-rom-lang-option="deutsch" href="/swiss/deutsch/marketwatch/pivot/">Deutsch</a></li>
+                                <li><a data-rom-lang-option="french" href="/swiss/french/marketwatch/pivot/">Français</a></li>
+                                <li><a data-rom-lang-option="it" href="/swiss/it/marketwatch/pivot/">Italiano</a></li>
+                                <li><a data-rom-lang-option="cz" href="/swiss/cz/marketwatch/pivot/">Čeština</a></li>
+                                <li><a data-rom-lang-option="spanish" href="/swiss/spanish/marketwatch/pivot/">Español</a></li>
+                                <li><a data-rom-lang-option="pl" href="/swiss/pl/marketwatch/pivot/">Polski</a></li>
+                                <li><a data-rom-lang-option="pt" href="/swiss/pt/marketwatch/pivot/">Português</a></li>
+                                <li><a data-rom-lang-option="sk" href="/swiss/sk/marketwatch/pivot/">Slovenčina</a></li>
+                                <li><a data-rom-lang-option="russian" href="/swiss/russian/marketwatch/pivot/">Русский</a></li>
+                                <li><a data-rom-lang-option="arabic" href="/swiss/arabic/marketwatch/pivot/">الـعـربـيـة</a></li>
+                                
+                                <li><a href="https://www.dukascopy.jp/">日本語</a></li>
+                                <li><a data-rom-lang-option="chinese" href="/swiss/chinese/marketwatch/pivot/">中文</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="signin-menu" data-signin-menu="">
+                            <button class="menu-actions__signin" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="signin-panel-m" data-signin-toggle="">
+                                Sign in
+                                <svg class="signin-menu__caret" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M3 6h10l-5 5z" fill="currentColor"></path></svg>
+                            </button>
+                            <div class="signin-menu__panel" id="signin-panel-m" data-signin-panel="" hidden="">
+                                <div class="signin-menu__group">
+                                    <div class="signin-menu__title">Trade in browser</div>
+                                    <a href="https://live-login.dukascopy.com/web-platform/">JForex Web</a>
+                                    <a href="https://binary.dukascopy.com/">Binary Desktop</a>
+                                    <a href="https://binary-mobile.dukascopy.com/">Binary Mobile</a>
+                                    <div class="signin-menu__divider"></div>
+                                    <a href="/swiss/english/forex/trading-login/">All platforms &amp; downloads</a>
+                                </div>
+                                <div class="signin-menu__group">
+                                    <div class="signin-menu__title">Manage your account</div>
+                                    <a href="https://live-login.dukascopy.com/cabinet/trader/?lang=en">Trading accounts</a>
+                                    <a href="https://live-login.dukascopy.com/cabinet/client/?lang=en">Managed accounts</a>
+                                    <a href="https://live-login.dukascopy.com/cabinet/binary/?lang=en">Binary options</a>
+                                </div>
+                                <div class="signin-menu__group">
+                                    <div class="signin-menu__title">Banking</div>
+                                    <a href="https://my.dukascopy.bank/#/login" target="_blank">E-banking</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="buttons">
+                            <a href="/swiss/english/forex/demo-fx-account/?headerBar=main-nav-block" class="btn pink" data-category="demo_open_click">Try demo</a>
+                            <a href="https://live-login.dukascopy.com/rto3/#!/?lang=en" class="btn red" data-category="trading_open_click">Open account</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<script type="module" nonce="">
+    // Header widget bootstrap / &#1048;&#1085;&#1080;&#1094;&#1080;&#1072;&#1083;&#1080;&#1079;&#1072;&#1094;&#1080;&#1103; &#1074;&#1080;&#1076;&#1078;&#1077;&#1090;&#1072; &#1093;&#1077;&#1076;&#1077;&#1088;&#1072;
+    (async () => {
+        const headerEl = document.querySelector('.header-top')
+        if (!headerEl) return
+
+        const [{ initHeaderTop }, { initLangSwitcher }, translatorModule] = await Promise.all([
+            versionedImport('/static/common/js/components/headerTop.js'),
+            versionedImport('/static/common/js/components/langSwitcher.js'),
+            versionedImport('/static/common/js/components/translator.js')
+        ])
+
+        const { buildLanguageUrl, getActiveLanguage, getLanguageShortLabel } = translatorModule
+
+        initHeaderTop(headerEl)
+
+        const registerLangInstances = (instances) => {
+            if (!instances.length) return
+            window.__ROM_LANG_SWITCHERS = window.__ROM_LANG_SWITCHERS || []
+            window.__ROM_LANG_SWITCHERS.push(...instances)
+            window.__ROM_LANG_SWITCHER_UPDATE = (activeLanguage) => {
+                window.__ROM_LANG_SWITCHERS.forEach(instance => instance?.update?.(activeLanguage))
+            }
+        }
+
+        const switchers = headerEl.querySelectorAll('[data-rom-lang-switch]')
+        if (!switchers.length) return
+
+        const instances = []
+        switchers.forEach((switcher) => {
+            const instance = initLangSwitcher(switcher, {
+                instance: 'swiss',
+                basePath: '/swiss',
+                buildLanguageUrl,
+                getActiveLanguage,
+                getLanguageShortLabel
+            })
+            if (instance) instances.push(instance)
+        })
+
+        registerLangInstances(instances)
+
+        const activeLanguage = getActiveLanguage()
+        if (window.__ROM_LANG_SWITCHER_UPDATE) {
+            window.__ROM_LANG_SWITCHER_UPDATE(activeLanguage)
+        }
+    })()
+</script>
+
+
+
+
+
+
+
+<main class="section-6293 lang-english" itemscope="" itemtype="https://schema.org/WebPage">
+    <section class="main-top-block main-top-block-4684" id="main-top-block">
+        <div class="container">
+            <div class="bread-h1">
+                <ul class="breadcrumbs styleless">
+	<li><a href="/swiss/english/home/"><span itemprop="name">Home</span></a></li>
+	<li><a href="/swiss/english/marketwatch/market-news/Market-News-and-Research/"><span itemprop="name">Market info</span></a></li>
+	<li><span itemprop="name">Pivot point levels</span></li>
+</ul>
+<script type="application/ld+json" nonce="">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.dukascopy.com/swiss/english/home/"},{"@type":"ListItem","position":2,"name":"Market info","item":"https://www.dukascopy.com/swiss/english/marketwatch/market-news/Market-News-and-Research/"},{"@type":"ListItem","position":3,"name":"Pivot point levels","item":"https://www.dukascopy.com/swiss/english/marketwatch/pivot/"}]}</script>
+                <div class="h1-block slideDownFadeIn shown" id="h1-block">
+                    <h1 itemprop="name">Pivot Point Levels</h1>
+                    <p class="hero-lead p20"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="main-bottom-block parallax-block" id="main-bottom-block">
+        <div class="container">
+            <div class="main-block">
+                <aside class="sidebar-col" id="sidebar-col">
+                    <div class="hidden-xs sidebar-menu block-bottom"><h2>Market info</h2>
+<ul class="styleless unfolding-list with-crosses small-crosses">
+	<li><span class="unfolding-row"><a href="https://widgets.dukascopy.com/en/">Data tools for webmasters</a></span></li>
+	<li><span class="unfolding-row"><a href="https://widgets.dukascopy.com/en/news-feed">Online news</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/online-news-widget/">Online news for webmasters</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/articles/">Articles</a></span></li>
+	<li class="unfolding-item"><span class="unfolding-row"><button class="styleless unfolding-trigger" aria-expanded="false"></button><a href="/swiss/english/marketwatch/market-news/Fundamental-Analysis/">Analytics</a></span>
+<ul class="styleless unfolding-block">
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/market-news/Market-News-and-Research/">Market news and research</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/market-news/Fundamental-Analysis/">Fundamental analysis</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/market-news/Technical-Analysis/">Technical analysis</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/market-news/Stock-Analysis/">Stock analysis</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/market-news/Trade-Pattern-Ideas/">Trade pattern ideas</a></span></li>
+	<li class="unfolding-item"><span class="unfolding-row" style="--sidebar-indent:16px"><button class="styleless unfolding-trigger" aria-expanded="false"></button><a href="/swiss/english/marketwatch/market-news/Trading-Ideas/">Trading ideas</a></span>
+<ul class="styleless unfolding-block">
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/market-news/Trading-Ideas/EUR-USD/">EUR/USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/market-news/Trading-Ideas/GBP-USD/">GBP/USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/market-news/Trading-Ideas/USD-JPY/">USD/JPY</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/market-news/Trading-Ideas/XAU-USD/">XAU/USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/market-news/Trading-Ideas/DUK+/">DUK+</a></span></li>
+</ul>
+</li>
+</ul>
+</li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/charts/">Online charts</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/currency-index/">Currency index</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/cot/">CoT charts</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/sentiment/">SWFX sentiment index</a></span></li>
+	<li class="current"><span class="unfolding-row"><a href="/swiss/english/marketwatch/pivot/">Pivot point levels</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/marketsummary/">Market summary</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/daily-hl-interbank/">Daily highs / lows</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/average-spreads/">Average spreads</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/technical-indicators/">Technical indicators</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/movers-and-shakers-fx/">Movers &amp; shakers forex</a></span></li>
+	<li class="unfolding-item"><span class="unfolding-row"><button class="styleless unfolding-trigger" aria-expanded="false"></button><a href="/swiss/english/marketwatch/calendars/eccalendar/">Calendars</a></span>
+<ul class="styleless unfolding-block">
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/calendars/eccalendar/">Economic calendar</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/calendars/cfd-price-adjustment-calendar/">CFD Adjustment Calendar</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/calendars/cfd-dividends-adjustment-calendar/">CFD dividends adjustment calendar</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/calendars/nationalholidayscalendar/">National Holidays Calendar</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/calendars/interestratescalendar/">Interest Rates Calendar</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/calendars/dividends-calendar/">Dividends Calendar</a></span></li>
+</ul>
+</li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/fx-market-hours/">FX market hours</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/converter/currency-exchange/">Currency exchange</a></span></li>
+	<li class="unfolding-item"><span class="unfolding-row"><button class="styleless unfolding-trigger" aria-expanded="false"></button><a href="/swiss/english/marketwatch/forexcalc/">Forex calculators</a></span>
+<ul class="styleless unfolding-block">
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/forexcalc/forex-calculator/">Forex calculator</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/forexcalc/margin/">Margin Calculator</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:16px"><a href="/swiss/english/marketwatch/forexcalc/overnight-calculator/">Overnight Calculator</a></span></li>
+	<li class="unfolding-item"><span class="unfolding-row" style="--sidebar-indent:16px"><button class="styleless unfolding-trigger" aria-expanded="false"></button><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/">Currency Converter</a></span>
+<ul class="styleless unfolding-block">
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/eur/">Convert EUR to USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/jpy/">Convert JPY to USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/gbp/">Convert GBP to USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/chf/">Convert CHF to USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/cad/">Convert CAD to USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/aud/">Convert AUD to USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/nzd/">Convert NZD to USD</a></span></li>
+	<li><span class="unfolding-row" style="--sidebar-indent:32px"><a href="/swiss/english/marketwatch/forexcalc/forex-currency-converter/usd/">Convert USD to EUR</a></span></li>
+</ul>
+</li>
+</ul>
+</li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/swissforex/">Swiss Forex</a></span></li>
+	<li><span class="unfolding-row"><a href="/swiss/english/marketwatch/trading-breaks-calendar/">Trading breaks calendar</a></span></li>
+</ul>
+</div>
+                    
+                    
+                    <div class="fixed-left-col-block block-top"><section class="quick-demo menu-block">
+    <div class="qd-block form-block">
+        <form method="POST" id="quick-demo-form" class="demo-form qd-form validated-form material light-theme type-1 receiving-data trader-account-active" data-form-type="quick-demo" data-name="demo" data-api="/api/v1/demo/settings?branch=swiss&amp;lang=en" data-handler="https://demo-login.dukascopy.com/api/cabinet/demo" data-selects="{&quot;country&quot;:&quot;demo-country&quot;}" data-banned-text="We regret to inform you that due to regulatory reasons, Dukascopy does not open Live accounts for the residents of the country selected by you." data-japan-text="Note that residents of Japan can apply for account opening only via subsidiary company of Dukascopy Bank&nbsp;SA&nbsp;— Dukascopy Japan&nbsp;K.K. For more details please visit &lt;a href='https://www.dukascopy.jp' target='_blank'&gt;website&lt;/a&gt;" data-autofocus-field-id="demo-firstName" data-engine="idle">
+            <div id="demo-form-block" class="content-block">
+                <h2 class="content-h3">Quick Demo Registration</h2>
+                <input type="hidden" id="demo-phone-code-number" value="0">
+                <input type="hidden" name="phone" class="full-phone-input" data-code-id="demo-phone-code-number" data-number-id="demo-phone">
+                <input type="hidden" name="gmt" id="demo-gmt" value="">
+                <input type="hidden" name="lang" id="demo-lang" value="en">
+                <div class="demo-top-error-block ta-left fz-14" id="demo-top-error-block">
+                    <div class="small-warning">
+                        <div class="text"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="form-input">
+                        <div class="form-group error-parent">
+                            <input type="text" name="firstName" id="demo-firstName" class="with-label required" placeholder=" " data-error-empty="Required field" data-error-invalid="Wrong value">
+                            <label for="demo-firstName">First name</label>
+                            <hr class="focus">
+                            <hr class="error">
+                            <div class="error-text"></div>
+                        </div>
+                    </div>
+                    <div class="form-input">
+                        <div class="form-group error-parent">
+                            <input type="text" name="lastName" id="demo-lastName" class="with-label required" placeholder=" " data-error-empty="Required field" data-error-invalid="Wrong value">
+                            <label for="demo-lastName">Last name</label>
+                            <hr class="focus">
+                            <hr class="error">
+                            <div class="error-text"></div>
+                        </div>
+                    </div>
+                    <div class="form-input">
+                        <div class="form-group error-parent">
+                            <input type="email" name="email" id="demo-email" class="with-label required" placeholder=" " data-error-empty="Required field" data-error-invalid="Wrong value">
+                            <label for="demo-email">E-mail</label>
+                            <hr class="focus">
+                            <hr class="error">
+                            <div class="error-text"></div>
+                        </div>
+                    </div>
+                    <div class="ta-left form-input">
+                        <div class="inline-select qd-phone">
+                            <h5>Phone</h5>
+                            <div class="common-phone-code">
+                                <select name="country" id="demo-country" class="select phone-code-select" data-code-input-id="demo-phone-code-number" data-no_results_text="No results match">
+                                    <option value="NONE">...</option>
+                                </select>
+                            </div>
+                            <div class="form-group error-parent common-phone-number">
+                                <input type="tel" id="demo-phone" class="with-label required" placeholder=" " data-error-empty="Required field" data-error-invalid="Wrong value">
+                                <hr class="focus">
+                                <hr class="error">
+                                <div class="error-text"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="demo-acc-types">
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="demo-jforex" class="acc-type-checkbox" name="traderAccount" value="1" checked="" data-acc-sett-vis-class="trader-account-active" data-ga-id="Jforex">
+                            <label for="demo-jforex">
+                                <span class="checkmark"></span>
+                                <span class="text">JForex</span>
+                            </label>
+                        </div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="demo-mt5" class="acc-type-checkbox" name="mt5Account" value="" data-acc-sett-vis-class="mt5-account-active" data-ga-id="Mt5">
+                            <label for="demo-mt5">
+                                <span class="checkmark"></span>
+                                <span class="text">MT5</span>
+                            </label>
+                        </div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="demo-mt4" class="acc-type-checkbox" name="mt4Account" value="" data-acc-sett-vis-class="mt4-account-active" data-ga-id="Mt4">
+                            <label for="demo-mt4">
+                                <span class="checkmark"></span>
+                                <span class="text">MT4</span>
+                            </label>
+                        </div>
+                                                <div class="form-checkbox">
+                            <input type="checkbox" id="demo-bo" class="acc-type-checkbox" name="binaryAccount" value="" data-acc-sett-vis-class="binary-account-active" data-ga-id="Binary">
+                            <label for="demo-bo">
+                                <span class="checkmark"></span>
+                                <span class="text">Binary</span>
+                            </label>
+                        </div>
+                                            </div>
+                    <div id="demo-captcha-block" class="demo-captcha-block captcha-block">
+                        <img src="" data-src="https://demo-login.dukascopy.com/api/cabinet/captcha?width=200&amp;height=70&amp;textColor=14171E&amp;backColor=FFFFFF" alt="CAPTCHA" id="demo-captcha-img" class="demo-captcha-img captcha-img">
+                        <div class="form-group error-parent">
+                            <input type="hidden" name="captchaUid" id="demo-captcha-id" class="captcha-id" value="">
+                            <input type="text" name="captchaPhrase" id="demo-captchaPhrase" class="with-label captchaPhrase" autocomplete="off" data-error-empty="Required field" data-error-invalid="Wrong value">
+                            <label for="demo-captchaPhrase">CAPTCHA</label>
+                            <hr class="focus">
+                            <hr class="error">
+                            <div class="error-text"></div>
+                        </div>
+                    </div>
+                    <div class="bottom-error-block">
+                        <div class="small-error">
+                            <div class="text"></div>
+                        </div>
+                    </div>
+                    <div class="submit-btn-block with-tooltip to-bottom">
+                        <button type="submit" id="demo-submit" class="dc-btn dc-btn-demo dc-btn-full-width demo-submit submit show-tooltip">
+                            <div class="dc-loader">
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                            <div class="btn-text-block">
+                                <span>Open demo</span>
+                            </div>
+                        </button>
+                        <div class="tooltip ta-left">
+                            <div>
+                                By opening demo you express your desire to be contacted by our represen­tatives both from the Swiss headquarters and our worldwide subsi­diaries, branches and/or represen­tative offices.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="for-ib-tooltip fz-14 disclaimer">
+                        <div class="with-tooltip to-bottom ib-tooltip">
+                            <button type="button" class="show-tooltip">Show Disclaimer</button>
+                            <div class="tooltip ta-left">
+                                <div>
+                                    You hereby agree that your demo account information will be shared with such representatives allowed to take contact with you. You hereby waive the benefit of Swiss banking secrecy in this respect towards the above mentioned persons and entities. Confidentiality of your personal data will be ensured throughout the group, regardless of the location of specific group units.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sending-layer"></div>
+            </div>
+            <div id="demo-success-block" class="success-block" data-gtm-event="demoForm" data-gtm-event-category="quick">
+                <h2 class="content-h3">Success!</h2>
+                <p class="main-text ta-left">Please check your email (%email%) to access your account.</p>
+                <div class="platforms-info">
+                    <div class="platform-info jforex-info">
+                        <div class="logo-block">
+                            <img src="/static/common/images/svg-min/logos/jforex_169x47.svg" alt="JForex">
+                        </div>
+                        <div class="links-block">
+                            <a href="/downloads/bank/jforex/?lang=en" class="dc-btn dc-btn-demo dc-btn-full-width" target="_blank">Start</a>
+                        </div>
+                    </div>
+                    <div class="platform-info mt5-info">
+                        <div class="logo-block">
+                            <img src="/static/common/images/svg-min/logos/metatrader5_237x46.svg" style="max-width: 170px" alt="Metatrader&nbsp;4">
+                        </div>
+                        <div class="links-block">
+                            <a href="/downloads/bank/mt5/?lang=en" class="dc-btn dc-btn-full-width dc-btn-live " target="_blank">Start</a>
+                        </div>
+                    </div>
+                    <div class="platform-info mt4-info">
+                        <div class="logo-block">
+                            <img src="/static/common/images/svg-min/logos/metatrader4_237x46.svg" style="max-width: 170px" alt="Metatrader&nbsp;4">
+                        </div>
+                        <div class="links-block">
+                            <a href="/downloads/bank/mt4/?lang=en" class="dc-btn dc-btn-full-width dc-btn-live " target="_blank">Start</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="demo-error-block" class="error-block">
+                <h2 class="content-h3">Error!</h2>
+                <p class="ta-left">Something went wrong. Please, refresh the page and try one more time.</p>
+            </div>
+            <div id="demo-api-error-block" class="api-error-block">
+                <h2 class="content-h3">Error occured!</h2>
+                <p class="ta-left">Demo Registration is currently unavailable due to technical reasons. Please refresh the page in a few minutes and try again. <br>We apologise for the inconvenience caused.</p>
+            </div>
+        </form>
+    </div>
+</section></div>
+                </aside>
+                <div class="center-col">
+                    <p>Pivot Point Levels widget provides information on reversal, resistance and support levels. There are four methods for computing pivot point levels: Pivot, Woddie, Fibonacci and Camarilla. It is also possible to calculate pivot point levels based on custom input data.</p>
+<p>The Pivot Point strategy includes seven technical levels: three resistance levels, three support levels and the actual pivot point level. The three most important pivot points are Resistance 1, Support 1 and the actual pivot point. If the market opens above the pivot point, then the bias for the day is bullish. If the market opens below the pivot point, then the bias for the day is bearish. By the time the market reaches Resistance 2, Resistance 3 or Support 2, Support 3, the market will already be overbought or oversold and these levels should be used to leave the market rather than enter.</p>
+<div><!--pivot_points_level_code-->
+<div style="overflow-x: auto; -webkit-overflow-scrolling: touch;"><div style="min-width: 780px;"> 
+
+<script type="text/javascript" nonce="">
+  DukascopyApplet = {
+    "type": "pivot_point_levels",
+    "params": {
+      "showHeader": false,
+      "tableBorderColor": "#D92626",
+      "instrument": "EUR/USD",
+      "woodie": true,
+      "fibonacci": true,
+      "camarilla": true,
+      "width": "100%",
+      "height": "350",
+      "lang": "en",
+      "adv": "popup"
+    }
+  };
+</script>
+<script type="text/javascript" src="//freeserv.dukascopy.com/2.0/core.js" nonce=""></script><iframe src="https://freeserv.dukascopy.com/2.0/?path=pivot_point_levels/index&amp;showHeader=false&amp;tableBorderColor=%23D92626&amp;instrument=EUR/USD&amp;woodie=true&amp;fibonacci=true&amp;camarilla=true&amp;width=100%25&amp;height=350&amp;lang=en&amp;adv=popup" border="0" marginwidth="0" marginheight="0" frameborder="0" scrolling="no" width="100%" height="350" cd_frame_id_="2b69c2851af121825175c8c383b3680a"></iframe>
+
+</div>
+</div>
+<!--pivot_points_level_code--></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+
+
+
+
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="awards">
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2026</span>Best Fintech Forex Broker</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2024</span>Best Online Bank Switzerland</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2024</span>Leading Bank Broker Switzerland</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2023</span>The Best Bank Broker</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2023</span>Best Trading Platform</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2022</span>Best For Cryptocurrency Trading in UAE</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2021</span>Best ECN Broker<br>for Beginners</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2020</span>Best Bank Broker</span></a>
+
+            <a itemprop="award" href="/swiss/english/about/awards/"><span><span class="year">2020</span>Best Technical<br>Analysis Platform</span></a>
+
+        </div>
+
+        <div class="footer-nav-top">
+            <div class="item">
+                <span class="p14 w65">About Dukascopy</span>
+                <a href="/swiss/english/about/dukascopy-group/">Dukascopy Group</a>
+                <a href="/swiss/english/about/company-structure/">Company Structure</a>
+                <a href="/swiss/english/about/ournews/">Company News</a>
+                <a href="/swiss/english/about/offices/">Worldwide Offices</a>
+                <a href="/swiss/english/about/financial-reports/">Financial Reports</a>
+                <a href="/swiss/english/about/awards/">Awards</a>
+            </div>
+            <div class="item">
+                <span class="p14 w65">Partners</span>
+                <a href="/swiss/english/ia/wl/white-label/">White Label Program</a>
+                <a href="/swiss/english/ia/wl/wl-prtners/">White Label Partners</a>
+                <a href="/swiss/english/ia/cooperation/">Cooperation with Dukascopy</a>
+                <a href="/swiss/english/ia/classicia/">Business Introducer Program</a>
+                <a href="/swiss/english/ia/external-service-providers/">External Service Providers</a>
+            </div>
+            <div class="item">
+                <span class="p14 w65">Community</span>
+                <a href="/swiss/english/about/reviews/">Reviews</a>
+            </div>
+            <div class="item">
+                <span class="p14 w65">Support</span>
+                <a href="/swiss/english/about/client-protection/">Client Protection</a>
+                <a href="/swiss/english/about/fee-schedule/">Fee Schedule</a>
+                <a href="/swiss/english/about/faq/">FAQ</a>
+                <div class="search-form">
+                    <form action="/swiss/english/search/" method="get" id="footerSearchForm" autocomplete="off">
+                        <input type="text" name="qs" placeholder="Search" id="footer-search" class="search-request required" value="">
+                        <button type="submit">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7.9165 1.66675C11.3683 1.66675 14.1665 4.46497 14.1665 7.91675C14.1665 9.43125 13.6272 10.8194 12.731 11.9011L17.9149 17.085L17.0848 17.9151L11.9009 12.7312C10.8192 13.6274 9.43101 14.1667 7.9165 14.1667C4.46472 14.1667 1.6665 11.3685 1.6665 7.91675C1.6665 4.46497 4.46472 1.66675 7.9165 1.66675ZM7.9165 2.84188C5.11366 2.84188 2.84163 5.1139 2.84163 7.91675C2.84163 10.7196 5.11366 12.9916 7.9165 12.9916C10.7193 12.9916 12.9914 10.7196 12.9914 7.91675C12.9914 5.1139 10.7193 2.84188 7.9165 2.84188Z" fill="black"></path>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="box-socials">
+
+            <a href="/">
+                <svg width="160" height="18" viewBox="0 0 160 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M31.0296 1.40967H25.2002V16.5902H31.0296C35.7508 16.5902 38.6814 13.6813 38.6814 9.00147C38.6814 4.32166 35.7523 1.40967 31.0296 1.40967ZM30.9629 14.5083H28.2127V3.49009H30.9629C33.9163 3.49009 35.6811 5.55079 35.6811 9.00147C35.6811 12.4522 33.9193 14.5129 30.9629 14.5129V14.5098V14.5083Z" fill="#11141A"></path>
+                    <path d="M47.051 17.0106C51.331 17.0106 53.7826 14.8983 53.7826 11.2154V1.40967H50.6958V11.4218C50.6958 13.5902 49.3661 14.8315 47.0465 14.8315C44.7268 14.8315 43.3972 13.5902 43.3972 11.4218V1.40967H40.2998V11.2139C40.2998 14.8421 42.8196 17.0075 47.0419 17.0075L47.048 17.0106H47.051Z" fill="#11141A"></path>
+                    <path d="M92.3699 17.012C96.2359 17.012 98.6344 15.2321 98.6344 12.3686C98.6344 9.99078 97.1911 8.63873 93.9512 7.98622L91.6937 7.54464C89.9638 7.18653 88.8176 6.66149 88.8176 5.24722C88.8176 3.83296 90.0487 3.01202 91.9499 3.01202C94.0194 3.01202 95.2596 3.97864 95.3854 5.67515H98.2387V5.52188C98.0295 2.72826 95.5916 0.989258 91.8741 0.989258C88.8661 0.989258 85.8324 2.36103 85.8324 5.42477C85.8324 8.2882 88.3021 9.38228 90.3701 9.79654L92.6276 10.2487C94.5485 10.6372 95.6583 11.1486 95.6583 12.6008C95.6583 14.053 94.4166 14.9893 92.338 14.9893C90.1488 14.9893 88.7479 13.9726 88.4765 12.1926H85.5762V12.3459C85.7384 15.1759 88.4052 17.012 92.3714 17.012H92.3699Z" fill="#11141A"></path>
+                    <path d="M107.813 0.995328C103.149 0.995328 100.255 4.06513 100.255 9.00292C100.255 13.9407 103.149 17.0105 107.813 17.0105C112.476 17.0105 114.344 14.0272 114.579 11.4703V11.3337H111.758C111.612 12.3261 110.936 14.8117 107.846 14.8117C105.053 14.8117 103.252 12.531 103.252 8.99988C103.252 5.46877 105.055 3.17894 107.846 3.17894C110.44 3.17894 111.53 4.87697 111.698 6.5234H114.525V6.37014C114.379 3.69791 112.247 0.989258 107.814 0.989258V0.995328H107.813Z" fill="#11141A"></path>
+                    <path d="M123.151 0.987793C118.344 0.987793 115.355 4.05911 115.355 8.99993C115.355 13.9408 118.344 17.0121 123.151 17.0121C127.959 17.0121 130.944 13.9408 130.944 8.99993C130.944 4.05911 127.956 0.987793 123.151 0.987793ZM123.151 14.8133C120.218 14.8133 118.394 12.5857 118.394 8.99993C118.394 5.4142 120.218 3.17596 123.151 3.17596C126.085 3.17596 127.919 5.40661 127.919 8.99993C127.919 12.5933 126.093 14.8133 123.151 14.8133Z" fill="#11141A"></path>
+                    <path d="M144.847 5.92717C144.847 3.18514 142.816 1.4082 139.673 1.4082H132.629V16.5888H135.643V10.475H139.673C142.77 10.475 144.847 8.64644 144.847 5.92717ZM135.64 8.38544V3.49015H139.006C140.798 3.49015 141.867 4.40365 141.867 5.93779C141.867 7.47194 140.798 8.38544 139.006 8.38544H135.64Z" fill="#11141A"></path>
+                    <path d="M148.189 1.40967H144.975V1.71468L150.68 10.8695V16.5902H153.695V10.9635L148.189 1.40967Z" fill="#11141A"></path>
+                    <path d="M68.9317 16.2822L62.3593 8.11377L68.7421 1.71923V1.40967H65.3779L59.0936 7.85732H58.7783V1.40967H55.7764V16.5902H58.7783V11.8482L60.4066 10.0622L65.5644 16.5902H68.9317V16.2822Z" fill="#11141A"></path>
+                    <path d="M159.458 1.71771V1.40967H156.353L152.853 7.31255H155.927L159.46 1.71771H159.458Z" fill="#11141A"></path>
+                    <path d="M84.7361 16.2807L80.4152 4.72075H77.6968L79.8663 11.0364H74.9693L78.1698 1.71771V1.40967H75.691L70.1299 16.2822V16.5902H73.1075L74.3052 13.1259H80.5289L81.7312 16.5902H84.7361V16.2807Z" fill="#11141A"></path>
+                    <path d="M18.0015 0H0V18.0015H18.0015V0Z" fill="#FF0000"></path>
+                    <path d="M7.19946 3.60132H10.8004V7.20099H14.3999V10.8019H10.8004V14.4016H7.19946V10.8019H3.59961V7.20099H7.19946V3.60132Z" fill="white"></path>
+                </svg>
+            </a>
+            <nav class="soc-nets">
+                <a class="icon-x" target="_blank" href="https://x.com/DukascopyBankSA" rel="nofollow noopener noreferrer">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22.901 5.15308H26.581L18.541 14.3431L28 26.8461H20.594L14.794 19.2621L8.156 26.8461H4.474L13.074 17.0161L4 5.15408H11.594L16.837 12.0861L22.901 5.15308ZM21.61 24.6441H23.649L10.486 7.24008H8.298L21.61 24.6441Z" fill="#262B36"></path>
+                    </svg>
+                </a>
+
+                <a class="icon-ytb" target="_blank" href="https://www.youtube.com/user/dukascopytv" rel="nofollow noopener noreferrer" data-category="youtube_click">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M27.498 10.1859C27.3624 9.6752 27.095 9.20906 26.7226 8.83419C26.3502 8.45931 25.8858 8.18886 25.376 8.04992C23.505 7.54492 16 7.54492 16 7.54492C16 7.54492 8.495 7.54492 6.623 8.04992C6.11341 8.18911 5.64929 8.45966 5.27708 8.8345C4.90486 9.20935 4.63759 9.67536 4.502 10.1859C4 12.0699 4 15.9999 4 15.9999C4 15.9999 4 19.9299 4.502 21.8139C4.63759 22.3246 4.90498 22.7908 5.27739 23.1657C5.64981 23.5405 6.11418 23.811 6.624 23.9499C8.495 24.4549 16 24.4549 16 24.4549C16 24.4549 23.505 24.4549 25.377 23.9499C25.8869 23.8111 26.3513 23.5407 26.7237 23.1658C27.0961 22.7909 27.3635 22.3247 27.499 21.8139C28 19.9299 28 15.9999 28 15.9999C28 15.9999 28 12.0699 27.498 10.1859ZM13.545 19.5679V12.4319L19.818 15.9999L13.545 19.5679Z" fill="#262B36"></path>
+                    </svg>
+                </a>
+
+                <a class="icon-fb" target="_blank" href="https://www.facebook.com/dukascopy" rel="nofollow noopener noreferrer">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13.101 27.6909V19.7109H10.627V16.0439H13.101V14.4639C13.101 10.3789 14.949 8.48595 18.959 8.48595C19.36 8.48595 19.914 8.52795 20.427 8.58895C20.8112 8.62848 21.1924 8.69363 21.568 8.78395V12.1089C21.3509 12.0887 21.133 12.0767 20.915 12.0729C20.6707 12.0666 20.4264 12.0636 20.182 12.0639C19.475 12.0639 18.923 12.1599 18.507 12.3729C18.2273 12.5133 17.9922 12.7286 17.828 12.9949C17.57 13.4149 17.454 13.9899 17.454 14.7469V16.0439H21.373L20.987 18.1469L20.7 19.7109H17.454V27.9559C23.396 27.2379 28 22.1789 28 16.0439C28 9.41695 22.627 4.04395 16 4.04395C9.373 4.04395 4 9.41695 4 16.0439C4 21.6719 7.874 26.3939 13.101 27.6909Z" fill="#262B36"></path>
+                    </svg>
+                </a>
+
+                <a class="icon-in" target="_blank" href="https://www.linkedin.com/company/dukascopy-bank-sa/" rel="nofollow noopener noreferrer">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24.447 24.452H20.893V18.883C20.893 17.555 20.866 15.846 19.041 15.846C17.188 15.846 16.905 17.291 16.905 18.785V24.452H13.351V13H16.765V14.561H16.811C17.288 13.661 18.448 12.711 20.181 12.711C23.782 12.711 24.448 15.081 24.448 18.166L24.447 24.452ZM9.337 11.433C8.193 11.433 7.274 10.507 7.274 9.368C7.274 8.23 8.194 7.305 9.337 7.305C10.477 7.305 11.401 8.23 11.401 9.368C11.401 10.507 10.476 11.433 9.337 11.433ZM11.119 24.452H7.555V13H11.119V24.452ZM26.225 4H5.771C4.792 4 4 4.774 4 5.729V26.271C4 27.227 4.792 28 5.771 28H26.222C27.2 28 28 27.227 28 26.271V5.729C28 4.774 27.2 4 26.222 4H26.225Z" fill="#262B36"></path>
+                    </svg>
+                </a>
+
+                <a class="icon-rdt" target="_blank" href="https://www.reddit.com/r/DukascopyOfficial/" rel="nofollow noopener noreferrer">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 4C9.373 4 4 9.373 4 16c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C4.775 27.225 5.097 28 5.738 28H16c6.627 0 12 -5.373 12 -12S22.627 4 16 4Zm4.388 3.199c1.104 0 1.999 0.895 1.999 1.999 0 1.105 -0.895 2 -1.999 2 -0.946 0 -1.739 -0.657 -1.947 -1.539v0.002c-1.147 0.162 -2.032 1.15 -2.032 2.341v0.007c1.776 0.067 3.4 0.567 4.686 1.363 0.473 -0.363 1.064 -0.58 1.707 -0.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117 -0.655 2.081 -1.601 2.531 -0.088 3.256 -3.637 5.876 -7.997 5.876 -4.361 0 -7.905 -2.617 -7.998 -5.87 -0.954 -0.447 -1.614 -1.415 -1.614 -2.538 0 -1.548 1.255 -2.802 2.803 -2.802 0.645 0 1.239 0.218 1.712 0.585 1.275 -0.79 2.881 -1.291 4.64 -1.365v-0.01c0 -1.663 1.263 -3.034 2.88 -3.207 0.188 -0.911 0.993 -1.595 1.959 -1.595Zm-8.085 8.376c-0.784 0 -1.459 0.78 -1.506 1.797 -0.047 1.016 0.64 1.429 1.426 1.429 0.786 0 1.371 -0.369 1.418 -1.385 0.047 -1.017 -0.553 -1.841 -1.338 -1.841Zm7.406 0c-0.786 0 -1.385 0.824 -1.338 1.841 0.047 1.017 0.634 1.385 1.418 1.385 0.785 0 1.473 -0.413 1.426 -1.429 -0.046 -1.017 -0.721 -1.797 -1.506 -1.797Zm-3.703 4.013c-0.974 0 -1.907 0.048 -2.77 0.135 -0.147 0.015 -0.241 0.168 -0.183 0.305 0.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47 -0.81 2.953 -1.964 0.057 -0.137 -0.037 -0.29 -0.184 -0.305 -0.863 -0.087 -1.795 -0.135 -2.769 -0.135Z" fill="#262B36"></path>
+                    </svg>
+                </a>
+
+                <a class="icon-ig" target="_blank" href="https://www.instagram.com/dukascopy_swiss_bank/" rel="nofollow noopener noreferrer">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 4C12.74 4 12.333 4.015 11.053 4.072C9.775 4.132 8.905 4.333 8.14 4.63C7.351 4.936 6.681 5.347 6.014 6.014C5.347 6.681 4.935 7.35 4.63 8.14C4.333 8.905 4.131 9.775 4.072 11.053C4.012 12.333 4 12.74 4 16C4 19.26 4.015 19.667 4.072 20.947C4.132 22.224 4.333 23.095 4.63 23.86C4.936 24.648 5.347 25.319 6.014 25.986C6.681 26.652 7.35 27.065 8.14 27.37C8.906 27.666 9.776 27.869 11.053 27.928C12.333 27.988 12.74 28 16 28C19.26 28 19.667 27.985 20.947 27.928C22.224 27.868 23.095 27.666 23.86 27.37C24.648 27.064 25.319 26.652 25.986 25.986C26.652 25.319 27.065 24.651 27.37 23.86C27.666 23.095 27.869 22.224 27.928 20.947C27.988 19.667 28 19.26 28 16C28 12.74 27.985 12.333 27.928 11.053C27.868 9.776 27.666 8.904 27.37 8.14C27.064 7.351 26.652 6.681 25.986 6.014C25.319 5.347 24.651 4.935 23.86 4.63C23.095 4.333 22.224 4.131 20.947 4.072C19.667 4.012 19.26 4 16 4ZM16 6.16C19.203 6.16 19.585 6.176 20.85 6.231C22.02 6.286 22.655 6.48 23.077 6.646C23.639 6.863 24.037 7.123 24.459 7.542C24.878 7.962 25.138 8.361 25.355 8.923C25.519 9.345 25.715 9.98 25.768 11.15C25.825 12.416 25.838 12.796 25.838 16C25.838 19.204 25.823 19.585 25.764 20.85C25.703 22.02 25.508 22.655 25.343 23.077C25.119 23.639 24.864 24.037 24.444 24.459C24.025 24.878 23.62 25.138 23.064 25.355C22.644 25.519 21.999 25.715 20.829 25.768C19.555 25.825 19.18 25.838 15.97 25.838C12.759 25.838 12.384 25.823 11.111 25.764C9.94 25.703 9.295 25.508 8.875 25.343C8.306 25.119 7.915 24.864 7.496 24.444C7.075 24.025 6.806 23.62 6.596 23.064C6.431 22.644 6.237 21.999 6.176 20.829C6.131 19.569 6.115 19.18 6.115 15.985C6.115 12.789 6.131 12.399 6.176 11.124C6.237 9.954 6.431 9.31 6.596 8.89C6.806 8.32 7.075 7.93 7.496 7.509C7.915 7.09 8.306 6.82 8.875 6.611C9.295 6.445 9.926 6.25 11.096 6.19C12.371 6.145 12.746 6.13 15.955 6.13L16 6.16ZM16 9.838C12.595 9.838 9.838 12.598 9.838 16C9.838 19.405 12.598 22.162 16 22.162C19.405 22.162 22.162 19.402 22.162 16C22.162 12.595 19.402 9.838 16 9.838ZM16 20C13.79 20 12 18.21 12 16C12 13.79 13.79 12 16 12C18.21 12 20 13.79 20 16C20 18.21 18.21 20 16 20ZM23.846 9.595C23.846 10.39 23.2 11.035 22.406 11.035C21.611 11.035 20.966 10.389 20.966 9.595C20.966 8.801 21.612 8.156 22.406 8.156C23.199 8.155 23.846 8.801 23.846 9.595Z" fill="#262B36"></path>
+                    </svg>
+                </a>
+
+            </nav>
+        </div>
+
+        <hr>
+
+        <div class="footer-nav-bottom">
+            <div class="lang-switch" data-rom-lang-switch="">
+                <button class="btn outlined s lang-switch__toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="rom-lang-menu-footer" data-rom-lang-toggle="">
+                    <span data-rom-lang-current="">English</span>
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 11.25L5.25 7.5H12.75L9 11.25Z" fill="#11141A"></path>
+                    </svg>
+                </button>
+                
+                <ul class="lang-switch__list" id="rom-lang-menu-footer" role="listbox" data-rom-lang-list="" hidden="">
+                    <li><a data-rom-lang-option="english" href="/swiss/english/marketwatch/pivot/" class="selected" aria-current="true">English</a></li>
+                    <li><a data-rom-lang-option="deutsch" href="/swiss/deutsch/marketwatch/pivot/">Deutsch</a></li>
+                    <li><a data-rom-lang-option="french" href="/swiss/french/marketwatch/pivot/">Français</a></li>
+                    <li><a data-rom-lang-option="it" href="/swiss/it/marketwatch/pivot/">Italiano</a></li>
+                    <li><a data-rom-lang-option="cz" href="/swiss/cz/marketwatch/pivot/">Čeština</a></li>
+                    <li><a data-rom-lang-option="spanish" href="/swiss/spanish/marketwatch/pivot/">Español</a></li>
+                    <li><a data-rom-lang-option="pl" href="/swiss/pl/marketwatch/pivot/">Polski</a></li>
+                    <li><a data-rom-lang-option="pt" href="/swiss/pt/marketwatch/pivot/">Português</a></li>
+                    <li><a data-rom-lang-option="sk" href="/swiss/sk/marketwatch/pivot/">Slovenčina</a></li>
+                    <li><a data-rom-lang-option="russian" href="/swiss/russian/marketwatch/pivot/">Русский</a></li>
+                    <li><a data-rom-lang-option="arabic" href="/swiss/arabic/marketwatch/pivot/">الـعـربـيـة</a></li>
+                    
+                    <li><a href="https://www.dukascopy.jp/">日本語</a></li>
+                    <li><a data-rom-lang-option="chinese" href="/swiss/chinese/marketwatch/pivot/">中文</a></li>
+                </ul>
+            </div>
+
+            <nav class="nav-items">
+                <a href="/swiss/english/legal-pages/important-disclaimer/">Important Disclaimer</a>
+                <a href="/swiss/english/legal-pages/terms-of-use/">Terms &amp; Conditions</a>
+                <a href="/swiss/english/legal-pages/privacy-policy/">Privacy Policy</a>
+                <a href="/swiss/english/legal-pages/cookie-policy/">Cookie policy</a>
+                
+                <a id="open-privacy-settings" href="#" style="display: none;">Privacy Settings</a>
+                <a href="/swiss/english/sitemap/">Site Map</a>
+                <a href="/swiss/english/about/issues/">Report an Issue</a>
+                <button class="btn outlined s" data-contact-modal="">Send us a Message</button>
+
+            </nav>
+        </div>
+
+        <div class="foot-bottom">
+            <div class="first">
+                CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.
+                <br><b>75.14% of retail clients accounts lose money when trading CFDs.<br>
+1.01% of retail clients accounts lost all their margin at the closure of their positions.<br>
+0.21% of retail clients accounts had to deposit funds to offset a negative balance.</b>
+                <br>You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money.
+            </div>
+
+            <p>© 1998-2026 <span>Dukascopy Bank SA</span></p>
+
+            <p>On-line Currency forex trading with Swiss Forex Broker - ECN Forex Brokerage,<br>Managed Forex Accounts, introducing forex brokers, Currency Forex Data Feed and News <br>Currency Forex Trading Platform provided on-line by Dukascopy.com</p>
+
+            <p>All trading related information on the Dukascopy website is not intended to solicit residents of Belgium, Israel, Russian Federation, Turkey, Canada (including Québec) and the UK. In general, this website is not intended to solicit visitors to engage in trading activities. Leveraged margin trading and binary options entail a high risk of losing money rapidly.</p>
+
+            <p>An error correcting system is functioning on our website. If you find a mistake you are able to send us a notification. <br>Simply highlight the error and press Ctrl + Enter and then follow the instructions.</p>
+
+            <p>ICC, Entrance H, Route de Pré-Bois 20, 1215 Geneva 15, Switzerland
+                <br>tel: <a href="tel:+41225550500">+41 22 555 0500</a>
+                <br>fax: <a href="tel:+41227994880">+41 22 799 4880</a></p>
+
+            <p class="d-flex">Offices:
+                <a href="/swiss/english/about/offices/#Geneva">Geneva</a>
+                <a href="/swiss/english/about/offices/#Riga">Riga</a>
+                <a href="/swiss/english/about/offices/#Hong">Hong Kong</a>
+                <a href="/swiss/english/about/offices/#Tokyo">Tokyo</a></p>
+
+            <p class="d-flex">Global:
+                <a href="/swiss/english/home/">Dukascopy Switzerland</a>
+                <a href="/europe/english/home/">Dukascopy Europe</a>
+                <a href="https://www.dukascopy.jp/">Dukascopy Japan</a></p>
+        </div>
+    </div>
+</footer>
+
+<script type="module" nonce="">
+    (async () => {
+        const footerEl = document.querySelector('.site-footer')
+        if (!footerEl) return
+
+        const [{ initLangSwitcher }, translatorModule, { initContactModal }] = await Promise.all([
+            versionedImport('/static/common/js/components/langSwitcher.js'),
+            versionedImport('/static/common/js/components/translator.js'),
+            versionedImport('/static/common/js/components/contactModal.js')
+        ])
+
+        const { buildLanguageUrl, getActiveLanguage, getLanguageLabel } = translatorModule
+
+        const registerLangInstances = (instances) => {
+            if (!instances.length) return
+            window.__ROM_LANG_SWITCHERS = window.__ROM_LANG_SWITCHERS || []
+            window.__ROM_LANG_SWITCHERS.push(...instances)
+            window.__ROM_LANG_SWITCHER_UPDATE = (activeLanguage) => {
+                window.__ROM_LANG_SWITCHERS.forEach(instance => instance?.update?.(activeLanguage))
+            }
+        }
+
+        const switchers = footerEl.querySelectorAll('[data-rom-lang-switch]')
+        if (switchers.length) {
+            const instances = []
+            switchers.forEach((switcher) => {
+                const instance = initLangSwitcher(switcher, {
+                    instance: 'swiss',
+                    basePath: '/swiss',
+                    buildLanguageUrl,
+                    getActiveLanguage,
+                    getLanguageShortLabel: getLanguageLabel
+                })
+                if (instance) instances.push(instance)
+            })
+            registerLangInstances(instances)
+        }
+
+        const contactTrigger = footerEl.querySelector('[data-contact-modal]')
+        if (contactTrigger) {
+            const langCode = (getActiveLanguage().code || 'en')
+            initContactModal(contactTrigger, {
+                iframeUrl: `/forms/contact?mob=0&b=swiss&lang=${langCode}`
+            })
+        }
+
+        const activeLanguage = getActiveLanguage()
+        if (window.__ROM_LANG_SWITCHER_UPDATE) {
+            window.__ROM_LANG_SWITCHER_UPDATE(activeLanguage)
+        }
+    })()
+</script>
+
+
+
+
+
+<link rel="stylesheet" href="/static/common/css/components/cookie-notice.min.css?c=5.0.49">
+<div id="cookiesMsg" class="cookie-msg plc-holder-cookie-msg is-visible" data-cookie-notice="" data-branch-code="sw" data-cookie-name="cookiepolicy" data-days="365" data-ios-days="152">
+    <div class="container">
+        <div class="cookie-msg__layout">
+            <p class="cookie-msg__text">We use cookies to give you the best possible browsing experience. By continuing to use the website, you consent to the use of cookies. You may withdraw your consent at any time - see our <a href="https://www.dukascopy.com/swiss/english/legal-pages/cookie-policy/" class="cookies-link">Cookie Policy</a> for further details.</p>
+            <button type="button" id="acceptBtn" class="cookie-msg__btn btn pink" data-cookie-notice-accept="">Agree</button>
+            <button type="button" id="closeBtn" class="styleless dialog-close" data-cookie-notice-close="" aria-label="Close"></button>
+        </div>
+    </div>
+</div>
+
+
+
+<div style="display: none;">
+    
+    <!-- Block uses for EU and SWISS in bottom -->
+<style>
+    .forseRed a {
+        color: #d92626!important;
+    }
+</style>
+<script data-custom1="to-head" nonce="">
+
+// Fix MAIN SLIDER
+function observeSliderClassChanges() {
+  const slider = document.querySelector(".topHomeSlider");
+  const linkBar = document.querySelector(".table-market-foot");
+
+  if (!slider || !linkBar) {
+    return;
+  }
+
+  let currentSlide = slider.className;
+  if (currentSlide.includes("sl1")) {
+    linkBar.classList.add("forseRed");
+  }
+
+  const callback = function(mutationsList) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === "attributes" && mutation.attributeName === "class") {
+        const currentClass = slider.className;
+        if (currentClass.includes("sl1")) {
+          linkBar.classList.add("forseRed");
+        } else {
+          linkBar.classList.remove("forseRed");
+        }
+      }
+    }
+  };
+
+  const observer = new MutationObserver(callback);
+  observer.observe(slider, { attributes: true });
+}
+observeSliderClassChanges();
+
+</script>
+</div>
+
+
+<script type="module" src="/static/common/js/components/components-loader.js?v=5.0.49" nonce=""></script>
+
+
+
+<script type="text/javascript" id="" charset="">(function(){if(!window.__dukaLinksInitDone&&(window.__dukaLinksInitDone=!0,typeof window.dataLayer!=="undefined"&&window.dataLayer&&window.dataLayer.push)){var e=[{selector:"#app \x3e div \x3e div.text-center.w__layout.q-pa-md \x3e p.text-grey-5",eventCategory:"twitter_click"},{selector:'a[href*\x3d"https://www.dukascopy.bank/open-account"]',eventCategory:"mca_open_click"},{selector:'a[href*\x3d"https://live-login.dukascopy.com/rto3"]',eventCategory:"trading_open_click"},{selector:'a[href*\x3d"/swiss/"][href*\x3d"/forex/demo-fx-account"]',
+eventCategory:"demo_open_click"},{selector:'a[href*\x3d"https://www.dukascopy.com/swiss/"][href*\x3d"/forex/dealstation"]',eventCategory:"jf_platform_click"},{selector:'a[href*\x3d"https://www.dukascopy.com/swiss/"][href*\x3d"/forex/dealstation/#MT4Platform"]',eventCategory:"mt4_platform_click"},{selector:'a[href*\x3d"https://www.dukascopy.com/swiss/english/binary-options/trading-platforms/"]',eventCategory:"binary_platform_click"},{selector:'a[href\x3d"https://demo-login.dukascopy.com/binary/"]',
+eventCategory:"binary_demo_click",eventLabel:"desktop"},{selector:'a[href\x3d"https://login.dukascopy.com/binary/"]',eventCategory:"binary_live_click",eventLabel:"desktop"},{selector:'a[href\x3d"https://demo-login.dukascopy.com/binary/mobile/"]',eventCategory:"binary_demo_click",eventLabel:"mobile"},{selector:'a[href\x3d"https://login.dukascopy.com/binary/mobile/"]',eventCategory:"binary_live_click",eventLabel:"mobile"},{selector:'a[href*\x3d"https://platform.dukascopy.com/jforex4-installer/JForex4"]',
+eventCategory:"jf_desktop_download"},{selector:'a[href\x3d"https://demo-login.dukascopy.com/web-platform/"]',eventCategory:"jf_web_demo_click"},{selector:'a[href\x3d"https://login.dukascopy.com/web-platform/"]',eventCategory:"jf_web_live_click"},{selector:'a[href\x3d"https://www.dukascopy.online/pltfrm/mob-app/apple/"]',eventCategory:"jf_mobile_download",eventLabel:"ios_iphone"},{selector:'a[href\x3d"https://apps.apple.com/us/app/jforex-hd/id426670353"]',eventCategory:"jf_mobile_download",eventLabel:"ios_ipad"},
+{selector:'a[href*\x3d"https://play.google.com/store/apps/details?id\x3dcom.dukascopy.platform"]',eventCategory:"jf_mobile_download",eventLabel:"android"},{selector:'a[href*\x3d"https://download.mql5.com/cdn/web"][href*\x3d"/mt4/"]',eventCategory:"mt4_desktop_download"},{selector:'a[href*\x3d"https://download.mql5.com/cdn/mobile/mt4/ios"]',eventCategory:"mt4_mobile_download",eventLabel:"ios"},{selector:'a[href*\x3d"https://download.mql5.com/cdn/mobile/mt4/android"]',eventCategory:"mt4_mobile_download",
+eventLabel:"android"},{selector:'a[href\x3d"https://twitter.com/DukascopyBankSA"]',eventCategory:"twitter_click"},{selector:'a[href\x3d"https://www.youtube.com/user/dukascopytv"]',eventCategory:"youtube_click"},{selector:'a[href\x3d"http://www.facebook.com/dukascopy"]',eventCategory:"facebook_click"},{selector:'a[href\x3d"http://weibo.com/DukascopySA"]',eventCategory:"weibo_click"}],f,g;for(f=0;f<e.length;f++){var h=document.querySelectorAll(e[f].selector);if(h&&h.length>0)for(g=0;g<h.length;g++){var q=
+e[f].eventCategory,r=e[f].eventLabel;q&&h[g].setAttribute("data-category",q);r&&h[g].setAttribute("data-label",r);h[g].addEventListener("click",function(a){var b=this.getAttribute("data-category");a=this.getAttribute("data-label");b&&(b={event:"GA_Event",eventCategory:b},a&&(b.eventLabel=a),window.dataLayer.push(b))})}}var m=null,t=null,c=-1,n=null,d="mcaNF_";document.location.href.indexOf("mca")>-1&&setInterval(function(){var a=document.querySelector('a[href*\x3d"/open-mca-account/"]');if(a){if(a.getAttribute("GTM-CLICK")===
+"true")return;a.setAttribute("GTM-CLICK","true");a.addEventListener("click",function(){dataLayer.push({event:"GA_Event",eventCategory:d+"final_step"});dataLayer.push({event:"GA_Event",eventCategory:d+"All",eventLabel:"final_step"})})}if(m==null){if(typeof sessionStorage==="undefined")return;for(a=0;a<sessionStorage.length;a++){var b=sessionStorage.key(a);if(b&&b.indexOf("-form")>-1){m=b;break}}}if(m==null)n!=="NO MCA KEY"&&(console.log("NO MCA KEY - captcha_page"),n="NO MCA KEY",dataLayer.push({event:"GA_Event",
+eventCategory:d+"captcha_page"}),dataLayer.push({event:"GA_Event",eventCategory:d+"All",eventLabel:"captcha_page"}));else if(a=sessionStorage.getItem(m)){try{var k=JSON.parse(a)}catch(v){return}if(k&&k.hasOwnProperty("completedSteps")){for(a=0;a<k.completedSteps.length;a++)k.completedSteps[a]>c&&(c=k.completedSteps[a]);t!==c&&(t=c,console.log("NEED REPORT:",c),dataLayer.push({event:"GA_Event",eventCategory:d+"step"+(c===-1?"_init":c)}),dataLayer.push({event:"GA_Event",eventCategory:d+"All",eventLabel:"step"+
+(c===-1?"_init":c)}))}else n!=="NO COMPLETED STEPS"&&(console.log("NO COMPLETED STEPS"),n="NO COMPLETED STEPS",dataLayer.push({event:"GA_Event",eventCategory:d+"init_step"}),dataLayer.push({event:"GA_Event",eventCategory:d+"All",eventLabel:"init_step"}))}},1E3);e=document.querySelector('form[data-api*\x3d"demo"]');var u=!1,p="landingPage",l="swiss";if(e){document.location.href.indexOf("dukascopy.jp")>-1&&(l="japan");typeof sectionId!=="undefined"&&(l="swiss",p=sectionId==5319?"mainDemoPage":"quickDemoForm");
+if(document.location.href.indexOf("/eu/")>-1||document.location.href.indexOf("/europe/")>-1)l="europe";e.addEventListener("click",function(){u||(u=!0,console.log("## demo_form_start "+l+" "+p),dataLayer.push({event:"GA_Event",eventCategory:"demo_form_first_click",eventAction:l,eventLabel:p}))})}}})();</script></body></html>

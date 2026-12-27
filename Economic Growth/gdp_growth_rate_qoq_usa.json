@@ -1,0 +1,519 @@
+{
+ "country": "USA",
+ "match": {
+  "Mar 2020": {
+   "TradingView (Flash)": -4.8,
+   "TradingView (Final)": -5.0,
+   "used": -5.0,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2020": {
+   "TradingView (Flash)": -32.9,
+   "TradingView (Final)": -31.4,
+   "used": -31.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2020": {
+   "TradingView (Flash)": 33.1,
+   "TradingView (Final)": 33.4,
+   "used": 33.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2020": {
+   "TradingView (Flash)": 4.0,
+   "TradingView (Final)": 4.3,
+   "used": 4.3,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2021": {
+   "TradingView (Flash)": 6.4,
+   "TradingView (Final)": 6.3,
+   "used": 6.3,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2021": {
+   "TradingView (Flash)": 6.5,
+   "TradingView (Final)": 6.7,
+   "used": 6.7,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2021": {
+   "TradingView (Flash)": 2.0,
+   "TradingView (Final)": 2.3,
+   "used": 2.3,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2021": {
+   "TradingView (Flash)": 6.9,
+   "TradingView (Final)": 6.9,
+   "used": 6.9,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2022": {
+   "TradingView (Flash)": -1.4,
+   "TradingView (Final)": -1.6,
+   "used": -1.6,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2022": {
+   "TradingView (Flash)": -0.9,
+   "TradingView (Final)": -0.6,
+   "used": -0.6,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2022": {
+   "TradingView (Flash)": 2.6,
+   "TradingView (Final)": 3.2,
+   "used": 3.2,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2022": {
+   "TradingView (Flash)": 2.9,
+   "TradingView (Final)": 2.6,
+   "used": 2.6,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2023": {
+   "TradingView (Flash)": 1.1,
+   "TradingView (Final)": 2.0,
+   "used": 2.0,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2023": {
+   "TradingView (Flash)": 2.4,
+   "TradingView (Final)": 2.1,
+   "used": 2.1,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2023": {
+   "TradingView (Flash)": 4.9,
+   "TradingView (Final)": 4.9,
+   "used": 4.9,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2023": {
+   "TradingView (Flash)": 3.3,
+   "TradingView (Final)": 3.4,
+   "used": 3.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2024": {
+   "TradingView (Flash)": 1.6,
+   "TradingView (Final)": 1.4,
+   "used": 1.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2024": {
+   "TradingView (Flash)": 2.8,
+   "TradingView (Final)": 3.0,
+   "used": 3.0,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2024": {
+   "TradingView (Flash)": 2.8,
+   "TradingView (Final)": 3.1,
+   "used": 3.1,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2024": {
+   "TradingView (Flash)": 2.3,
+   "TradingView (Final)": 2.4,
+   "used": 2.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2025": {
+   "TradingView (Flash)": -0.3,
+   "TradingView (Final)": -0.5,
+   "used": -0.5,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2025": {
+   "TradingView (Flash)": 3.0,
+   "TradingView (Final)": 3.8,
+   "used": 3.8,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2025": {
+   "TradingView (Flash)": 4.3,
+   "TradingView (Final)": 4.4,
+   "used": 4.4,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Dec 2025": {
+   "TradingView (Flash)": 1.4,
+   "TradingView (Final)": 0.5,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Mar 2026": {
+   "TradingView (Flash)": 2.0,
+   "TradingView (Final)": 2.1,
+   "used": 2.1,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Jun 2026": {
+   "TradingView (Flash)": 1.5,
+   "TradingView (Final)": 2.2,
+   "used": 2.2,
+   "used_from": "TradingView (Final)",
+   "status": "single source",
+   "stage": "Final"
+  },
+  "Sep 2026": {
+   "TradingView (Flash)": 3.4,
+   "TradingView (Final)": 4.3,
+   "Revised release": 4.3,
+   "Trading Economics (Flash)": 4.3,
+   "Trading Economics (Final)": 4.3,
+   "used": 4.3,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  }
+ },
+ "sources": {
+  "TradingView (Flash)": {
+   "Mar 2020": [
+    -4.8,
+    -4.0
+   ],
+   "Jun 2020": [
+    -32.9,
+    -34.1
+   ],
+   "Sep 2020": [
+    33.1,
+    31.0
+   ],
+   "Dec 2020": [
+    4.0,
+    4.0
+   ],
+   "Mar 2021": [
+    6.4,
+    6.1
+   ],
+   "Jun 2021": [
+    6.5,
+    8.5
+   ],
+   "Sep 2021": [
+    2.0,
+    2.7
+   ],
+   "Dec 2021": [
+    6.9,
+    5.5
+   ],
+   "Mar 2022": [
+    -1.4,
+    1.1
+   ],
+   "Jun 2022": [
+    -0.9,
+    0.5
+   ],
+   "Sep 2022": [
+    2.6,
+    2.4
+   ],
+   "Dec 2022": [
+    2.9,
+    2.6
+   ],
+   "Mar 2023": [
+    1.1,
+    2.0
+   ],
+   "Jun 2023": [
+    2.4,
+    1.8
+   ],
+   "Sep 2023": [
+    4.9,
+    4.3
+   ],
+   "Dec 2023": [
+    3.3,
+    2.0
+   ],
+   "Mar 2024": [
+    1.6,
+    2.4
+   ],
+   "Jun 2024": [
+    2.8,
+    2.0
+   ],
+   "Sep 2024": [
+    2.8,
+    3.0
+   ],
+   "Dec 2024": [
+    2.3,
+    2.6
+   ],
+   "Mar 2025": [
+    -0.3,
+    0.3
+   ],
+   "Jun 2025": [
+    3.0,
+    2.4
+   ],
+   "Sep 2025": [
+    4.3,
+    3.3
+   ],
+   "Dec 2025": [
+    1.4,
+    3.0
+   ],
+   "Mar 2026": [
+    2.0,
+    2.3
+   ],
+   "Jun 2026": [
+    1.5,
+    2.1
+   ],
+   "Sep 2026": [
+    3.4,
+    3.2
+   ]
+  },
+  "TradingView (Final)": {
+   "Mar 2020": [
+    -5.0,
+    -5.0
+   ],
+   "Jun 2020": [
+    -31.4,
+    -31.7
+   ],
+   "Sep 2020": [
+    33.4,
+    33.1
+   ],
+   "Dec 2020": [
+    4.3,
+    4.1
+   ],
+   "Mar 2021": [
+    6.3,
+    6.4
+   ],
+   "Jun 2021": [
+    6.7,
+    6.6
+   ],
+   "Sep 2021": [
+    2.3,
+    2.1
+   ],
+   "Dec 2021": [
+    6.9,
+    7.1
+   ],
+   "Mar 2022": [
+    -1.6,
+    -1.5
+   ],
+   "Jun 2022": [
+    -0.6,
+    -0.6
+   ],
+   "Sep 2022": [
+    3.2,
+    2.9
+   ],
+   "Dec 2022": [
+    2.6,
+    2.7
+   ],
+   "Mar 2023": [
+    2.0,
+    1.4
+   ],
+   "Jun 2023": [
+    2.1,
+    2.1
+   ],
+   "Sep 2023": [
+    4.9,
+    5.2
+   ],
+   "Dec 2023": [
+    3.4,
+    3.2
+   ],
+   "Mar 2024": [
+    1.4,
+    1.3
+   ],
+   "Jun 2024": [
+    3.0,
+    3.0
+   ],
+   "Sep 2024": [
+    3.1,
+    2.8
+   ],
+   "Dec 2024": [
+    2.4,
+    2.3
+   ],
+   "Mar 2025": [
+    -0.5,
+    -0.2
+   ],
+   "Jun 2025": [
+    3.8,
+    3.3
+   ],
+   "Sep 2025": [
+    4.4,
+    4.3
+   ],
+   "Dec 2025": [
+    0.5,
+    0.7
+   ],
+   "Mar 2026": [
+    2.1,
+    1.6
+   ],
+   "Jun 2026": [
+    2.2,
+    1.5
+   ],
+   "Sep 2026": [
+    4.3,
+    4.3
+   ]
+  },
+  "Official": {},
+  "Revised release": {
+   "Sep 2026": [
+    4.3,
+    4.3
+   ]
+  },
+  "Trading Economics (Flash)": {
+   "Sep 2026": [
+    4.3,
+    3.5
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  },
+  "Trading Economics (Final)": {
+   "Sep 2026": [
+    4.3,
+    4.3
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1798303023.9632123,
+   "Official": 1798296049.6692183,
+   "te_at": "2026-12-23T21:52"
+  },
+  "errors": {},
+  "dates": {
+   "latest": "2026-12-23",
+   "next": null,
+   "te_latest": "2026-12-23",
+   "te_next": "2027-01-28"
+  },
+  "prev": {
+   "Sep 2026": 2.2,
+   "Dec 2026": 4.3
+  },
+  "summary": "The US economy expanded an annualized 4.3% in Q3 2026, the same as in the second estimate, and the fastest growth rate in three years. Upward revisions to investment and exports were offset by a downward revision to consumer spending. Private domestic investment rose 22.8% (vs 22.4% in the second estimate) amid strong investment in AI. Equipment soared 22% (vs 21.8%) and structures increased 10.2% (vs 9.5%) while intellectual property products rose less than expected by 11.5% (vs 13.6%), mostly led by software. Private inventories also added 1.82 pp to the growth (vs 1.64 pp). On the other hand, personal consumption was revised down (3.9% vs 4.2%), led by services (3.6% vs 3.9%). The government sector jumped 5.6%, slightly less than 5.7%, led by sales of crude oil from the Strategic Reserve. Residential investment fell more than anticipated (-4.3% vs -3.4%) and net trade also weighed down as exports shrank 5.1% (vs -5.4%) and imports increased 18.9% (vs 19.2%). source: U.S. Bureau of Economic Analysis",
+  "prev_tv": {
+   "Mar 2020": 2.1,
+   "Jun 2020": -5.0,
+   "Sep 2020": -31.4,
+   "Dec 2020": 33.4,
+   "Mar 2021": 4.3,
+   "Jun 2021": 6.3,
+   "Sep 2021": 6.7,
+   "Dec 2021": 2.3,
+   "Mar 2022": 6.9,
+   "Jun 2022": -1.6,
+   "Sep 2022": -0.6,
+   "Dec 2022": 3.2,
+   "Mar 2023": 2.6,
+   "Jun 2023": 2.0,
+   "Sep 2023": 2.1,
+   "Dec 2023": 4.9,
+   "Mar 2024": 3.4,
+   "Jun 2024": 1.4,
+   "Sep 2024": 3.0,
+   "Dec 2024": 3.1,
+   "Mar 2025": 2.4,
+   "Jun 2025": -0.5,
+   "Sep 2025": 3.8,
+   "Dec 2025": 4.4,
+   "Mar 2026": 0.5,
+   "Jun 2026": 2.1,
+   "Sep 2026": 2.2
+  }
+ }
+}

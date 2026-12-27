@@ -1,0 +1,47 @@
+{
+  "source": "Australian Bureau of Statistics (ABS), All groups CPI and Trimmed mean, Australia, annual movement (%)",
+  "labels": [
+    "Oct-25",
+    "Nov-25",
+    "Dec-25",
+    "Jan-26",
+    "Feb-26",
+    "Mar-26",
+    "Apr-26",
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Aug-26",
+    "Sep-26"
+  ],
+  "cpi_values": [
+    3.8,
+    3.4,
+    3.8,
+    3.8,
+    3.7,
+    4.6,
+    4.2,
+    4.0,
+    3.8,
+    3.5,
+    4.0,
+    4.3
+  ],
+  "trimmed_mean_values": [
+    3.3,
+    3.2,
+    3.3,
+    3.3,
+    3.3,
+    3.3,
+    3.3,
+    3.5,
+    3.6,
+    3.6,
+    3.5,
+    3.6
+  ],
+  "source_url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+  "last_updated": "2026-11-11 07:44"
+}

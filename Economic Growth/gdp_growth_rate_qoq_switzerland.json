@@ -1,0 +1,533 @@
+{
+ "country": "Switzerland",
+ "match": {
+  "Mar 2020": {
+   "TradingView (Final)": -1.2,
+   "FRED": -1.17,
+   "used": -1.2,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Jun 2020": {
+   "TradingView (Final)": -6.3,
+   "FRED": -6.35,
+   "used": -6.3,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Sep 2020": {
+   "TradingView (Final)": 6.1,
+   "FRED": 6.14,
+   "used": 6.1,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Dec 2020": {
+   "TradingView (Final)": 0.9,
+   "FRED": 0.93,
+   "used": 0.9,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Mar 2021": {
+   "TradingView (Final)": 0.7,
+   "FRED": 0.69,
+   "used": 0.7,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Jun 2021": {
+   "TradingView (Final)": 2.7,
+   "FRED": 2.7,
+   "used": 2.7,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Sep 2021": {
+   "TradingView (Final)": 2.2,
+   "FRED": 2.17,
+   "used": 2.2,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Dec 2021": {
+   "TradingView (Final)": 0.8,
+   "FRED": 0.79,
+   "used": 0.8,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Mar 2022": {
+   "TradingView (Final)": 0.2,
+   "FRED": 0.25,
+   "used": 0.2,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Jun 2022": {
+   "TradingView (Final)": 0.8,
+   "FRED": 0.84,
+   "used": 0.8,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Sep 2022": {
+   "TradingView (Final)": 0.6,
+   "FRED": 0.59,
+   "used": 0.6,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Dec 2022": {
+   "TradingView (Final)": 0.2,
+   "FRED": 0.18,
+   "used": 0.2,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Mar 2023": {
+   "TradingView (Final)": 0.4,
+   "FRED": 0.36,
+   "used": 0.4,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Jun 2023": {
+   "TradingView (Final)": -0.3,
+   "FRED": -0.34,
+   "used": -0.3,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Sep 2023": {
+   "TradingView (Final)": 0.3,
+   "FRED": 0.34,
+   "used": 0.3,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Dec 2023": {
+   "TradingView (Final)": 0.6,
+   "FRED": 0.56,
+   "used": 0.6,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Mar 2024": {
+   "TradingView (Final)": 0.0,
+   "FRED": -0.02,
+   "used": 0.0,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Jun 2024": {
+   "TradingView (Final)": 0.9,
+   "TradingView (Flash)": 0.5,
+   "FRED": 0.9,
+   "used": 0.9,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Sep 2024": {
+   "TradingView (Final)": 0.5,
+   "TradingView (Flash)": 0.2,
+   "FRED": 0.5,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Dec 2024": {
+   "TradingView (Final)": 0.4,
+   "TradingView (Flash)": 0.4,
+   "FRED": 0.39,
+   "used": 0.4,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Mar 2025": {
+   "TradingView (Final)": 0.9,
+   "TradingView (Flash)": 0.7,
+   "FRED": 0.94,
+   "used": 0.9,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Jun 2025": {
+   "TradingView (Final)": 0.0,
+   "TradingView (Flash)": 0.1,
+   "FRED": -0.02,
+   "used": 0.0,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Sep 2025": {
+   "TradingView (Final)": -0.4,
+   "TradingView (Flash)": -0.5,
+   "FRED": -0.41,
+   "used": -0.4,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Dec 2025": {
+   "TradingView (Final)": 0.5,
+   "TradingView (Flash)": 0.2,
+   "FRED": 0.52,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "match",
+   "stage": "Final"
+  },
+  "Mar 2026": {
+   "TradingView (Final)": 0.5,
+   "TradingView (Flash)": 0.5,
+   "FRED": 0.63,
+   "used": 0.5,
+   "used_from": "TradingView (Final)",
+   "status": "differ",
+   "stage": "Final"
+  },
+  "Jun 2026": {
+   "TradingView (Final)": 1.7,
+   "TradingView (Flash)": 1.5,
+   "FRED": 1.88,
+   "used": 1.7,
+   "used_from": "TradingView (Final)",
+   "status": "differ",
+   "stage": "Final"
+  },
+  "Sep 2026": {
+   "TradingView (Final)": -0.1,
+   "TradingView (Flash)": 0.2,
+   "Trading Economics (Flash)": 0.2,
+   "Trading Economics (Final)": 0.2,
+   "used": 0.2,
+   "used_from": "Trading Economics (Final)",
+   "status": "differ",
+   "stage": "Final"
+  }
+ },
+ "sources": {
+  "TradingView (Final)": {
+   "Mar 2020": [
+    -1.2,
+    -2.0
+   ],
+   "Jun 2020": [
+    -6.3,
+    -8.6
+   ],
+   "Sep 2020": [
+    6.1,
+    5.9
+   ],
+   "Dec 2020": [
+    0.9,
+    0.0
+   ],
+   "Mar 2021": [
+    0.7,
+    -0.5
+   ],
+   "Jun 2021": [
+    2.7,
+    2.0
+   ],
+   "Sep 2021": [
+    2.2,
+    2.0
+   ],
+   "Dec 2021": [
+    0.8,
+    0.4
+   ],
+   "Mar 2022": [
+    0.2,
+    0.3
+   ],
+   "Jun 2022": [
+    0.8,
+    0.4
+   ],
+   "Sep 2022": [
+    0.6,
+    0.3
+   ],
+   "Dec 2022": [
+    0.2,
+    0.1
+   ],
+   "Mar 2023": [
+    0.4,
+    0.1
+   ],
+   "Jun 2023": [
+    -0.3,
+    0.1
+   ],
+   "Sep 2023": [
+    0.3,
+    0.1
+   ],
+   "Dec 2023": [
+    0.6,
+    0.1
+   ],
+   "Mar 2024": [
+    0.0,
+    0.3
+   ],
+   "Jun 2024": [
+    0.9,
+    0.5
+   ],
+   "Sep 2024": [
+    0.5,
+    0.4
+   ],
+   "Dec 2024": [
+    0.4,
+    0.2
+   ],
+   "Mar 2025": [
+    0.9,
+    0.4
+   ],
+   "Jun 2025": [
+    0.0,
+    0.1
+   ],
+   "Sep 2025": [
+    -0.4,
+    -0.4
+   ],
+   "Dec 2025": [
+    0.5,
+    0.2
+   ],
+   "Mar 2026": [
+    0.5,
+    0.6
+   ],
+   "Jun 2026": [
+    1.7,
+    1.6
+   ],
+   "Sep 2026": [
+    -0.1,
+    0.2
+   ]
+  },
+  "TradingView (Flash)": {
+   "Jun 2024": [
+    0.5,
+    null
+   ],
+   "Sep 2024": [
+    0.2,
+    null
+   ],
+   "Dec 2024": [
+    0.4,
+    null
+   ],
+   "Mar 2025": [
+    0.7,
+    null
+   ],
+   "Jun 2025": [
+    0.1,
+    null
+   ],
+   "Sep 2025": [
+    -0.5,
+    null
+   ],
+   "Dec 2025": [
+    0.2,
+    null
+   ],
+   "Mar 2026": [
+    0.5,
+    null
+   ],
+   "Jun 2026": [
+    1.5,
+    null
+   ],
+   "Sep 2026": [
+    0.2,
+    null
+   ]
+  },
+  "FRED": {
+   "Mar 2020": [
+    -1.17,
+    null
+   ],
+   "Jun 2020": [
+    -6.35,
+    null
+   ],
+   "Sep 2020": [
+    6.14,
+    null
+   ],
+   "Dec 2020": [
+    0.93,
+    null
+   ],
+   "Mar 2021": [
+    0.69,
+    null
+   ],
+   "Jun 2021": [
+    2.7,
+    null
+   ],
+   "Sep 2021": [
+    2.17,
+    null
+   ],
+   "Dec 2021": [
+    0.79,
+    null
+   ],
+   "Mar 2022": [
+    0.25,
+    null
+   ],
+   "Jun 2022": [
+    0.84,
+    null
+   ],
+   "Sep 2022": [
+    0.59,
+    null
+   ],
+   "Dec 2022": [
+    0.18,
+    null
+   ],
+   "Mar 2023": [
+    0.36,
+    null
+   ],
+   "Jun 2023": [
+    -0.34,
+    null
+   ],
+   "Sep 2023": [
+    0.34,
+    null
+   ],
+   "Dec 2023": [
+    0.56,
+    null
+   ],
+   "Mar 2024": [
+    -0.02,
+    null
+   ],
+   "Jun 2024": [
+    0.9,
+    null
+   ],
+   "Sep 2024": [
+    0.5,
+    null
+   ],
+   "Dec 2024": [
+    0.39,
+    null
+   ],
+   "Mar 2025": [
+    0.94,
+    null
+   ],
+   "Jun 2025": [
+    -0.02,
+    null
+   ],
+   "Sep 2025": [
+    -0.41,
+    null
+   ],
+   "Dec 2025": [
+    0.52,
+    null
+   ],
+   "Mar 2026": [
+    0.63,
+    null
+   ],
+   "Jun 2026": [
+    1.88,
+    null
+   ]
+  },
+  "Official": {},
+  "Trading Economics (Flash)": {
+   "Sep 2026": [
+    0.2,
+    0.7
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  },
+  "Trading Economics (Final)": {
+   "Sep 2026": [
+    0.2,
+    0.2
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797672205.3823342,
+   "FRED": 1797672205.3823342,
+   "Official": 1797672205.3823342,
+   "te_at": "2026-12-19T12:24"
+  },
+  "errors": {
+   "FRED": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQCH&cosd=2018-12-01"
+  },
+  "dates": {
+   "latest": "2026-11-30",
+   "next": null,
+   "te_latest": "2026-11-30",
+   "te_next": "2027-02-16"
+  },
+  "prev": {
+   "Sep 2026": 1.3,
+   "Dec 2026": 0.2
+  },
+  "summary": "Switzerland\u2019s GDP grew by 0.2% quarter-on-quarter in Q3 2026, in line with the flash estimate, following a downwardly revised 1.3% expansion in Q2, which was the strongest quarterly growth since 2021. Growth was primarily driven by the industrial sector, with manufacturing outside chemicals and pharmaceuticals expanding by 2%, while the chemical and pharmaceutical industry grew by just 0.3%. On the expenditure side, private consumption increased by 0.5%, reflecting solid household spending, while construction investment rose by 0.9%. In contrast, equipment and software investment fell by 0.7%, and exports of goods declined by 1%. Meanwhile, the recent US decision to impose a 15% tariff on Swiss goods removes uncertainty, as Washington confirmed it would honour the trade agreement and apply the same tariff rate as to the EU. Switzerland\u2019s economy has outperformed the Euro Area annually since 2023 and is expected to maintain this trend in 2026. source: State Secretariat for Economic Affairs"
+ }
+}

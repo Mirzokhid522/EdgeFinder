@@ -1,0 +1,866 @@
+{
+ "country": "Australia",
+ "match": {
+  "Jan 2020": {
+   "ABS": 0.4,
+   "used": 0.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Feb 2020": {
+   "ABS": -1.5,
+   "used": -1.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Mar 2020": {
+   "ABS": -5.4,
+   "used": -5.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Apr 2020": {
+   "ABS": -23.3,
+   "used": -23.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "May 2020": {
+   "ABS": -10.3,
+   "used": -10.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jun 2020": {
+   "ABS": -3.8,
+   "used": -3.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jul 2020": {
+   "ABS": 0.1,
+   "used": 0.1,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Aug 2020": {
+   "ABS": -6.2,
+   "used": -6.2,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Sep 2020": {
+   "ABS": -5.7,
+   "used": -5.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Oct 2020": {
+   "ABS": -4.4,
+   "used": -4.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Nov 2020": {
+   "ABS": -0.5,
+   "used": -0.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Dec 2020": {
+   "ABS": -1.0,
+   "used": -1.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jan 2021": {
+   "ABS": -2.4,
+   "used": -2.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Feb 2021": {
+   "ABS": -0.8,
+   "used": -0.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Mar 2021": {
+   "ABS": 4.8,
+   "used": 4.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Apr 2021": {
+   "ABS": 32.4,
+   "used": 32.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "May 2021": {
+   "ABS": 12.7,
+   "used": 12.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jun 2021": {
+   "ABS": 3.3,
+   "used": 3.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jul 2021": {
+   "ABS": -4.3,
+   "used": -4.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Aug 2021": {
+   "ABS": -0.7,
+   "used": -0.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Sep 2021": {
+   "ABS": 2.1,
+   "used": 2.1,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Oct 2021": {
+   "ABS": 6.3,
+   "used": 6.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Nov 2021": {
+   "ABS": 7.7,
+   "used": 7.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Dec 2021": {
+   "ABS": 8.0,
+   "used": 8.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jan 2022": {
+   "ABS": 8.6,
+   "used": 8.6,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Feb 2022": {
+   "ABS": 14.9,
+   "used": 14.9,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Mar 2022": {
+   "ABS": 14.5,
+   "used": 14.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Apr 2022": {
+   "ABS": 16.2,
+   "used": 16.2,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "May 2022": {
+   "ABS": 17.5,
+   "used": 17.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jun 2022": {
+   "ABS": 21.2,
+   "used": 21.2,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jul 2022": {
+   "ABS": 27.6,
+   "used": 27.6,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Aug 2022": {
+   "ABS": 31.3,
+   "used": 31.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Sep 2022": {
+   "ABS": 29.4,
+   "used": 29.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Oct 2022": {
+   "ABS": 24.1,
+   "used": 24.1,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Nov 2022": {
+   "ABS": 17.9,
+   "used": 17.9,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Dec 2022": {
+   "ABS": 17.0,
+   "used": 17.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jan 2023": {
+   "ABS": 19.2,
+   "used": 19.2,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Feb 2023": {
+   "ABS": 14.5,
+   "used": 14.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Mar 2023": {
+   "ABS": 11.9,
+   "used": 11.9,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Apr 2023": {
+   "ABS": 10.6,
+   "used": 10.6,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "May 2023": {
+   "ABS": 9.2,
+   "used": 9.2,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jun 2023": {
+   "ABS": 7.8,
+   "used": 7.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jul 2023": {
+   "ABS": 5.9,
+   "used": 5.9,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Aug 2023": {
+   "ABS": 6.3,
+   "used": 6.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Sep 2023": {
+   "ABS": 6.4,
+   "used": 6.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Oct 2023": {
+   "ABS": 3.5,
+   "used": 3.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Nov 2023": {
+   "ABS": 4.7,
+   "used": 4.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Dec 2023": {
+   "ABS": 3.7,
+   "used": 3.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jan 2024": {
+   "ABS": 4.0,
+   "used": 4.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Feb 2024": {
+   "ABS": 3.4,
+   "used": 3.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Mar 2024": {
+   "ABS": 3.1,
+   "used": 3.1,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Apr 2024": {
+   "ABS": 2.5,
+   "used": 2.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "May 2024": {
+   "ABS": 2.6,
+   "used": 2.6,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jun 2024": {
+   "ABS": 2.8,
+   "used": 2.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jul 2024": {
+   "ABS": 2.3,
+   "used": 2.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Aug 2024": {
+   "ABS": 2.4,
+   "used": 2.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Sep 2024": {
+   "ABS": 0.8,
+   "used": 0.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Oct 2024": {
+   "ABS": 3.0,
+   "used": 3.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Nov 2024": {
+   "ABS": 2.9,
+   "used": 2.9,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Dec 2024": {
+   "ABS": 4.1,
+   "used": 4.1,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jan 2025": {
+   "ABS": 3.0,
+   "used": 3.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Feb 2025": {
+   "ABS": 3.6,
+   "used": 3.6,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Mar 2025": {
+   "ABS": 4.3,
+   "used": 4.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Apr 2025": {
+   "ABS": 3.8,
+   "used": 3.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "May 2025": {
+   "ABS": 4.8,
+   "used": 4.8,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jun 2025": {
+   "ABS": 4.9,
+   "used": 4.9,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jul 2025": {
+   "ABS": 5.5,
+   "used": 5.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Aug 2025": {
+   "ABS": 4.7,
+   "used": 4.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Sep 2025": {
+   "ABS": 5.3,
+   "used": 5.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Oct 2025": {
+   "ABS": 5.5,
+   "used": 5.5,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Nov 2025": {
+   "ABS": 6.0,
+   "used": 6.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Dec 2025": {
+   "ABS": 5.0,
+   "used": 5.0,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jan 2026": {
+   "ABS": 4.7,
+   "used": 4.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Feb 2026": {
+   "ABS": 4.7,
+   "used": 4.7,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "ABS": 6.4,
+   "used": 6.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Apr 2026": {
+   "ABS": 5.3,
+   "used": 5.3,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "May 2026": {
+   "ABS": 5.4,
+   "used": 5.4,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "ABS": 6.1,
+   "used": 6.1,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Jul 2026": {
+   "ABS": 6.9,
+   "used": 6.9,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Aug 2026": {
+   "ABS": 6.6,
+   "used": 6.6,
+   "used_from": "ABS",
+   "status": "single source"
+  },
+  "Sep 2026": {
+   "ABS": 6.8,
+   "Trading Economics": 6.8,
+   "used": 6.8,
+   "used_from": "Trading Economics",
+   "status": "match"
+  },
+  "Oct 2026": {
+   "ABS": 5.4,
+   "Trading Economics": 5.4,
+   "used": 5.4,
+   "used_from": "Trading Economics",
+   "status": "match"
+  }
+ },
+ "sources": {
+  "ABS": {
+   "Jan 2020": [
+    0.4,
+    null
+   ],
+   "Feb 2020": [
+    -1.5,
+    null
+   ],
+   "Mar 2020": [
+    -5.4,
+    null
+   ],
+   "Apr 2020": [
+    -23.3,
+    null
+   ],
+   "May 2020": [
+    -10.3,
+    null
+   ],
+   "Jun 2020": [
+    -3.8,
+    null
+   ],
+   "Jul 2020": [
+    0.1,
+    null
+   ],
+   "Aug 2020": [
+    -6.2,
+    null
+   ],
+   "Sep 2020": [
+    -5.7,
+    null
+   ],
+   "Oct 2020": [
+    -4.4,
+    null
+   ],
+   "Nov 2020": [
+    -0.5,
+    null
+   ],
+   "Dec 2020": [
+    -1.0,
+    null
+   ],
+   "Jan 2021": [
+    -2.4,
+    null
+   ],
+   "Feb 2021": [
+    -0.8,
+    null
+   ],
+   "Mar 2021": [
+    4.8,
+    null
+   ],
+   "Apr 2021": [
+    32.4,
+    null
+   ],
+   "May 2021": [
+    12.7,
+    null
+   ],
+   "Jun 2021": [
+    3.3,
+    null
+   ],
+   "Jul 2021": [
+    -4.3,
+    null
+   ],
+   "Aug 2021": [
+    -0.7,
+    null
+   ],
+   "Sep 2021": [
+    2.1,
+    null
+   ],
+   "Oct 2021": [
+    6.3,
+    null
+   ],
+   "Nov 2021": [
+    7.7,
+    null
+   ],
+   "Dec 2021": [
+    8.0,
+    null
+   ],
+   "Jan 2022": [
+    8.6,
+    null
+   ],
+   "Feb 2022": [
+    14.9,
+    null
+   ],
+   "Mar 2022": [
+    14.5,
+    null
+   ],
+   "Apr 2022": [
+    16.2,
+    null
+   ],
+   "May 2022": [
+    17.5,
+    null
+   ],
+   "Jun 2022": [
+    21.2,
+    null
+   ],
+   "Jul 2022": [
+    27.6,
+    null
+   ],
+   "Aug 2022": [
+    31.3,
+    null
+   ],
+   "Sep 2022": [
+    29.4,
+    null
+   ],
+   "Oct 2022": [
+    24.1,
+    null
+   ],
+   "Nov 2022": [
+    17.9,
+    null
+   ],
+   "Dec 2022": [
+    17.0,
+    null
+   ],
+   "Jan 2023": [
+    19.2,
+    null
+   ],
+   "Feb 2023": [
+    14.5,
+    null
+   ],
+   "Mar 2023": [
+    11.9,
+    null
+   ],
+   "Apr 2023": [
+    10.6,
+    null
+   ],
+   "May 2023": [
+    9.2,
+    null
+   ],
+   "Jun 2023": [
+    7.8,
+    null
+   ],
+   "Jul 2023": [
+    5.9,
+    null
+   ],
+   "Aug 2023": [
+    6.3,
+    null
+   ],
+   "Sep 2023": [
+    6.4,
+    null
+   ],
+   "Oct 2023": [
+    3.5,
+    null
+   ],
+   "Nov 2023": [
+    4.7,
+    null
+   ],
+   "Dec 2023": [
+    3.7,
+    null
+   ],
+   "Jan 2024": [
+    4.0,
+    null
+   ],
+   "Feb 2024": [
+    3.4,
+    null
+   ],
+   "Mar 2024": [
+    3.1,
+    null
+   ],
+   "Apr 2024": [
+    2.5,
+    null
+   ],
+   "May 2024": [
+    2.6,
+    null
+   ],
+   "Jun 2024": [
+    2.8,
+    null
+   ],
+   "Jul 2024": [
+    2.3,
+    null
+   ],
+   "Aug 2024": [
+    2.4,
+    null
+   ],
+   "Sep 2024": [
+    0.8,
+    null
+   ],
+   "Oct 2024": [
+    3.0,
+    null
+   ],
+   "Nov 2024": [
+    2.9,
+    null
+   ],
+   "Dec 2024": [
+    4.1,
+    null
+   ],
+   "Jan 2025": [
+    3.0,
+    null
+   ],
+   "Feb 2025": [
+    3.6,
+    null
+   ],
+   "Mar 2025": [
+    4.3,
+    null
+   ],
+   "Apr 2025": [
+    3.8,
+    null
+   ],
+   "May 2025": [
+    4.8,
+    null
+   ],
+   "Jun 2025": [
+    4.9,
+    null
+   ],
+   "Jul 2025": [
+    5.5,
+    null
+   ],
+   "Aug 2025": [
+    4.7,
+    null
+   ],
+   "Sep 2025": [
+    5.3,
+    null
+   ],
+   "Oct 2025": [
+    5.5,
+    null
+   ],
+   "Nov 2025": [
+    6.0,
+    null
+   ],
+   "Dec 2025": [
+    5.0,
+    null
+   ],
+   "Jan 2026": [
+    4.7,
+    null
+   ],
+   "Feb 2026": [
+    4.7,
+    null
+   ],
+   "Mar 2026": [
+    6.4,
+    null
+   ],
+   "Apr 2026": [
+    5.3,
+    null
+   ],
+   "May 2026": [
+    5.4,
+    null
+   ],
+   "Jun 2026": [
+    6.1,
+    null
+   ],
+   "Jul 2026": [
+    6.9,
+    null
+   ],
+   "Aug 2026": [
+    6.6,
+    null
+   ],
+   "Sep 2026": [
+    6.8,
+    null
+   ],
+   "Oct 2026": [
+    5.4,
+    null
+   ]
+  },
+  "Trading Economics": {
+   "Sep 2026": [
+    6.8,
+    6.4
+   ],
+   "Oct 2026": [
+    5.4,
+    5.9
+   ],
+   "Nov 2026": [
+    null,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "rs-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797673936.784423,
+   "te_at": "2026-12-16T09:08"
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null,
+   "te_latest": "2026-11-30",
+   "te_next": "2027-01-12"
+  },
+  "prev": {
+   "Sep 2026": 6.5,
+   "Oct 2026": 6.8,
+   "Nov 2026": 5.4
+  },
+  "summary": "Household Spending in Australia increased 5.40 percent in October of 2026 over the previous month. Household Spending in Australia averaged 4.76 percent from 2013 until 2026, reaching an all time high of 32.50 percent in April of 2021 and a record low of -23.50 percent in April of 2020. source: Australian Bureau of Statistics"
+ }
+}

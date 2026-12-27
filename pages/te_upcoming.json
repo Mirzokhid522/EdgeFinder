@@ -1,0 +1,1944 @@
+{
+ "USD": [
+  {
+   "title": "Goods Trade Balance Adv",
+   "time": "2026-12-28T16:30:00",
+   "period": "2026-11-01",
+   "forecast": -145.8,
+   "previous": -149.7,
+   "forecast_text": "$-145.8B",
+   "previous_text": "$-149.7B"
+  },
+  {
+   "title": "Retail Inventories Ex Autos MoM Adv",
+   "time": "2026-12-28T16:30:00",
+   "period": "2026-11-01",
+   "forecast": 0.4,
+   "previous": 0.6,
+   "forecast_text": "0.4%",
+   "previous_text": "0.6%"
+  },
+  {
+   "title": "Wholesale Inventories MoM Adv",
+   "time": "2026-12-28T16:30:00",
+   "period": "2026-11-01",
+   "forecast": 0.5,
+   "previous": 1.0,
+   "forecast_text": "0.5%",
+   "previous_text": "1%"
+  },
+  {
+   "title": "Dallas Fed Manufacturing Index",
+   "time": "2026-12-28T18:30:00",
+   "period": "2026-12-01",
+   "forecast": 6.5,
+   "previous": 6.8,
+   "forecast_text": "6.5",
+   "previous_text": "6.8"
+  },
+  {
+   "title": "2-Year Note Auction",
+   "time": "2026-12-28T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.7,
+   "forecast_text": "",
+   "previous_text": "4.700%"
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2026-12-28T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.5,
+   "forecast_text": "",
+   "previous_text": "4.500%"
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2026-12-28T21:00:00",
+   "period": "",
+   "forecast": 4.311,
+   "previous": 4.345,
+   "forecast_text": "4.311%",
+   "previous_text": "4.345%"
+  },
+  {
+   "title": "5-Year Note Auction",
+   "time": "2026-12-28T21:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.719,
+   "forecast_text": "",
+   "previous_text": "4.719%"
+  },
+  {
+   "title": "Fed Balance Sheet",
+   "time": "2026-12-29T00:30:00",
+   "period": "2026-12-23",
+   "forecast": null,
+   "previous": 6.75,
+   "forecast_text": "",
+   "previous_text": "$6.750T"
+  },
+  {
+   "title": "Reserve Balances with Fed Banks",
+   "time": "2026-12-29T00:30:00",
+   "period": "2026-12-23",
+   "forecast": null,
+   "previous": 2.919,
+   "forecast_text": "",
+   "previous_text": "$2.919T"
+  },
+  {
+   "title": "Redbook YoY",
+   "time": "2026-12-29T16:55:00",
+   "period": "2026-12-26",
+   "forecast": null,
+   "previous": 11.6,
+   "forecast_text": "",
+   "previous_text": "11.6%"
+  },
+  {
+   "title": "S&P/Case-Shiller Home Price YoY",
+   "time": "2026-12-29T17:00:00",
+   "period": "2026-10-01",
+   "forecast": 2.4,
+   "previous": 2.6,
+   "forecast_text": "2.4%",
+   "previous_text": "2.6%"
+  },
+  {
+   "title": "House Price Index",
+   "time": "2026-12-29T17:00:00",
+   "period": "2026-10-01",
+   "forecast": 444.0,
+   "previous": 444.4,
+   "forecast_text": "444",
+   "previous_text": "444.4"
+  },
+  {
+   "title": "House Price Index MoM",
+   "time": "2026-12-29T17:00:00",
+   "period": "2026-10-01",
+   "forecast": -0.1,
+   "previous": 0.0,
+   "forecast_text": "-0.1%",
+   "previous_text": "0%"
+  },
+  {
+   "title": "House Price Index YoY",
+   "time": "2026-12-29T17:00:00",
+   "period": "2026-10-01",
+   "forecast": 1.7,
+   "previous": 2.5,
+   "forecast_text": "1.7%",
+   "previous_text": "2.5%"
+  },
+  {
+   "title": "S&P/Case-Shiller Home Price MoM",
+   "time": "2026-12-29T17:00:00",
+   "period": "2026-10-01",
+   "forecast": -0.2,
+   "previous": -0.5,
+   "forecast_text": "-0.2%",
+   "previous_text": "-0.5%"
+  },
+  {
+   "title": "Dallas Fed Services Index",
+   "time": "2026-12-29T18:30:00",
+   "period": "2026-12-01",
+   "forecast": -1.0,
+   "previous": -2.1,
+   "forecast_text": "-1",
+   "previous_text": "-2.1"
+  },
+  {
+   "title": "Dallas Fed Services Revenues Index",
+   "time": "2026-12-29T18:30:00",
+   "period": "2026-12-01",
+   "forecast": 5.0,
+   "previous": 4.5,
+   "forecast_text": "5",
+   "previous_text": "4.5"
+  },
+  {
+   "title": "6-Week Bill Auction",
+   "time": "2026-12-29T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.22,
+   "forecast_text": "",
+   "previous_text": "4.220%"
+  },
+  {
+   "title": "7-Year Note Auction",
+   "time": "2026-12-29T21:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.708,
+   "forecast_text": "",
+   "previous_text": "4.708%"
+  },
+  {
+   "title": "API Crude Oil Stock Change",
+   "time": "2026-12-30T00:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 2.484,
+   "forecast_text": "",
+   "previous_text": "2.484M"
+  },
+  {
+   "title": "MBA 30-Year Mortgage Rate",
+   "time": "2026-12-30T15:00:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 7.3,
+   "forecast_text": "",
+   "previous_text": "7.3%"
+  },
+  {
+   "title": "MBA Mortgage Applications",
+   "time": "2026-12-30T15:00:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": -6.0,
+   "forecast_text": "",
+   "previous_text": "-6%"
+  },
+  {
+   "title": "MBA Mortgage Market Index",
+   "time": "2026-12-30T15:00:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 188.9,
+   "forecast_text": "",
+   "previous_text": "188.9"
+  },
+  {
+   "title": "MBA Mortgage Refinance Index",
+   "time": "2026-12-30T15:00:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 477.6,
+   "forecast_text": "",
+   "previous_text": "477.6"
+  },
+  {
+   "title": "MBA Purchase Index",
+   "time": "2026-12-30T15:00:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 139.9,
+   "forecast_text": "",
+   "previous_text": "139.9"
+  },
+  {
+   "title": "Chicago PMI",
+   "time": "2026-12-30T17:45:00",
+   "period": "2026-12-01",
+   "forecast": 56.6,
+   "previous": 57.4,
+   "forecast_text": "56.6",
+   "previous_text": "57.4"
+  },
+  {
+   "title": "EIA Crude Oil Stocks Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 0.828,
+   "forecast_text": "",
+   "previous_text": "0.828M"
+  },
+  {
+   "title": "EIA Gasoline Stocks Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 0.877,
+   "forecast_text": "",
+   "previous_text": "0.877M"
+  },
+  {
+   "title": "EIA Crude Oil Imports Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 1.276,
+   "forecast_text": "",
+   "previous_text": "1.276M"
+  },
+  {
+   "title": "EIA Cushing Crude Oil Stocks Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 1.218,
+   "forecast_text": "",
+   "previous_text": "1.218M"
+  },
+  {
+   "title": "EIA Distillate Fuel Production Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 0.027,
+   "forecast_text": "",
+   "previous_text": "0.027M"
+  },
+  {
+   "title": "EIA Distillate Stocks Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 1.661,
+   "forecast_text": "",
+   "previous_text": "1.661M"
+  },
+  {
+   "title": "EIA Gasoline Production Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 0.039,
+   "forecast_text": "",
+   "previous_text": "0.039M"
+  },
+  {
+   "title": "EIA Heating Oil Stocks Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 0.438,
+   "forecast_text": "",
+   "previous_text": "0.438M"
+  },
+  {
+   "title": "EIA Refinery Crude Runs Change",
+   "time": "2026-12-30T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": 0.313,
+   "forecast_text": "",
+   "previous_text": "0.313M"
+  },
+  {
+   "title": "17-Week Bill Auction",
+   "time": "2026-12-30T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.435,
+   "forecast_text": "",
+   "previous_text": "4.435%"
+  },
+  {
+   "title": "Baker Hughes Oil Rig Count",
+   "time": "2026-12-30T21:00:00",
+   "period": "2026-12-30",
+   "forecast": null,
+   "previous": 477.0,
+   "forecast_text": "",
+   "previous_text": "477"
+  },
+  {
+   "title": "Baker Hughes Total Rigs Count",
+   "time": "2026-12-30T21:00:00",
+   "period": "2026-12-30",
+   "forecast": null,
+   "previous": 614.0,
+   "forecast_text": "",
+   "previous_text": "614"
+  },
+  {
+   "title": "FOMC Minutes",
+   "time": "2026-12-30T22:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "time": "2026-12-31T16:30:00",
+   "period": "2026-12-26",
+   "forecast": 185.0,
+   "previous": 181.0,
+   "forecast_text": "185K",
+   "previous_text": "181K"
+  },
+  {
+   "title": "Continuing Jobless Claims",
+   "time": "2026-12-31T16:30:00",
+   "period": "2026-12-19",
+   "forecast": 1698.0,
+   "previous": 1652.0,
+   "forecast_text": "1698.0K",
+   "previous_text": "1652K"
+  },
+  {
+   "title": "Jobless Claims 4-week Average",
+   "time": "2026-12-31T16:30:00",
+   "period": "2026-12-26",
+   "forecast": 187.0,
+   "previous": 184.5,
+   "forecast_text": "187.0K",
+   "previous_text": "184.5K"
+  },
+  {
+   "title": "EIA Natural Gas Stocks Change",
+   "time": "2026-12-31T18:30:00",
+   "period": "2026-12-25",
+   "forecast": null,
+   "previous": -101.0,
+   "forecast_text": "",
+   "previous_text": "-101Bcf"
+  },
+  {
+   "title": "4-Week Bill Auction",
+   "time": "2026-12-31T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "8-Week Bill Auction",
+   "time": "2026-12-31T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "15-Year Mortgage Rate",
+   "time": "2026-12-31T20:00:00",
+   "period": "2026-12-31",
+   "forecast": null,
+   "previous": 6.59,
+   "forecast_text": "",
+   "previous_text": "6.59%"
+  },
+  {
+   "title": "30-Year Mortgage Rate",
+   "time": "2026-12-31T20:00:00",
+   "period": "2026-12-31",
+   "forecast": null,
+   "previous": 7.21,
+   "forecast_text": "",
+   "previous_text": "7.21%"
+  },
+  {
+   "title": "Fed Balance Sheet",
+   "time": "2027-01-01T00:30:00",
+   "period": "2026-12-30",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Reserve Balances with Fed Banks",
+   "time": "2027-01-01T00:30:00",
+   "period": "2026-12-30",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  }
+ ],
+ "EUR": [
+  {
+   "title": "Loans to Companies YoY",
+   "time": "2026-12-30T12:00:00",
+   "period": "2026-11-01",
+   "forecast": 4.5,
+   "previous": 4.5,
+   "forecast_text": "4.5%",
+   "previous_text": "4.5%"
+  },
+  {
+   "title": "Loans to Households YoY",
+   "time": "2026-12-30T12:00:00",
+   "period": "2026-11-01",
+   "forecast": 3.1,
+   "previous": 3.1,
+   "forecast_text": "3.1%",
+   "previous_text": "3.1%"
+  },
+  {
+   "title": "M3 Money Supply YoY",
+   "time": "2026-12-30T12:00:00",
+   "period": "2026-11-01",
+   "forecast": 3.5,
+   "previous": 3.6,
+   "forecast_text": "3.5%",
+   "previous_text": "3.6%"
+  },
+  {
+   "title": "S&P Global Manufacturing PMI Final",
+   "time": "2027-01-04T12:00:00",
+   "period": "2026-12-01",
+   "forecast": 52.1,
+   "previous": 53.0,
+   "forecast_text": "52.1",
+   "previous_text": "53.0"
+  },
+  {
+   "title": "S&P Global Composite PMI Final",
+   "time": "2027-01-06T12:00:00",
+   "period": "2026-12-01",
+   "forecast": 51.3,
+   "previous": 51.9,
+   "forecast_text": "51.3",
+   "previous_text": "51.9"
+  },
+  {
+   "title": "S&P Global Services PMI Final",
+   "time": "2027-01-06T12:00:00",
+   "period": "2026-12-01",
+   "forecast": 50.9,
+   "previous": 51.4,
+   "forecast_text": "50.9",
+   "previous_text": "51.4"
+  },
+  {
+   "title": "Inflation Rate YoY Flash",
+   "time": "2027-01-06T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 3.6,
+   "previous": 3.7,
+   "forecast_text": "3.6%",
+   "previous_text": "3.7%"
+  },
+  {
+   "title": "Core Inflation Rate YoY Flash",
+   "time": "2027-01-06T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 2.5,
+   "previous": 2.4,
+   "forecast_text": "2.5%",
+   "previous_text": "2.4%"
+  },
+  {
+   "title": "Inflation Rate MoM Flash",
+   "time": "2027-01-06T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 0.1,
+   "previous": -0.6,
+   "forecast_text": "0.1%",
+   "previous_text": "-0.6%"
+  },
+  {
+   "title": "CPI Flash",
+   "time": "2027-01-06T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 104.3,
+   "previous": 104.12,
+   "forecast_text": "104.3",
+   "previous_text": "104.12"
+  },
+  {
+   "title": "S&P Global Construction PMI",
+   "time": "2027-01-07T11:30:00",
+   "period": "2026-12-01",
+   "forecast": 42.0,
+   "previous": 42.6,
+   "forecast_text": "42",
+   "previous_text": "42.6"
+  },
+  {
+   "title": "ECB Consumer Inflation Expectations",
+   "time": "2027-01-07T12:00:00",
+   "period": "2026-11-01",
+   "forecast": 3.4,
+   "previous": 3.5,
+   "forecast_text": "3.4%",
+   "previous_text": "3.5%"
+  },
+  {
+   "title": "Selling Price Expectations",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 27.0,
+   "previous": 25.0,
+   "forecast_text": "27",
+   "previous_text": "25.0"
+  },
+  {
+   "title": "Economic Sentiment",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 95.5,
+   "previous": 95.8,
+   "forecast_text": "95.5",
+   "previous_text": "95.8"
+  },
+  {
+   "title": "Unemployment Rate",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-11-01",
+   "forecast": 6.6,
+   "previous": 6.6,
+   "forecast_text": "6.6%",
+   "previous_text": "6.6%"
+  },
+  {
+   "title": "Consumer Confidence Final",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-12-01",
+   "forecast": -16.1,
+   "previous": -16.9,
+   "forecast_text": "-16.1",
+   "previous_text": "-16.9"
+  },
+  {
+   "title": "Consumer Inflation Expectations",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 34.0,
+   "previous": 30.0,
+   "forecast_text": "34",
+   "previous_text": "30.0"
+  },
+  {
+   "title": "Industrial Sentiment",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-12-01",
+   "forecast": -5.6,
+   "previous": -5.1,
+   "forecast_text": "-5.6",
+   "previous_text": "-5.1"
+  },
+  {
+   "title": "PPI MoM",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-11-01",
+   "forecast": 1.0,
+   "previous": 1.7,
+   "forecast_text": "1.0%",
+   "previous_text": "1.7%"
+  },
+  {
+   "title": "PPI YoY",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-11-01",
+   "forecast": 13.3,
+   "previous": 13.1,
+   "forecast_text": "13.3%",
+   "previous_text": "13.1%"
+  },
+  {
+   "title": "Services Sentiment",
+   "time": "2027-01-07T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 4.5,
+   "previous": 4.8,
+   "forecast_text": "4.5",
+   "previous_text": "4.8"
+  },
+  {
+   "title": "Retail Sales MoM",
+   "time": "2027-01-08T13:00:00",
+   "period": "2026-11-01",
+   "forecast": 0.6,
+   "previous": 0.4,
+   "forecast_text": "0.6%",
+   "previous_text": "0.4%"
+  },
+  {
+   "title": "Retail Sales YoY",
+   "time": "2027-01-08T13:00:00",
+   "period": "2026-11-01",
+   "forecast": 0.3,
+   "previous": 0.1,
+   "forecast_text": "0.3%",
+   "previous_text": "0.1%"
+  },
+  {
+   "title": "Industrial Production MoM",
+   "time": "2027-01-14T13:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 0.2,
+   "forecast_text": "",
+   "previous_text": "0.2%"
+  },
+  {
+   "title": "Industrial Production YoY",
+   "time": "2027-01-14T13:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -0.2,
+   "forecast_text": "",
+   "previous_text": "-0.2%"
+  },
+  {
+   "title": "ECB Monetary Policy Meeting Accounts",
+   "time": "2027-01-14T15:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Balance of Trade",
+   "time": "2027-01-15T13:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -18.3,
+   "forecast_text": "",
+   "previous_text": "€-18.3B"
+  },
+  {
+   "title": "Current Account",
+   "time": "2027-01-19T12:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 8.5,
+   "forecast_text": "",
+   "previous_text": "€8.5B"
+  },
+  {
+   "title": "Current Account s.a",
+   "time": "2027-01-19T12:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 2.6,
+   "forecast_text": "",
+   "previous_text": "€2.6B"
+  },
+  {
+   "title": "ZEW Economic Sentiment Index",
+   "time": "2027-01-19T13:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 21.6,
+   "forecast_text": "",
+   "previous_text": "21.6"
+  },
+  {
+   "title": "Core Inflation Rate YoY Final",
+   "time": "2027-01-19T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 2.5,
+   "previous": 2.4,
+   "forecast_text": "2.5%",
+   "previous_text": "2.4%"
+  },
+  {
+   "title": "CPI Final",
+   "time": "2027-01-19T13:00:00",
+   "period": "2026-12-01",
+   "forecast": 104.3,
+   "previous": 104.12,
+   "forecast_text": "104.3",
+   "previous_text": "104.12"
+  },
+  {
+   "title": "Inflation Rate MoM Final",
+   "time": "2027-01-19T13:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.6,
+   "forecast_text": "",
+   "previous_text": "-0.6%"
+  },
+  {
+   "title": "Inflation Rate YoY Final",
+   "time": "2027-01-19T13:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 3.7,
+   "forecast_text": "",
+   "previous_text": "3.7%"
+  },
+  {
+   "title": "Construction Output YoY",
+   "time": "2027-01-20T13:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -2.9,
+   "forecast_text": "",
+   "previous_text": "-2.9%"
+  },
+  {
+   "title": "Consumer Confidence Flash",
+   "time": "2027-01-21T18:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  }
+ ],
+ "GBP": [
+  {
+   "title": "Nationwide Housing Prices MoM",
+   "time": "2026-12-30T00:00:00",
+   "period": "2026-12-01",
+   "forecast": -0.4,
+   "previous": -0.2,
+   "forecast_text": "-0.4%",
+   "previous_text": "-0.2%"
+  },
+  {
+   "title": "Nationwide Housing Prices YoY",
+   "time": "2026-12-30T00:00:00",
+   "period": "2026-12-01",
+   "forecast": 0.2,
+   "previous": 0.0,
+   "forecast_text": "0.2%",
+   "previous_text": "0%"
+  }
+ ],
+ "JPY": [
+  {
+   "title": "BoJ Summary of Opinions",
+   "time": "2026-12-28T02:50:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Industrial Production MoM Prel",
+   "time": "2026-12-28T02:50:00",
+   "period": "2026-11-01",
+   "forecast": 1.3,
+   "previous": -1.4,
+   "forecast_text": "1.3%",
+   "previous_text": "-1.4%"
+  },
+  {
+   "title": "Retail Sales YoY",
+   "time": "2026-12-28T02:50:00",
+   "period": "2026-11-01",
+   "forecast": 2.7,
+   "previous": 3.6,
+   "forecast_text": "2.7%",
+   "previous_text": "3.6%"
+  },
+  {
+   "title": "Industrial Production YoY Prel",
+   "time": "2026-12-28T02:50:00",
+   "period": "2026-11-01",
+   "forecast": 1.2,
+   "previous": -0.9,
+   "forecast_text": "1.2%",
+   "previous_text": "-0.9%"
+  },
+  {
+   "title": "Retail Sales MoM",
+   "time": "2026-12-28T02:50:00",
+   "period": "2026-11-01",
+   "forecast": -0.3,
+   "previous": 1.8,
+   "forecast_text": "-0.3%",
+   "previous_text": "1.8%"
+  },
+  {
+   "title": "S&P Global Manufacturing PMI Final",
+   "time": "2027-01-04T03:30:00",
+   "period": "2026-12-01",
+   "forecast": 54.8,
+   "previous": 53.6,
+   "forecast_text": "54.8",
+   "previous_text": "53.6"
+  },
+  {
+   "title": "Monetary Base YoY",
+   "time": "2027-01-05T02:50:00",
+   "period": "",
+   "forecast": null,
+   "previous": -13.4,
+   "forecast_text": "",
+   "previous_text": "-13.4%"
+  },
+  {
+   "title": "10-Year JGB Auction",
+   "time": "2027-01-05T06:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": 2.779,
+   "forecast_text": "",
+   "previous_text": "2.779%"
+  },
+  {
+   "title": "S&P Global Composite PMI Final",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-12-01",
+   "forecast": 53.0,
+   "previous": 51.7,
+   "forecast_text": "53.0",
+   "previous_text": "51.7"
+  },
+  {
+   "title": "S&P Global Services PMI Final",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-12-01",
+   "forecast": 52.7,
+   "previous": 50.9,
+   "forecast_text": "52.7",
+   "previous_text": "50.9"
+  },
+  {
+   "title": "Consumer Confidence",
+   "time": "2027-01-06T08:00:00",
+   "period": "2026-12-01",
+   "forecast": 35.5,
+   "previous": 34.5,
+   "forecast_text": "35.5",
+   "previous_text": "34.5"
+  },
+  {
+   "title": "30-Year JGB Auction",
+   "time": "2027-01-07T06:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": 3.931,
+   "forecast_text": "",
+   "previous_text": "3.931%"
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2027-01-07T06:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": 1.5032,
+   "forecast_text": "",
+   "previous_text": "1.5032%"
+  },
+  {
+   "title": "Foreign Exchange Reserves",
+   "time": "2027-01-08T00:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1168.5,
+   "forecast_text": "",
+   "previous_text": "$1168.5B"
+  },
+  {
+   "title": "Household Spending MoM",
+   "time": "2027-01-08T02:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 1.9,
+   "forecast_text": "",
+   "previous_text": "1.9%"
+  },
+  {
+   "title": "Household Spending YoY",
+   "time": "2027-01-08T02:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -1.5,
+   "forecast_text": "",
+   "previous_text": "-1.5%"
+  },
+  {
+   "title": "Average Cash Earnings YoY",
+   "time": "2027-01-08T02:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 3.6,
+   "forecast_text": "",
+   "previous_text": "3.6%"
+  },
+  {
+   "title": "Overtime Pay YoY",
+   "time": "2027-01-08T02:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 4.0,
+   "forecast_text": "",
+   "previous_text": "4%"
+  },
+  {
+   "title": "Coincident Index Prel",
+   "time": "2027-01-08T08:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 118.8,
+   "forecast_text": "",
+   "previous_text": "118.8"
+  },
+  {
+   "title": "Leading Economic Index Prel",
+   "time": "2027-01-08T08:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 117.1,
+   "forecast_text": "",
+   "previous_text": "117.1"
+  },
+  {
+   "title": "Current Account",
+   "time": "2027-01-12T02:50:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 1903.0,
+   "forecast_text": "",
+   "previous_text": "¥1903B"
+  },
+  {
+   "title": "Bank Lending YoY",
+   "time": "2027-01-12T02:50:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 5.1,
+   "forecast_text": "",
+   "previous_text": "5.1%"
+  },
+  {
+   "title": "Eco Watchers Survey Current",
+   "time": "2027-01-12T08:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 45.7,
+   "forecast_text": "",
+   "previous_text": "45.7"
+  },
+  {
+   "title": "Eco Watchers Survey Outlook",
+   "time": "2027-01-12T08:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 46.7,
+   "forecast_text": "",
+   "previous_text": "46.7"
+  },
+  {
+   "title": "5-Year JGB Auction",
+   "time": "2027-01-13T06:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": 2.067,
+   "forecast_text": "",
+   "previous_text": "2.067%"
+  },
+  {
+   "title": "Reuters Tankan Index",
+   "time": "2027-01-14T00:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 23.0,
+   "forecast_text": "",
+   "previous_text": "23"
+  },
+  {
+   "title": "Machine Tool Orders YoY",
+   "time": "2027-01-14T00:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 46.2,
+   "forecast_text": "",
+   "previous_text": "46.2%"
+  },
+  {
+   "title": "PPI MoM",
+   "time": "2027-01-14T02:50:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.6,
+   "forecast_text": "",
+   "previous_text": "0.6%"
+  },
+  {
+   "title": "PPI YoY",
+   "time": "2027-01-14T02:50:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 7.7,
+   "forecast_text": "",
+   "previous_text": "7.7%"
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2027-01-15T06:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Machinery Orders MoM",
+   "time": "2027-01-18T02:50:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 0.5,
+   "forecast_text": "",
+   "previous_text": "0.5%"
+  },
+  {
+   "title": "Machinery Orders YoY",
+   "time": "2027-01-18T02:50:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 6.6,
+   "forecast_text": "",
+   "previous_text": "6.6%"
+  }
+ ],
+ "AUD": [
+  {
+   "title": "S&P Global Manufacturing PMI Final",
+   "time": "2027-01-04T01:00:00",
+   "period": "2026-12-01",
+   "forecast": 45.7,
+   "previous": 49.1,
+   "forecast_text": "45.7",
+   "previous_text": "49.1"
+  },
+  {
+   "title": "S&P Global Composite PMI Final",
+   "time": "2027-01-06T01:00:00",
+   "period": "2026-12-01",
+   "forecast": 42.4,
+   "previous": 46.3,
+   "forecast_text": "42.4",
+   "previous_text": "46.3"
+  },
+  {
+   "title": "S&P Global Services PMI Final",
+   "time": "2027-01-06T01:00:00",
+   "period": "2026-12-01",
+   "forecast": 42.4,
+   "previous": 46.3,
+   "forecast_text": "42.4",
+   "previous_text": "46.3"
+  },
+  {
+   "title": "Inflation Rate MoM",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-11-01",
+   "forecast": -0.4,
+   "previous": 0.5,
+   "forecast_text": "-0.4%",
+   "previous_text": "0.5%"
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 4.5,
+   "previous": 4.9,
+   "forecast_text": "4.5%",
+   "previous_text": "4.9%"
+  },
+  {
+   "title": "RBA Trimmed Mean CPI MoM",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 0.3,
+   "previous": 0.5,
+   "forecast_text": "0.3%",
+   "previous_text": "0.5%"
+  },
+  {
+   "title": "RBA Trimmed Mean CPI YoY",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 3.8,
+   "previous": 3.8,
+   "forecast_text": "3.8%",
+   "previous_text": "3.8%"
+  },
+  {
+   "title": "CPI",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 104.5,
+   "previous": 104.91,
+   "forecast_text": "104.5",
+   "previous_text": "104.91"
+  },
+  {
+   "title": "RBA Weighted Median CPI MoM",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 0.3,
+   "previous": 0.3,
+   "forecast_text": "0.3%",
+   "previous_text": "0.3%"
+  },
+  {
+   "title": "RBA Weighted Median CPI YoY",
+   "time": "2027-01-06T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 3.4,
+   "previous": 3.4,
+   "forecast_text": "3.4%",
+   "previous_text": "3.4%"
+  },
+  {
+   "title": "TD-MI Inflation Gauge MoM",
+   "time": "2027-01-11T00:00:00",
+   "period": "2026-12-01",
+   "forecast": 0.0,
+   "previous": -0.3,
+   "forecast_text": "0.0%",
+   "previous_text": "-0.3%"
+  },
+  {
+   "title": "Balance of Trade",
+   "time": "2027-01-11T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 1.9,
+   "previous": 1.538,
+   "forecast_text": "A$1.9B",
+   "previous_text": "A$1.538B"
+  },
+  {
+   "title": "Building Permits MoM Prel",
+   "time": "2027-01-11T03:30:00",
+   "period": "2026-11-01",
+   "forecast": -10.0,
+   "previous": -1.1,
+   "forecast_text": "-10.0%",
+   "previous_text": "-1.1%"
+  },
+  {
+   "title": "ANZ-Indeed Job Ads MoM",
+   "time": "2027-01-11T03:30:00",
+   "period": "2026-12-01",
+   "forecast": -1.0,
+   "previous": -3.2,
+   "forecast_text": "-1.0%",
+   "previous_text": "-3.2%"
+  },
+  {
+   "title": "Building Permits YoY Prel",
+   "time": "2027-01-11T03:30:00",
+   "period": "2026-11-01",
+   "forecast": -17.9,
+   "previous": 5.1,
+   "forecast_text": "-17.9%",
+   "previous_text": "5.1%"
+  },
+  {
+   "title": "Exports MoM",
+   "time": "2027-01-11T03:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -0.9,
+   "forecast_text": "",
+   "previous_text": "-0.9%"
+  },
+  {
+   "title": "Imports MoM",
+   "time": "2027-01-11T03:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 1.8,
+   "forecast_text": "",
+   "previous_text": "1.8%"
+  },
+  {
+   "title": "Private House Approvals MoM Prel",
+   "time": "2027-01-11T03:30:00",
+   "period": "2026-11-01",
+   "forecast": -2.0,
+   "previous": -2.5,
+   "forecast_text": "-2.0%",
+   "previous_text": "-2.5%"
+  },
+  {
+   "title": "Westpac Consumer Confidence Change",
+   "time": "2027-01-12T02:30:00",
+   "period": "2027-01-01",
+   "forecast": -2.6,
+   "previous": 6.7,
+   "forecast_text": "-2.6%",
+   "previous_text": "6.7%"
+  },
+  {
+   "title": "Westpac Consumer Confidence Index",
+   "time": "2027-01-12T02:30:00",
+   "period": "2027-01-01",
+   "forecast": 81.2,
+   "previous": 83.4,
+   "forecast_text": "81.2",
+   "previous_text": "83.4"
+  },
+  {
+   "title": "Household Spending MoM",
+   "time": "2027-01-12T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 0.2,
+   "previous": 0.1,
+   "forecast_text": "0.2%",
+   "previous_text": "0.1%"
+  },
+  {
+   "title": "Household Spending YoY",
+   "time": "2027-01-12T03:30:00",
+   "period": "2026-11-01",
+   "forecast": 4.5,
+   "previous": 5.4,
+   "forecast_text": "4.5%",
+   "previous_text": "5.4%"
+  },
+  {
+   "title": "Consumer Inflation Expectations",
+   "time": "2027-01-14T03:00:00",
+   "period": "2027-01-01",
+   "forecast": 4.7,
+   "previous": 4.8,
+   "forecast_text": "4.7%",
+   "previous_text": "4.8%"
+  },
+  {
+   "title": "Building Permits MoM Final",
+   "time": "2027-01-18T03:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -1.1,
+   "forecast_text": "",
+   "previous_text": "-1.1%"
+  },
+  {
+   "title": "Building Permits YoY Final",
+   "time": "2027-01-18T03:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 5.1,
+   "forecast_text": "",
+   "previous_text": "5.1%"
+  },
+  {
+   "title": "Private House Approvals MoM Final",
+   "time": "2027-01-18T03:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -2.5,
+   "forecast_text": "",
+   "previous_text": "-2.5%"
+  },
+  {
+   "title": "Westpac Leading Index MoM",
+   "time": "2027-01-20T00:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.1,
+   "forecast_text": "",
+   "previous_text": "-0.1%"
+  },
+  {
+   "title": "Employment Change",
+   "time": "2027-01-21T03:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 17.9,
+   "forecast_text": "",
+   "previous_text": "17.9K"
+  },
+  {
+   "title": "Full Time Employment Chg",
+   "time": "2027-01-21T03:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -41.8,
+   "forecast_text": "",
+   "previous_text": "-41.8K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "time": "2027-01-21T03:30:00",
+   "period": "2026-12-01",
+   "forecast": 5.0,
+   "previous": 4.8,
+   "forecast_text": "5.00%",
+   "previous_text": "4.8%"
+  },
+  {
+   "title": "Part Time Employment Chg",
+   "time": "2027-01-21T03:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 59.7,
+   "forecast_text": "",
+   "previous_text": "59.7K"
+  },
+  {
+   "title": "Participation Rate",
+   "time": "2027-01-21T03:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 66.5,
+   "forecast_text": "",
+   "previous_text": "66.5%"
+  },
+  {
+   "title": "S&P Global Manufacturing PMI Flash",
+   "time": "2027-01-22T01:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P Global Services PMI Flash",
+   "time": "2027-01-22T01:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P Global Composite PMI Flash",
+   "time": "2027-01-22T01:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  }
+ ],
+ "NZD": [
+  {
+   "title": "1-Year Bill Auction",
+   "time": "2026-12-29T00:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2026-12-29T00:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2026-12-29T00:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Global Dairy Trade Price Index",
+   "time": "2027-01-05T00:00:00",
+   "period": "2027-01-05",
+   "forecast": null,
+   "previous": -3.0,
+   "forecast_text": "",
+   "previous_text": "-3%"
+  },
+  {
+   "title": "NZIER Capacity Utilization",
+   "time": "2027-01-12T00:00:00",
+   "period": "2026-12-01",
+   "forecast": 91.1,
+   "previous": 91.0,
+   "forecast_text": "91.1%",
+   "previous_text": "91%"
+  },
+  {
+   "title": "Building Permits MoM",
+   "time": "2027-01-13T00:45:00",
+   "period": "2026-11-01",
+   "forecast": -2.0,
+   "previous": -1.1,
+   "forecast_text": "-2.0%",
+   "previous_text": "-1.1%"
+  },
+  {
+   "title": "Business NZ PMI",
+   "time": "2027-01-15T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 53.6,
+   "previous": 54.1,
+   "forecast_text": "53.6",
+   "previous_text": "54.1"
+  },
+  {
+   "title": "Composite NZ PCI",
+   "time": "2027-01-18T00:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 52.4,
+   "forecast_text": "",
+   "previous_text": "52.4"
+  },
+  {
+   "title": "Services NZ PSI",
+   "time": "2027-01-18T00:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 51.0,
+   "forecast_text": "",
+   "previous_text": "51"
+  },
+  {
+   "title": "Global Dairy Trade Price Index",
+   "time": "2027-01-19T00:00:00",
+   "period": "2027-01-19",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Food Inflation YoY",
+   "time": "2027-01-19T00:45:00",
+   "period": "2026-12-01",
+   "forecast": 2.6,
+   "previous": 3.2,
+   "forecast_text": "2.6%",
+   "previous_text": "3.2%"
+  },
+  {
+   "title": "1-Year Bill Auction",
+   "time": "2027-01-19T04:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": 3.535,
+   "forecast_text": "",
+   "previous_text": "3.5350%"
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2027-01-19T04:35:00",
+   "period": "",
+   "forecast": 3.111,
+   "previous": 3.1352,
+   "forecast_text": "3.111%",
+   "previous_text": "3.1352%"
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2027-01-19T04:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": 3.2844,
+   "forecast_text": "",
+   "previous_text": "3.2844%"
+  },
+  {
+   "title": "Visitor Arrivals YoY",
+   "time": "2027-01-22T00:45:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 9.7,
+   "forecast_text": "",
+   "previous_text": "9.7%"
+  }
+ ],
+ "CAD": [
+  {
+   "title": "S&P Global Manufacturing PMI",
+   "time": "2027-01-04T17:30:00",
+   "period": "2026-12-01",
+   "forecast": 50.9,
+   "previous": 50.1,
+   "forecast_text": "50.9",
+   "previous_text": "50.1"
+  },
+  {
+   "title": "Balance of Trade",
+   "time": "2027-01-06T16:30:00",
+   "period": "2026-11-01",
+   "forecast": 3.7,
+   "previous": 4.55,
+   "forecast_text": "C$3.7B",
+   "previous_text": "C$4.55B"
+  },
+  {
+   "title": "Exports",
+   "time": "2027-01-06T16:30:00",
+   "period": "2026-11-01",
+   "forecast": 76.0,
+   "previous": 77.39,
+   "forecast_text": "C$76.0B",
+   "previous_text": "C$77.39B"
+  },
+  {
+   "title": "Imports",
+   "time": "2027-01-06T16:30:00",
+   "period": "2026-11-01",
+   "forecast": 72.3,
+   "previous": 72.85,
+   "forecast_text": "C$72.3B",
+   "previous_text": "C$72.85B"
+  },
+  {
+   "title": "S&P Global Composite PMI",
+   "time": "2027-01-06T17:30:00",
+   "period": "2026-12-01",
+   "forecast": 48.6,
+   "previous": 47.7,
+   "forecast_text": "48.6",
+   "previous_text": "47.7"
+  },
+  {
+   "title": "S&P Global Services PMI",
+   "time": "2027-01-06T17:30:00",
+   "period": "2026-12-01",
+   "forecast": 48.3,
+   "previous": 47.7,
+   "forecast_text": "48.3",
+   "previous_text": "47.7"
+  },
+  {
+   "title": "Ivey PMI s.a",
+   "time": "2027-01-07T18:00:00",
+   "period": "2026-12-01",
+   "forecast": 55.0,
+   "previous": 55.8,
+   "forecast_text": "55",
+   "previous_text": "55.8"
+  },
+  {
+   "title": "Unemployment Rate",
+   "time": "2027-01-08T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 6.4,
+   "previous": 6.4,
+   "forecast_text": "6.4%",
+   "previous_text": "6.4%"
+  },
+  {
+   "title": "Employment Change",
+   "time": "2027-01-08T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 18.0,
+   "previous": 23.9,
+   "forecast_text": "18.0K",
+   "previous_text": "23.9K"
+  },
+  {
+   "title": "Full Time Employment Chg",
+   "time": "2027-01-08T16:30:00",
+   "period": "2026-12-01",
+   "forecast": -10.0,
+   "previous": 47.2,
+   "forecast_text": "-10.0K",
+   "previous_text": "47.2K"
+  },
+  {
+   "title": "Part Time Employment Chg",
+   "time": "2027-01-08T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 28.0,
+   "previous": -23.2,
+   "forecast_text": "28.0K",
+   "previous_text": "-23.2K"
+  },
+  {
+   "title": "Participation Rate",
+   "time": "2027-01-08T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 64.8,
+   "previous": 64.7,
+   "forecast_text": "64.8%",
+   "previous_text": "64.7%"
+  },
+  {
+   "title": "Average Hourly Wages YoY",
+   "time": "2027-01-08T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 2.2,
+   "previous": 2.3,
+   "forecast_text": "2.2%",
+   "previous_text": "2.3%"
+  },
+  {
+   "title": "Wholesale Sales MoM Final",
+   "time": "2027-01-14T16:30:00",
+   "period": "2026-11-01",
+   "forecast": 1.3,
+   "previous": -0.8,
+   "forecast_text": "1.3%",
+   "previous_text": "-0.8%"
+  },
+  {
+   "title": "Building Permits MoM",
+   "time": "2027-01-15T16:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 9.0,
+   "forecast_text": "",
+   "previous_text": "9%"
+  },
+  {
+   "title": "Capacity Utilization",
+   "time": "2027-01-15T16:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 81.0,
+   "forecast_text": "",
+   "previous_text": "81.0%"
+  },
+  {
+   "title": "Manufacturing Sales MoM Final",
+   "time": "2027-01-15T16:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 2.0,
+   "forecast_text": "",
+   "previous_text": "2%"
+  },
+  {
+   "title": "New Motor Vehicle Sales",
+   "time": "2027-01-15T16:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 165.9,
+   "forecast_text": "",
+   "previous_text": "165.9K"
+  },
+  {
+   "title": "Housing Starts",
+   "time": "2027-01-18T16:15:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 258.4,
+   "forecast_text": "",
+   "previous_text": "258.4K"
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 2.4,
+   "previous": 2.4,
+   "forecast_text": "2.4%",
+   "previous_text": "2.4%"
+  },
+  {
+   "title": "Core Inflation Rate YoY",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 1.8,
+   "previous": 1.8,
+   "forecast_text": "1.8%",
+   "previous_text": "1.8%"
+  },
+  {
+   "title": "Inflation Rate MoM",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.6,
+   "forecast_text": "",
+   "previous_text": "-0.6%"
+  },
+  {
+   "title": "Core Inflation Rate MoM",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.3,
+   "forecast_text": "",
+   "previous_text": "-0.3%"
+  },
+  {
+   "title": "CPI Median YoY",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 2.0,
+   "forecast_text": "",
+   "previous_text": "2%"
+  },
+  {
+   "title": "CPI Trimmed-Mean YoY",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.7,
+   "forecast_text": "",
+   "previous_text": "1.7%"
+  },
+  {
+   "title": "Foreign Securities Purchases",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 28.8,
+   "forecast_text": "",
+   "previous_text": "C$28.8B"
+  },
+  {
+   "title": "Foreign Securities Purchases by Canadians",
+   "time": "2027-01-18T16:30:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -16.86,
+   "forecast_text": "",
+   "previous_text": "C$-16.86B"
+  },
+  {
+   "title": "CFIB Business Barometer",
+   "time": "2027-01-21T16:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 61.4,
+   "forecast_text": "",
+   "previous_text": "61.4"
+  },
+  {
+   "title": "PPI MoM",
+   "time": "2027-01-21T16:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -2.9,
+   "forecast_text": "",
+   "previous_text": "-2.9%"
+  },
+  {
+   "title": "PPI YoY",
+   "time": "2027-01-21T16:30:00",
+   "period": "2026-12-01",
+   "forecast": 7.0,
+   "previous": 8.6,
+   "forecast_text": "7.0%",
+   "previous_text": "8.6%"
+  },
+  {
+   "title": "Raw Materials Prices MoM",
+   "time": "2027-01-21T16:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -7.2,
+   "forecast_text": "",
+   "previous_text": "-7.2%"
+  },
+  {
+   "title": "Raw Materials Prices YoY",
+   "time": "2027-01-21T16:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 14.6,
+   "forecast_text": "",
+   "previous_text": "14.6%"
+  }
+ ],
+ "CHF": [
+  {
+   "title": "KOF Leading Indicators",
+   "time": "2026-12-30T11:00:00",
+   "period": "2026-12-01",
+   "forecast": 105.6,
+   "previous": 106.1,
+   "forecast_text": "105.6",
+   "previous_text": "106.1"
+  },
+  {
+   "title": "procure.ch Manufacturing PMI",
+   "time": "2027-01-04T11:30:00",
+   "period": "2026-12-01",
+   "forecast": 56.0,
+   "previous": 56.7,
+   "forecast_text": "56",
+   "previous_text": "56.7"
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "time": "2027-01-05T10:30:00",
+   "period": "2026-12-01",
+   "forecast": 1.4,
+   "previous": 1.4,
+   "forecast_text": "1.4%",
+   "previous_text": "1.4%"
+  },
+  {
+   "title": "Retail Sales YoY",
+   "time": "2027-01-05T10:30:00",
+   "period": "2026-11-01",
+   "forecast": 3.2,
+   "previous": 3.8,
+   "forecast_text": "3.2%",
+   "previous_text": "3.8%"
+  },
+  {
+   "title": "Inflation Rate MoM",
+   "time": "2027-01-05T10:30:00",
+   "period": "2026-12-01",
+   "forecast": 0.0,
+   "previous": -0.3,
+   "forecast_text": "0.0%",
+   "previous_text": "-0.3%"
+  },
+  {
+   "title": "Retail Sales MoM",
+   "time": "2027-01-05T10:30:00",
+   "period": "2026-11-01",
+   "forecast": -0.2,
+   "previous": 1.2,
+   "forecast_text": "-0.2%",
+   "previous_text": "1.2%"
+  },
+  {
+   "title": "Unemployment Rate",
+   "time": "2027-01-08T11:00:00",
+   "period": "2026-12-01",
+   "forecast": 3.1,
+   "previous": 3.1,
+   "forecast_text": "3.1%",
+   "previous_text": "3.1%"
+  },
+  {
+   "title": "Foreign Exchange Reserves",
+   "time": "2027-01-08T11:00:00",
+   "period": "2026-12-01",
+   "forecast": 766.0,
+   "previous": 765.7,
+   "forecast_text": "CHF766.0B",
+   "previous_text": "CHF765.7B"
+  },
+  {
+   "title": "Consumer Confidence",
+   "time": "2027-01-11T11:00:00",
+   "period": "2026-12-01",
+   "forecast": -40.0,
+   "previous": -36.0,
+   "forecast_text": "-40",
+   "previous_text": "-36"
+  },
+  {
+   "title": "Bond Auction",
+   "time": "2027-01-13T13:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Producer & Import Prices MoM",
+   "time": "2027-01-19T10:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.4,
+   "forecast_text": "",
+   "previous_text": "0.4%"
+  },
+  {
+   "title": "Producer & Import Prices YoY",
+   "time": "2027-01-19T10:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.8,
+   "forecast_text": "",
+   "previous_text": "1.8%"
+  }
+ ]
+}

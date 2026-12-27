@@ -1,0 +1,903 @@
+(function () {
+  "use strict";
+  var selected = null;
+
+  function paintBw(el) {
+    if (!el || !window.BETTER_WITH_PATHS) return;
+    var key = el.getAttribute("data-bw");
+    var frag = resolveBw(key);
+    if (!frag) return;
+    var maxW = parseFloat(el.getAttribute("data-max-w") || "240");
+    var scale = maxW / frag.w;
+    var ascent = frag.ascent || 920;
+    var descent = frag.descent || 188;
+    var hUnits = ascent + descent;
+    var w = frag.w * scale;
+    var h = hUnits * scale;
+    var baseline = ascent;
+    el.innerHTML =
+      '<svg class="bw-svg" viewBox="0 0 ' +
+      frag.w +
+      " " +
+      hUnits +
+      '" width="' +
+      w +
+      '" height="' +
+      h +
+      '" aria-hidden="true"><g transform="matrix(1 0 0 -1 0 ' +
+      baseline +
+      ')"><path d="' +
+      frag.d +
+      '"/></g></svg>';
+  }
+
+  function resolveBw(key) {
+    var paths = window.BETTER_WITH_PATHS;
+    if (!paths || !key) return null;
+    if (paths[key]) return paths[key];
+    // curly ↔ straight apostrophe fallback
+    var alt = key.indexOf("\u2019") >= 0 ? key.replace(/\u2019/g, "'") : key.replace(/'/g, "\u2019");
+    return paths[alt] || null;
+  }
+
+  function paintStack(el) {
+    if (!el || !window.BETTER_WITH_PATHS) return;
+    var keys = (el.getAttribute("data-bw-stack") || "").split("|").filter(Boolean);
+    if (!keys.length) return;
+    var maxW = parseFloat(el.getAttribute("data-max-w") || "240");
+    var gap = parseFloat(el.getAttribute("data-gap") || "0.08");
+    var frags = keys.map(resolveBw).filter(Boolean);
+    if (!frags.length) return;
+    var unitW = Math.max.apply(null, frags.map(function (f) { return f.w; }));
+    var ascent = 920, descent = 188, line = ascent + descent;
+    var gapU = line * gap;
+    var totalH = frags.length * line + (frags.length - 1) * gapU;
+    // Pad viewBox so side-bearings / AA at glyph edges are not clipped
+    var padX = 48, padY = 48;
+    var vbW = unitW + padX * 2;
+    var vbH = totalH + padY * 2;
+    // maxW is the final SVG width (padding included) so we never spill the stage
+    var scale = maxW / vbW;
+    var parts = [];
+    frags.forEach(function (f, i) {
+      var y = padY + i * (line + gapU) + ascent;
+      var x = padX + (unitW - f.w) / 2;
+      parts.push(
+        '<g transform="translate(' + x + " 0) matrix(1 0 0 -1 0 " + y + ')"><path d="' + f.d + '"/></g>'
+      );
+    });
+    el.innerHTML =
+      '<svg class="bw-svg" viewBox="0 0 ' +
+      vbW +
+      " " +
+      vbH +
+      '" width="' +
+      maxW +
+      '" height="' +
+      vbH * scale +
+      '" overflow="visible" aria-hidden="true">' +
+      parts.join("") +
+      "</svg>";
+  }
+
+  function paintAll() {
+    document.querySelectorAll("[data-bw-stack]").forEach(paintStack);
+    document.querySelectorAll("[data-bw]").forEach(paintBw);
+  }
+
+  function listComponents() {
+    return Array.prototype.map.call(
+      document.querySelectorAll("[data-component]"),
+      function (el) {
+        var r = el.getBoundingClientRect();
+        return {
+          id: el.getAttribute("data-component"),
+          label: el.getAttribute("data-label") || el.getAttribute("data-component"),
+          width: Math.round(r.width),
+          height: Math.round(r.height),
+        };
+      }
+    );
+  }
+
+  function clearSelection() {
+    document.querySelectorAll("[data-component].is-selected").forEach(function (el) {
+      el.classList.remove("is-selected");
+    });
+    selected = null;
+    notify({ type: "banner-component-selected", id: null, label: null });
+  }
+
+  function notify(payload) {
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage(payload, "*");
+      }
+    } catch (e) {}
+  }
+
+  function selectComponent(el) {
+    if (!el || !el.getAttribute("data-component")) return null;
+    clearSelectionQuiet();
+    el.classList.add("is-selected");
+    selected = el;
+    var r = el.getBoundingClientRect();
+    var info = {
+      type: "banner-component-selected",
+      id: el.getAttribute("data-component"),
+      label: el.getAttribute("data-label") || el.getAttribute("data-component"),
+      rect: { x: r.x, y: r.y, width: r.width, height: r.height },
+    };
+    notify(info);
+    return info;
+  }
+
+  function clearSelectionQuiet() {
+    document.querySelectorAll("[data-component].is-selected").forEach(function (el) {
+      el.classList.remove("is-selected");
+    });
+    selected = null;
+  }
+
+  /** Return the innermost [data-component] under the event target. */
+  function deepestComponent(node) {
+    var el = node;
+    while (el && el !== document.documentElement) {
+      if (el.nodeType === 1 && el.hasAttribute && el.hasAttribute("data-component")) {
+        return el;
+      }
+      el = el.parentElement;
+    }
+    return null;
+  }
+
+  function setSelectMode(on) {
+    var banner = document.querySelector(".banner");
+    if (!banner) return;
+    banner.classList.toggle("is-selecting", !!on);
+    if (!on) clearSelection();
+    notify({ type: "banner-select-mode", on: !!on, components: listComponents() });
+  }
+
+  function isSelectMode() {
+    var banner = document.querySelector(".banner");
+    return !!(banner && banner.classList.contains("is-selecting"));
+  }
+
+  function bindSelectClicks() {
+    var banner = document.querySelector(".banner");
+    if (!banner) return;
+
+    banner.addEventListener(
+      "click",
+      function (ev) {
+        if (!isSelectMode()) return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        var hit = deepestComponent(ev.target);
+        if (hit) selectComponent(hit);
+        else clearSelection();
+      },
+      true
+    );
+  }
+
+  function bindSelectApi() {
+    var params = new URLSearchParams(window.location.search);
+    var forceOn = params.get("select") === "1";
+    // Selection OFF by default (no yellow hover outlines). ?select=1 enables.
+    if (forceOn) setSelectMode(true);
+
+    window.addEventListener("message", function (ev) {
+      var data = ev.data || {};
+      if (data.type === "banner-set-select-mode") setSelectMode(!!data.on);
+      if (data.type === "banner-list-components") {
+        try {
+          ev.source &&
+            ev.source.postMessage(
+              { type: "banner-components", components: listComponents() },
+              "*"
+            );
+        } catch (e) {}
+      }
+      if (data.type === "banner-select-component" && data.id) {
+        var el = document.querySelector('[data-component="' + CSS.escape(data.id) + '"]');
+        if (el) {
+          setSelectMode(true);
+          selectComponent(el);
+        }
+      }
+      if (data.type === "banner-clear-selection") clearSelection();
+    });
+
+    window.BannerComponents = {
+      list: listComponents,
+      select: function (id) {
+        var el = document.querySelector('[data-component="' + CSS.escape(id) + '"]');
+        setSelectMode(true);
+        return selectComponent(el);
+      },
+      clear: clearSelection,
+      setSelectMode: setSelectMode,
+      isSelectMode: isSelectMode,
+      selected: function () {
+        return selected
+          ? {
+              id: selected.getAttribute("data-component"),
+              label: selected.getAttribute("data-label"),
+            }
+          : null;
+      },
+    };
+  }
+
+  /* —— Rich media intro (modes 03–06). Final CSS positions stay end-state. —— */
+  function prefersReducedMotion() {
+    try {
+      return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function isThinBanner(banner) {
+    return /\bsize-(320x50|320x100|728x90)\b/.test(banner.className);
+  }
+
+  function isRichMediaMode(banner) {
+    return (
+      banner.classList.contains("mode-family") ||
+      banner.classList.contains("mode-santa-drink") ||
+      banner.classList.contains("mode-santa-hands")
+    );
+  }
+
+  function staggerStackLines(root, baseDelay, step) {
+    if (!root) return;
+    var gs = root.querySelectorAll(".bw-svg > g");
+    for (var i = 0; i < gs.length; i++) {
+      gs[i].classList.add("rm-line");
+      gs[i].style.animationDelay = baseDelay + i * step + "s";
+    }
+  }
+
+  function markFade(el, delay) {
+    if (!el) return;
+    el.classList.add("rm-fade");
+    if (delay != null) el.style.animationDelay = delay + "s";
+  }
+
+  /**
+   * 04 — canvas snow (from christmas-landing-page), behind Santa.
+   * Density / flake size scale with banner area so thin + tall both read well.
+   */
+  function startSantaSnow(banner) {
+    if (
+      !banner ||
+      !(
+        banner.classList.contains("mode-santa-drink") ||
+        banner.classList.contains("mode-santa-hands-feast") ||
+        banner.classList.contains("mode-family")
+      )
+    ) {
+      return;
+    }
+    if (prefersReducedMotion()) return;
+    var hosts = banner.querySelectorAll(".snow");
+    for (var h = 0; h < hosts.length; h++) {
+      startSantaSnowOn(banner, hosts[h]);
+    }
+  }
+
+  function startSantaSnowOn(banner, host) {
+    if (!host || host.querySelector("canvas")) return;
+
+    var canvas = document.createElement("canvas");
+    var ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    host.appendChild(canvas);
+
+    var feast = banner.classList.contains("mode-santa-hands-feast");
+    var width = 0;
+    var height = 0;
+    var flakes = [];
+    var count = 0;
+    var raf = 0;
+    var running = true;
+    // Hands red panel — white flakes inside, Coke red over white field
+    var redBox = { l: 0, t: 0, r: 0, b: 0 };
+    var cokeRed = "#e81a27";
+
+    function flakeScale() {
+      var area = Math.max(1, width * height);
+      // ~1 flake per 900px², clamped for 320×50 … 970×250 / talls
+      count = Math.max(12, Math.min(90, Math.round(area / 900)));
+      var maxR = height <= 100 ? 1.1 : height <= 280 ? 1.6 : 2.2;
+      var minR = height <= 100 ? 0.45 : 0.7;
+      var speed = height <= 100 ? 0.26 : height <= 280 ? 0.4 : 0.46;
+      return { maxR: maxR, minR: minR, speed: speed };
+    }
+
+    function Snowflake(scale) {
+      this.reset(scale);
+    }
+    Snowflake.prototype.reset = function (scale, seedOnScreen) {
+      var s = scale || flakeScale();
+      this.x = Math.random() * width;
+      // First paint: already falling across the banner (don't wait for intro).
+      // Recycled flakes still spawn above the top edge.
+      this.y = seedOnScreen
+        ? Math.random() * height
+        : Math.random() * -height;
+      this.vy = (0.6 + Math.random() * 2.2) * s.speed;
+      this.vx = 0.45 - Math.random() * 0.9;
+      this.r = s.minR + Math.random() * (s.maxR - s.minR);
+      this.o = 0.35 + Math.random() * 0.55;
+    };
+
+    function smoothstep(t) {
+      t = Math.max(0, Math.min(1, t));
+      return t * t * (3 - 2 * t);
+    }
+
+    /** Ease opacity in as the flake falls; soft fade near the bottom. */
+    function flakeAlpha(f) {
+      if (f.y < 0) return 0;
+      var fadeIn = Math.max(36, height * 0.24);
+      var easeIn = smoothstep(f.y / fadeIn);
+      var fadeOut = Math.max(28, height * 0.16);
+      var easeOut = 1;
+      if (f.y > height - fadeOut) {
+        easeOut = smoothstep((height + 4 - f.y) / (fadeOut + 4));
+      }
+      return f.o * easeIn * easeOut;
+    }
+
+    function updateRedBox() {
+      if (!feast) return;
+      var panel =
+        banner.querySelector(".hands-well") || banner.querySelector(".hands");
+      if (!panel) {
+        redBox.l = redBox.t = 0;
+        redBox.r = redBox.b = 0;
+        return;
+      }
+      var br = banner.getBoundingClientRect();
+      var hr = panel.getBoundingClientRect();
+      redBox.l = hr.left - br.left;
+      redBox.t = hr.top - br.top;
+      redBox.r = redBox.l + hr.width;
+      redBox.b = redBox.t + hr.height;
+      var cs = window.getComputedStyle(banner);
+      var cr = cs.getPropertyValue("--coke-red").trim();
+      if (cr) cokeRed = cr;
+    }
+
+    function inRedPanel(x, y) {
+      return x >= redBox.l && x <= redBox.r && y >= redBox.t && y <= redBox.b;
+    }
+
+    function resize() {
+      var r = banner.getBoundingClientRect();
+      width = Math.max(1, Math.round(r.width));
+      height = Math.max(1, Math.round(r.height));
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      canvas.style.width = width + "px";
+      canvas.style.height = height + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.fillStyle = "#FFF";
+      updateRedBox();
+      colorFeastGlitter(banner);
+
+      var scale = flakeScale();
+      if (flakes.length !== count) {
+        flakes = [];
+        for (var i = 0; i < count; i++) {
+          var flake = new Snowflake(scale);
+          flake.reset(scale, true);
+          flakes.push(flake);
+        }
+      } else {
+        for (var j = 0; j < flakes.length; j++) {
+          if (flakes[j].y > height || flakes[j].x < -10 || flakes[j].x > width + 10) {
+            flakes[j].reset(scale);
+          }
+        }
+      }
+    }
+
+    function tick() {
+      if (!running) return;
+      ctx.clearRect(0, 0, width, height);
+      var scale = flakeScale();
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i];
+        f.y += f.vy;
+        f.x += f.vx;
+        var onWhite = feast && !inRedPanel(f.x, f.y);
+        // Red flakes on white field — quieter so they don’t overpower type
+        ctx.globalAlpha = flakeAlpha(f) * (onWhite ? 0.42 : 1);
+        ctx.fillStyle = onWhite ? cokeRed : "#FFF";
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2, false);
+        ctx.closePath();
+        ctx.fill();
+        if (f.y > height + 4) f.reset(scale);
+      }
+      ctx.globalAlpha = 1;
+      raf = window.requestAnimationFrame(tick);
+    }
+
+    resize();
+    raf = window.requestAnimationFrame(tick);
+    window.addEventListener("resize", resize);
+  }
+
+  /** 06 — white glitter over red hands panel, Coke red over white field. */
+  function colorFeastGlitter(banner) {
+    if (!banner || !banner.classList.contains("mode-santa-hands-feast")) return;
+    var panel =
+      banner.querySelector(".hands-well") || banner.querySelector(".hands");
+    var stars = banner.querySelectorAll(".glitter-stars .gstar");
+    if (!panel || !stars.length) return;
+    var br = banner.getBoundingClientRect();
+    var hr = panel.getBoundingClientRect();
+    var l = hr.left - br.left;
+    var t = hr.top - br.top;
+    var r = l + hr.width;
+    var b = t + hr.height;
+    for (var i = 0; i < stars.length; i++) {
+      var s = stars[i];
+      var sr = s.getBoundingClientRect();
+      var cx = sr.left + sr.width / 2 - br.left;
+      var cy = sr.top + sr.height / 2 - br.top;
+      var onRed = cx >= l && cx <= r && cy >= t && cy <= b;
+      s.classList.toggle("on-red", onRed);
+      s.classList.toggle("on-white", !onRed);
+    }
+  }
+
+  function startRichMedia() {
+    var banner = document.querySelector(".banner");
+    if (!banner || !isRichMediaMode(banner) || prefersReducedMotion()) return;
+
+    var thin = isThinBanner(banner);
+    banner.classList.add("rm-on");
+    if (thin) banner.classList.add("rm-thin");
+
+    var lineStep = thin ? 0.07 : 0.11;
+    var lineBase = thin ? 0.04 : 0.1;
+
+    if (banner.classList.contains("mode-family")) {
+      // All faces (07 flip has twin FG) — keep element positions identical
+      var famHeadlines = banner.querySelectorAll(".copy .headline");
+      for (var fhi = 0; fhi < famHeadlines.length; fhi++) {
+        staggerStackLines(famHeadlines[fhi], lineBase, lineStep);
+      }
+      var famLogos = banner.querySelectorAll(".copy .script-logo");
+      for (var fli = 0; fli < famLogos.length; fli++) {
+        famLogos[fli].classList.add("rm-scale");
+      }
+      var famGifts = banner.querySelectorAll(".copy .gift-mark");
+      for (var fgi = 0; fgi < famGifts.length; fgi++) {
+        famGifts[fgi].classList.add("rm-stamp");
+      }
+    }
+
+    if (banner.classList.contains("mode-santa-drink")) {
+      var santa = banner.querySelector(".santa");
+      if (santa) santa.classList.add("rm-rise");
+      var grab = banner.querySelector('[data-component="headline-grab"]');
+      markFade(grab, thin ? 0.06 : 0.14);
+      var drinkLogo = banner.querySelector(".top-copy .script-logo");
+      if (drinkLogo) drinkLogo.classList.add("rm-scale");
+      staggerStackLines(
+        banner.querySelector('[data-component="headline-refresh"]'),
+        thin ? 0.14 : 0.36,
+        lineStep
+      );
+      var lockX = banner.querySelector('[data-component="lockup-christmas"]');
+      var lockW = banner.querySelector('[data-component="lockup-wait"]');
+      var drinkGift = banner.querySelector(".bottom-copy .gift-mark");
+      if (lockX) lockX.classList.add("rm-lock-l");
+      if (drinkGift) drinkGift.classList.add("rm-stamp");
+      if (lockW) lockW.classList.add("rm-lock-r");
+    }
+
+    if (banner.classList.contains("mode-santa-hands")) {
+      var hands = banner.querySelector(".hands");
+      if (hands) hands.classList.add("rm-rise");
+      var feast = banner.classList.contains("mode-santa-hands-feast");
+      staggerStackLines(
+        banner.querySelector(".copy .headline"),
+        feast ? (thin ? 0.1 : 0.28) : thin ? 0.08 : 0.24,
+        feast ? lineStep * 1.1 : lineStep
+      );
+      var hLockX = banner.querySelector('[data-component="lockup-christmas"]');
+      var hLockW = banner.querySelector('[data-component="lockup-wait"]');
+      var hGift = banner.querySelector(".bottom-copy .gift-mark");
+      if (hLockX) hLockX.classList.add("rm-lock-l");
+      if (hGift) hGift.classList.add("rm-stamp");
+      if (hLockW) hLockW.classList.add("rm-lock-r");
+    }
+
+    var doneMs = thin ? 650 : 1500;
+    window.setTimeout(function () {
+      banner.classList.add("rm-done");
+    }, doneMs);
+  }
+
+  /**
+   * 05 — lonely-christmas-tree (tree + colored branch lights + red snow).
+   * Transparent stage — no blue bg / humans. Port of lonely-christmas-tree/dist.
+   */
+  function startHandsIllumination(banner) {
+    if (!banner || !banner.classList.contains("mode-santa-hands")) return;
+    if (banner.classList.contains("mode-santa-hands-feast")) return;
+    if (prefersReducedMotion()) return;
+    var host = banner.querySelector(".illumination");
+    if (!host || host.querySelector("canvas")) return;
+
+    var canvas = document.createElement("canvas");
+    var ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    host.appendChild(canvas);
+
+    var DEPTH = 5;
+    var VELOCITY = 0.5;
+    var RADIUS = 5;
+    var TRUNK_BASE = 10;
+    var TRUNK_RATE = 0.8;
+    var BRANCH_RADIAN = Math.PI / 6;
+    var BRANCH_RATE = 0.6;
+    var BRANCH_LEVEL = 7;
+    var THRESHOLD = 1.2;
+    var width = 0;
+    var height = 0;
+    var flakes = [];
+    var lights = [];
+    var treeCanvas = null;
+    var lightTotal = 0;
+    var running = true;
+
+    function rand(range) {
+      return range.min + (range.max - range.min) * Math.random();
+    }
+
+    function Snowflake() {
+      this.init(false);
+    }
+    Snowflake.prototype.init = function (toReset) {
+      this.z = rand({ min: 1, max: DEPTH });
+      this.x = rand({ min: 0, max: width });
+      this.rate = this.z / DEPTH;
+      this.radius = RADIUS * this.rate;
+      this.y = toReset
+        ? -rand({ min: this.radius, max: height / 3 })
+        : rand({ min: 0, max: height });
+      this.vx = rand({ min: -VELOCITY, max: VELOCITY }) * this.rate;
+      this.vy = VELOCITY * this.rate;
+      this.opacity = 1;
+      this.verticalThreshold =
+        height * (0.62 + (1 - 0.62) * this.rate);
+      this.theta = 0;
+      this.deltaTheta = -this.vx / 30;
+    };
+    Snowflake.prototype.render = function (toFront) {
+      if ((toFront && this.z <= DEPTH / 2) || (!toFront && this.z > DEPTH / 2)) {
+        return;
+      }
+      ctx.save();
+      ctx.translate(this.x, this.y);
+      ctx.rotate(this.theta);
+      // Soften over copy band so red flakes don’t fight red type
+      var copyFade =
+        this.y < height * 0.42 ? Math.max(0.35, this.y / (height * 0.42)) : 1;
+      ctx.globalAlpha = this.opacity * 0.25 * copyFade;
+      // Coke red flakes (restored)
+      ctx.strokeStyle = "hsl(355, 82%, " + (42 + 16 * this.rate) + "%)";
+      ctx.lineWidth = Math.max(1.1, 2.4 * this.rate);
+      ctx.lineCap = "round";
+      for (var i = 0; i < 3; i++) {
+        ctx.save();
+        ctx.rotate((Math.PI * i * 2) / 3);
+        ctx.beginPath();
+        ctx.moveTo(0, -this.radius);
+        ctx.lineTo(0, this.radius);
+        ctx.stroke();
+        ctx.restore();
+      }
+      ctx.restore();
+
+      if (this.x < -this.radius || this.x > width + this.radius) {
+        this.init(true);
+      } else if (this.y > this.verticalThreshold) {
+        // Slower dissolve so flakes don’t pop out
+        this.opacity -= 0.02;
+        if (this.opacity <= 0) this.init(true);
+      } else {
+        this.x += this.vx;
+        this.y += this.vy;
+        this.theta += this.deltaTheta;
+        this.theta %= Math.PI * 2;
+      }
+    };
+
+    function ParticleLight(x, y, hue) {
+      this.baseX = x;
+      this.baseY = y;
+      this.hue = hue;
+      this.init();
+    }
+    ParticleLight.prototype.init = function () {
+      this.x = this.baseX;
+      this.y = this.baseY;
+      this.z = DEPTH / 2;
+      this.rate = this.z / DEPTH;
+      this.radius = RADIUS * this.rate;
+      this.vx = rand({ min: -VELOCITY, max: VELOCITY }) * this.rate;
+      this.vy = VELOCITY * this.rate;
+      this.count = (rand({ min: 120, max: 4200 }) | 0);
+      this.saturation = 0;
+      this.verticalThreshold =
+        height * (0.62 + (1 - 0.62) * this.rate);
+      this.theta = 0;
+      this.deltaTheta = -this.vx / 30;
+      this.luminance = 80;
+      this.scale = 1;
+    };
+    ParticleLight.prototype.render = function () {
+      ctx.save();
+      ctx.translate(this.x, this.y);
+      ctx.rotate(this.theta);
+      ctx.scale(this.scale, this.scale);
+      // Soften lights overall + extra fade in the upper copy band
+      var copyFade =
+        this.y < height * 0.4 ? Math.max(0.06, this.y / (height * 0.4)) : 1;
+      ctx.globalAlpha = 0.38 * copyFade;
+      ctx.strokeStyle =
+        "hsl(" +
+        this.hue +
+        ", " +
+        this.saturation +
+        "%, " +
+        (this.luminance + 20 * this.rate) +
+        "%)";
+      ctx.lineWidth = Math.max(0.9, (3 * this.rate) / this.scale);
+      ctx.lineCap = "round";
+      for (var i = 0; i < 3; i++) {
+        ctx.save();
+        ctx.rotate((Math.PI * i * 2) / 3);
+        ctx.beginPath();
+        ctx.moveTo(0, -this.radius);
+        ctx.lineTo(0, this.radius);
+        ctx.stroke();
+        ctx.restore();
+      }
+      ctx.restore();
+
+      this.hue += 0.5;
+      if (this.hue >= 360) this.hue = 0;
+
+      if (this.count > 0) {
+        this.count--;
+        this.x = this.baseX - this.vx * this.count;
+        this.y = this.baseY - this.vy * this.count;
+      } else {
+        if (this.saturation < 80) this.saturation += 0.5;
+        if (this.luminance > 60) this.luminance -= 0.5;
+        if (this.scale < 1.65) this.scale += 0.008;
+      }
+      this.theta += this.deltaTheta;
+      this.theta %= Math.PI * 2;
+      return this.count === 0;
+    };
+
+    function drawTree(tctx, x, y, radian, length, lineW, level, hueRef) {
+      if (level > BRANCH_LEVEL) return;
+      var sin = length * Math.sin(radian);
+      var cos = length * Math.cos(radian);
+      drawTree(
+        tctx,
+        x + cos * TRUNK_RATE,
+        y - sin * TRUNK_RATE,
+        radian,
+        length * TRUNK_RATE,
+        lineW * TRUNK_RATE,
+        level + 1,
+        hueRef
+      );
+      for (var i = -1; i <= 1; i += 2) {
+        drawTree(
+          tctx,
+          x + cos * BRANCH_RATE,
+          y - sin * BRANCH_RATE,
+          radian + BRANCH_RADIAN * i,
+          length * BRANCH_RATE,
+          lineW * BRANCH_RATE,
+          level + 1,
+          hueRef
+        );
+      }
+      tctx.strokeStyle = "hsl(120, 50%, 10%)";
+      tctx.lineWidth = lineW;
+      tctx.lineCap = "round";
+      tctx.beginPath();
+      tctx.moveTo(x, y);
+      tctx.lineTo(x + length * Math.cos(radian), y - length * Math.sin(radian));
+      tctx.stroke();
+
+      if (lineW > THRESHOLD && lineW < TRUNK_BASE) {
+        lights.push(
+          new ParticleLight(
+            x + length * Math.cos(radian),
+            y - length * Math.sin(radian),
+            hueRef.v
+          )
+        );
+        hueRef.v += 0.4;
+        if (hueRef.v >= 360) hueRef.v = 0;
+      }
+    }
+
+    function buildTree() {
+      lights = [];
+      treeCanvas = document.createElement("canvas");
+      treeCanvas.width = width;
+      treeCanvas.height = height;
+      var tctx = treeCanvas.getContext("2d");
+      // Keep canopy in the lower band (hands zone) — clear of red headline
+      var thin = height <= 100;
+      var mpu = height > 100 && height <= 280;
+      var trunkScale = thin ? 0.42 : mpu ? 0.5 : 0.62;
+      var baseX = width / 2;
+      var baseY = height * (thin ? 0.98 : mpu ? 0.9 : 0.94);
+      // Shorter trunk so tips stay below ~copy top (~42% on talls)
+      var trunkLen = (height / (thin ? 4.2 : mpu ? 4.8 : 5.2)) * trunkScale;
+      var trunkW = Math.max(
+        3,
+        TRUNK_BASE * trunkScale * (width < 200 ? 0.65 : 0.85)
+      );
+      drawTree(tctx, baseX, baseY, Math.PI / 2, trunkLen, trunkW, 0, { v: 0 });
+      lightTotal = lights.length;
+    }
+
+    function resize() {
+      var r = banner.getBoundingClientRect();
+      width = Math.max(1, Math.round(r.width));
+      height = Math.max(1, Math.round(r.height));
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      canvas.style.width = width + "px";
+      canvas.style.height = height + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      buildTree();
+      var area = width * height;
+      var snowN = Math.max(16, Math.min(80, Math.round(area / 1600)));
+      flakes = [];
+      for (var i = 0; i < snowN; i++) flakes.push(new Snowflake());
+    }
+
+    function tick() {
+      if (!running) return;
+      ctx.clearRect(0, 0, width, height);
+
+      var settled = 0;
+      for (var i = 0; i < flakes.length; i++) flakes[i].render(false);
+      for (var j = 0; j < lights.length; j++) {
+        if (lights[j].render()) settled++;
+      }
+      if (treeCanvas) {
+        ctx.save();
+        // Quieter tree — sits behind hands; never overpower red copy
+        var treeA =
+          lightTotal > 0
+            ? 0.12 + 0.22 * (settled / lightTotal)
+            : 0.2;
+        ctx.globalAlpha = treeA;
+        ctx.drawImage(treeCanvas, 0, 0);
+        ctx.restore();
+      }
+      for (var k = 0; k < flakes.length; k++) flakes[k].render(true);
+
+      window.requestAnimationFrame(tick);
+    }
+
+    resize();
+    window.requestAnimationFrame(tick);
+    window.addEventListener("resize", resize);
+  }
+
+  /**
+   * 07 — Somplo Flip Parallax: auto-flips every 4s (always on).
+   * Hover / swipe / keyboard still toggle; auto keeps running.
+   */
+  function startFamilyFlipParallax(banner) {
+    if (!banner || !banner.classList.contains("mode-family-flip")) return;
+    if (prefersReducedMotion()) return;
+    var card = banner.querySelector(".flip-parallax");
+    var back = banner.querySelector(".flip-back");
+    if (!card) return;
+
+    var firstFlip = true;
+    var lastFlip = Date.now();
+    var touchStart = null;
+    var isTouch =
+      "ontouchstart" in window ||
+      (navigator.maxTouchPoints && navigator.maxTouchPoints > 0);
+    var AUTO_MS = 4000;
+
+    function setFlipped(on) {
+      card.classList.toggle("is-flipped", !!on);
+      if (back) back.setAttribute("aria-hidden", on ? "false" : "true");
+      lastFlip = Date.now();
+    }
+    function toggleFlip() {
+      if (firstFlip) {
+        card.classList.add("first-flip");
+        firstFlip = false;
+        window.setTimeout(function () {
+          card.classList.remove("first-flip");
+        }, 850);
+      }
+      setFlipped(!card.classList.contains("is-flipped"));
+    }
+
+    function autoTick() {
+      if (lastFlip + AUTO_MS < Date.now()) toggleFlip();
+      window.requestAnimationFrame(autoTick);
+    }
+
+    if (!isTouch) {
+      card.addEventListener("mouseenter", function () {
+        toggleFlip();
+      });
+    } else {
+      card.addEventListener(
+        "touchstart",
+        function (e) {
+          touchStart = e.touches[0];
+        },
+        { passive: true }
+      );
+      card.addEventListener(
+        "touchend",
+        function (e) {
+          if (!touchStart) return;
+          var t = e.changedTouches[0];
+          var dx = t.pageX - touchStart.pageX;
+          var dy = t.pageY - touchStart.pageY;
+          var dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist > 40 || dist < 10) toggleFlip();
+          touchStart = null;
+        },
+        { passive: true }
+      );
+    }
+
+    card.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        toggleFlip();
+      }
+    });
+
+    window.requestAnimationFrame(autoTick);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    paintAll();
+    bindSelectClicks();
+    bindSelectApi();
+    // Snow/glitter run from first paint — don't wait on intro motion
+    startSantaSnow(document.querySelector(".banner"));
+    startHandsIllumination(document.querySelector(".banner"));
+    colorFeastGlitter(document.querySelector(".banner"));
+    startFamilyFlipParallax(document.querySelector(".banner"));
+    startRichMedia();
+  });
+})();

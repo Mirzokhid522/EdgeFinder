@@ -1,0 +1,1275 @@
+{
+ "country": "USA",
+ "match": {
+  "Jan 2020": {
+   "TradingView": -65.0,
+   "FRED": -65.0,
+   "used": -65.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2020": {
+   "TradingView": -129.0,
+   "FRED": -129.0,
+   "used": -129.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2020": {
+   "TradingView": -187.0,
+   "FRED": -187.0,
+   "used": -187.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2020": {
+   "TradingView": -1455.0,
+   "FRED": -1455.0,
+   "used": -1455.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "May 2020": {
+   "TradingView": -1828.0,
+   "FRED": -1828.0,
+   "used": -1828.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2020": {
+   "TradingView": -1542.0,
+   "FRED": -1542.0,
+   "used": -1542.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2020": {
+   "TradingView": -842.0,
+   "FRED": -842.0,
+   "used": -842.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Aug 2020": {
+   "TradingView": -357.0,
+   "FRED": -357.0,
+   "used": -357.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2020": {
+   "TradingView": 220.0,
+   "FRED": 220.0,
+   "used": 220.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Oct 2020": {
+   "TradingView": 219.0,
+   "FRED": 219.0,
+   "used": 219.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Nov 2020": {
+   "TradingView": 227.0,
+   "FRED": 227.0,
+   "used": 227.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2020": {
+   "TradingView": 188.0,
+   "FRED": 188.0,
+   "used": 188.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jan 2021": {
+   "TradingView": -83.0,
+   "FRED": -83.0,
+   "used": -83.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2021": {
+   "TradingView": -199.0,
+   "FRED": -199.0,
+   "used": -199.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2021": {
+   "TradingView": -68.0,
+   "FRED": -68.0,
+   "used": -68.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2021": {
+   "TradingView": 46.0,
+   "FRED": 46.0,
+   "used": 46.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "May 2021": {
+   "TradingView": 72.0,
+   "FRED": 72.0,
+   "used": 72.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2021": {
+   "TradingView": 212.0,
+   "FRED": 212.0,
+   "used": 212.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2021": {
+   "TradingView": 573.0,
+   "FRED": 573.0,
+   "used": 573.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Aug 2021": {
+   "TradingView": 597.0,
+   "FRED": 597.0,
+   "used": 597.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2021": {
+   "TradingView": 714.0,
+   "FRED": 714.0,
+   "used": 714.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Oct 2021": {
+   "TradingView": 679.0,
+   "FRED": 679.0,
+   "used": 679.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Nov 2021": {
+   "TradingView": 858.0,
+   "FRED": 858.0,
+   "used": 858.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2021": {
+   "TradingView": 947.0,
+   "FRED": 947.0,
+   "used": 947.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jan 2022": {
+   "TradingView": 471.0,
+   "FRED": 471.0,
+   "used": 471.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2022": {
+   "TradingView": 584.0,
+   "FRED": 584.0,
+   "used": 584.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2022": {
+   "TradingView": 598.0,
+   "FRED": 598.0,
+   "used": 598.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2022": {
+   "TradingView": 685.0,
+   "FRED": 685.0,
+   "used": 685.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "May 2022": {
+   "TradingView": 303.0,
+   "FRED": 303.0,
+   "used": 303.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2022": {
+   "TradingView": 538.0,
+   "FRED": 538.0,
+   "used": 538.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2022": {
+   "TradingView": 409.0,
+   "FRED": 409.0,
+   "used": 409.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Aug 2022": {
+   "TradingView": 365.0,
+   "FRED": 365.0,
+   "used": 365.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2022": {
+   "TradingView": 339.0,
+   "FRED": 339.0,
+   "used": 339.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Oct 2022": {
+   "TradingView": 251.0,
+   "FRED": 251.0,
+   "used": 251.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Nov 2022": {
+   "TradingView": 269.0,
+   "FRED": 269.0,
+   "used": 269.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2022": {
+   "TradingView": 191.0,
+   "FRED": 191.0,
+   "used": 191.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jan 2023": {
+   "TradingView": 187.0,
+   "FRED": 187.0,
+   "used": 187.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2023": {
+   "TradingView": 150.0,
+   "FRED": 150.0,
+   "used": 150.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2023": {
+   "TradingView": 76.0,
+   "FRED": 76.0,
+   "used": 76.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2023": {
+   "TradingView": 91.0,
+   "FRED": 91.0,
+   "used": 91.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "May 2023": {
+   "TradingView": 360.0,
+   "FRED": 360.0,
+   "used": 360.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2023": {
+   "TradingView": 483.0,
+   "FRED": 483.0,
+   "used": 483.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2023": {
+   "TradingView": 269.0,
+   "FRED": 269.0,
+   "used": 269.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Aug 2023": {
+   "TradingView": 116.0,
+   "FRED": 116.0,
+   "used": 116.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2023": {
+   "TradingView": 37.0,
+   "FRED": 37.0,
+   "used": 37.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Oct 2023": {
+   "TradingView": -29.0,
+   "FRED": -29.0,
+   "used": -29.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Nov 2023": {
+   "TradingView": 105.0,
+   "FRED": 105.0,
+   "used": 105.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2023": {
+   "TradingView": 282.0,
+   "FRED": 282.0,
+   "used": 282.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jan 2024": {
+   "TradingView": 240.0,
+   "FRED": 240.0,
+   "used": 240.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2024": {
+   "TradingView": -107.0,
+   "FRED": -107.0,
+   "used": -107.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2024": {
+   "TradingView": -103.0,
+   "FRED": -103.0,
+   "used": -103.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2024": {
+   "TradingView": 44.0,
+   "FRED": 44.0,
+   "used": 44.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "May 2024": {
+   "TradingView": 201.0,
+   "FRED": 201.0,
+   "used": 201.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2024": {
+   "TradingView": 104.0,
+   "FRED": 104.0,
+   "used": 104.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2024": {
+   "TradingView": 120.0,
+   "FRED": 120.0,
+   "used": 120.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Aug 2024": {
+   "TradingView": 46.0,
+   "FRED": 46.0,
+   "used": 46.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2024": {
+   "TradingView": -21.0,
+   "FRED": -21.0,
+   "used": -21.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Oct 2024": {
+   "TradingView": -12.0,
+   "FRED": -12.0,
+   "used": -12.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Nov 2024": {
+   "TradingView": 102.0,
+   "FRED": 102.0,
+   "used": 102.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2024": {
+   "TradingView": 157.0,
+   "FRED": 157.0,
+   "used": 157.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jan 2025": {
+   "TradingView": 140.0,
+   "FRED": 140.0,
+   "used": 140.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2025": {
+   "TradingView": 14.0,
+   "FRED": 14.0,
+   "used": 14.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2025": {
+   "TradingView": -53.0,
+   "FRED": -53.0,
+   "used": -53.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2025": {
+   "TradingView": -23.0,
+   "FRED": -23.0,
+   "used": -23.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "May 2025": {
+   "TradingView": -24.0,
+   "FRED": -24.0,
+   "used": -24.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2025": {
+   "TradingView": -1.0,
+   "FRED": -1.0,
+   "used": -1.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2025": {
+   "TradingView": 77.0,
+   "FRED": 77.0,
+   "used": 77.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Aug 2025": {
+   "TradingView": 49.0,
+   "FRED": 49.0,
+   "used": 49.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2025": {
+   "TradingView": 88.0,
+   "FRED": 88.0,
+   "used": 88.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Oct 2025": {
+   "TradingView": 20.0,
+   "FRED": 20.0,
+   "used": 20.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Nov 2025": {
+   "TradingView": 74.0,
+   "FRED": 74.0,
+   "used": 74.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2025": {
+   "TradingView": 37.0,
+   "FRED": 37.0,
+   "used": 37.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jan 2026": {
+   "TradingView": 11.0,
+   "FRED": 11.0,
+   "used": 11.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2026": {
+   "TradingView": 66.0,
+   "FRED": 66.0,
+   "used": 66.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2026": {
+   "TradingView": 61.0,
+   "FRED": 61.0,
+   "used": 61.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2026": {
+   "TradingView": 105.0,
+   "FRED": 105.0,
+   "used": 105.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "May 2026": {
+   "TradingView": 122.0,
+   "FRED": 122.0,
+   "used": 122.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2026": {
+   "TradingView": 95.0,
+   "FRED": 95.0,
+   "used": 95.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2026": {
+   "TradingView": 44.0,
+   "FRED": 44.0,
+   "used": 44.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Aug 2026": {
+   "TradingView": 36.0,
+   "FRED": 36.0,
+   "used": 36.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2026": {
+   "TradingView": 86.0,
+   "FRED": 86.0,
+   "used": 86.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Oct 2026": {
+   "TradingView": 67.0,
+   "FRED": 67.0,
+   "used": 67.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Nov 2026": {
+   "TradingView": 76.0,
+   "FRED": 76.0,
+   "used": 76.0,
+   "used_from": "TradingView",
+   "status": "match"
+  }
+ },
+ "sources": {
+  "TradingView": {
+   "Jan 2020": [
+    -65.0,
+    156.0
+   ],
+   "Feb 2020": [
+    -129.0,
+    170.0
+   ],
+   "Mar 2020": [
+    -187.0,
+    -150.0
+   ],
+   "Apr 2020": [
+    -1455.0,
+    -20050.0
+   ],
+   "May 2020": [
+    -1828.0,
+    -9000.0
+   ],
+   "Jun 2020": [
+    -1542.0,
+    3000.0
+   ],
+   "Jul 2020": [
+    -842.0,
+    1500.0
+   ],
+   "Aug 2020": [
+    -357.0,
+    950.0
+   ],
+   "Sep 2020": [
+    220.0,
+    650.0
+   ],
+   "Oct 2020": [
+    219.0,
+    650.0
+   ],
+   "Nov 2020": [
+    227.0,
+    410.0
+   ],
+   "Dec 2020": [
+    188.0,
+    88.0
+   ],
+   "Jan 2021": [
+    -83.0,
+    49.0
+   ],
+   "Feb 2021": [
+    -199.0,
+    174.0
+   ],
+   "Mar 2021": [
+    -68.0,
+    550.0
+   ],
+   "Apr 2021": [
+    46.0,
+    800.0
+   ],
+   "May 2021": [
+    72.0,
+    650.0
+   ],
+   "Jun 2021": [
+    212.0,
+    600.0
+   ],
+   "Jul 2021": [
+    573.0,
+    695.0
+   ],
+   "Aug 2021": [
+    597.0,
+    613.0
+   ],
+   "Sep 2021": [
+    714.0,
+    428.0
+   ],
+   "Oct 2021": [
+    679.0,
+    400.0
+   ],
+   "Nov 2021": [
+    858.0,
+    525.0
+   ],
+   "Dec 2021": [
+    947.0,
+    400.0
+   ],
+   "Jan 2022": [
+    471.0,
+    207.0
+   ],
+   "Feb 2022": [
+    584.0,
+    388.0
+   ],
+   "Mar 2022": [
+    598.0,
+    450.0
+   ],
+   "Apr 2022": [
+    685.0,
+    395.0
+   ],
+   "May 2022": [
+    303.0,
+    300.0
+   ],
+   "Jun 2022": [
+    538.0,
+    288.0
+   ],
+   "Jul 2022": [
+    409.0,
+    null
+   ],
+   "Aug 2022": [
+    365.0,
+    null
+   ],
+   "Sep 2022": [
+    339.0,
+    200.0
+   ],
+   "Oct 2022": [
+    251.0,
+    195.0
+   ],
+   "Nov 2022": [
+    269.0,
+    200.0
+   ],
+   "Dec 2022": [
+    191.0,
+    150.0
+   ],
+   "Jan 2023": [
+    187.0,
+    178.0
+   ],
+   "Feb 2023": [
+    150.0,
+    200.0
+   ],
+   "Mar 2023": [
+    76.0,
+    200.0
+   ],
+   "Apr 2023": [
+    91.0,
+    148.0
+   ],
+   "May 2023": [
+    360.0,
+    170.0
+   ],
+   "Jun 2023": [
+    483.0,
+    228.0
+   ],
+   "Jul 2023": [
+    269.0,
+    189.0
+   ],
+   "Aug 2023": [
+    116.0,
+    195.0
+   ],
+   "Sep 2023": [
+    37.0,
+    153.0
+   ],
+   "Oct 2023": [
+    -29.0,
+    150.0
+   ],
+   "Nov 2023": [
+    105.0,
+    130.0
+   ],
+   "Dec 2023": [
+    282.0,
+    115.0
+   ],
+   "Jan 2024": [
+    240.0,
+    145.0
+   ],
+   "Feb 2024": [
+    -107.0,
+    150.0
+   ],
+   "Mar 2024": [
+    -103.0,
+    148.0
+   ],
+   "Apr 2024": [
+    44.0,
+    175.0
+   ],
+   "May 2024": [
+    201.0,
+    175.0
+   ],
+   "Jun 2024": [
+    104.0,
+    160.0
+   ],
+   "Jul 2024": [
+    120.0,
+    150.0
+   ],
+   "Aug 2024": [
+    46.0,
+    145.0
+   ],
+   "Sep 2024": [
+    -21.0,
+    120.0
+   ],
+   "Oct 2024": [
+    -12.0,
+    114.0
+   ],
+   "Nov 2024": [
+    102.0,
+    150.0
+   ],
+   "Dec 2024": [
+    157.0,
+    140.0
+   ],
+   "Jan 2025": [
+    140.0,
+    150.0
+   ],
+   "Feb 2025": [
+    14.0,
+    140.0
+   ],
+   "Mar 2025": [
+    -53.0,
+    115.0
+   ],
+   "Apr 2025": [
+    -23.0,
+    115.0
+   ],
+   "May 2025": [
+    -24.0,
+    110.0
+   ],
+   "Jun 2025": [
+    -1.0,
+    95.0
+   ],
+   "Jul 2025": [
+    77.0,
+    75.0
+   ],
+   "Aug 2025": [
+    49.0,
+    65.0
+   ],
+   "Sep 2025": [
+    88.0,
+    50.0
+   ],
+   "Oct 2025": [
+    20.0,
+    28.0
+   ],
+   "Nov 2025": [
+    74.0,
+    10.0
+   ],
+   "Dec 2025": [
+    37.0,
+    47.0
+   ],
+   "Jan 2026": [
+    11.0,
+    48.0
+   ],
+   "Feb 2026": [
+    66.0,
+    50.0
+   ],
+   "Mar 2026": [
+    61.0,
+    40.0
+   ],
+   "Apr 2026": [
+    105.0,
+    99.0
+   ],
+   "May 2026": [
+    122.0,
+    117.0
+   ],
+   "Jun 2026": [
+    95.0,
+    118.0
+   ],
+   "Jul 2026": [
+    44.0,
+    70.0
+   ],
+   "Aug 2026": [
+    36.0,
+    48.0
+   ],
+   "Sep 2026": [
+    86.0,
+    70.0
+   ],
+   "Oct 2026": [
+    67.0,
+    69.0
+   ],
+   "Nov 2026": [
+    76.0,
+    80.0
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  },
+  "FRED": {
+   "Jan 2020": [
+    -65.0,
+    null
+   ],
+   "Feb 2020": [
+    -129.0,
+    null
+   ],
+   "Mar 2020": [
+    -187.0,
+    null
+   ],
+   "Apr 2020": [
+    -1455.0,
+    null
+   ],
+   "May 2020": [
+    -1828.0,
+    null
+   ],
+   "Jun 2020": [
+    -1542.0,
+    null
+   ],
+   "Jul 2020": [
+    -842.0,
+    null
+   ],
+   "Aug 2020": [
+    -357.0,
+    null
+   ],
+   "Sep 2020": [
+    220.0,
+    null
+   ],
+   "Oct 2020": [
+    219.0,
+    null
+   ],
+   "Nov 2020": [
+    227.0,
+    null
+   ],
+   "Dec 2020": [
+    188.0,
+    null
+   ],
+   "Jan 2021": [
+    -83.0,
+    null
+   ],
+   "Feb 2021": [
+    -199.0,
+    null
+   ],
+   "Mar 2021": [
+    -68.0,
+    null
+   ],
+   "Apr 2021": [
+    46.0,
+    null
+   ],
+   "May 2021": [
+    72.0,
+    null
+   ],
+   "Jun 2021": [
+    212.0,
+    null
+   ],
+   "Jul 2021": [
+    573.0,
+    null
+   ],
+   "Aug 2021": [
+    597.0,
+    null
+   ],
+   "Sep 2021": [
+    714.0,
+    null
+   ],
+   "Oct 2021": [
+    679.0,
+    null
+   ],
+   "Nov 2021": [
+    858.0,
+    null
+   ],
+   "Dec 2021": [
+    947.0,
+    null
+   ],
+   "Jan 2022": [
+    471.0,
+    null
+   ],
+   "Feb 2022": [
+    584.0,
+    null
+   ],
+   "Mar 2022": [
+    598.0,
+    null
+   ],
+   "Apr 2022": [
+    685.0,
+    null
+   ],
+   "May 2022": [
+    303.0,
+    null
+   ],
+   "Jun 2022": [
+    538.0,
+    null
+   ],
+   "Jul 2022": [
+    409.0,
+    null
+   ],
+   "Aug 2022": [
+    365.0,
+    null
+   ],
+   "Sep 2022": [
+    339.0,
+    null
+   ],
+   "Oct 2022": [
+    251.0,
+    null
+   ],
+   "Nov 2022": [
+    269.0,
+    null
+   ],
+   "Dec 2022": [
+    191.0,
+    null
+   ],
+   "Jan 2023": [
+    187.0,
+    null
+   ],
+   "Feb 2023": [
+    150.0,
+    null
+   ],
+   "Mar 2023": [
+    76.0,
+    null
+   ],
+   "Apr 2023": [
+    91.0,
+    null
+   ],
+   "May 2023": [
+    360.0,
+    null
+   ],
+   "Jun 2023": [
+    483.0,
+    null
+   ],
+   "Jul 2023": [
+    269.0,
+    null
+   ],
+   "Aug 2023": [
+    116.0,
+    null
+   ],
+   "Sep 2023": [
+    37.0,
+    null
+   ],
+   "Oct 2023": [
+    -29.0,
+    null
+   ],
+   "Nov 2023": [
+    105.0,
+    null
+   ],
+   "Dec 2023": [
+    282.0,
+    null
+   ],
+   "Jan 2024": [
+    240.0,
+    null
+   ],
+   "Feb 2024": [
+    -107.0,
+    null
+   ],
+   "Mar 2024": [
+    -103.0,
+    null
+   ],
+   "Apr 2024": [
+    44.0,
+    null
+   ],
+   "May 2024": [
+    201.0,
+    null
+   ],
+   "Jun 2024": [
+    104.0,
+    null
+   ],
+   "Jul 2024": [
+    120.0,
+    null
+   ],
+   "Aug 2024": [
+    46.0,
+    null
+   ],
+   "Sep 2024": [
+    -21.0,
+    null
+   ],
+   "Oct 2024": [
+    -12.0,
+    null
+   ],
+   "Nov 2024": [
+    102.0,
+    null
+   ],
+   "Dec 2024": [
+    157.0,
+    null
+   ],
+   "Jan 2025": [
+    140.0,
+    null
+   ],
+   "Feb 2025": [
+    14.0,
+    null
+   ],
+   "Mar 2025": [
+    -53.0,
+    null
+   ],
+   "Apr 2025": [
+    -23.0,
+    null
+   ],
+   "May 2025": [
+    -24.0,
+    null
+   ],
+   "Jun 2025": [
+    -1.0,
+    null
+   ],
+   "Jul 2025": [
+    77.0,
+    null
+   ],
+   "Aug 2025": [
+    49.0,
+    null
+   ],
+   "Sep 2025": [
+    88.0,
+    null
+   ],
+   "Oct 2025": [
+    20.0,
+    null
+   ],
+   "Nov 2025": [
+    74.0,
+    null
+   ],
+   "Dec 2025": [
+    37.0,
+    null
+   ],
+   "Jan 2026": [
+    11.0,
+    null
+   ],
+   "Feb 2026": [
+    66.0,
+    null
+   ],
+   "Mar 2026": [
+    61.0,
+    null
+   ],
+   "Apr 2026": [
+    105.0,
+    null
+   ],
+   "May 2026": [
+    122.0,
+    null
+   ],
+   "Jun 2026": [
+    95.0,
+    null
+   ],
+   "Jul 2026": [
+    44.0,
+    null
+   ],
+   "Aug 2026": [
+    36.0,
+    null
+   ],
+   "Sep 2026": [
+    86.0,
+    null
+   ],
+   "Oct 2026": [
+    67.0,
+    null
+   ],
+   "Nov 2026": [
+    76.0,
+    null
+   ]
+  },
+  "Official": {}
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797417647.8403146,
+   "FRED": 1797417647.8403146,
+   "Official": 1797417647.8403146
+  },
+  "errors": {},
+  "dates": {
+   "latest": "2026-12-02",
+   "next": "2027-01-06"
+  }
+ }
+}

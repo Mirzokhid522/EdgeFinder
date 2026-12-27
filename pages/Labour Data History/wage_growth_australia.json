@@ -1,0 +1,22 @@
+{
+ "country": "Australia",
+ "match": {},
+ "sources": {
+  "FRED": {},
+  "Official": {}
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797199578.473379,
+   "FRED": 1797199578.473379,
+   "Official": 1797199578.473379
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

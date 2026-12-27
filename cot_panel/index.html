@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #000000 !important;
+    color: #f3f4f6;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  .cot-card {
+    background: #0F0F0F;
+    border: 1px solid #26292e;
+    border-radius: 12px;
+    padding: 20px 24px 16px 24px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .header-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .page-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #f9fafb;
+    margin: 0;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .meta-right {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    text-align: right;
+  }
+  .meta-block {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .meta-label {
+    font-size: 11px;
+    color: #9ca3af;
+    font-weight: 500;
+  }
+  .meta-value {
+    font-size: 12px;
+    color: #e5e7eb;
+    font-weight: 500;
+  }
+
+  .toolbar-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .btn-help {
+    background: #222227;
+    color: #e5e7eb;
+    border: 1px solid #32363d;
+    border-radius: 7px;
+    padding: 7px 14px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .btn-help:hover {
+    background: #2b2e34;
+    border-color: #464b55;
+  }
+  .ctrl-pill {
+    display: inline-flex;
+    align-items: center;
+    background: #222227;
+    border: 1px solid #32363d;
+    border-radius: 7px;
+    padding: 0 12px;
+    height: 34px;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .ctrl-prefix {
+    font-size: 12px;
+    color: #9ca3af;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .ctrl-select {
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    color: #f3f4f6;
+    border: none;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding-right: 18px;
+    cursor: pointer;
+    outline: none;
+    white-space: nowrap;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0 center;
+  }
+  .ctrl-select option {
+    background: #222227;
+    color: #f3f4f6;
+  }
+
+  .help-banner {
+    display: none;
+    background: #222227;
+    border: 1px solid #32363d;
+    border-radius: 7px;
+    padding: 8px 12px;
+    font-size: 12px;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+  }
+  .help-banner.open {
+    display: block;
+  }
+
+  .legend-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 11.5px;
+    color: #9ca3af;
+    margin-bottom: 6px;
+  }
+  .legend-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #e5e7eb;
+  }
+  .sq {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .oi-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    background: #2563eb;
+    display: inline-block;
+  }
+
+  .mb-ohlc {
+    font-size: 12.5px;
+    color: #9ca3af;
+    margin-bottom: 6px;
+    min-height: 18px;
+    font-variant-numeric: tabular-nums;
+  }
+  .oi-accent {
+    color: #60a5fa;
+    font-weight: 600;
+  }
+
+  .line-swatch { width: 20px; height: 3px; background: #facc15; display: inline-block; }
+  .mb-box {
+    background: #0F0F0F;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    height: 495px;
+  }
+  .legend-meta { border-top: 1px solid #26292e; padding-top: 14px; }
+  .meta-right { margin-right: 100px; }
+  .btn-help { height: 34px; }
+  .symbol-pill { min-width: 360px; max-width: 100%; }
+  .symbol-pill .ctrl-select { flex: 1; min-width: 0; }
+
+  canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+</style>
+</head>
+<body>
+<div class="cot-card">
+  <div class="header-row">
+    <h1 class="page-title">COT Data History</h1>
+    <div class="meta-right">
+      <div class="meta-block">
+        <span class="meta-label">Last Update</span>
+        <span class="meta-value" id="lastUpdateVal"></span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Update interval</span>
+        <span class="meta-value">Weekly</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toolbar-row">
+    <button type="button" class="btn-help" id="helpBtn">Help</button>
+
+    <div class="ctrl-pill">
+      <span class="ctrl-prefix">Window:</span>
+      <select id="windowSelect" class="ctrl-select" aria-label="Window">
+        <option value="3Y">3Y (All)</option>
+        <option value="1Y">1Y</option>
+        <option value="6M">6M</option>
+      </select>
+    </div>
+
+    <div class="ctrl-pill symbol-pill">
+      <span class="ctrl-prefix">Symbol:</span>
+      <select id="symbolSelect" class="ctrl-select" aria-label="Symbol"></select>
+    </div>
+  </div>
+
+  <div class="help-banner" id="helpBanner">
+    Weekly candlestick chart. The dotted line marks the latest close. Hover a candle to see OHLC and Open Interest. Use Symbol and Window to change the view.
+  </div>
+
+  <div class="legend-meta">
+    <div class="legend-left">
+      <span class="legend-item"><span class="sq" style="background:#089981;"></span>Bullish (Green)</span>
+      <span class="legend-item"><span class="sq" style="background:#f23645;"></span>Bearish (Red)</span>
+    </div>
+    <span id="metaInfo"></span>
+  </div>
+
+  <div class="mb-ohlc" id="ohlcLine">Hover over a candle to inspect OHLC and Open Interest.</div>
+
+  <div class="mb-box">
+    <canvas id="mbCanvas"></canvas>
+  </div>
+</div>
+
+<script>
+let P = { rows: [] };
+let allRows = [];
+let activeWindow = "3Y";
+let rows = [];
+let hoverIdx = -1;
+
+function buildWindowRows(winKey) {
+  const map = { "6M": 26, "1Y": 52, "3Y": allRows.length };
+  const maxBars = map[winKey] || allRows.length;
+  const rawRows = maxBars > 0 && allRows.length > maxBars
+    ? allRows.slice(allRows.length - maxBars)
+    : allRows;
+
+  return rawRows.map(r => {
+    const n = Number(r.oi);
+    return { ...r, _oi: Number.isFinite(n) && n > 0 ? n : null };
+  });
+}
+
+const winSelect = document.getElementById("windowSelect");
+winSelect.value = activeWindow;
+winSelect.addEventListener("change", () => {
+  activeWindow = winSelect.value;
+  rows = buildWindowRows(activeWindow);
+  hoverIdx = rows.length ? rows.length - 1 : -1;
+  draw();
+});
+
+document.getElementById("helpBtn").addEventListener("click", () => {
+  document.getElementById("helpBanner").classList.toggle("open");
+});
+
+function fmt(v) {
+  const n = Number(v);
+  if (!isFinite(n)) return "--";
+  return Math.abs(n) >= 100 ? n.toFixed(2) : (Math.abs(n) >= 10 ? n.toFixed(3) : n.toFixed(4));
+}
+
+function fmtOi(v) {
+  const n = Number(v);
+  if (v === null || !isFinite(n)) return "--";
+  if (Math.abs(n) >= 1e6) return (n / 1e6).toFixed(2) + "M";
+  if (Math.abs(n) >= 1e3) return (n / 1e3).toFixed(1) + "K";
+  return n.toFixed(2);
+}
+
+function draw() {
+  const canvas = document.getElementById("mbCanvas");
+  const rect = canvas.parentElement.getBoundingClientRect();
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = Math.max(240, Math.floor(rect.width * dpr));
+  canvas.height = Math.max(280, Math.floor(rect.height * dpr));
+
+  const ctx = canvas.getContext("2d");
+  ctx.save();
+  ctx.scale(dpr, dpr);
+
+  const W = rect.width;
+  const H = rect.height;
+  const padL = 8;
+  const padR = 72;
+  const padT = 10;
+  const padB = 30;
+  const plotW = Math.max(60, W - padL - padR);
+  const plotH = Math.max(130, H - padT - padB);
+
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = "#0F0F0F";
+  ctx.fillRect(0, 0, W, H);
+
+  const ohlcEl = document.getElementById("ohlcLine");
+
+  if (!rows.length) {
+    ohlcEl.textContent = `No rows available for ${P.currency} (${P.name}).`;
+    ctx.restore();
+    return;
+  }
+
+  if (hoverIdx < 0 || hoverIdx >= rows.length) hoverIdx = rows.length - 1;
+  const cur = rows[hoverIdx];
+  const isBullCur = Number(cur.close) >= Number(cur.open);
+  const cLabel = isBullCur ? "Bullish" : "Bearish";
+  ohlcEl.innerHTML =
+    `${cur.date}  ${P.currency}  O: ${fmt(cur.open)}  H: ${fmt(cur.high)}  L: ${fmt(cur.low)}  C: ${fmt(cur.close)}  (${cLabel})  ` +
+    `<span class="oi-accent">Open Interest — ${fmtOi(cur._oi)}</span>`;
+
+  let vMin = Math.min(...rows.map(r => Number(r.low)).filter(isFinite));
+  let vMax = Math.max(...rows.map(r => Number(r.high)).filter(isFinite));
+  if (!isFinite(vMin) || !isFinite(vMax) || vMax === vMin) {
+    vMin = 0;
+    vMax = 1;
+  }
+  const padV = (vMax - vMin) * 0.06;
+  vMin -= padV;
+  vMax += padV;
+  const yPos = v => padT + ((vMax - v) / (vMax - vMin)) * plotH;
+
+  // Price labels on the right, no gridlines
+  ctx.font = "12px Inter, sans-serif";
+  ctx.fillStyle = "#9ca3af";
+  ctx.textAlign = "left";
+  for (let t = 0; t <= 4; t++) {
+    const val = vMax - (t / 4) * (vMax - vMin);
+    ctx.fillText(fmt(val), padL + plotW + 8, yPos(val) + 4);
+  }
+
+  const step = plotW / rows.length;
+  const barW = Math.max(1, Math.min(14, step * 0.75));
+  const xMid = i => padL + i * step + step * 0.5;
+
+  rows.forEach((r, i) => {
+    const o = Number(r.open), h = Number(r.high), l = Number(r.low), c = Number(r.close);
+    if (![o, h, l, c].every(isFinite)) return;
+    const col = c >= o ? "#089981" : "#f23645";
+    ctx.strokeStyle = col;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(xMid(i), yPos(h));
+    ctx.lineTo(xMid(i), yPos(l));
+    ctx.stroke();
+    ctx.fillStyle = col;
+    ctx.fillRect(xMid(i) - barW * 0.5, Math.min(yPos(o), yPos(c)), barW, Math.max(1, Math.abs(yPos(c) - yPos(o))));
+  });
+
+  // Dotted line and price tag at the latest close
+  const last = rows[rows.length - 1];
+  const lastClose = Number(last.close);
+  if (isFinite(lastClose)) {
+    const col = lastClose >= Number(last.open) ? "#089981" : "#f23645";
+    const y = Math.round(yPos(lastClose)) + 0.5;
+    ctx.strokeStyle = col;
+    ctx.setLineDash([1, 3]);
+    ctx.beginPath();
+    ctx.moveTo(padL, y);
+    ctx.lineTo(padL + plotW, y);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = col;
+    ctx.fillRect(padL + plotW + 2, y - 10, padR - 4, 20);
+    ctx.fillStyle = "#ffffff";
+    ctx.fillText(fmt(lastClose), padL + plotW + 8, y + 4);
+  }
+
+  // Faint crosshair on the hovered candle
+  ctx.strokeStyle = "rgba(148, 163, 184, 0.35)";
+  ctx.setLineDash([4, 4]);
+  ctx.beginPath();
+  ctx.moveTo(xMid(hoverIdx), padT);
+  ctx.lineTo(xMid(hoverIdx), padT + plotH);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  ctx.fillStyle = "#9ca3af";
+  ctx.textAlign = "center";
+  const every = Math.max(1, Math.ceil(rows.length / Math.max(2, Math.floor(plotW / 90))));
+  for (let i = Math.floor(every / 2); i < rows.length; i += every) {
+    ctx.fillText(rows[i].date, xMid(i), H - 10);
+  }
+
+  ctx.restore();
+}
+
+const canvasEl = document.getElementById("mbCanvas");
+canvasEl.addEventListener("mousemove", e => {
+  if (!rows.length) return;
+  const rect = canvasEl.getBoundingClientRect();
+  const x = e.clientX - rect.left - 8;
+  const plotW = Math.max(60, rect.width - 80);
+  const idx = Math.max(0, Math.min(rows.length - 1, Math.floor(x / (plotW / rows.length))));
+  if (idx !== hoverIdx) {
+    hoverIdx = idx;
+    draw();
+  }
+});
+
+// Streamlit component messaging
+function send(type, data) {
+  window.parent.postMessage({ isStreamlitMessage: true, type, ...data }, "*");
+}
+const symbolSelect = document.getElementById("symbolSelect");
+symbolSelect.addEventListener("change", () => {
+  send("streamlit:setComponentValue", { value: symbolSelect.value, dataType: "json" });
+});
+
+window.addEventListener("message", e => {
+  if (e.data.type !== "streamlit:render") return;
+  P = JSON.parse(e.data.args.payload);
+  allRows = P.rows || [];
+  symbolSelect.replaceChildren(...P.symbols.map(([s, n]) => new Option(`${s} — ${n}`, s)));
+  symbolSelect.value = P.currency;
+  document.getElementById("lastUpdateVal").textContent = P.lastUpdate || "";
+  document.getElementById("metaInfo").textContent = `${P.name} · ${P.group}` +
+    (allRows.length ? ` · Latest: ${allRows[allRows.length - 1].date}` : "");
+  rows = buildWindowRows(activeWindow);
+  hoverIdx = rows.length - 1;
+  draw();
+  send("streamlit:setFrameHeight", { height: document.body.scrollHeight + 4 });
+});
+
+window.addEventListener("resize", () => {
+  draw();
+  send("streamlit:setFrameHeight", { height: document.body.scrollHeight + 4 });
+});
+send("streamlit:componentReady", { apiVersion: 1 });
+</script>
+</body>
+</html>

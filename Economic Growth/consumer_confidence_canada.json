@@ -1,0 +1,558 @@
+{
+ "country": "Canada",
+ "match": {
+  "Aug 2022": {
+   "Investing.com": 50.32,
+   "used": 50.32,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2022": {
+   "Investing.com": 50.14,
+   "used": 50.14,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2022": {
+   "Investing.com": 48.51,
+   "used": 48.51,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2022": {
+   "Investing.com": 46.62,
+   "used": 46.62,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Dec 2022": {
+   "Investing.com": 49.34,
+   "used": 49.34,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jan 2023": {
+   "Investing.com": 48.81,
+   "used": 48.81,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Feb 2023": {
+   "Investing.com": 47.49,
+   "used": 47.49,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2023": {
+   "Investing.com": 47.28,
+   "used": 47.28,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2023": {
+   "Investing.com": 49.24,
+   "used": 49.24,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2023": {
+   "Investing.com": 49.54,
+   "used": 49.54,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2023": {
+   "Investing.com": 51.43,
+   "used": 51.43,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2023": {
+   "Investing.com": 49.55,
+   "used": 49.55,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Aug 2023": {
+   "Investing.com": 46.9,
+   "used": 46.9,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2023": {
+   "Investing.com": 47.66,
+   "used": 47.66,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2023": {
+   "Investing.com": 45.56,
+   "used": 45.56,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2023": {
+   "Investing.com": 47.26,
+   "used": 47.26,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Dec 2023": {
+   "Investing.com": 46.57,
+   "used": 46.57,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jan 2024": {
+   "Investing.com": 49.46,
+   "used": 49.46,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Feb 2024": {
+   "Investing.com": 47.38,
+   "used": 47.38,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2024": {
+   "Investing.com": 47.89,
+   "used": 47.89,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2024": {
+   "Investing.com": 48.02,
+   "used": 48.02,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2024": {
+   "Investing.com": 47.25,
+   "used": 47.25,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2024": {
+   "Investing.com": 47.14,
+   "used": 47.14,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2024": {
+   "Investing.com": 46.97,
+   "used": 46.97,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Aug 2024": {
+   "Investing.com": 50.06,
+   "used": 50.06,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2024": {
+   "Investing.com": 49.48,
+   "used": 49.48,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2024": {
+   "Investing.com": 48.41,
+   "used": 48.41,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2024": {
+   "Investing.com": 49.72,
+   "used": 49.72,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Dec 2024": {
+   "Investing.com": 48.24,
+   "used": 48.24,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jan 2025": {
+   "Investing.com": 45.47,
+   "used": 45.47,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Feb 2025": {
+   "Investing.com": 46.09,
+   "used": 46.09,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2025": {
+   "Investing.com": 45.47,
+   "used": 45.47,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2025": {
+   "Investing.com": 45.35,
+   "used": 45.35,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2025": {
+   "Investing.com": 48.15,
+   "used": 48.15,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2025": {
+   "Investing.com": 48.82,
+   "used": 48.82,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2025": {
+   "Investing.com": 48.07,
+   "used": 48.07,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Aug 2025": {
+   "Investing.com": 47.7,
+   "used": 47.7,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2025": {
+   "Investing.com": 47.79,
+   "used": 47.79,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2025": {
+   "Investing.com": 48.04,
+   "used": 48.04,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2025": {
+   "Investing.com": 47.44,
+   "used": 47.44,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Dec 2025": {
+   "Investing.com": 46.43,
+   "used": 46.43,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jan 2026": {
+   "Investing.com": 49.28,
+   "used": 49.28,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Feb 2026": {
+   "Investing.com": 47.46,
+   "used": 47.46,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "Investing.com": 49.37,
+   "used": 49.37,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2026": {
+   "Investing.com": 45.59,
+   "used": 45.59,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2026": {
+   "Investing.com": 47.58,
+   "used": 47.58,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "Investing.com": 48.95,
+   "used": 48.95,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2026": {
+   "Investing.com": 49.42,
+   "used": 49.42,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Aug 2026": {
+   "Investing.com": 48.19,
+   "used": 48.19,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2026": {
+   "Investing.com": 47.35,
+   "used": 47.35,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2026": {
+   "Investing.com": 46.61,
+   "used": 46.61,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2026": {
+   "Investing.com": 47.22,
+   "used": 47.22,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Dec 2026": {
+   "Investing.com": 48.4,
+   "used": 48.4,
+   "used_from": "Investing.com",
+   "status": "single source"
+  }
+ },
+ "sources": {
+  "Investing.com": {
+   "Aug 2022": [
+    50.32,
+    null
+   ],
+   "Sep 2022": [
+    50.14,
+    null
+   ],
+   "Oct 2022": [
+    48.51,
+    null
+   ],
+   "Nov 2022": [
+    46.62,
+    null
+   ],
+   "Dec 2022": [
+    49.34,
+    null
+   ],
+   "Jan 2023": [
+    48.81,
+    null
+   ],
+   "Feb 2023": [
+    47.49,
+    null
+   ],
+   "Mar 2023": [
+    47.28,
+    null
+   ],
+   "Apr 2023": [
+    49.24,
+    null
+   ],
+   "May 2023": [
+    49.54,
+    null
+   ],
+   "Jun 2023": [
+    51.43,
+    null
+   ],
+   "Jul 2023": [
+    49.55,
+    null
+   ],
+   "Aug 2023": [
+    46.9,
+    null
+   ],
+   "Sep 2023": [
+    47.66,
+    null
+   ],
+   "Oct 2023": [
+    45.56,
+    null
+   ],
+   "Nov 2023": [
+    47.26,
+    null
+   ],
+   "Dec 2023": [
+    46.57,
+    null
+   ],
+   "Jan 2024": [
+    49.46,
+    null
+   ],
+   "Feb 2024": [
+    47.38,
+    null
+   ],
+   "Mar 2024": [
+    47.89,
+    null
+   ],
+   "Apr 2024": [
+    48.02,
+    null
+   ],
+   "May 2024": [
+    47.25,
+    null
+   ],
+   "Jun 2024": [
+    47.14,
+    null
+   ],
+   "Jul 2024": [
+    46.97,
+    null
+   ],
+   "Aug 2024": [
+    50.06,
+    null
+   ],
+   "Sep 2024": [
+    49.48,
+    null
+   ],
+   "Oct 2024": [
+    48.41,
+    null
+   ],
+   "Nov 2024": [
+    49.72,
+    null
+   ],
+   "Dec 2024": [
+    48.24,
+    null
+   ],
+   "Jan 2025": [
+    45.47,
+    null
+   ],
+   "Feb 2025": [
+    46.09,
+    null
+   ],
+   "Mar 2025": [
+    45.47,
+    null
+   ],
+   "Apr 2025": [
+    45.35,
+    null
+   ],
+   "May 2025": [
+    48.15,
+    null
+   ],
+   "Jun 2025": [
+    48.82,
+    null
+   ],
+   "Jul 2025": [
+    48.07,
+    null
+   ],
+   "Aug 2025": [
+    47.7,
+    null
+   ],
+   "Sep 2025": [
+    47.79,
+    null
+   ],
+   "Oct 2025": [
+    48.04,
+    null
+   ],
+   "Nov 2025": [
+    47.44,
+    null
+   ],
+   "Dec 2025": [
+    46.43,
+    null
+   ],
+   "Jan 2026": [
+    49.28,
+    null
+   ],
+   "Feb 2026": [
+    47.46,
+    null
+   ],
+   "Mar 2026": [
+    49.37,
+    null
+   ],
+   "Apr 2026": [
+    45.59,
+    null
+   ],
+   "May 2026": [
+    47.58,
+    null
+   ],
+   "Jun 2026": [
+    48.95,
+    null
+   ],
+   "Jul 2026": [
+    49.42,
+    null
+   ],
+   "Aug 2026": [
+    48.19,
+    null
+   ],
+   "Sep 2026": [
+    47.35,
+    null
+   ],
+   "Oct 2026": [
+    46.61,
+    null
+   ],
+   "Nov 2026": [
+    47.22,
+    null
+   ],
+   "Dec 2026": [
+    48.4,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "cc-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797673108.13843,
+   "investing_at": "2026-12-11T08:54"
+  },
+  "errors": {
+   "Trading Economics": "RuntimeError: no calendar rows for this survey on the page"
+  },
+  "dates": {
+   "latest": null,
+   "next": null,
+   "inv_latest": "2026-12-09",
+   "inv_next": null
+  },
+  "prev": {},
+  "summary": ""
+ }
+}

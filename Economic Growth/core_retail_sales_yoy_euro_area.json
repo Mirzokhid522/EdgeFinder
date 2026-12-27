@@ -1,0 +1,923 @@
+{
+ "country": "Euro Area",
+ "match": {
+  "Jan 2020": {
+   "Eurostat": 2.1,
+   "used": 2.1,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Feb 2020": {
+   "Eurostat": 3.0,
+   "used": 3.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Mar 2020": {
+   "Eurostat": -6.4,
+   "used": -6.4,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Apr 2020": {
+   "Eurostat": -16.6,
+   "used": -16.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "May 2020": {
+   "Eurostat": -0.4,
+   "used": -0.4,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jun 2020": {
+   "Eurostat": 2.5,
+   "used": 2.5,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jul 2020": {
+   "Eurostat": 0.8,
+   "used": 0.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Aug 2020": {
+   "Eurostat": 5.0,
+   "used": 5.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Sep 2020": {
+   "Eurostat": 3.2,
+   "used": 3.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Oct 2020": {
+   "Eurostat": 5.5,
+   "used": 5.5,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Nov 2020": {
+   "Eurostat": -0.4,
+   "used": -0.4,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Dec 2020": {
+   "Eurostat": 2.6,
+   "used": 2.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jan 2021": {
+   "Eurostat": -4.6,
+   "used": -4.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Feb 2021": {
+   "Eurostat": -1.0,
+   "used": -1.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Mar 2021": {
+   "Eurostat": 13.8,
+   "used": 13.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Apr 2021": {
+   "Eurostat": 21.6,
+   "used": 21.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "May 2021": {
+   "Eurostat": 8.0,
+   "used": 8.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jun 2021": {
+   "Eurostat": 5.7,
+   "used": 5.7,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jul 2021": {
+   "Eurostat": 3.9,
+   "used": 3.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Aug 2021": {
+   "Eurostat": 1.7,
+   "used": 1.7,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Sep 2021": {
+   "Eurostat": 2.9,
+   "used": 2.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Oct 2021": {
+   "Eurostat": 2.3,
+   "used": 2.3,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Nov 2021": {
+   "Eurostat": 9.1,
+   "used": 9.1,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Dec 2021": {
+   "Eurostat": 2.9,
+   "used": 2.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jan 2022": {
+   "Eurostat": 9.8,
+   "used": 9.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Feb 2022": {
+   "Eurostat": 6.1,
+   "used": 6.1,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Mar 2022": {
+   "Eurostat": 2.8,
+   "used": 2.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Apr 2022": {
+   "Eurostat": 4.8,
+   "used": 4.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "May 2022": {
+   "Eurostat": 1.2,
+   "used": 1.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jun 2022": {
+   "Eurostat": -1.8,
+   "used": -1.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jul 2022": {
+   "Eurostat": -0.2,
+   "used": -0.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Aug 2022": {
+   "Eurostat": -1.0,
+   "used": -1.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Sep 2022": {
+   "Eurostat": 0.4,
+   "used": 0.4,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Oct 2022": {
+   "Eurostat": -2.6,
+   "used": -2.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Nov 2022": {
+   "Eurostat": -2.5,
+   "used": -2.5,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Dec 2022": {
+   "Eurostat": -2.8,
+   "used": -2.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jan 2023": {
+   "Eurostat": -2.4,
+   "used": -2.4,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Feb 2023": {
+   "Eurostat": -3.1,
+   "used": -3.1,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Mar 2023": {
+   "Eurostat": -3.9,
+   "used": -3.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Apr 2023": {
+   "Eurostat": -2.9,
+   "used": -2.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "May 2023": {
+   "Eurostat": -2.5,
+   "used": -2.5,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jun 2023": {
+   "Eurostat": -1.2,
+   "used": -1.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jul 2023": {
+   "Eurostat": -1.2,
+   "used": -1.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Aug 2023": {
+   "Eurostat": -1.9,
+   "used": -1.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Sep 2023": {
+   "Eurostat": -3.0,
+   "used": -3.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Oct 2023": {
+   "Eurostat": -0.9,
+   "used": -0.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Nov 2023": {
+   "Eurostat": 0.0,
+   "used": 0.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Dec 2023": {
+   "Eurostat": -0.3,
+   "used": -0.3,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jan 2024": {
+   "Eurostat": -0.6,
+   "used": -0.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Feb 2024": {
+   "Eurostat": 0.3,
+   "used": 0.3,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Mar 2024": {
+   "Eurostat": 1.2,
+   "used": 1.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Apr 2024": {
+   "Eurostat": 1.2,
+   "used": 1.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "May 2024": {
+   "Eurostat": 1.0,
+   "used": 1.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jun 2024": {
+   "Eurostat": -0.5,
+   "used": -0.5,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jul 2024": {
+   "Eurostat": 0.5,
+   "used": 0.5,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Aug 2024": {
+   "Eurostat": 2.8,
+   "used": 2.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Sep 2024": {
+   "Eurostat": 3.6,
+   "used": 3.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Oct 2024": {
+   "Eurostat": 2.6,
+   "used": 2.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Nov 2024": {
+   "Eurostat": 2.0,
+   "used": 2.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Dec 2024": {
+   "Eurostat": 2.6,
+   "used": 2.6,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jan 2025": {
+   "Eurostat": 2.7,
+   "used": 2.7,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Feb 2025": {
+   "Eurostat": 2.3,
+   "used": 2.3,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Mar 2025": {
+   "Eurostat": 2.3,
+   "used": 2.3,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Apr 2025": {
+   "Eurostat": 3.1,
+   "used": 3.1,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "May 2025": {
+   "Eurostat": 2.2,
+   "used": 2.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jun 2025": {
+   "Eurostat": 3.9,
+   "used": 3.9,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jul 2025": {
+   "Eurostat": 2.8,
+   "used": 2.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Aug 2025": {
+   "Eurostat": 2.0,
+   "used": 2.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Sep 2025": {
+   "Eurostat": 1.4,
+   "used": 1.4,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Oct 2025": {
+   "Eurostat": 2.3,
+   "used": 2.3,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Nov 2025": {
+   "Eurostat": 2.7,
+   "used": 2.7,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Dec 2025": {
+   "Eurostat": 2.2,
+   "used": 2.2,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jan 2026": {
+   "Eurostat": 2.3,
+   "used": 2.3,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Feb 2026": {
+   "Eurostat": 1.4,
+   "used": 1.4,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Mar 2026": {
+   "Eurostat": 2.7,
+   "used": 2.7,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Apr 2026": {
+   "Eurostat": 1.7,
+   "used": 1.7,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "May 2026": {
+   "Eurostat": 2.8,
+   "used": 2.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jun 2026": {
+   "Eurostat": 2.1,
+   "used": 2.1,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Jul 2026": {
+   "Eurostat": 0.8,
+   "used": 0.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Aug 2026": {
+   "Eurostat": 2.0,
+   "used": 2.0,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Sep 2026": {
+   "Eurostat": 0.7,
+   "used": 0.7,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  },
+  "Oct 2026": {
+   "Eurostat": 0.8,
+   "used": 0.8,
+   "forecast": null,
+   "used_from": "Eurostat",
+   "stage": null
+  }
+ },
+ "sources": {
+  "Eurostat": {
+   "Jan 2020": [
+    2.1,
+    null
+   ],
+   "Feb 2020": [
+    3.0,
+    null
+   ],
+   "Mar 2020": [
+    -6.4,
+    null
+   ],
+   "Apr 2020": [
+    -16.6,
+    null
+   ],
+   "May 2020": [
+    -0.4,
+    null
+   ],
+   "Jun 2020": [
+    2.5,
+    null
+   ],
+   "Jul 2020": [
+    0.8,
+    null
+   ],
+   "Aug 2020": [
+    5.0,
+    null
+   ],
+   "Sep 2020": [
+    3.2,
+    null
+   ],
+   "Oct 2020": [
+    5.5,
+    null
+   ],
+   "Nov 2020": [
+    -0.4,
+    null
+   ],
+   "Dec 2020": [
+    2.6,
+    null
+   ],
+   "Jan 2021": [
+    -4.6,
+    null
+   ],
+   "Feb 2021": [
+    -1.0,
+    null
+   ],
+   "Mar 2021": [
+    13.8,
+    null
+   ],
+   "Apr 2021": [
+    21.6,
+    null
+   ],
+   "May 2021": [
+    8.0,
+    null
+   ],
+   "Jun 2021": [
+    5.7,
+    null
+   ],
+   "Jul 2021": [
+    3.9,
+    null
+   ],
+   "Aug 2021": [
+    1.7,
+    null
+   ],
+   "Sep 2021": [
+    2.9,
+    null
+   ],
+   "Oct 2021": [
+    2.3,
+    null
+   ],
+   "Nov 2021": [
+    9.1,
+    null
+   ],
+   "Dec 2021": [
+    2.9,
+    null
+   ],
+   "Jan 2022": [
+    9.8,
+    null
+   ],
+   "Feb 2022": [
+    6.1,
+    null
+   ],
+   "Mar 2022": [
+    2.8,
+    null
+   ],
+   "Apr 2022": [
+    4.8,
+    null
+   ],
+   "May 2022": [
+    1.2,
+    null
+   ],
+   "Jun 2022": [
+    -1.8,
+    null
+   ],
+   "Jul 2022": [
+    -0.2,
+    null
+   ],
+   "Aug 2022": [
+    -1.0,
+    null
+   ],
+   "Sep 2022": [
+    0.4,
+    null
+   ],
+   "Oct 2022": [
+    -2.6,
+    null
+   ],
+   "Nov 2022": [
+    -2.5,
+    null
+   ],
+   "Dec 2022": [
+    -2.8,
+    null
+   ],
+   "Jan 2023": [
+    -2.4,
+    null
+   ],
+   "Feb 2023": [
+    -3.1,
+    null
+   ],
+   "Mar 2023": [
+    -3.9,
+    null
+   ],
+   "Apr 2023": [
+    -2.9,
+    null
+   ],
+   "May 2023": [
+    -2.5,
+    null
+   ],
+   "Jun 2023": [
+    -1.2,
+    null
+   ],
+   "Jul 2023": [
+    -1.2,
+    null
+   ],
+   "Aug 2023": [
+    -1.9,
+    null
+   ],
+   "Sep 2023": [
+    -3.0,
+    null
+   ],
+   "Oct 2023": [
+    -0.9,
+    null
+   ],
+   "Nov 2023": [
+    0.0,
+    null
+   ],
+   "Dec 2023": [
+    -0.3,
+    null
+   ],
+   "Jan 2024": [
+    -0.6,
+    null
+   ],
+   "Feb 2024": [
+    0.3,
+    null
+   ],
+   "Mar 2024": [
+    1.2,
+    null
+   ],
+   "Apr 2024": [
+    1.2,
+    null
+   ],
+   "May 2024": [
+    1.0,
+    null
+   ],
+   "Jun 2024": [
+    -0.5,
+    null
+   ],
+   "Jul 2024": [
+    0.5,
+    null
+   ],
+   "Aug 2024": [
+    2.8,
+    null
+   ],
+   "Sep 2024": [
+    3.6,
+    null
+   ],
+   "Oct 2024": [
+    2.6,
+    null
+   ],
+   "Nov 2024": [
+    2.0,
+    null
+   ],
+   "Dec 2024": [
+    2.6,
+    null
+   ],
+   "Jan 2025": [
+    2.7,
+    null
+   ],
+   "Feb 2025": [
+    2.3,
+    null
+   ],
+   "Mar 2025": [
+    2.3,
+    null
+   ],
+   "Apr 2025": [
+    3.1,
+    null
+   ],
+   "May 2025": [
+    2.2,
+    null
+   ],
+   "Jun 2025": [
+    3.9,
+    null
+   ],
+   "Jul 2025": [
+    2.8,
+    null
+   ],
+   "Aug 2025": [
+    2.0,
+    null
+   ],
+   "Sep 2025": [
+    1.4,
+    null
+   ],
+   "Oct 2025": [
+    2.3,
+    null
+   ],
+   "Nov 2025": [
+    2.7,
+    null
+   ],
+   "Dec 2025": [
+    2.2,
+    null
+   ],
+   "Jan 2026": [
+    2.3,
+    null
+   ],
+   "Feb 2026": [
+    1.4,
+    null
+   ],
+   "Mar 2026": [
+    2.7,
+    null
+   ],
+   "Apr 2026": [
+    1.7,
+    null
+   ],
+   "May 2026": [
+    2.8,
+    null
+   ],
+   "Jun 2026": [
+    2.1,
+    null
+   ],
+   "Jul 2026": [
+    0.8,
+    null
+   ],
+   "Aug 2026": [
+    2.0,
+    null
+   ],
+   "Sep 2026": [
+    0.7,
+    null
+   ],
+   "Oct 2026": [
+    0.8,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "cr-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797674182.3067575
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

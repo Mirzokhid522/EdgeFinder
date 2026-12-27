@@ -1,0 +1,456 @@
+{
+ "country": "Canada",
+ "match": {
+  "Mar 2020": {
+   "TradingView": -1.9,
+   "FRED": -1.95,
+   "used": -1.9,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2020": {
+   "TradingView": -11.0,
+   "FRED": -11.0,
+   "used": -11.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2020": {
+   "TradingView": 9.1,
+   "FRED": 9.08,
+   "used": 9.1,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2020": {
+   "TradingView": 1.9,
+   "FRED": 1.88,
+   "used": 1.9,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2021": {
+   "TradingView": 1.7,
+   "FRED": 1.7,
+   "used": 1.7,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2021": {
+   "TradingView": -0.1,
+   "FRED": -0.12,
+   "used": -0.1,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2021": {
+   "TradingView": 2.0,
+   "FRED": 2.01,
+   "used": 2.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2021": {
+   "TradingView": 1.8,
+   "FRED": 1.79,
+   "used": 1.8,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2022": {
+   "TradingView": 1.0,
+   "FRED": 1.04,
+   "used": 1.0,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2022": {
+   "TradingView": 1.1,
+   "FRED": 1.14,
+   "used": 1.1,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2022": {
+   "TradingView": 0.8,
+   "FRED": 0.81,
+   "used": 0.8,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2022": {
+   "TradingView": 0.1,
+   "FRED": 0.06,
+   "used": 0.1,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2023": {
+   "TradingView": 1.1,
+   "FRED": 1.02,
+   "used": 1.1,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2023": {
+   "TradingView": 0.2,
+   "FRED": 0.23,
+   "used": 0.2,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Sep 2023": {
+   "TradingView": 0.1,
+   "FRED": 0.04,
+   "used": 0.1,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2023": {
+   "TradingView": 0.1,
+   "FRED": 0.06,
+   "used": 0.1,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2024": {
+   "TradingView": 0.7,
+   "FRED": 0.81,
+   "used": 0.7,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2024": {
+   "TradingView": 0.8,
+   "FRED": 0.63,
+   "used": 0.8,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2024": {
+   "TradingView": 0.8,
+   "FRED": 0.92,
+   "used": 0.8,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2024": {
+   "TradingView": 0.7,
+   "FRED": 0.71,
+   "used": 0.7,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2025": {
+   "TradingView": 0.7,
+   "FRED": 0.92,
+   "used": 0.7,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2025": {
+   "TradingView": -0.2,
+   "FRED": -0.37,
+   "used": -0.2,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2025": {
+   "TradingView": 0.3,
+   "FRED": 0.32,
+   "used": 0.3,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Dec 2025": {
+   "TradingView": -0.1,
+   "FRED": -0.15,
+   "used": -0.1,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Mar 2026": {
+   "TradingView": 0.2,
+   "FRED": 0.22,
+   "used": 0.2,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jun 2026": {
+   "TradingView": 1.0,
+   "FRED": 1.01,
+   "Trading Economics": 0.8,
+   "used": 0.8,
+   "used_from": "Trading Economics",
+   "status": "differ"
+  },
+  "Sep 2026": {
+   "TradingView": 0.5,
+   "FRED": 0.54,
+   "Trading Economics": 0.5,
+   "used": 0.5,
+   "used_from": "Trading Economics",
+   "status": "match"
+  }
+ },
+ "sources": {
+  "TradingView": {
+   "Mar 2020": [
+    -1.9,
+    null
+   ],
+   "Jun 2020": [
+    -11.0,
+    null
+   ],
+   "Sep 2020": [
+    9.1,
+    null
+   ],
+   "Dec 2020": [
+    1.9,
+    null
+   ],
+   "Mar 2021": [
+    1.7,
+    null
+   ],
+   "Jun 2021": [
+    -0.1,
+    null
+   ],
+   "Sep 2021": [
+    2.0,
+    null
+   ],
+   "Dec 2021": [
+    1.8,
+    null
+   ],
+   "Mar 2022": [
+    1.0,
+    null
+   ],
+   "Jun 2022": [
+    1.1,
+    null
+   ],
+   "Sep 2022": [
+    0.8,
+    null
+   ],
+   "Dec 2022": [
+    0.1,
+    null
+   ],
+   "Mar 2023": [
+    1.1,
+    null
+   ],
+   "Jun 2023": [
+    0.2,
+    null
+   ],
+   "Sep 2023": [
+    0.1,
+    null
+   ],
+   "Dec 2023": [
+    0.1,
+    null
+   ],
+   "Mar 2024": [
+    0.7,
+    null
+   ],
+   "Jun 2024": [
+    0.8,
+    null
+   ],
+   "Sep 2024": [
+    0.8,
+    null
+   ],
+   "Dec 2024": [
+    0.7,
+    null
+   ],
+   "Mar 2025": [
+    0.7,
+    null
+   ],
+   "Jun 2025": [
+    -0.2,
+    null
+   ],
+   "Sep 2025": [
+    0.3,
+    null
+   ],
+   "Dec 2025": [
+    -0.1,
+    null
+   ],
+   "Mar 2026": [
+    0.2,
+    null
+   ],
+   "Jun 2026": [
+    1.0,
+    null
+   ],
+   "Sep 2026": [
+    0.5,
+    null
+   ]
+  },
+  "FRED": {
+   "Mar 2020": [
+    -1.95,
+    null
+   ],
+   "Jun 2020": [
+    -11.0,
+    null
+   ],
+   "Sep 2020": [
+    9.08,
+    null
+   ],
+   "Dec 2020": [
+    1.88,
+    null
+   ],
+   "Mar 2021": [
+    1.7,
+    null
+   ],
+   "Jun 2021": [
+    -0.12,
+    null
+   ],
+   "Sep 2021": [
+    2.01,
+    null
+   ],
+   "Dec 2021": [
+    1.79,
+    null
+   ],
+   "Mar 2022": [
+    1.04,
+    null
+   ],
+   "Jun 2022": [
+    1.14,
+    null
+   ],
+   "Sep 2022": [
+    0.81,
+    null
+   ],
+   "Dec 2022": [
+    0.06,
+    null
+   ],
+   "Mar 2023": [
+    1.02,
+    null
+   ],
+   "Jun 2023": [
+    0.23,
+    null
+   ],
+   "Sep 2023": [
+    0.04,
+    null
+   ],
+   "Dec 2023": [
+    0.06,
+    null
+   ],
+   "Mar 2024": [
+    0.81,
+    null
+   ],
+   "Jun 2024": [
+    0.63,
+    null
+   ],
+   "Sep 2024": [
+    0.92,
+    null
+   ],
+   "Dec 2024": [
+    0.71,
+    null
+   ],
+   "Mar 2025": [
+    0.92,
+    null
+   ],
+   "Jun 2025": [
+    -0.37,
+    null
+   ],
+   "Sep 2025": [
+    0.32,
+    null
+   ],
+   "Dec 2025": [
+    -0.15,
+    null
+   ],
+   "Mar 2026": [
+    0.22,
+    null
+   ],
+   "Jun 2026": [
+    1.01,
+    null
+   ],
+   "Sep 2026": [
+    0.54,
+    null
+   ]
+  },
+  "Official": {},
+  "Trading Economics": {
+   "Jun 2026": [
+    0.8,
+    0.8
+   ],
+   "Sep 2026": [
+    0.5,
+    0.3
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1798067372.4170425,
+   "FRED": 1798052537.5028996,
+   "Official": 1798052537.5028996,
+   "te_at": "2026-12-24T02:13"
+  },
+  "errors": {},
+  "dates": {
+   "latest": "2026-11-30",
+   "next": null,
+   "te_latest": "2026-11-30",
+   "te_next": "2027-03-01"
+  },
+  "prev": {
+   "Jun 2026": 0.1,
+   "Sep 2026": 1.0,
+   "Dec 2026": 0.5
+  },
+  "summary": "The Canadian GDP expanded by 0.5% in the third quarter of 2026, extending the upwardly revised 1% growth in the previous period and beating market expectations of 0.4% growth. The data added to evidence that the economy is gaining traction after high interest rates, high energy prices, and trade turbulence from US tariffs hampered activity earlier in the year. Household consumption grew by 0.6%, following the 0.9% increase in the earlier period, while government expenditure rose by 0.7% after a 1.3% gain. On top of that, gross fixed capital formation jumped 1.4%, lifted by residential structures (2.5%) and general public investment (3.6%). Foreign demand contributed positively to GDP growth, as exports contracted 0.6%, a smaller decline than the 0.9% contraction in imports. source: Statistics Canada"
+ }
+}

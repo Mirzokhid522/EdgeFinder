@@ -1,0 +1,836 @@
+{
+ "original_country": "Switzerland",
+ "original_match": {
+  "Feb 2026": {
+   "TradingEconomics": 54.2,
+   "used": 54.2,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "TradingEconomics": 57.2,
+   "used": 57.2,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Apr 2026": {
+   "TradingEconomics": 54.8,
+   "used": 54.8,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "May 2026": {
+   "TradingEconomics": 56.0,
+   "used": 56.0,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "TradingEconomics": 59.8,
+   "used": 59.8,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Jul 2026": {
+   "TradingEconomics": 63.9,
+   "used": 63.9,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Aug 2026": {
+   "TradingEconomics": 58.3,
+   "used": 58.3,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Sep 2026": {
+   "TradingEconomics": 59.8,
+   "used": 59.8,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Oct 2026": {
+   "TradingEconomics": 59.9,
+   "used": 59.9,
+   "used_from": "TradingEconomics",
+   "status": "single source"
+  },
+  "Nov 2026": {
+   "Cbonds": 57.7,
+   "TradingEconomics": 57.7,
+   "used": 57.7,
+   "used_from": "TradingEconomics",
+   "status": "match"
+  }
+ },
+ "original_sources": {
+  "FRED": {},
+  "Official": {},
+  "Cbonds": {
+   "Nov 2026": [
+    57.7,
+    null
+   ]
+  },
+  "TradingEconomics": {
+   "Feb 2026": [
+    54.2,
+    null
+   ],
+   "Mar 2026": [
+    57.2,
+    null
+   ],
+   "Apr 2026": [
+    54.8,
+    null
+   ],
+   "May 2026": [
+    56.0,
+    null
+   ],
+   "Jun 2026": [
+    59.8,
+    null
+   ],
+   "Jul 2026": [
+    63.9,
+    null
+   ],
+   "Aug 2026": [
+    58.3,
+    null
+   ],
+   "Sep 2026": [
+    59.8,
+    null
+   ],
+   "Oct 2026": [
+    59.9,
+    null
+   ],
+   "Nov 2026": [
+    57.7,
+    null
+   ]
+  }
+ },
+ "original_sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1796962535.6126735,
+   "FRED": 1796942334.086267,
+   "Official": 1796942334.086267,
+   "Eulerpool": 1796955671.2428026,
+   "Cbonds": 1796962535.6126735,
+   "Eulerpool API": 1796959363.2485502,
+   "TradingEconomics": 1796962535.6126735
+  },
+  "errors": {
+   "Investing.com": "TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed",
+   "Eulerpool API": "RuntimeError: https://api.eulerpool.com/v1/macro/switzerland/services-pmi -> 404; https://api.eulerpool.com/v1/macro/switzerland/services_pmi -> 404; https://api.eulerpool.com/v1/macro/CH/services-pmi -> 404; https://api.eulerpool.com/v1/macro/CH/services_pmi -> 404; https://api.eulerpool.com/api/1/",
+   "Eulerpool": "HTTPError: 403 Client Error: Forbidden for url: https://eulerpool.com/macro/switzerland/services-pmi"
+  },
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ },
+ "country": "Switzerland",
+ "match": {
+  "Nov 2021": {
+   "Trading Economics": 58.97,
+   "used": 58.97,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2021": {
+   "Trading Economics": 61.15,
+   "used": 61.15,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2022": {
+   "Trading Economics": 56.43,
+   "used": 56.43,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2022": {
+   "Trading Economics": 63.6,
+   "used": 63.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2022": {
+   "Trading Economics": 60.21,
+   "used": 60.21,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2022": {
+   "Trading Economics": 56.82,
+   "used": 56.82,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2022": {
+   "Trading Economics": 59.6,
+   "used": 59.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2022": {
+   "Trading Economics": 58.08,
+   "used": 58.08,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2022": {
+   "Trading Economics": 55.6,
+   "used": 55.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2022": {
+   "Trading Economics": 56.64,
+   "used": 56.64,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2022": {
+   "Trading Economics": 52.78,
+   "used": 52.78,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2022": {
+   "Trading Economics": 53.82,
+   "used": 53.82,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2022": {
+   "Trading Economics": 53.44,
+   "used": 53.44,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2022": {
+   "Trading Economics": 49.47,
+   "used": 49.47,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2023": {
+   "Trading Economics": 56.71,
+   "used": 56.71,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2023": {
+   "Trading Economics": 55.26,
+   "used": 55.26,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2023": {
+   "Trading Economics": 54.21,
+   "used": 54.21,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2023": {
+   "Trading Economics": 52.23,
+   "used": 52.23,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2023": {
+   "Trading Economics": 52.59,
+   "used": 52.59,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2023": {
+   "Trading Economics": 49.57,
+   "used": 49.57,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2023": {
+   "Trading Economics": 42.69,
+   "used": 42.69,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2023": {
+   "Trading Economics": 50.3,
+   "used": 50.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2023": {
+   "Trading Economics": 52.84,
+   "used": 52.84,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2023": {
+   "Trading Economics": 52.17,
+   "used": 52.17,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2023": {
+   "Trading Economics": 53.64,
+   "used": 53.64,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2023": {
+   "Trading Economics": 56.92,
+   "used": 56.92,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2024": {
+   "Trading Economics": 54.57,
+   "used": 54.57,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2024": {
+   "Trading Economics": 51.8,
+   "used": 51.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2024": {
+   "Trading Economics": 47.0,
+   "used": 47.0,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2024": {
+   "Trading Economics": 55.6,
+   "used": 55.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2024": {
+   "Trading Economics": 49.4,
+   "used": 49.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2024": {
+   "Trading Economics": 52.5,
+   "used": 52.5,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2024": {
+   "Trading Economics": 46.9,
+   "used": 46.9,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2024": {
+   "Trading Economics": 53.1,
+   "used": 53.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2024": {
+   "Trading Economics": 50.5,
+   "used": 50.5,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2024": {
+   "Trading Economics": 52.0,
+   "used": 52.0,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2024": {
+   "Trading Economics": 51.4,
+   "used": 51.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2024": {
+   "Trading Economics": 51.3,
+   "used": 51.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2025": {
+   "Trading Economics": 53.7,
+   "used": 53.7,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2025": {
+   "Trading Economics": 54.9,
+   "used": 54.9,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2025": {
+   "Trading Economics": 51.4,
+   "used": 51.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2025": {
+   "Trading Economics": 51.9,
+   "used": 51.9,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2025": {
+   "Trading Economics": 55.3,
+   "used": 55.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2025": {
+   "Trading Economics": 48.9,
+   "used": 48.9,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2025": {
+   "Trading Economics": 45.0,
+   "used": 45.0,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2025": {
+   "Trading Economics": 45.1,
+   "used": 45.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2025": {
+   "Trading Economics": 51.4,
+   "used": 51.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2025": {
+   "Trading Economics": 48.3,
+   "used": 48.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2025": {
+   "Trading Economics": 46.1,
+   "used": 46.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2025": {
+   "Trading Economics": 51.4,
+   "used": 51.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2026": {
+   "Trading Economics": 53.8,
+   "used": 53.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2026": {
+   "Trading Economics": 54.2,
+   "used": 54.2,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2026": {
+   "Trading Economics": 57.2,
+   "used": 57.2,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2026": {
+   "Trading Economics": 54.8,
+   "used": 54.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2026": {
+   "Trading Economics": 56.0,
+   "used": 56.0,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2026": {
+   "Trading Economics": 59.8,
+   "used": 59.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2026": {
+   "Trading Economics": 63.9,
+   "used": 63.9,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2026": {
+   "Trading Economics": 58.3,
+   "used": 58.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2026": {
+   "Trading Economics": 59.8,
+   "used": 59.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2026": {
+   "Trading Economics": 59.9,
+   "used": 59.9,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2026": {
+   "Trading Economics": 57.7,
+   "used": 57.7,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  }
+ },
+ "sources": {
+  "Trading Economics": {
+   "Nov 2021": [
+    58.97,
+    null
+   ],
+   "Dec 2021": [
+    61.15,
+    null
+   ],
+   "Jan 2022": [
+    56.43,
+    null
+   ],
+   "Feb 2022": [
+    63.6,
+    null
+   ],
+   "Mar 2022": [
+    60.21,
+    null
+   ],
+   "Apr 2022": [
+    56.82,
+    null
+   ],
+   "May 2022": [
+    59.6,
+    null
+   ],
+   "Jun 2022": [
+    58.08,
+    null
+   ],
+   "Jul 2022": [
+    55.6,
+    null
+   ],
+   "Aug 2022": [
+    56.64,
+    null
+   ],
+   "Sep 2022": [
+    52.78,
+    null
+   ],
+   "Oct 2022": [
+    53.82,
+    null
+   ],
+   "Nov 2022": [
+    53.44,
+    null
+   ],
+   "Dec 2022": [
+    49.47,
+    null
+   ],
+   "Jan 2023": [
+    56.71,
+    null
+   ],
+   "Feb 2023": [
+    55.26,
+    null
+   ],
+   "Mar 2023": [
+    54.21,
+    null
+   ],
+   "Apr 2023": [
+    52.23,
+    null
+   ],
+   "May 2023": [
+    52.59,
+    null
+   ],
+   "Jun 2023": [
+    49.57,
+    null
+   ],
+   "Jul 2023": [
+    42.69,
+    null
+   ],
+   "Aug 2023": [
+    50.3,
+    null
+   ],
+   "Sep 2023": [
+    52.84,
+    null
+   ],
+   "Oct 2023": [
+    52.17,
+    null
+   ],
+   "Nov 2023": [
+    53.64,
+    null
+   ],
+   "Dec 2023": [
+    56.92,
+    null
+   ],
+   "Jan 2024": [
+    54.57,
+    null
+   ],
+   "Feb 2024": [
+    51.8,
+    null
+   ],
+   "Mar 2024": [
+    47.0,
+    null
+   ],
+   "Apr 2024": [
+    55.6,
+    null
+   ],
+   "May 2024": [
+    49.4,
+    null
+   ],
+   "Jun 2024": [
+    52.5,
+    null
+   ],
+   "Jul 2024": [
+    46.9,
+    null
+   ],
+   "Aug 2024": [
+    53.1,
+    null
+   ],
+   "Sep 2024": [
+    50.5,
+    null
+   ],
+   "Oct 2024": [
+    52.0,
+    null
+   ],
+   "Nov 2024": [
+    51.4,
+    null
+   ],
+   "Dec 2024": [
+    51.3,
+    null
+   ],
+   "Jan 2025": [
+    53.7,
+    null
+   ],
+   "Feb 2025": [
+    54.9,
+    null
+   ],
+   "Mar 2025": [
+    51.4,
+    null
+   ],
+   "Apr 2025": [
+    51.9,
+    null
+   ],
+   "May 2025": [
+    55.3,
+    null
+   ],
+   "Jun 2025": [
+    48.9,
+    null
+   ],
+   "Jul 2025": [
+    45.0,
+    null
+   ],
+   "Aug 2025": [
+    45.1,
+    null
+   ],
+   "Sep 2025": [
+    51.4,
+    null
+   ],
+   "Oct 2025": [
+    48.3,
+    null
+   ],
+   "Nov 2025": [
+    46.1,
+    null
+   ],
+   "Dec 2025": [
+    51.4,
+    null
+   ],
+   "Jan 2026": [
+    53.8,
+    null
+   ],
+   "Feb 2026": [
+    54.2,
+    null
+   ],
+   "Mar 2026": [
+    57.2,
+    null
+   ],
+   "Apr 2026": [
+    54.8,
+    null
+   ],
+   "May 2026": [
+    56.0,
+    null
+   ],
+   "Jun 2026": [
+    59.8,
+    null
+   ],
+   "Jul 2026": [
+    63.9,
+    null
+   ],
+   "Aug 2026": [
+    58.3,
+    null
+   ],
+   "Sep 2026": [
+    59.8,
+    null
+   ],
+   "Oct 2026": [
+    59.9,
+    null
+   ],
+   "Nov 2026": [
+    57.7,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "pmi-1",
+  "stamp": {
+   "tv_full": true,
+   "tv_fmt": 2,
+   "tv": 1797675078.7475245,
+   "te_at": "2026-12-17T08:20",
+   "te_chart_at": "2026-12-17T08:20:22"
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null,
+   "te_next": null
+  },
+  "prev": {},
+  "summary": ""
+ }
+}

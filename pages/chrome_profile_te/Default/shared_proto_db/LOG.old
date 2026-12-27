@@ -1,0 +1,5 @@
+2026/12/26-17:10:46.510 25cc Recovering log #616
+2026/12/26-17:10:46.609 25cc Level-0 table #619: started
+2026/12/26-17:10:48.496 25cc Level-0 table #619: 8334 bytes OK
+2026/12/26-17:10:49.377 25cc Delete type=0 #616
+2026/12/26-17:10:49.377 25cc Delete type=3 #614

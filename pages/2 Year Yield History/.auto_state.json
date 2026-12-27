@@ -1,0 +1,16 @@
+{
+ "next_index": 0,
+ "last_run_at": "2026-12-24T05:44:54",
+ "last_currency": "CHF",
+ "last_status": {
+  "USD": "NOT UPDATED: no price/table within 15s",
+  "EUR": "NOT UPDATED: no price/table within 15s",
+  "GBP": "NOT UPDATED: no price/table within 15s",
+  "JPY": "NOT UPDATED: no price/table within 15s",
+  "AUD": "NOT UPDATED: no price/table within 15s",
+  "NZD": "NOT UPDATED: no price/table within 15s",
+  "CAD": "NOT UPDATED: no price/table within 15s",
+  "CHF": "NOT UPDATED: no price/table within 15s"
+ },
+ "last_duration_sec": 450
+}

@@ -1,0 +1,328 @@
+{
+ "country": "New Zealand",
+ "match": {
+  "Feb 2020": {
+   "TradingView": 3.3,
+   "used": 3.3,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "May 2020": {
+   "TradingView": 2.3,
+   "used": 2.3,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Aug 2020": {
+   "TradingView": -14.1,
+   "used": -14.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Nov 2020": {
+   "TradingView": 8.1,
+   "used": 8.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Feb 2021": {
+   "TradingView": 4.7,
+   "used": 4.7,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "May 2021": {
+   "TradingView": 6.6,
+   "used": 6.6,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Aug 2021": {
+   "TradingView": 33.1,
+   "used": 33.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Nov 2021": {
+   "TradingView": -5.1,
+   "used": -5.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Feb 2022": {
+   "TradingView": 4.4,
+   "used": 4.4,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "May 2022": {
+   "TradingView": 2.3,
+   "used": 2.3,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Aug 2022": {
+   "TradingView": -3.7,
+   "used": -3.7,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Nov 2022": {
+   "TradingView": 4.9,
+   "used": 4.9,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Feb 2023": {
+   "TradingView": -4.0,
+   "used": -4.0,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "May 2023": {
+   "TradingView": -4.1,
+   "used": -4.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Aug 2023": {
+   "TradingView": -3.5,
+   "used": -3.5,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Nov 2023": {
+   "TradingView": -3.4,
+   "used": -3.4,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Feb 2024": {
+   "TradingView": -4.1,
+   "used": -4.1,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "May 2024": {
+   "TradingView": -2.4,
+   "used": -2.4,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Aug 2024": {
+   "TradingView": -3.6,
+   "used": -3.6,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Nov 2024": {
+   "TradingView": -2.5,
+   "used": -2.5,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Feb 2025": {
+   "TradingView": 0.3,
+   "used": 0.3,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "May 2025": {
+   "TradingView": 0.7,
+   "used": 0.7,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Aug 2025": {
+   "TradingView": 2.3,
+   "used": 2.3,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Nov 2025": {
+   "TradingView": 4.5,
+   "used": 4.5,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Feb 2026": {
+   "TradingView": 4.4,
+   "used": 4.4,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "May 2026": {
+   "TradingView": 4.5,
+   "used": 4.5,
+   "used_from": "TradingView",
+   "status": "single source"
+  },
+  "Aug 2026": {
+   "TradingView": 3.3,
+   "Trading Economics": 3.3,
+   "used": 3.3,
+   "used_from": "Trading Economics",
+   "status": "match"
+  },
+  "Nov 2026": {
+   "TradingView": 3.5,
+   "Trading Economics": 3.5,
+   "used": 3.5,
+   "used_from": "Trading Economics",
+   "status": "match"
+  }
+ },
+ "sources": {
+  "TradingView": {
+   "Feb 2020": [
+    3.3,
+    null
+   ],
+   "May 2020": [
+    2.3,
+    null
+   ],
+   "Aug 2020": [
+    -14.1,
+    null
+   ],
+   "Nov 2020": [
+    8.1,
+    null
+   ],
+   "Feb 2021": [
+    4.7,
+    null
+   ],
+   "May 2021": [
+    6.6,
+    null
+   ],
+   "Aug 2021": [
+    33.1,
+    null
+   ],
+   "Nov 2021": [
+    -5.1,
+    null
+   ],
+   "Feb 2022": [
+    4.4,
+    null
+   ],
+   "May 2022": [
+    2.3,
+    null
+   ],
+   "Aug 2022": [
+    -3.7,
+    null
+   ],
+   "Nov 2022": [
+    4.9,
+    null
+   ],
+   "Feb 2023": [
+    -4.0,
+    null
+   ],
+   "May 2023": [
+    -4.1,
+    null
+   ],
+   "Aug 2023": [
+    -3.5,
+    null
+   ],
+   "Nov 2023": [
+    -3.4,
+    null
+   ],
+   "Feb 2024": [
+    -4.1,
+    null
+   ],
+   "May 2024": [
+    -2.4,
+    null
+   ],
+   "Aug 2024": [
+    -3.6,
+    null
+   ],
+   "Nov 2024": [
+    -2.5,
+    null
+   ],
+   "Feb 2025": [
+    0.3,
+    null
+   ],
+   "May 2025": [
+    0.7,
+    null
+   ],
+   "Aug 2025": [
+    2.3,
+    null
+   ],
+   "Nov 2025": [
+    4.5,
+    null
+   ],
+   "Feb 2026": [
+    4.4,
+    null
+   ],
+   "May 2026": [
+    4.5,
+    null
+   ],
+   "Aug 2026": [
+    3.3,
+    null
+   ],
+   "Nov 2026": [
+    3.5,
+    null
+   ]
+  },
+  "Trading Economics": {
+   "Aug 2026": [
+    3.3,
+    3.2
+   ],
+   "Nov 2026": [
+    3.5,
+    3.0
+   ],
+   "Feb 2027": [
+    null,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "rs-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797673948.8374057,
+   "te_at": "2026-12-16T09:11"
+  },
+  "errors": {
+   "Investing.com": "Error: Page.reload: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+  },
+  "dates": {
+   "latest": "2026-11-22",
+   "next": null,
+   "te_latest": "2026-11-22",
+   "te_next": "2027-02-21"
+  },
+  "prev": {
+   "Aug 2026": 4.5,
+   "Nov 2026": 3.3,
+   "Feb 2027": 3.5
+  },
+  "summary": "Retail Sales in New Zealand increased 3.5% in the third quarter of 2026 over the same quarter in the previous year, following a 3.3% gain in the previous period. Retail Sales YoY in New Zealand averaged 2.73 percent from 1996 until 2026, reaching an all time high of 33.10 percent in the second quarter of 2021 and a record low of -14.10 percent in the second quarter of 2020. source: Statistics New Zealand"
+ }
+}

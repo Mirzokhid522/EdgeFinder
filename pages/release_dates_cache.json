@@ -1,0 +1,350 @@
+{
+ "gdp|USD|Sep 2026|4.3": [
+  "2026-11-25",
+  "TradingView"
+ ],
+ "gdp|EUR|Sep 2026|0.4": [
+  "2026-12-07",
+  "TradingView"
+ ],
+ "gdp|GBP|Sep 2026|0.7": [
+  "2026-11-12",
+  "TradingView"
+ ],
+ "gdp|JPY|Sep 2026|-0.2": [
+  "2026-12-08",
+  "TradingView"
+ ],
+ "gdp|AUD|Sep 2026|0.3": [
+  "2026-12-02",
+  "TradingView"
+ ],
+ "gdp|NZD|Jun 2026|0.2": [
+  "2026-09-17",
+  "TradingView"
+ ],
+ "gdp|CAD|Sep 2026|0.5": [
+  "2026-11-30",
+  "TradingView"
+ ],
+ "gdp|CHF|Sep 2026|-0.1": [
+  "2026-11-30",
+  "TradingView"
+ ],
+ "mpmi|USD|Nov 2026|55.4": [
+  "2026-12-01",
+  "TradingView"
+ ],
+ "mpmi|NZD|Nov 2026|54.1": [
+  "2026-12-11",
+  "TradingView"
+ ],
+ "mpmi|CHF|Nov 2026|56.7": [
+  "2026-12-01",
+  "TradingView"
+ ],
+ "spmi|USD|Nov 2026|55.8": [
+  "2026-12-03",
+  "TradingView"
+ ],
+ "spmi|NZD|Nov 2026|51": [
+  "2026-12-14",
+  "TradingView"
+ ],
+ "retail|USD|Oct 2026|6.82": [
+  "2026-11-17",
+  "TradingView"
+ ],
+ "retail|EUR|Oct 2026|0.1": [
+  "2026-12-04",
+  "TradingView"
+ ],
+ "retail|GBP|Oct 2026|2.3": [
+  "2026-11-20",
+  "TradingView"
+ ],
+ "retail|CAD|Sep 2026|7.5": [
+  "2026-11-20",
+  "TradingView"
+ ],
+ "retail|CHF|Oct 2026|3.8": [
+  "2026-12-01",
+  "TradingView"
+ ],
+ "conf|USD|Nov 2026|103.3": [
+  "2026-11-24",
+  "TradingView"
+ ],
+ "conf|EUR|Nov 2026|-16.9": [
+  "2026-11-27",
+  "TradingView"
+ ],
+ "conf|GBP|Nov 2026|-22": [
+  "2026-11-20",
+  "TradingView"
+ ],
+ "conf|JPY|Nov 2026|34.5": [
+  "2026-12-02",
+  "TradingView"
+ ],
+ "conf|AUD|Dec 2026|6.7": [
+  "2026-12-15",
+  "TradingView"
+ ],
+ "conf|NZD|Sep 2026|89.5": [
+  "2026-09-16",
+  "TradingView"
+ ],
+ "cpi|USD|Nov 2026|3.7": [
+  "2026-12-10",
+  "TradingView"
+ ],
+ "cpi|EUR|Nov 2026|3.7": [
+  "2026-12-01",
+  "TradingView"
+ ],
+ "cpi|GBP|Oct 2026|3.6": [
+  "2026-11-18",
+  "TradingView"
+ ],
+ "cpi|JPY|Oct 2026|2.3": [
+  "2026-11-20",
+  "TradingView"
+ ],
+ "cpi|AUD|Oct 2026|4.9": [
+  "2026-11-25",
+  "TradingView"
+ ],
+ "cpi|NZD|Sep 2026|3.7": [
+  "2026-10-22",
+  "TradingView"
+ ],
+ "cpi|CAD|Nov 2026|2.4": [
+  "2026-12-14",
+  "TradingView"
+ ],
+ "cpi|CHF|Nov 2026|1.4": [
+  "2026-12-02",
+  "TradingView"
+ ],
+ "ppi|USD|Oct 2026|6.5": [
+  "2026-11-13",
+  "TradingView"
+ ],
+ "ppi|EUR|Oct 2026|13.1": [
+  "2026-12-03",
+  "TradingView"
+ ],
+ "ppi|GBP|Oct 2026|5.1": [
+  "2026-11-18",
+  "TradingView"
+ ],
+ "ppi|JPY|Nov 2026|7.7": [
+  "2026-12-10",
+  "TradingView"
+ ],
+ "ppi|AUD|Sep 2026|3.6": [
+  "2026-10-30",
+  "TradingView"
+ ],
+ "ppi|NZD|Jun 2026|3.2": [
+  "2026-08-19",
+  "TradingView"
+ ],
+ "ppi|CAD|Oct 2026|12.6": [
+  "2026-11-19",
+  "TradingView"
+ ],
+ "pce|USD|Oct 2026|3.8": [
+  "2026-11-25",
+  "TradingView"
+ ],
+ "nfp|USD|Nov 2026|-6": [
+  "2026-12-04",
+  "TradingView"
+ ],
+ "unemp|USD|Nov 2026|4": [
+  "2026-12-04",
+  "TradingView"
+ ],
+ "unemp|EUR|Oct 2026|6.6": [
+  "2026-12-02",
+  "TradingView"
+ ],
+ "unemp|GBP|Sep 2026|4.6": [
+  "2026-11-17",
+  "TradingView"
+ ],
+ "unemp|JPY|Oct 2026|2.4": [
+  "2026-12-01",
+  "TradingView"
+ ],
+ "unemp|AUD|Oct 2026|4.9": [
+  "2026-11-19",
+  "TradingView"
+ ],
+ "unemp|NZD|Sep 2026|5.7": [
+  "2026-11-04",
+  "TradingView"
+ ],
+ "unemp|CAD|Nov 2026|6.4": [
+  "2026-12-04",
+  "TradingView"
+ ],
+ "unemp|CHF|Nov 2026|3.1": [
+  "2026-12-07",
+  "TradingView"
+ ],
+ "claims|USD|Dec 05 2026|193": [
+  "2026-12-10",
+  "TradingView"
+ ],
+ "adp|USD|Nov 2026|76": [
+  "2026-12-02",
+  "TradingView"
+ ],
+ "jolts|USD|Oct 2026|7.74": [
+  "2026-12-01",
+  "TradingView"
+ ],
+ "mpmi|EUR|Nov 2026|53": [
+  "2026-12-01",
+  "Investing.com"
+ ],
+ "mpmi|GBP|Nov 2026|53": [
+  "2026-12-01",
+  "Investing.com"
+ ],
+ "mpmi|JPY|Nov 2026|53.6": [
+  "2026-12-01",
+  "Investing.com"
+ ],
+ "mpmi|AUD|Nov 2026|49.1": [
+  "2026-12-01",
+  "Investing.com"
+ ],
+ "mpmi|CAD|Nov 2026|50.1": [
+  "2026-12-01",
+  "Investing.com"
+ ],
+ "spmi|EUR|Nov 2026|51.4": [
+  "2026-12-03",
+  "Investing.com"
+ ],
+ "spmi|GBP|Nov 2026|53.3": [
+  "2026-12-03",
+  "Investing.com"
+ ],
+ "spmi|JPY|Nov 2026|50.9": [
+  "2026-12-03",
+  "Investing.com"
+ ],
+ "spmi|AUD|Nov 2026|46.3": [
+  "2026-12-03",
+  "Investing.com"
+ ],
+ "spmi|CAD|Nov 2026|47.7": [
+  "2026-12-03",
+  "Investing.com"
+ ],
+ "retail|NZD|Nov 2026|3.5": [
+  "2026-12-14",
+  "Investing.com"
+ ],
+ "ppi|CHF|Oct 2026|0.9": [
+  "2026-11-13",
+  "Investing.com"
+ ],
+ "unemp|GBP|Oct 2026|4.7": [
+  "2026-12-15",
+  "TradingView"
+ ],
+ "ppi|USD|Nov 2026|5.7": [
+  "2026-12-15",
+  "Investing.com"
+ ],
+ "mpmi|AUD|Dec 2026|45.7": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "mpmi|JPY|Dec 2026|54.8": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "spmi|JPY|Dec 2026|52.7": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "spmi|AUD|Dec 2026|42.4": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "retail|USD|Oct 2026|6.8": [
+  "2026-11-17",
+  "TradingView"
+ ],
+ "cpi|GBP|Nov 2026|3.6": [
+  "2026-12-16",
+  "TradingView"
+ ],
+ "ppi|GBP|Nov 2026|5": [
+  "2026-12-16",
+  "TradingView"
+ ],
+ "mpmi|GBP|Dec 2026|51.5": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "spmi|GBP|Dec 2026|50.5": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "mpmi|EUR|Dec 2026|52.1": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "spmi|EUR|Dec 2026|50.9": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "retail|USD|Nov 2026|0": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "mpmi|USD|Dec 2026|52.2": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "spmi|USD|Dec 2026|51.7": [
+  "2026-12-16",
+  "Investing.com"
+ ],
+ "unemp|AUD|Nov 2026|4.8": [
+  "2026-12-17",
+  "TradingView"
+ ],
+ "gdp|NZD|Sep 2026|0.3": [
+  "2026-12-17",
+  "TradingView"
+ ],
+ "conf|NZD|Dec 2026|91.4": [
+  "2026-12-15",
+  "Investing.com"
+ ],
+ "retail|USD|Nov 2026|6.2": [
+  "2026-12-16",
+  "TradingView"
+ ],
+ "claims|USD|Dec 12 2026|181": [
+  "2026-12-17",
+  "TradingView"
+ ],
+ "conf|GBP|Dec 2026|-22": [
+  "2026-12-18",
+  "TradingView"
+ ],
+ "conf|EUR|Dec 2026|-16.1": [
+  "2026-12-21",
+  "TradingView"
+ ]
+}

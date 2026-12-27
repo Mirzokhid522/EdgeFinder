@@ -1,0 +1,446 @@
+"Labour market overview data"
+"Publication date: 9 September 2026"
+"Date downloaded: 12 November 2026"
+Source: Office for National Statistics
+
+Notes:
+"1. This file contains all data series from the Labour market overview."
+"2. For full details and methodology, visit: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/aguidetolabourmarketstatistics"
+
+Section,Date,Series ID,Series Title,Value,Units
+Employment,01/01/2022,payrolled_employees,Payrolled employees,29310968,number
+Employment,01/02/2022,payrolled_employees,Payrolled employees,29428128,number
+Employment,01/03/2022,payrolled_employees,Payrolled employees,29512050,number
+Employment,01/04/2022,payrolled_employees,Payrolled employees,29525439,number
+Employment,01/05/2022,payrolled_employees,Payrolled employees,29547639,number
+Employment,01/06/2022,payrolled_employees,Payrolled employees,29574052,number
+Employment,01/07/2022,payrolled_employees,Payrolled employees,29643596,number
+Employment,01/08/2022,payrolled_employees,Payrolled employees,29699411,number
+Employment,01/09/2022,payrolled_employees,Payrolled employees,29769702,number
+Employment,01/10/2022,payrolled_employees,Payrolled employees,29819963,number
+Employment,01/11/2022,payrolled_employees,Payrolled employees,29890560,number
+Employment,01/12/2022,payrolled_employees,Payrolled employees,29935014,number
+Employment,01/01/2023,payrolled_employees,Payrolled employees,29963216,number
+Employment,01/02/2023,payrolled_employees,Payrolled employees,30019052,number
+Employment,01/03/2023,payrolled_employees,Payrolled employees,30077646,number
+Employment,01/04/2023,payrolled_employees,Payrolled employees,30107890,number
+Employment,01/05/2023,payrolled_employees,Payrolled employees,30129511,number
+Employment,01/06/2023,payrolled_employees,Payrolled employees,30177916,number
+Employment,01/07/2023,payrolled_employees,Payrolled employees,30180709,number
+Employment,01/08/2023,payrolled_employees,Payrolled employees,30203903,number
+Employment,01/09/2023,payrolled_employees,Payrolled employees,30238930,number
+Employment,01/10/2023,payrolled_employees,Payrolled employees,30278477,number
+Employment,01/11/2023,payrolled_employees,Payrolled employees,30312410,number
+Employment,01/12/2023,payrolled_employees,Payrolled employees,30359476,number
+Employment,01/01/2024,payrolled_employees,Payrolled employees,30371992,number
+Employment,01/02/2024,payrolled_employees,Payrolled employees,30379830,number
+Employment,01/03/2024,payrolled_employees,Payrolled employees,30389906,number
+Employment,01/04/2024,payrolled_employees,Payrolled employees,30414580,number
+Employment,01/05/2024,payrolled_employees,Payrolled employees,30437367,number
+Employment,01/06/2024,payrolled_employees,Payrolled employees,30446295,number
+Employment,01/07/2024,payrolled_employees,Payrolled employees,30452292,number
+Employment,01/08/2024,payrolled_employees,Payrolled employees,30433278,number
+Employment,01/09/2024,payrolled_employees,Payrolled employees,30429258,number
+Employment,01/10/2024,payrolled_employees,Payrolled employees,30461918,number
+Employment,01/11/2024,payrolled_employees,Payrolled employees,30443127,number
+Employment,01/12/2024,payrolled_employees,Payrolled employees,30422833,number
+Employment,01/01/2025,payrolled_employees,Payrolled employees,30419230,number
+Employment,01/02/2025,payrolled_employees,Payrolled employees,30404625,number
+Employment,01/03/2025,payrolled_employees,Payrolled employees,30390430,number
+Employment,01/04/2025,payrolled_employees,Payrolled employees,30387320,number
+Employment,01/05/2025,payrolled_employees,Payrolled employees,30367849,number
+Employment,01/06/2025,payrolled_employees,Payrolled employees,30355373,number
+Employment,01/07/2025,payrolled_employees,Payrolled employees,30359307,number
+Employment,01/08/2025,payrolled_employees,Payrolled employees,30379474,number
+Employment,01/09/2025,payrolled_employees,Payrolled employees,30346651,number
+Employment,01/10/2025,payrolled_employees,Payrolled employees,30341984,number
+Employment,01/11/2025,payrolled_employees,Payrolled employees,30317412,number
+Employment,01/12/2025,payrolled_employees,Payrolled employees,30323825,number
+Employment,01/01/2026,payrolled_employees,Payrolled employees,30328888,number
+Employment,01/02/2026,payrolled_employees,Payrolled employees,30323315,number
+Employment,01/03/2026,payrolled_employees,Payrolled employees,30317898,number
+Employment,01/04/2026,payrolled_employees,Payrolled employees,30306307,number
+Employment,01/05/2026,payrolled_employees,Payrolled employees,30306077,number
+Employment,01/06/2026,payrolled_employees,Payrolled employees,30283676,number
+Employment,01/07/2026,payrolled_employees,Payrolled employees,30267502,number
+Employment,01/08/2026,payrolled_employees,Payrolled employees,30268214,number
+Employment,01/09/2026,payrolled_employees,Payrolled employees,30280860,number
+Employment,01/01/2022,employment_rate,Employment rate,75.12857966,percentage
+Employment,01/02/2022,employment_rate,Employment rate,75.15618778,percentage
+Employment,01/03/2022,employment_rate,Employment rate,75.35880715,percentage
+Employment,01/04/2022,employment_rate,Employment rate,75.04975995,percentage
+Employment,01/05/2022,employment_rate,Employment rate,74.93615609,percentage
+Employment,01/06/2022,employment_rate,Employment rate,75.03343072,percentage
+Employment,01/07/2022,employment_rate,Employment rate,74.97347635,percentage
+Employment,01/08/2022,employment_rate,Employment rate,75.03466291,percentage
+Employment,01/09/2022,employment_rate,Employment rate,75.02175298,percentage
+Employment,01/10/2022,employment_rate,Employment rate,75.14242452,percentage
+Employment,01/11/2022,employment_rate,Employment rate,75.18244938,percentage
+Employment,01/12/2022,employment_rate,Employment rate,75.149273,percentage
+Employment,01/01/2023,employment_rate,Employment rate,75.30800419,percentage
+Employment,01/02/2023,employment_rate,Employment rate,75.47563584,percentage
+Employment,01/03/2023,employment_rate,Employment rate,75.39455508,percentage
+Employment,01/04/2023,employment_rate,Employment rate,75.17133452,percentage
+Employment,01/05/2023,employment_rate,Employment rate,74.88823791,percentage
+Employment,01/06/2023,employment_rate,Employment rate,74.678854,percentage
+Employment,01/07/2023,employment_rate,Employment rate,74.90831182,percentage
+Employment,01/08/2023,employment_rate,Employment rate,74.89940853,percentage
+Employment,01/09/2023,employment_rate,Employment rate,74.86740848,percentage
+Employment,01/10/2023,employment_rate,Employment rate,74.86113824,percentage
+Employment,01/11/2023,employment_rate,Employment rate,74.69292307,percentage
+Employment,01/12/2023,employment_rate,Employment rate,74.56138022,percentage
+Employment,01/01/2024,employment_rate,Employment rate,74.5301739,percentage
+Employment,01/02/2024,employment_rate,Employment rate,74.4038484,percentage
+Employment,01/03/2024,employment_rate,Employment rate,74.35258188,percentage
+Employment,01/04/2024,employment_rate,Employment rate,74.53987005,percentage
+Employment,01/05/2024,employment_rate,Employment rate,74.6945734,percentage
+Employment,01/06/2024,employment_rate,Employment rate,74.97571561,percentage
+Employment,01/07/2024,employment_rate,Employment rate,74.96611744,percentage
+Employment,01/08/2024,employment_rate,Employment rate,74.92349725,percentage
+Employment,01/09/2024,employment_rate,Employment rate,74.84745823,percentage
+Employment,01/10/2024,employment_rate,Employment rate,74.95890925,percentage
+Employment,01/11/2024,employment_rate,Employment rate,75.03287457,percentage
+Employment,01/12/2024,employment_rate,Employment rate,75.08723034,percentage
+Employment,01/01/2025,employment_rate,Employment rate,75.05274769,percentage
+Employment,01/02/2025,employment_rate,Employment rate,75.08999204,percentage
+Employment,01/03/2025,employment_rate,Employment rate,75.23406271,percentage
+Employment,01/04/2025,employment_rate,Employment rate,75.27619369,percentage
+Employment,01/05/2025,employment_rate,Employment rate,75.16352933,percentage
+Employment,01/06/2025,employment_rate,Employment rate,75.06013572,percentage
+Employment,01/07/2025,employment_rate,Employment rate,75.06108153,percentage
+Employment,01/08/2025,employment_rate,Employment rate,74.90652723,percentage
+Employment,01/09/2025,employment_rate,Employment rate,75.09664557,percentage
+Employment,01/10/2025,employment_rate,Employment rate,74.95038047,percentage
+Employment,01/11/2025,employment_rate,Employment rate,75.08635574,percentage
+Employment,01/12/2025,employment_rate,Employment rate,75.03180751,percentage
+Employment,01/01/2026,employment_rate,Employment rate,75.01243798,percentage
+Employment,01/02/2026,employment_rate,Employment rate,75.05020817,percentage
+Employment,01/03/2026,employment_rate,Employment rate,75.12131044,percentage
+Employment,01/04/2026,employment_rate,Employment rate,75.11283179,percentage
+Employment,01/05/2026,employment_rate,Employment rate,75.07713911,percentage
+Employment,01/06/2026,employment_rate,Employment rate,75.30000958,percentage
+Unemployment and inactivity,01/01/2022,unemployment_rate,Unemployment rate,3.788148643,percentage
+Unemployment and inactivity,01/02/2022,unemployment_rate,Unemployment rate,3.827815067,percentage
+Unemployment and inactivity,01/03/2022,unemployment_rate,Unemployment rate,3.731370812,percentage
+Unemployment and inactivity,01/04/2022,unemployment_rate,Unemployment rate,3.781735785,percentage
+Unemployment and inactivity,01/05/2022,unemployment_rate,Unemployment rate,3.64620355,percentage
+Unemployment and inactivity,01/06/2022,unemployment_rate,Unemployment rate,3.599978194,percentage
+Unemployment and inactivity,01/07/2022,unemployment_rate,Unemployment rate,3.720674966,percentage
+Unemployment and inactivity,01/08/2022,unemployment_rate,Unemployment rate,3.826525539,percentage
+Unemployment and inactivity,01/09/2022,unemployment_rate,Unemployment rate,3.868170559,percentage
+Unemployment and inactivity,01/10/2022,unemployment_rate,Unemployment rate,3.919107006,percentage
+Unemployment and inactivity,01/11/2022,unemployment_rate,Unemployment rate,3.87240819,percentage
+Unemployment and inactivity,01/12/2022,unemployment_rate,Unemployment rate,3.983306268,percentage
+Unemployment and inactivity,01/01/2023,unemployment_rate,Unemployment rate,3.999413006,percentage
+Unemployment and inactivity,01/02/2023,unemployment_rate,Unemployment rate,3.882934599,percentage
+Unemployment and inactivity,01/03/2023,unemployment_rate,Unemployment rate,4.00097048,percentage
+Unemployment and inactivity,01/04/2023,unemployment_rate,Unemployment rate,4.229542317,percentage
+Unemployment and inactivity,01/05/2023,unemployment_rate,Unemployment rate,4.357823562,percentage
+Unemployment and inactivity,01/06/2023,unemployment_rate,Unemployment rate,4.281933756,percentage
+Unemployment and inactivity,01/07/2023,unemployment_rate,Unemployment rate,4.092849665,percentage
+Unemployment and inactivity,01/08/2023,unemployment_rate,Unemployment rate,4.001646837,percentage
+Unemployment and inactivity,01/09/2023,unemployment_rate,Unemployment rate,3.951373459,percentage
+Unemployment and inactivity,01/10/2023,unemployment_rate,Unemployment rate,3.858788837,percentage
+Unemployment and inactivity,01/11/2023,unemployment_rate,Unemployment rate,4.074750003,percentage
+Unemployment and inactivity,01/12/2023,unemployment_rate,Unemployment rate,4.213206968,percentage
+Unemployment and inactivity,01/01/2024,unemployment_rate,Unemployment rate,4.341630541,percentage
+Unemployment and inactivity,01/02/2024,unemployment_rate,Unemployment rate,4.377865395,percentage
+Unemployment and inactivity,01/03/2024,unemployment_rate,Unemployment rate,4.426910237,percentage
+Unemployment and inactivity,01/04/2024,unemployment_rate,Unemployment rate,4.207003482,percentage
+Unemployment and inactivity,01/05/2024,unemployment_rate,Unemployment rate,4.240407464,percentage
+Unemployment and inactivity,01/06/2024,unemployment_rate,Unemployment rate,4.082501697,percentage
+Unemployment and inactivity,01/07/2024,unemployment_rate,Unemployment rate,4.255898017,percentage
+Unemployment and inactivity,01/08/2024,unemployment_rate,Unemployment rate,4.243983076,percentage
+Unemployment and inactivity,01/09/2024,unemployment_rate,Unemployment rate,4.410533062,percentage
+Unemployment and inactivity,01/10/2024,unemployment_rate,Unemployment rate,4.382492165,percentage
+Unemployment and inactivity,01/11/2024,unemployment_rate,Unemployment rate,4.36267329,percentage
+Unemployment and inactivity,01/12/2024,unemployment_rate,Unemployment rate,4.450054793,percentage
+Unemployment and inactivity,01/01/2025,unemployment_rate,Unemployment rate,4.552650656,percentage
+Unemployment and inactivity,01/02/2025,unemployment_rate,Unemployment rate,4.641587612,percentage
+Unemployment and inactivity,01/03/2025,unemployment_rate,Unemployment rate,4.686950875,percentage
+Unemployment and inactivity,01/04/2025,unemployment_rate,Unemployment rate,4.691538451,percentage
+Unemployment and inactivity,01/05/2025,unemployment_rate,Unemployment rate,4.718832367,percentage
+Unemployment and inactivity,01/06/2025,unemployment_rate,Unemployment rate,4.833316298,percentage
+Unemployment and inactivity,01/07/2025,unemployment_rate,Unemployment rate,4.96486991,percentage
+Unemployment and inactivity,01/08/2025,unemployment_rate,Unemployment rate,5.069555525,percentage
+Unemployment and inactivity,01/09/2025,unemployment_rate,Unemployment rate,5.071299556,percentage
+Unemployment and inactivity,01/10/2025,unemployment_rate,Unemployment rate,5.190830468,percentage
+Unemployment and inactivity,01/11/2025,unemployment_rate,Unemployment rate,5.155680683,percentage
+Unemployment and inactivity,01/12/2025,unemployment_rate,Unemployment rate,4.921298189,percentage
+Unemployment and inactivity,01/01/2026,unemployment_rate,Unemployment rate,4.995377709,percentage
+Unemployment and inactivity,01/02/2026,unemployment_rate,Unemployment rate,4.8856653,percentage
+Unemployment and inactivity,01/03/2026,unemployment_rate,Unemployment rate,4.856040545,percentage
+Unemployment and inactivity,01/04/2026,unemployment_rate,Unemployment rate,4.890155457,percentage
+Unemployment and inactivity,01/05/2026,unemployment_rate,Unemployment rate,4.904723348,percentage
+Unemployment and inactivity,01/06/2026,unemployment_rate,Unemployment rate,4.718469454,percentage
+Unemployment and inactivity,01/01/2022,inactivity_rate,Inactivity rate,21.85615934,percentage
+Unemployment and inactivity,01/02/2022,inactivity_rate,Inactivity rate,21.78311098,percentage
+Unemployment and inactivity,01/03/2022,inactivity_rate,Inactivity rate,21.65827906,percentage
+Unemployment and inactivity,01/04/2022,inactivity_rate,Inactivity rate,21.93853125,percentage
+Unemployment and inactivity,01/05/2022,inactivity_rate,Inactivity rate,22.1758236,percentage
+Unemployment and inactivity,01/06/2022,inactivity_rate,Inactivity rate,22.10278275,percentage
+Unemployment and inactivity,01/07/2022,inactivity_rate,Inactivity rate,22.06227151,percentage
+Unemployment and inactivity,01/08/2022,inactivity_rate,Inactivity rate,21.92505782,percentage
+Unemployment and inactivity,01/09/2022,inactivity_rate,Inactivity rate,21.90607831,percentage
+Unemployment and inactivity,01/10/2022,inactivity_rate,Inactivity rate,21.72731444,percentage
+Unemployment and inactivity,01/11/2022,inactivity_rate,Inactivity rate,21.71861591,percentage
+Unemployment and inactivity,01/12/2022,inactivity_rate,Inactivity rate,21.66074091,percentage
+Unemployment and inactivity,01/01/2023,inactivity_rate,Inactivity rate,21.48807035,percentage
+Unemployment and inactivity,01/02/2023,inactivity_rate,Inactivity rate,21.39677756,percentage
+Unemployment and inactivity,01/03/2023,inactivity_rate,Inactivity rate,21.37762054,percentage
+Unemployment and inactivity,01/04/2023,inactivity_rate,Inactivity rate,21.42989851,percentage
+Unemployment and inactivity,01/05/2023,inactivity_rate,Inactivity rate,21.62724152,percentage
+Unemployment and inactivity,01/06/2023,inactivity_rate,Inactivity rate,21.88987237,percentage
+Unemployment and inactivity,01/07/2023,inactivity_rate,Inactivity rate,21.79755196,percentage
+Unemployment and inactivity,01/08/2023,inactivity_rate,Inactivity rate,21.88473077,percentage
+Unemployment and inactivity,01/09/2023,inactivity_rate,Inactivity rate,21.96879243,percentage
+Unemployment and inactivity,01/10/2023,inactivity_rate,Inactivity rate,22.04298855,percentage
+Unemployment and inactivity,01/11/2023,inactivity_rate,Inactivity rate,22.0483791,percentage
+Unemployment and inactivity,01/12/2023,inactivity_rate,Inactivity rate,22.09683706,percentage
+Unemployment and inactivity,01/01/2024,inactivity_rate,Inactivity rate,22.03570068,percentage
+Unemployment and inactivity,01/02/2024,inactivity_rate,Inactivity rate,22.13992468,percentage
+Unemployment and inactivity,01/03/2024,inactivity_rate,Inactivity rate,22.12962695,percentage
+Unemployment and inactivity,01/04/2024,inactivity_rate,Inactivity rate,22.11345243,percentage
+Unemployment and inactivity,01/05/2024,inactivity_rate,Inactivity rate,21.93117023,percentage
+Unemployment and inactivity,01/06/2024,inactivity_rate,Inactivity rate,21.77700466,percentage
+Unemployment and inactivity,01/07/2024,inactivity_rate,Inactivity rate,21.62453595,percentage
+Unemployment and inactivity,01/08/2024,inactivity_rate,Inactivity rate,21.68746509,percentage
+Unemployment and inactivity,01/09/2024,inactivity_rate,Inactivity rate,21.61883643,percentage
+Unemployment and inactivity,01/10/2024,inactivity_rate,Inactivity rate,21.53849008,percentage
+Unemployment and inactivity,01/11/2024,inactivity_rate,Inactivity rate,21.46436683,percentage
+Unemployment and inactivity,01/12/2024,inactivity_rate,Inactivity rate,21.33764098,percentage
+Unemployment and inactivity,01/01/2025,inactivity_rate,Inactivity rate,21.30800364,percentage
+Unemployment and inactivity,01/02/2025,inactivity_rate,Inactivity rate,21.19462607,percentage
+Unemployment and inactivity,01/03/2025,inactivity_rate,Inactivity rate,21.00653776,percentage
+Unemployment and inactivity,01/04/2025,inactivity_rate,Inactivity rate,20.9329525,percentage
+Unemployment and inactivity,01/05/2025,inactivity_rate,Inactivity rate,21.04028225,percentage
+Unemployment and inactivity,01/06/2025,inactivity_rate,Inactivity rate,21.03907107,percentage
+Unemployment and inactivity,01/07/2025,inactivity_rate,Inactivity rate,20.93458253,percentage
+Unemployment and inactivity,01/08/2025,inactivity_rate,Inactivity rate,20.99849155,percentage
+Unemployment and inactivity,01/09/2025,inactivity_rate,Inactivity rate,20.80362366,percentage
+Unemployment and inactivity,01/10/2025,inactivity_rate,Inactivity rate,20.85708354,percentage
+Unemployment and inactivity,01/11/2025,inactivity_rate,Inactivity rate,20.7381054,percentage
+Unemployment and inactivity,01/12/2025,inactivity_rate,Inactivity rate,20.99368651,percentage
+Unemployment and inactivity,01/01/2026,inactivity_rate,Inactivity rate,20.93649794,percentage
+Unemployment and inactivity,01/02/2026,inactivity_rate,Inactivity rate,20.99119204,percentage
+Unemployment and inactivity,01/03/2026,inactivity_rate,Inactivity rate,20.92514158,percentage
+Unemployment and inactivity,01/04/2026,inactivity_rate,Inactivity rate,20.92217053,percentage
+Unemployment and inactivity,01/05/2026,inactivity_rate,Inactivity rate,20.93311169,percentage
+Unemployment and inactivity,01/06/2026,inactivity_rate,Inactivity rate,20.85684165,percentage
+Earnings,01/01/2022,nominal_earnings,Nominal Regular Earnings Growth,4.565506453,percentage
+Earnings,01/02/2022,nominal_earnings,Nominal Regular Earnings Growth,4.494356498,percentage
+Earnings,01/03/2022,nominal_earnings,Nominal Regular Earnings Growth,4.676054612,percentage
+Earnings,01/04/2022,nominal_earnings,Nominal Regular Earnings Growth,4.875911502,percentage
+Earnings,01/05/2022,nominal_earnings,Nominal Regular Earnings Growth,5.271786673,percentage
+Earnings,01/06/2022,nominal_earnings,Nominal Regular Earnings Growth,5.540101323,percentage
+Earnings,01/07/2022,nominal_earnings,Nominal Regular Earnings Growth,5.838463297,percentage
+Earnings,01/08/2022,nominal_earnings,Nominal Regular Earnings Growth,6.182688002,percentage
+Earnings,01/09/2022,nominal_earnings,Nominal Regular Earnings Growth,6.553875953,percentage
+Earnings,01/10/2022,nominal_earnings,Nominal Regular Earnings Growth,6.732813329,percentage
+Earnings,01/11/2022,nominal_earnings,Nominal Regular Earnings Growth,6.666395048,percentage
+Earnings,01/12/2022,nominal_earnings,Nominal Regular Earnings Growth,6.708914191,percentage
+Earnings,01/01/2023,nominal_earnings,Nominal Regular Earnings Growth,6.889475941,percentage
+Earnings,01/02/2023,nominal_earnings,Nominal Regular Earnings Growth,7.322428617,percentage
+Earnings,01/03/2023,nominal_earnings,Nominal Regular Earnings Growth,7.535615012,percentage
+Earnings,01/04/2023,nominal_earnings,Nominal Regular Earnings Growth,7.799163656,percentage
+Earnings,01/05/2023,nominal_earnings,Nominal Regular Earnings Growth,7.838771768,percentage
+Earnings,01/06/2023,nominal_earnings,Nominal Regular Earnings Growth,7.865451718,percentage
+Earnings,01/07/2023,nominal_earnings,Nominal Regular Earnings Growth,7.757108068,percentage
+Earnings,01/08/2023,nominal_earnings,Nominal Regular Earnings Growth,7.180724266,percentage
+Earnings,01/09/2023,nominal_earnings,Nominal Regular Earnings Growth,6.641339875,percentage
+Earnings,01/10/2023,nominal_earnings,Nominal Regular Earnings Growth,6.155923911,percentage
+Earnings,01/11/2023,nominal_earnings,Nominal Regular Earnings Growth,6.101284992,percentage
+Earnings,01/12/2023,nominal_earnings,Nominal Regular Earnings Growth,5.973600358,percentage
+Earnings,01/01/2024,nominal_earnings,Nominal Regular Earnings Growth,5.93141386,percentage
+Earnings,01/02/2024,nominal_earnings,Nominal Regular Earnings Growth,5.891781373,percentage
+Earnings,01/03/2024,nominal_earnings,Nominal Regular Earnings Growth,5.768308496,percentage
+Earnings,01/04/2024,nominal_earnings,Nominal Regular Earnings Growth,5.541704534,percentage
+Earnings,01/05/2024,nominal_earnings,Nominal Regular Earnings Growth,5.34706922,percentage
+Earnings,01/06/2024,nominal_earnings,Nominal Regular Earnings Growth,5.153074054,percentage
+Earnings,01/07/2024,nominal_earnings,Nominal Regular Earnings Growth,5.083152365,percentage
+Earnings,01/08/2024,nominal_earnings,Nominal Regular Earnings Growth,5.375395848,percentage
+Earnings,01/09/2024,nominal_earnings,Nominal Regular Earnings Growth,5.599292351,percentage
+Earnings,01/10/2024,nominal_earnings,Nominal Regular Earnings Growth,5.880250002,percentage
+Earnings,01/11/2024,nominal_earnings,Nominal Regular Earnings Growth,5.804365638,percentage
+Earnings,01/12/2024,nominal_earnings,Nominal Regular Earnings Growth,5.8846193,percentage
+Earnings,01/01/2025,nominal_earnings,Nominal Regular Earnings Growth,5.562113749,percentage
+Earnings,01/02/2025,nominal_earnings,Nominal Regular Earnings Growth,5.274964328,percentage
+Earnings,01/03/2025,nominal_earnings,Nominal Regular Earnings Growth,5.016868893,percentage
+Earnings,01/04/2025,nominal_earnings,Nominal Regular Earnings Growth,4.943199891,percentage
+Earnings,01/05/2025,nominal_earnings,Nominal Regular Earnings Growth,4.822094561,percentage
+Earnings,01/06/2025,nominal_earnings,Nominal Regular Earnings Growth,4.720079342,percentage
+Earnings,01/07/2025,nominal_earnings,Nominal Regular Earnings Growth,4.665471885,percentage
+Earnings,01/08/2025,nominal_earnings,Nominal Regular Earnings Growth,4.607729851,percentage
+Earnings,01/09/2025,nominal_earnings,Nominal Regular Earnings Growth,4.40033863,percentage
+Earnings,01/10/2025,nominal_earnings,Nominal Regular Earnings Growth,4.144527495,percentage
+Earnings,01/11/2025,nominal_earnings,Nominal Regular Earnings Growth,3.848234767,percentage
+Earnings,01/12/2025,nominal_earnings,Nominal Regular Earnings Growth,3.573965378,percentage
+Earnings,01/01/2026,nominal_earnings,Nominal Regular Earnings Growth,3.407493464,percentage
+Earnings,01/02/2026,nominal_earnings,Nominal Regular Earnings Growth,3.381697171,percentage
+Earnings,01/03/2026,nominal_earnings,Nominal Regular Earnings Growth,3.405074712,percentage
+Earnings,01/04/2026,nominal_earnings,Nominal Regular Earnings Growth,3.507614436,percentage
+Earnings,01/05/2026,nominal_earnings,Nominal Regular Earnings Growth,3.587846172,percentage
+Earnings,01/06/2026,nominal_earnings,Nominal Regular Earnings Growth,3.670644004,percentage
+Earnings,01/01/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-0.890236955,percentage
+Earnings,01/02/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-1.841013569,percentage
+Earnings,01/03/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.394079664,percentage
+Earnings,01/04/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.797367062,percentage
+Earnings,01/05/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.742423163,percentage
+Earnings,01/06/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.716721342,percentage
+Earnings,01/07/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.675114822,percentage
+Earnings,01/08/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.594892745,percentage
+Earnings,01/09/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.510202417,percentage
+Earnings,01/10/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.454896014,percentage
+Earnings,01/11/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.322892148,percentage
+Earnings,01/12/2022,real_earnings_cpih,Real Regular Earnings Growth CPIH,-2.195106656,percentage
+Earnings,01/01/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,-1.927857128,percentage
+Earnings,01/02/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,-1.184686803,percentage
+Earnings,01/03/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,-0.587043368,percentage
+Earnings,01/04/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.110320141,percentage
+Earnings,01/05/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.55342195,percentage
+Earnings,01/06/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.060438939,percentage
+Earnings,01/07/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.298880379,percentage
+Earnings,01/08/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.330588436,percentage
+Earnings,01/09/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.52043794,percentage
+Earnings,01/10/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.747448012,percentage
+Earnings,01/11/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.842608478,percentage
+Earnings,01/12/2023,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.814548071,percentage
+Earnings,01/01/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.930011507,percentage
+Earnings,01/02/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.242162258,percentage
+Earnings,01/03/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.494301403,percentage
+Earnings,01/04/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.575031832,percentage
+Earnings,01/05/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.447295208,percentage
+Earnings,01/06/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.151962789,percentage
+Earnings,01/07/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.133975552,percentage
+Earnings,01/08/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.353776905,percentage
+Earnings,01/09/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.382203394,percentage
+Earnings,01/10/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.383909489,percentage
+Earnings,01/11/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.065570051,percentage
+Earnings,01/12/2024,real_earnings_cpih,Real Regular Earnings Growth CPIH,2.127045972,percentage
+Earnings,01/01/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.80962167,percentage
+Earnings,01/02/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.503627506,percentage
+Earnings,01/03/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,1.126180621,percentage
+Earnings,01/04/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.869569991,percentage
+Earnings,01/05/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.693110725,percentage
+Earnings,01/06/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.577674033,percentage
+Earnings,01/07/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.517896126,percentage
+Earnings,01/08/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.584834739,percentage
+Earnings,01/09/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.575423244,percentage
+Earnings,01/10/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.486737007,percentage
+Earnings,01/11/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.397346799,percentage
+Earnings,01/12/2025,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.21209958,percentage
+Earnings,01/01/2026,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.096666393,percentage
+Earnings,01/02/2026,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.129163302,percentage
+Earnings,01/03/2026,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.252948615,percentage
+Earnings,01/04/2026,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.551690941,percentage
+Earnings,01/05/2026,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.609189682,percentage
+Earnings,01/06/2026,real_earnings_cpih,Real Regular Earnings Growth CPIH,0.582228714,percentage
+Earnings,01/01/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-1.566986709,percentage
+Earnings,01/02/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-2.695919428,percentage
+Earnings,01/03/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.365599131,percentage
+Earnings,01/04/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.893791198,percentage
+Earnings,01/05/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.847183519,percentage
+Earnings,01/06/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.829845433,percentage
+Earnings,01/07/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.761866277,percentage
+Earnings,01/08/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.750607372,percentage
+Earnings,01/09/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.676596232,percentage
+Earnings,01/10/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.658154272,percentage
+Earnings,01/11/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.432439147,percentage
+Earnings,01/12/2022,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.332356443,percentage
+Earnings,01/01/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,-3.003303192,percentage
+Earnings,01/02/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,-2.169247148,percentage
+Earnings,01/03/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,-1.442849201,percentage
+Earnings,01/04/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,-0.554560125,percentage
+Earnings,01/05/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,0.017526617,percentage
+Earnings,01/06/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,0.652791051,percentage
+Earnings,01/07/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,0.955907811,percentage
+Earnings,01/08/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,1.147591511,percentage
+Earnings,01/09/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,1.502016009,percentage
+Earnings,01/10/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,1.929813829,percentage
+Earnings,01/11/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,2.059937017,percentage
+Earnings,01/12/2023,real_earnings_cpi,Real Regular Earnings Growth CPI,2.131965181,percentage
+Earnings,01/01/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,2.356834428,percentage
+Earnings,01/02/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,2.800487966,percentage
+Earnings,01/03/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.156833141,percentage
+Earnings,01/04/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.327485744,percentage
+Earnings,01/05/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.262997594,percentage
+Earnings,01/06/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,2.985133687,percentage
+Earnings,01/07/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,2.960568891,percentage
+Earnings,01/08/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.212808954,percentage
+Earnings,01/09/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.303650702,percentage
+Earnings,01/10/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.302251291,percentage
+Earnings,01/11/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.009309303,percentage
+Earnings,01/12/2024,real_earnings_cpi,Real Regular Earnings Growth CPI,3.007833505,percentage
+Earnings,01/01/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,2.61428013,percentage
+Earnings,01/02/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,2.216838729,percentage
+Earnings,01/03/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,1.793718555,percentage
+Earnings,01/04/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,1.444411021,percentage
+Earnings,01/05/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,1.133930552,percentage
+Earnings,01/06/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,0.930364229,percentage
+Earnings,01/07/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,0.837030732,percentage
+Earnings,01/08/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,0.896712873,percentage
+Earnings,01/09/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,0.851001622,percentage
+Earnings,01/10/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,0.730039941,percentage
+Earnings,01/11/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,0.580482777,percentage
+Earnings,01/12/2025,real_earnings_cpi,Real Regular Earnings Growth CPI,0.397147581,percentage
+Earnings,01/01/2026,real_earnings_cpi,Real Regular Earnings Growth CPI,0.282397904,percentage
+Earnings,01/02/2026,real_earnings_cpi,Real Regular Earnings Growth CPI,0.348974185,percentage
+Earnings,01/03/2026,real_earnings_cpi,Real Regular Earnings Growth CPI,0.413146603,percentage
+Earnings,01/04/2026,real_earnings_cpi,Real Regular Earnings Growth CPI,0.742674982,percentage
+Earnings,01/05/2026,real_earnings_cpi,Real Regular Earnings Growth CPI,0.828612246,percentage
+Earnings,01/06/2026,real_earnings_cpi,Real Regular Earnings Growth CPI,0.829755465,percentage
+Vacancies,01/01/2022,job_vacancies,Job vacancies,1259000,number
+Vacancies,01/02/2022,job_vacancies,Job vacancies,1277000,number
+Vacancies,01/03/2022,job_vacancies,Job vacancies,1293000,number
+Vacancies,01/04/2022,job_vacancies,Job vacancies,1294000,number
+Vacancies,01/05/2022,job_vacancies,Job vacancies,1272000,number
+Vacancies,01/06/2022,job_vacancies,Job vacancies,1257000,number
+Vacancies,01/07/2022,job_vacancies,Job vacancies,1235000,number
+Vacancies,01/08/2022,job_vacancies,Job vacancies,1216000,number
+Vacancies,01/09/2022,job_vacancies,Job vacancies,1170000,number
+Vacancies,01/10/2022,job_vacancies,Job vacancies,1138000,number
+Vacancies,01/11/2022,job_vacancies,Job vacancies,1108000,number
+Vacancies,01/12/2022,job_vacancies,Job vacancies,1101000,number
+Vacancies,01/01/2023,job_vacancies,Job vacancies,1089000,number
+Vacancies,01/02/2023,job_vacancies,Job vacancies,1065000,number
+Vacancies,01/03/2023,job_vacancies,Job vacancies,1040000,number
+Vacancies,01/04/2023,job_vacancies,Job vacancies,1029000,number
+Vacancies,01/05/2023,job_vacancies,Job vacancies,1018000,number
+Vacancies,01/06/2023,job_vacancies,Job vacancies,999000,number
+Vacancies,01/07/2023,job_vacancies,Job vacancies,984000,number
+Vacancies,01/08/2023,job_vacancies,Job vacancies,958000,number
+Vacancies,01/09/2023,job_vacancies,Job vacancies,951000,number
+Vacancies,01/10/2023,job_vacancies,Job vacancies,923000,number
+Vacancies,01/11/2023,job_vacancies,Job vacancies,910000,number
+Vacancies,01/12/2023,job_vacancies,Job vacancies,895000,number
+Vacancies,01/01/2024,job_vacancies,Job vacancies,893000,number
+Vacancies,01/02/2024,job_vacancies,Job vacancies,885000,number
+Vacancies,01/03/2024,job_vacancies,Job vacancies,885000,number
+Vacancies,01/04/2024,job_vacancies,Job vacancies,872000,number
+Vacancies,01/05/2024,job_vacancies,Job vacancies,867000,number
+Vacancies,01/06/2024,job_vacancies,Job vacancies,853000,number
+Vacancies,01/07/2024,job_vacancies,Job vacancies,840000,number
+Vacancies,01/08/2024,job_vacancies,Job vacancies,828000,number
+Vacancies,01/09/2024,job_vacancies,Job vacancies,810000,number
+Vacancies,01/10/2024,job_vacancies,Job vacancies,805000,number
+Vacancies,01/11/2024,job_vacancies,Job vacancies,798000,number
+Vacancies,01/12/2024,job_vacancies,Job vacancies,793000,number
+Vacancies,01/01/2025,job_vacancies,Job vacancies,775000,number
+Vacancies,01/02/2025,job_vacancies,Job vacancies,759000,number
+Vacancies,01/03/2025,job_vacancies,Job vacancies,738000,number
+Vacancies,01/04/2025,job_vacancies,Job vacancies,730000,number
+Vacancies,01/05/2025,job_vacancies,Job vacancies,727000,number
+Vacancies,01/06/2025,job_vacancies,Job vacancies,738000,number
+Vacancies,01/07/2025,job_vacancies,Job vacancies,728000,number
+Vacancies,01/08/2025,job_vacancies,Job vacancies,728000,number
+Vacancies,01/09/2025,job_vacancies,Job vacancies,730000,number
+Vacancies,01/10/2025,job_vacancies,Job vacancies,739000,number
+Vacancies,01/11/2025,job_vacancies,Job vacancies,734000,number
+Vacancies,01/12/2025,job_vacancies,Job vacancies,725000,number
+Vacancies,01/01/2026,job_vacancies,Job vacancies,718000,number
+Vacancies,01/02/2026,job_vacancies,Job vacancies,713000,number
+Vacancies,01/03/2026,job_vacancies,Job vacancies,710000,number
+Vacancies,01/04/2026,job_vacancies,Job vacancies,711000,number
+Vacancies,01/05/2026,job_vacancies,Job vacancies,707000,number
+Vacancies,01/06/2026,job_vacancies,Job vacancies,704000,number
+Vacancies,01/07/2026,job_vacancies,Job vacancies,691000,number

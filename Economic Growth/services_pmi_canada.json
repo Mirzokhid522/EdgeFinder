@@ -1,0 +1,778 @@
+{
+ "original_country": "Canada",
+ "original_match": {
+  "Feb 2025": {
+   "Investing.com": 46.6,
+   "used": 46.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2025": {
+   "Investing.com": 41.2,
+   "used": 41.2,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2025": {
+   "Investing.com": 41.5,
+   "used": 41.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2025": {
+   "Investing.com": 45.6,
+   "used": 45.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2025": {
+   "Investing.com": 44.3,
+   "used": 44.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2025": {
+   "Investing.com": 49.3,
+   "used": 49.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Aug 2025": {
+   "Investing.com": 48.6,
+   "used": 48.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2025": {
+   "Investing.com": 46.3,
+   "used": 46.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2025": {
+   "Investing.com": 50.5,
+   "used": 50.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2025": {
+   "Investing.com": 44.3,
+   "used": 44.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Dec 2025": {
+   "Investing.com": 46.5,
+   "used": 46.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jan 2026": {
+   "Investing.com": 45.8,
+   "used": 45.8,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Feb 2026": {
+   "Investing.com": 46.5,
+   "used": 46.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "Investing.com": 47.2,
+   "used": 47.2,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2026": {
+   "Investing.com": 49.2,
+   "used": 49.2,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2026": {
+   "Investing.com": 50.6,
+   "used": 50.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "Investing.com": 47.1,
+   "used": 47.1,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2026": {
+   "Investing.com": 49.1,
+   "used": 49.1,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2026": {
+   "Investing.com": 48.3,
+   "used": 48.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2026": {
+   "Investing.com": 48.1,
+   "used": 48.1,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2026": {
+   "Investing.com": 47.7,
+   "used": 47.7,
+   "used_from": "Investing.com",
+   "status": "single source"
+  }
+ },
+ "original_sources": {
+  "FRED": {},
+  "Official": {},
+  "Investing.com": {
+   "Feb 2025": [
+    46.6,
+    null
+   ],
+   "Mar 2025": [
+    41.2,
+    null
+   ],
+   "Apr 2025": [
+    41.5,
+    null
+   ],
+   "May 2025": [
+    45.6,
+    null
+   ],
+   "Jun 2025": [
+    44.3,
+    null
+   ],
+   "Jul 2025": [
+    49.3,
+    null
+   ],
+   "Aug 2025": [
+    48.6,
+    null
+   ],
+   "Sep 2025": [
+    46.3,
+    null
+   ],
+   "Oct 2025": [
+    50.5,
+    null
+   ],
+   "Nov 2025": [
+    44.3,
+    null
+   ],
+   "Dec 2025": [
+    46.5,
+    null
+   ],
+   "Jan 2026": [
+    45.8,
+    null
+   ],
+   "Feb 2026": [
+    46.5,
+    null
+   ],
+   "Mar 2026": [
+    47.2,
+    null
+   ],
+   "Apr 2026": [
+    49.2,
+    null
+   ],
+   "May 2026": [
+    50.6,
+    null
+   ],
+   "Jun 2026": [
+    47.1,
+    null
+   ],
+   "Jul 2026": [
+    49.1,
+    null
+   ],
+   "Sep 2026": [
+    48.3,
+    null
+   ],
+   "Oct 2026": [
+    48.1,
+    null
+   ],
+   "Nov 2026": [
+    47.7,
+    null
+   ]
+  }
+ },
+ "original_sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797076254.3090985,
+   "FRED": 1797076254.3090985,
+   "Official": 1797076254.3090985,
+   "investing_at": "2026-12-11T07:13"
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ },
+ "country": "Canada",
+ "match": {
+  "Nov 2023": {
+   "Trading Economics": 44.5,
+   "used": 44.5,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2023": {
+   "Trading Economics": 44.6,
+   "used": 44.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2024": {
+   "Trading Economics": 45.8,
+   "used": 45.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2024": {
+   "Trading Economics": 46.6,
+   "used": 46.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2024": {
+   "Trading Economics": 46.4,
+   "used": 46.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2024": {
+   "Trading Economics": 49.3,
+   "used": 49.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2024": {
+   "Trading Economics": 51.1,
+   "used": 51.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2024": {
+   "Trading Economics": 47.1,
+   "used": 47.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2024": {
+   "Trading Economics": 47.3,
+   "used": 47.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2024": {
+   "Trading Economics": 47.8,
+   "used": 47.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2024": {
+   "Trading Economics": 46.4,
+   "used": 46.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2024": {
+   "Trading Economics": 50.4,
+   "used": 50.4,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2024": {
+   "Trading Economics": 51.2,
+   "used": 51.2,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2024": {
+   "Trading Economics": 48.2,
+   "used": 48.2,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2025": {
+   "Trading Economics": 49.0,
+   "used": 49.0,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2025": {
+   "Investing.com": 46.6,
+   "Trading Economics": 46.6,
+   "used": 46.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2025": {
+   "Investing.com": 41.2,
+   "Trading Economics": 41.2,
+   "used": 41.2,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2025": {
+   "Investing.com": 41.5,
+   "Trading Economics": 41.5,
+   "used": 41.5,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2025": {
+   "Investing.com": 45.6,
+   "Trading Economics": 45.6,
+   "used": 45.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2025": {
+   "Investing.com": 44.3,
+   "Trading Economics": 44.3,
+   "used": 44.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2025": {
+   "Investing.com": 49.3,
+   "Trading Economics": 49.3,
+   "used": 49.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2025": {
+   "Investing.com": 48.6,
+   "Trading Economics": 48.6,
+   "used": 48.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2025": {
+   "Investing.com": 46.3,
+   "Trading Economics": 46.3,
+   "used": 46.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2025": {
+   "Investing.com": 50.5,
+   "Trading Economics": 50.5,
+   "used": 50.5,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2025": {
+   "Investing.com": 44.3,
+   "Trading Economics": 44.3,
+   "used": 44.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Dec 2025": {
+   "Investing.com": 46.5,
+   "Trading Economics": 46.5,
+   "used": 46.5,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jan 2026": {
+   "Investing.com": 45.8,
+   "Trading Economics": 45.8,
+   "used": 45.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Feb 2026": {
+   "Investing.com": 46.5,
+   "Trading Economics": 46.5,
+   "used": 46.5,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Mar 2026": {
+   "Investing.com": 47.2,
+   "Trading Economics": 47.2,
+   "used": 47.2,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Apr 2026": {
+   "Investing.com": 49.2,
+   "Trading Economics": 49.2,
+   "used": 49.2,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "May 2026": {
+   "Investing.com": 50.6,
+   "Trading Economics": 50.6,
+   "used": 50.6,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jun 2026": {
+   "Investing.com": 47.1,
+   "Trading Economics": 47.1,
+   "used": 47.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Jul 2026": {
+   "Investing.com": 49.1,
+   "Trading Economics": 49.1,
+   "used": 49.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Aug 2026": {
+   "Trading Economics": 46.8,
+   "used": 46.8,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Sep 2026": {
+   "Investing.com": 48.3,
+   "Trading Economics": 48.3,
+   "used": 48.3,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Oct 2026": {
+   "Investing.com": 48.1,
+   "Trading Economics": 48.1,
+   "used": 48.1,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  },
+  "Nov 2026": {
+   "Investing.com": 47.7,
+   "Trading Economics": 47.7,
+   "used": 47.7,
+   "forecast": null,
+   "used_from": "Trading Economics",
+   "stage": null
+  }
+ },
+ "sources": {
+  "Investing.com": {
+   "Feb 2025": [
+    46.6,
+    null
+   ],
+   "Mar 2025": [
+    41.2,
+    null
+   ],
+   "Apr 2025": [
+    41.5,
+    null
+   ],
+   "May 2025": [
+    45.6,
+    null
+   ],
+   "Jun 2025": [
+    44.3,
+    null
+   ],
+   "Jul 2025": [
+    49.3,
+    null
+   ],
+   "Aug 2025": [
+    48.6,
+    null
+   ],
+   "Sep 2025": [
+    46.3,
+    null
+   ],
+   "Oct 2025": [
+    50.5,
+    null
+   ],
+   "Nov 2025": [
+    44.3,
+    null
+   ],
+   "Dec 2025": [
+    46.5,
+    null
+   ],
+   "Jan 2026": [
+    45.8,
+    null
+   ],
+   "Feb 2026": [
+    46.5,
+    null
+   ],
+   "Mar 2026": [
+    47.2,
+    null
+   ],
+   "Apr 2026": [
+    49.2,
+    null
+   ],
+   "May 2026": [
+    50.6,
+    null
+   ],
+   "Jun 2026": [
+    47.1,
+    null
+   ],
+   "Jul 2026": [
+    49.1,
+    null
+   ],
+   "Sep 2026": [
+    48.3,
+    null
+   ],
+   "Oct 2026": [
+    48.1,
+    null
+   ],
+   "Nov 2026": [
+    47.7,
+    null
+   ]
+  },
+  "Trading Economics": {
+   "Dec 2025": [
+    46.5,
+    null
+   ],
+   "Jan 2026": [
+    45.8,
+    null
+   ],
+   "Feb 2026": [
+    46.5,
+    null
+   ],
+   "Mar 2026": [
+    47.2,
+    null
+   ],
+   "Apr 2026": [
+    49.2,
+    null
+   ],
+   "May 2026": [
+    50.6,
+    null
+   ],
+   "Jun 2026": [
+    47.1,
+    null
+   ],
+   "Jul 2026": [
+    49.1,
+    null
+   ],
+   "Aug 2026": [
+    46.8,
+    null
+   ],
+   "Sep 2026": [
+    48.3,
+    null
+   ],
+   "Oct 2026": [
+    48.1,
+    null
+   ],
+   "Nov 2026": [
+    47.7,
+    null
+   ],
+   "Nov 2023": [
+    44.5,
+    null
+   ],
+   "Dec 2023": [
+    44.6,
+    null
+   ],
+   "Jan 2024": [
+    45.8,
+    null
+   ],
+   "Feb 2024": [
+    46.6,
+    null
+   ],
+   "Mar 2024": [
+    46.4,
+    null
+   ],
+   "Apr 2024": [
+    49.3,
+    null
+   ],
+   "May 2024": [
+    51.1,
+    null
+   ],
+   "Jun 2024": [
+    47.1,
+    null
+   ],
+   "Jul 2024": [
+    47.3,
+    null
+   ],
+   "Aug 2024": [
+    47.8,
+    null
+   ],
+   "Sep 2024": [
+    46.4,
+    null
+   ],
+   "Oct 2024": [
+    50.4,
+    null
+   ],
+   "Nov 2024": [
+    51.2,
+    null
+   ],
+   "Dec 2024": [
+    48.2,
+    null
+   ],
+   "Jan 2025": [
+    49.0,
+    null
+   ],
+   "Feb 2025": [
+    46.6,
+    null
+   ],
+   "Mar 2025": [
+    41.2,
+    null
+   ],
+   "Apr 2025": [
+    41.5,
+    null
+   ],
+   "May 2025": [
+    45.6,
+    null
+   ],
+   "Jun 2025": [
+    44.3,
+    null
+   ],
+   "Jul 2025": [
+    49.3,
+    null
+   ],
+   "Aug 2025": [
+    48.6,
+    null
+   ],
+   "Sep 2025": [
+    46.3,
+    null
+   ],
+   "Oct 2025": [
+    50.5,
+    null
+   ],
+   "Nov 2025": [
+    44.3,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "pmi-1",
+  "stamp": {
+   "tv_full": true,
+   "tv_fmt": 2,
+   "tv": 1797672823.3410172,
+   "investing_at": "2026-12-16T07:58",
+   "te_at": "2026-12-17T08:30",
+   "te_chart_at": "2026-12-17T08:30:49"
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null,
+   "inv_latest": "2026-12-03",
+   "inv_next": null,
+   "te_next": null
+  },
+  "prev": {},
+  "summary": ""
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "country": "Canada",
+ "match": {
+  "Feb 2025": {
+   "Investing.com": 46.6,
+   "used": 46.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2025": {
+   "Investing.com": 41.2,
+   "used": 41.2,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2025": {
+   "Investing.com": 41.5,
+   "used": 41.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2025": {
+   "Investing.com": 45.6,
+   "used": 45.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2025": {
+   "Investing.com": 44.3,
+   "used": 44.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2025": {
+   "Investing.com": 49.3,
+   "used": 49.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Aug 2025": {
+   "Investing.com": 48.6,
+   "used": 48.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2025": {
+   "Investing.com": 46.3,
+   "used": 46.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2025": {
+   "Investing.com": 50.5,
+   "used": 50.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2025": {
+   "Investing.com": 44.3,
+   "used": 44.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Dec 2025": {
+   "Investing.com": 46.5,
+   "used": 46.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jan 2026": {
+   "Investing.com": 45.8,
+   "used": 45.8,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Feb 2026": {
+   "Investing.com": 46.5,
+   "used": 46.5,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Mar 2026": {
+   "Investing.com": 47.2,
+   "used": 47.2,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Apr 2026": {
+   "Investing.com": 49.2,
+   "used": 49.2,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "May 2026": {
+   "Investing.com": 50.6,
+   "used": 50.6,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jun 2026": {
+   "Investing.com": 47.1,
+   "used": 47.1,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Jul 2026": {
+   "Investing.com": 49.1,
+   "used": 49.1,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Sep 2026": {
+   "Investing.com": 48.3,
+   "used": 48.3,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Oct 2026": {
+   "Investing.com": 48.1,
+   "used": 48.1,
+   "used_from": "Investing.com",
+   "status": "single source"
+  },
+  "Nov 2026": {
+   "Investing.com": 47.7,
+   "used": 47.7,
+   "used_from": "Investing.com",
+   "status": "single source"
+  }
+ },
+ "sources": {
+  "FRED": {},
+  "Official": {},
+  "Investing.com": {
+   "Feb 2025": [
+    46.6,
+    null
+   ],
+   "Mar 2025": [
+    41.2,
+    null
+   ],
+   "Apr 2025": [
+    41.5,
+    null
+   ],
+   "May 2025": [
+    45.6,
+    null
+   ],
+   "Jun 2025": [
+    44.3,
+    null
+   ],
+   "Jul 2025": [
+    49.3,
+    null
+   ],
+   "Aug 2025": [
+    48.6,
+    null
+   ],
+   "Sep 2025": [
+    46.3,
+    null
+   ],
+   "Oct 2025": [
+    50.5,
+    null
+   ],
+   "Nov 2025": [
+    44.3,
+    null
+   ],
+   "Dec 2025": [
+    46.5,
+    null
+   ],
+   "Jan 2026": [
+    45.8,
+    null
+   ],
+   "Feb 2026": [
+    46.5,
+    null
+   ],
+   "Mar 2026": [
+    47.2,
+    null
+   ],
+   "Apr 2026": [
+    49.2,
+    null
+   ],
+   "May 2026": [
+    50.6,
+    null
+   ],
+   "Jun 2026": [
+    47.1,
+    null
+   ],
+   "Jul 2026": [
+    49.1,
+    null
+   ],
+   "Sep 2026": [
+    48.3,
+    null
+   ],
+   "Oct 2026": [
+    48.1,
+    null
+   ],
+   "Nov 2026": [
+    47.7,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "match-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1797076254.3090985,
+   "FRED": 1797076254.3090985,
+   "Official": 1797076254.3090985,
+   "investing_at": "2026-12-11T07:13"
+  },
+  "errors": {},
+  "dates": {
+   "latest": null,
+   "next": null
+  }
+ }
+}

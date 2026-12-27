@@ -1,0 +1,1300 @@
+{
+ "country": "USA",
+ "match": {
+  "Jan 2020": {
+   "TradingView": 5.02,
+   "Investing.com": 4.38,
+   "used": 5.02,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Feb 2020": {
+   "TradingView": 4.77,
+   "Investing.com": 4.35,
+   "used": 4.77,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Mar 2020": {
+   "TradingView": -6.2,
+   "Investing.com": -6.17,
+   "used": -6.2,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2020": {
+   "TradingView": -19.51,
+   "Investing.com": -21.61,
+   "used": -19.51,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "May 2020": {
+   "TradingView": -4.97,
+   "Investing.com": -6.1,
+   "used": -4.97,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2020": {
+   "TradingView": 2.63,
+   "Investing.com": 1.1,
+   "used": 2.63,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jul 2020": {
+   "TradingView": 3.45,
+   "Investing.com": 2.74,
+   "used": 3.45,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Aug 2020": {
+   "TradingView": 3.47,
+   "Investing.com": 2.57,
+   "used": 3.47,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2020": {
+   "TradingView": 6.23,
+   "Investing.com": 5.36,
+   "used": 6.23,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Oct 2020": {
+   "TradingView": 5.59,
+   "Investing.com": 5.68,
+   "used": 5.59,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Nov 2020": {
+   "TradingView": 3.86,
+   "Investing.com": 4.1,
+   "used": 3.86,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2020": {
+   "TradingView": 4.48,
+   "Investing.com": 2.9,
+   "used": 4.48,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jan 2021": {
+   "TradingView": 8.6,
+   "Investing.com": 7.43,
+   "used": 8.6,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Feb 2021": {
+   "TradingView": 5.74,
+   "Investing.com": 6.27,
+   "used": 5.74,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Mar 2021": {
+   "TradingView": 28.8,
+   "Investing.com": 28.16,
+   "used": 28.8,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Apr 2021": {
+   "TradingView": 51.49,
+   "Investing.com": 51.22,
+   "used": 51.49,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "May 2021": {
+   "TradingView": 26.1,
+   "Investing.com": 28.15,
+   "used": 26.1,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2021": {
+   "TradingView": 17.86,
+   "Investing.com": 17.98,
+   "used": 17.86,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jul 2021": {
+   "TradingView": 14.25,
+   "Investing.com": 15.78,
+   "used": 14.25,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Aug 2021": {
+   "TradingView": 14.01,
+   "Investing.com": 13.45,
+   "used": 14.01,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2021": {
+   "TradingView": 12.73,
+   "Investing.com": 13.95,
+   "used": 12.73,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Oct 2021": {
+   "TradingView": 14.75,
+   "Investing.com": 16.31,
+   "used": 14.75,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Nov 2021": {
+   "TradingView": 17.11,
+   "Investing.com": 18.21,
+   "used": 17.11,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2021": {
+   "TradingView": 15.26,
+   "Investing.com": 16.95,
+   "used": 15.26,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jan 2022": {
+   "TradingView": 13.29,
+   "Investing.com": 12.96,
+   "used": 13.29,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Feb 2022": {
+   "TradingView": 17.49,
+   "Investing.com": 17.62,
+   "used": 17.49,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Mar 2022": {
+   "TradingView": 8.13,
+   "Investing.com": 6.88,
+   "used": 8.13,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Apr 2022": {
+   "TradingView": 8.58,
+   "Investing.com": 8.19,
+   "used": 8.58,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "May 2022": {
+   "TradingView": 9.2,
+   "Investing.com": 8.09,
+   "used": 9.2,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2022": {
+   "TradingView": 9.2,
+   "Investing.com": 8.42,
+   "used": 9.2,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jul 2022": {
+   "TradingView": 9.59,
+   "Investing.com": 10.02,
+   "used": 9.59,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Aug 2022": {
+   "TradingView": 9.51,
+   "Investing.com": 9.1,
+   "used": 9.51,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2022": {
+   "TradingView": 8.34,
+   "Investing.com": 8.41,
+   "used": 8.34,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Oct 2022": {
+   "TradingView": 7.74,
+   "Investing.com": 8.37,
+   "used": 7.74,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Nov 2022": {
+   "TradingView": 4.86,
+   "Investing.com": 7.6,
+   "used": 4.86,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2022": {
+   "TradingView": 4.27,
+   "Investing.com": 6.02,
+   "used": 4.27,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jan 2023": {
+   "TradingView": 6.39,
+   "Investing.com": 6.38,
+   "used": 6.39,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Feb 2023": {
+   "TradingView": 3.73,
+   "Investing.com": 5.39,
+   "used": 3.73,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Mar 2023": {
+   "TradingView": 0.38,
+   "Investing.com": 2.94,
+   "used": 0.38,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Apr 2023": {
+   "TradingView": -0.38,
+   "Investing.com": 1.6,
+   "used": -0.38,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "May 2023": {
+   "TradingView": 0.15,
+   "Investing.com": 1.61,
+   "used": 0.15,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2023": {
+   "TradingView": -0.53,
+   "Investing.com": 1.49,
+   "used": -0.53,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jul 2023": {
+   "TradingView": 0.55,
+   "Investing.com": 3.17,
+   "used": 0.55,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Aug 2023": {
+   "TradingView": 0.7,
+   "Investing.com": 2.47,
+   "used": 0.7,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2023": {
+   "TradingView": 1.52,
+   "Investing.com": 3.75,
+   "used": 1.52,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Oct 2023": {
+   "TradingView": 0.13,
+   "Investing.com": 2.48,
+   "used": 0.13,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Nov 2023": {
+   "TradingView": 1.52,
+   "Investing.com": 4.09,
+   "used": 1.52,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2023": {
+   "TradingView": 2.88,
+   "Investing.com": 5.59,
+   "used": 2.88,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jan 2024": {
+   "TradingView": -2.08,
+   "Investing.com": 0.65,
+   "used": -2.08,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Feb 2024": {
+   "TradingView": -0.01,
+   "Investing.com": 1.5,
+   "used": -0.01,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Mar 2024": {
+   "TradingView": 1.4,
+   "Investing.com": 4.02,
+   "used": 1.4,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Apr 2024": {
+   "TradingView": 0.89,
+   "Investing.com": 3.04,
+   "used": 0.89,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "May 2024": {
+   "TradingView": 0.81,
+   "Investing.com": 2.27,
+   "used": 0.81,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2024": {
+   "TradingView": 0.24,
+   "Investing.com": 2.28,
+   "used": 0.24,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jul 2024": {
+   "TradingView": 1.55,
+   "Investing.com": 2.66,
+   "used": 1.55,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Aug 2024": {
+   "TradingView": 0.45,
+   "Investing.com": 2.13,
+   "used": 0.45,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2024": {
+   "TradingView": 0.73,
+   "Investing.com": 1.74,
+   "used": 0.73,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Oct 2024": {
+   "TradingView": 2.1,
+   "Investing.com": 2.85,
+   "used": 2.1,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Nov 2024": {
+   "TradingView": 2.89,
+   "Investing.com": 3.8,
+   "used": 2.89,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2024": {
+   "TradingView": 3.72,
+   "Investing.com": 3.92,
+   "used": 3.72,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jan 2025": {
+   "TradingView": 4.0,
+   "Investing.com": 4.2,
+   "used": 4.0,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Feb 2025": {
+   "TradingView": 2.88,
+   "Investing.com": 3.1,
+   "used": 2.88,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Mar 2025": {
+   "TradingView": 4.58,
+   "Investing.com": 4.6,
+   "used": 4.58,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Apr 2025": {
+   "TradingView": 4.6,
+   "Investing.com": 5.16,
+   "used": 4.6,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "May 2025": {
+   "TradingView": 2.67,
+   "Investing.com": 3.29,
+   "used": 2.67,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2025": {
+   "TradingView": 3.88,
+   "Investing.com": 3.92,
+   "used": 3.88,
+   "used_from": "TradingView",
+   "status": "match"
+  },
+  "Jul 2025": {
+   "TradingView": 3.65,
+   "Investing.com": 3.92,
+   "used": 3.65,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Aug 2025": {
+   "TradingView": 4.43,
+   "Investing.com": 5.0,
+   "used": 4.43,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2025": {
+   "TradingView": 3.64,
+   "Investing.com": 4.26,
+   "used": 3.64,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Oct 2025": {
+   "TradingView": 2.73,
+   "Investing.com": 3.47,
+   "used": 2.73,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Nov 2025": {
+   "TradingView": 2.88,
+   "Investing.com": 3.33,
+   "used": 2.88,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Dec 2025": {
+   "TradingView": 2.09,
+   "Investing.com": 2.43,
+   "used": 2.09,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jan 2026": {
+   "TradingView": 2.15,
+   "Investing.com": 3.16,
+   "used": 2.15,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Feb 2026": {
+   "TradingView": 3.54,
+   "Investing.com": 3.71,
+   "used": 3.54,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Mar 2026": {
+   "TradingView": 3.59,
+   "Investing.com": 3.97,
+   "used": 3.59,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Apr 2026": {
+   "TradingView": 4.09,
+   "Investing.com": 4.87,
+   "used": 4.09,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "May 2026": {
+   "TradingView": 6.7,
+   "Investing.com": 6.88,
+   "used": 6.7,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jun 2026": {
+   "TradingView": 5.93,
+   "Investing.com": 6.72,
+   "used": 5.93,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Jul 2026": {
+   "TradingView": 4.53,
+   "Investing.com": 5.01,
+   "used": 4.53,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Aug 2026": {
+   "TradingView": 5.72,
+   "Investing.com": 6.01,
+   "used": 5.72,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Sep 2026": {
+   "TradingView": 6.56,
+   "Investing.com": 6.29,
+   "used": 6.56,
+   "used_from": "TradingView",
+   "status": "differ"
+  },
+  "Oct 2026": {
+   "TradingView": 6.89,
+   "Investing.com": 6.82,
+   "Trading Economics": 6.8,
+   "used": 6.8,
+   "used_from": "Trading Economics",
+   "status": "differ"
+  },
+  "Nov 2026": {
+   "TradingView": 6.25,
+   "Investing.com": 6.2,
+   "Trading Economics": 6.2,
+   "used": 6.2,
+   "used_from": "Trading Economics",
+   "status": "match"
+  }
+ },
+ "sources": {
+  "TradingView": {
+   "Jan 2020": [
+    5.02,
+    null
+   ],
+   "Feb 2020": [
+    4.77,
+    null
+   ],
+   "Mar 2020": [
+    -6.2,
+    null
+   ],
+   "Apr 2020": [
+    -19.51,
+    null
+   ],
+   "May 2020": [
+    -4.97,
+    null
+   ],
+   "Jun 2020": [
+    2.63,
+    null
+   ],
+   "Jul 2020": [
+    3.45,
+    null
+   ],
+   "Aug 2020": [
+    3.47,
+    null
+   ],
+   "Sep 2020": [
+    6.23,
+    null
+   ],
+   "Oct 2020": [
+    5.59,
+    null
+   ],
+   "Nov 2020": [
+    3.86,
+    null
+   ],
+   "Dec 2020": [
+    4.48,
+    null
+   ],
+   "Jan 2021": [
+    8.6,
+    null
+   ],
+   "Feb 2021": [
+    5.74,
+    null
+   ],
+   "Mar 2021": [
+    28.8,
+    null
+   ],
+   "Apr 2021": [
+    51.49,
+    null
+   ],
+   "May 2021": [
+    26.1,
+    null
+   ],
+   "Jun 2021": [
+    17.86,
+    null
+   ],
+   "Jul 2021": [
+    14.25,
+    null
+   ],
+   "Aug 2021": [
+    14.01,
+    null
+   ],
+   "Sep 2021": [
+    12.73,
+    null
+   ],
+   "Oct 2021": [
+    14.75,
+    null
+   ],
+   "Nov 2021": [
+    17.11,
+    null
+   ],
+   "Dec 2021": [
+    15.26,
+    null
+   ],
+   "Jan 2022": [
+    13.29,
+    null
+   ],
+   "Feb 2022": [
+    17.49,
+    null
+   ],
+   "Mar 2022": [
+    8.13,
+    null
+   ],
+   "Apr 2022": [
+    8.58,
+    null
+   ],
+   "May 2022": [
+    9.2,
+    null
+   ],
+   "Jun 2022": [
+    9.2,
+    null
+   ],
+   "Jul 2022": [
+    9.59,
+    null
+   ],
+   "Aug 2022": [
+    9.51,
+    null
+   ],
+   "Sep 2022": [
+    8.34,
+    null
+   ],
+   "Oct 2022": [
+    7.74,
+    null
+   ],
+   "Nov 2022": [
+    4.86,
+    null
+   ],
+   "Dec 2022": [
+    4.27,
+    null
+   ],
+   "Jan 2023": [
+    6.39,
+    null
+   ],
+   "Feb 2023": [
+    3.73,
+    null
+   ],
+   "Mar 2023": [
+    0.38,
+    null
+   ],
+   "Apr 2023": [
+    -0.38,
+    null
+   ],
+   "May 2023": [
+    0.15,
+    null
+   ],
+   "Jun 2023": [
+    -0.53,
+    null
+   ],
+   "Jul 2023": [
+    0.55,
+    null
+   ],
+   "Aug 2023": [
+    0.7,
+    null
+   ],
+   "Sep 2023": [
+    1.52,
+    null
+   ],
+   "Oct 2023": [
+    0.13,
+    null
+   ],
+   "Nov 2023": [
+    1.52,
+    null
+   ],
+   "Dec 2023": [
+    2.88,
+    null
+   ],
+   "Jan 2024": [
+    -2.08,
+    null
+   ],
+   "Feb 2024": [
+    -0.01,
+    null
+   ],
+   "Mar 2024": [
+    1.4,
+    null
+   ],
+   "Apr 2024": [
+    0.89,
+    null
+   ],
+   "May 2024": [
+    0.81,
+    null
+   ],
+   "Jun 2024": [
+    0.24,
+    null
+   ],
+   "Jul 2024": [
+    1.55,
+    null
+   ],
+   "Aug 2024": [
+    0.45,
+    null
+   ],
+   "Sep 2024": [
+    0.73,
+    null
+   ],
+   "Oct 2024": [
+    2.1,
+    null
+   ],
+   "Nov 2024": [
+    2.89,
+    null
+   ],
+   "Dec 2024": [
+    3.72,
+    null
+   ],
+   "Jan 2025": [
+    4.0,
+    null
+   ],
+   "Feb 2025": [
+    2.88,
+    null
+   ],
+   "Mar 2025": [
+    4.58,
+    null
+   ],
+   "Apr 2025": [
+    4.6,
+    null
+   ],
+   "May 2025": [
+    2.67,
+    null
+   ],
+   "Jun 2025": [
+    3.88,
+    null
+   ],
+   "Jul 2025": [
+    3.65,
+    null
+   ],
+   "Aug 2025": [
+    4.43,
+    null
+   ],
+   "Sep 2025": [
+    3.64,
+    null
+   ],
+   "Oct 2025": [
+    2.73,
+    null
+   ],
+   "Nov 2025": [
+    2.88,
+    null
+   ],
+   "Dec 2025": [
+    2.09,
+    null
+   ],
+   "Jan 2026": [
+    2.15,
+    null
+   ],
+   "Feb 2026": [
+    3.54,
+    null
+   ],
+   "Mar 2026": [
+    3.59,
+    null
+   ],
+   "Apr 2026": [
+    4.09,
+    null
+   ],
+   "May 2026": [
+    6.7,
+    null
+   ],
+   "Jun 2026": [
+    5.93,
+    null
+   ],
+   "Jul 2026": [
+    4.53,
+    null
+   ],
+   "Aug 2026": [
+    5.72,
+    null
+   ],
+   "Sep 2026": [
+    6.56,
+    null
+   ],
+   "Oct 2026": [
+    6.89,
+    null
+   ],
+   "Nov 2026": [
+    6.25,
+    null
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  },
+  "Investing.com": {
+   "Jan 2020": [
+    4.38,
+    null
+   ],
+   "Feb 2020": [
+    4.35,
+    null
+   ],
+   "Mar 2020": [
+    -6.17,
+    null
+   ],
+   "Apr 2020": [
+    -21.61,
+    null
+   ],
+   "May 2020": [
+    -6.1,
+    null
+   ],
+   "Jun 2020": [
+    1.1,
+    null
+   ],
+   "Jul 2020": [
+    2.74,
+    null
+   ],
+   "Aug 2020": [
+    2.57,
+    null
+   ],
+   "Sep 2020": [
+    5.36,
+    null
+   ],
+   "Oct 2020": [
+    5.68,
+    null
+   ],
+   "Nov 2020": [
+    4.1,
+    null
+   ],
+   "Dec 2020": [
+    2.9,
+    null
+   ],
+   "Jan 2021": [
+    7.43,
+    null
+   ],
+   "Feb 2021": [
+    6.27,
+    null
+   ],
+   "Mar 2021": [
+    28.16,
+    null
+   ],
+   "Apr 2021": [
+    51.22,
+    null
+   ],
+   "May 2021": [
+    28.15,
+    null
+   ],
+   "Jun 2021": [
+    17.98,
+    null
+   ],
+   "Jul 2021": [
+    15.78,
+    null
+   ],
+   "Aug 2021": [
+    13.45,
+    null
+   ],
+   "Sep 2021": [
+    13.95,
+    null
+   ],
+   "Oct 2021": [
+    16.31,
+    null
+   ],
+   "Nov 2021": [
+    18.21,
+    null
+   ],
+   "Dec 2021": [
+    16.95,
+    null
+   ],
+   "Jan 2022": [
+    12.96,
+    null
+   ],
+   "Feb 2022": [
+    17.62,
+    null
+   ],
+   "Mar 2022": [
+    6.88,
+    null
+   ],
+   "Apr 2022": [
+    8.19,
+    null
+   ],
+   "May 2022": [
+    8.09,
+    null
+   ],
+   "Jun 2022": [
+    8.42,
+    null
+   ],
+   "Jul 2022": [
+    10.02,
+    null
+   ],
+   "Aug 2022": [
+    9.1,
+    null
+   ],
+   "Sep 2022": [
+    8.41,
+    null
+   ],
+   "Oct 2022": [
+    8.37,
+    null
+   ],
+   "Nov 2022": [
+    7.6,
+    null
+   ],
+   "Dec 2022": [
+    6.02,
+    null
+   ],
+   "Jan 2023": [
+    6.38,
+    null
+   ],
+   "Feb 2023": [
+    5.39,
+    null
+   ],
+   "Mar 2023": [
+    2.94,
+    5.9
+   ],
+   "Apr 2023": [
+    1.6,
+    4.2
+   ],
+   "May 2023": [
+    1.61,
+    null
+   ],
+   "Jun 2023": [
+    1.49,
+    1.6
+   ],
+   "Jul 2023": [
+    3.17,
+    1.5
+   ],
+   "Aug 2023": [
+    2.47,
+    null
+   ],
+   "Sep 2023": [
+    3.75,
+    null
+   ],
+   "Oct 2023": [
+    2.48,
+    null
+   ],
+   "Nov 2023": [
+    4.09,
+    null
+   ],
+   "Dec 2023": [
+    5.59,
+    null
+   ],
+   "Jan 2024": [
+    0.65,
+    null
+   ],
+   "Feb 2024": [
+    1.5,
+    null
+   ],
+   "Mar 2024": [
+    4.02,
+    null
+   ],
+   "Apr 2024": [
+    3.04,
+    null
+   ],
+   "May 2024": [
+    2.27,
+    null
+   ],
+   "Jun 2024": [
+    2.28,
+    null
+   ],
+   "Jul 2024": [
+    2.66,
+    null
+   ],
+   "Aug 2024": [
+    2.13,
+    null
+   ],
+   "Sep 2024": [
+    1.74,
+    null
+   ],
+   "Oct 2024": [
+    2.85,
+    null
+   ],
+   "Nov 2024": [
+    3.8,
+    null
+   ],
+   "Dec 2024": [
+    3.92,
+    null
+   ],
+   "Jan 2025": [
+    4.2,
+    null
+   ],
+   "Feb 2025": [
+    3.1,
+    null
+   ],
+   "Mar 2025": [
+    4.6,
+    null
+   ],
+   "Apr 2025": [
+    5.16,
+    null
+   ],
+   "May 2025": [
+    3.29,
+    null
+   ],
+   "Jun 2025": [
+    3.92,
+    null
+   ],
+   "Jul 2025": [
+    3.92,
+    null
+   ],
+   "Aug 2025": [
+    5.0,
+    null
+   ],
+   "Sep 2025": [
+    4.26,
+    null
+   ],
+   "Oct 2025": [
+    3.47,
+    null
+   ],
+   "Nov 2025": [
+    3.33,
+    null
+   ],
+   "Dec 2025": [
+    2.43,
+    null
+   ],
+   "Jan 2026": [
+    3.16,
+    null
+   ],
+   "Feb 2026": [
+    3.71,
+    null
+   ],
+   "Mar 2026": [
+    3.97,
+    null
+   ],
+   "Apr 2026": [
+    4.87,
+    null
+   ],
+   "May 2026": [
+    6.88,
+    null
+   ],
+   "Jun 2026": [
+    6.72,
+    null
+   ],
+   "Jul 2026": [
+    5.01,
+    null
+   ],
+   "Aug 2026": [
+    6.01,
+    null
+   ],
+   "Sep 2026": [
+    6.29,
+    null
+   ],
+   "Oct 2026": [
+    6.82,
+    null
+   ],
+   "Nov 2026": [
+    6.2,
+    null
+   ]
+  },
+  "Trading Economics": {
+   "Oct 2026": [
+    6.8,
+    6.5
+   ],
+   "Nov 2026": [
+    6.2,
+    6.7
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  }
+ },
+ "sync": {
+  "format": "rs-1",
+  "stamp": {
+   "tv_full": true,
+   "tv": 1798303172.3698301,
+   "investing_at": "2026-12-17T08:54",
+   "te_at": "2026-12-19T12:47"
+  },
+  "errors": {},
+  "dates": {
+   "latest": "2026-12-16",
+   "next": "2027-01-15",
+   "inv_latest": "2026-11-17",
+   "inv_next": "2026-12-16",
+   "te_latest": "2026-12-16",
+   "te_next": "2027-01-15"
+  },
+  "prev": {
+   "Oct 2026": 6.6,
+   "Nov 2026": 6.9,
+   "Dec 2026": 6.2
+  },
+  "summary": "US retail sales rose 6.2% year over year in November 2026, easing from October\u2019s 6.9% advance. Retail Sales YoY in the United States averaged 4.63 percent from 1993 until 2026, reaching an all time high of 51.50 percent in April of 2021 and a record low of -19.50 percent in April of 2020. source: U.S. Census Bureau"
+ }
+}

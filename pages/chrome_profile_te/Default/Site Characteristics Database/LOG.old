@@ -1,0 +1,5 @@
+2026/12/26-17:10:40.479 2b2c Recovering log #613
+2026/12/26-17:10:40.480 2b2c Level-0 table #615: started
+2026/12/26-17:10:40.967 2b2c Level-0 table #615: 165 bytes OK
+2026/12/26-17:10:42.536 2b2c Delete type=0 #613
+2026/12/26-17:10:42.536 2b2c Delete type=3 #611
