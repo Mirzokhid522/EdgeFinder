@@ -739,6 +739,8 @@ def _dukascopy_readings():
 
 def refresh_sentiment():
     """Scrape each source once per 10:00 / 16:00 slot. A failure keeps the readings saved earlier."""
+    if os.getenv("NO_BROWSER"):
+        return _read_json(SENTIMENT_CACHE)
     lock = _sentiment_lock()
     # if another visitor is already refreshing, show saved readings instead of waiting
     if not lock.acquire(blocking=not SENTIMENT_CACHE.is_file()):

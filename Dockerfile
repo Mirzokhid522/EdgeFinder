@@ -24,4 +24,6 @@ COPY . .
 EXPOSE 10000
 
 # Render supplies PORT. The fallback is useful for local Docker runs.
+ENV NO_BROWSER=1
+
 CMD ["sh", "-c", "streamlit run 'ANV Dashboard.py' --server.port ${PORT:-10000} --server.address 0.0.0.0"]

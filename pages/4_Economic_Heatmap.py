@@ -1756,6 +1756,15 @@ def _read_table(driver, currencies, seen, wait=20):
 
 @st.cache_data(ttl=900, show_spinner=False)
 def fetch_dukascopy():
+    if os.getenv("NO_BROWSER"):
+        try:
+            cache = json.loads((HERE / "sentiment_cache.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return {}
+        out = {}
+        for key in ("dukascopy", "myfxbook"):
+            out.update({k: tuple(v[:3]) for k, v in cache.get(key, {}).get("data", {}).items()})
+        return out
     """{our symbol: (long %, time fetched, source, [long % 6 hours ago, 1 day ago, 5 days ago])}: consumers for pairs
     and assets, providers for single currencies. The Historical tab lists Last update, 6 hours ago, 1 day ago, 5 days ago."""
     from selenium import webdriver
@@ -3710,7 +3719,7 @@ def main():
                     st.session_state["asset_scorecard_auto_error"] = (str(exc).splitlines() or [type(exc).__name__])[0][:900]
                 st.rerun()
         auto_update()
-    if need_te:                                  # the page is already on screen; read the calendar, then redraw it
+    if need_te and not os.getenv("NO_BROWSER"):                                  # the page is already on screen; read the calendar, then redraw it
         kind = "te"
         try:
             if need_te and TE_MANUAL:            # open the window; the button above reads it once you have scrolled

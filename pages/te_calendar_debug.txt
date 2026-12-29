@@ -1,5 +1,5 @@
-title: tradingeconomics.com
-url: https://tradingeconomics.com/new-zealand/calendar
+title: Economic Calendar
+url: https://tradingeconomics.com/calendar
 rows on the page: 0
 
 

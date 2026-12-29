@@ -11,6 +11,8 @@ if not getattr(webdriver, "_one_chrome", False):
     class OneChrome(_Chrome):
         def __init__(self, options=None, service=None, keep_alive=True):
             self._held = False
+            if os.getenv("NO_BROWSER"):
+                raise RuntimeError("Chrome is off on this server")
             if not _lock.acquire(timeout=180):
                 raise RuntimeError("another Chrome fetch is still running, try again shortly")
             self._held = True
