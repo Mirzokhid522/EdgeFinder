@@ -77,6 +77,11 @@ def sentiment():
     for name, entry in m.refresh_sentiment().items():
         print(name, "symbols saved:", len(entry.get("data", {})), "-", entry.get("error") or "ok")
 
+    try:
+        import pc_sentiment
+        pc_sentiment.run()
+    except Exception as exc:
+        print('PC sentiment FAILED:', type(exc).__name__, str(exc)[:200])
 
 def main(force=False):
     """Exit code: 0 nothing to do, 10 fetched something, 1 a fetch failed."""
