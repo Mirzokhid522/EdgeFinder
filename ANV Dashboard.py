@@ -391,6 +391,20 @@ _components.html("""
           collapsibles();
         }, true);
       }
+      p.onclick = function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        win.__navUserToggled[g.parent] = true;
+        if (win.__navRail) {
+          win.__navRail = false;
+          win.__navOpen[g.parent] = true;
+          try { win.localStorage.setItem('navRail', '0'); } catch (err) {}
+        } else {
+          win.__navOpen[g.parent] = !win.__navOpen[g.parent];
+        }
+        apply();
+      };
+
       var c = p.querySelector('.nav-chev');
       if (!c) {
         c = doc.createElement('span');
