@@ -69,7 +69,12 @@ def dashboards():
                 print(f"  {source} FAILED:", type(exc).__name__, str(exc)[:200])
 
 
-for job in (sentiment, calendar):
+def extra():
+    import add_releases
+    add_releases.run()
+
+
+for job in (sentiment, calendar, extra):
     print("---", job.__name__, "---", flush=True)
     try:
         job()
