@@ -658,35 +658,8 @@ def save_retail_snapshot(items, source_name):
 # ----------------------------------------------------------------------------
 # Page Load & Rendering
 # ----------------------------------------------------------------------------
-if "retail_source" not in st.session_state:
-  st.session_state.retail_source = "FXBankForecast"
-
-if "retail_fetch_mode" not in st.session_state:
-  st.session_state.retail_fetch_mode = "PC Cache"
-
-st.session_state.retail_source = "Myfxbook"
-
-c_pc, c_live, _ = st.columns([0.12, 0.12, 0.76])
-with c_pc:
-  if st.button(
-      "PC Cache",
-      key="btn_mode_pc",
-      type="primary" if st.session_state.retail_fetch_mode == "PC Cache" else "secondary",
-  ):
-    st.session_state.retail_fetch_mode = "PC Cache"
-    st.rerun()
-
-with c_live:
-  if st.button(
-      "Live Scrape",
-      key="btn_mode_live",
-      type="primary" if st.session_state.retail_fetch_mode == "Live Scrape" else "secondary",
-  ):
-    st.session_state.retail_fetch_mode = "Live Scrape"
-    st.rerun()
-
-selected_source = st.session_state.retail_source
-force_live = st.session_state.retail_fetch_mode == "Live Scrape"
+selected_source = "Myfxbook"
+force_live = False
 
 data_res = load_retail_by_source(selected_source, force_live=force_live)
 items = data_res.get("items") or []
