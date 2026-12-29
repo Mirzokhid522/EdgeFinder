@@ -539,11 +539,6 @@ def scrape_myfxbook_fresh():
 # Interchangeable Loader & Snapshot Persistence
 # ----------------------------------------------------------------------------
 SOURCES = {
-    "FXBankForecast": {
-        "scraper": scrape_fxbf_fresh,
-        "cache_key": "fresh_retail_fxbf_v1",
-        "url_label": "fxbankforecast.com/retail-positioning",
-    },
     "Myfxbook": {
         "scraper": scrape_myfxbook_fresh,
         "cache_key": "fresh_retail_myfxbook_v1",
@@ -669,25 +664,9 @@ if "retail_source" not in st.session_state:
 if "retail_fetch_mode" not in st.session_state:
   st.session_state.retail_fetch_mode = "PC Cache"
 
-c_fxbf, c_mfb, c_pc, c_live, _ = st.columns([0.13, 0.11, 0.11, 0.11, 0.54])
-with c_fxbf:
-  if st.button(
-      "FXBankForecast",
-      key="btn_src_fxbf",
-      type="primary" if st.session_state.retail_source == "FXBankForecast" else "secondary",
-  ):
-    st.session_state.retail_source = "FXBankForecast"
-    st.rerun()
+st.session_state.retail_source = "Myfxbook"
 
-with c_mfb:
-  if st.button(
-      "Myfxbook",
-      key="btn_src_myfxbook",
-      type="primary" if st.session_state.retail_source == "Myfxbook" else "secondary",
-  ):
-    st.session_state.retail_source = "Myfxbook"
-    st.rerun()
-
+c_pc, c_live, _ = st.columns([0.12, 0.12, 0.76])
 with c_pc:
   if st.button(
       "PC Cache",

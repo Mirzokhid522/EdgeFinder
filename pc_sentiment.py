@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PAGES = ROOT / "pages"
 CACHE_FILE = PAGES / "retail_sentiment_cache.json"
-PAGE_FILE = Path(r"C:\Users\Hp\Downloads\ANV Dashboard\pages\47_Retail_Position.py")
+PAGE_FILE = PAGES / "47_Retail_Position.py"
 
 
 class _StripStreamlitUI(ast.NodeTransformer):
@@ -48,7 +48,7 @@ def _load_page_module():
     return mod
 
 
-def run(sources=("FXBankForecast", "Myfxbook")):
+def run(sources=("Myfxbook",)):
     mod = _load_page_module()
     mod.init_db()
 
