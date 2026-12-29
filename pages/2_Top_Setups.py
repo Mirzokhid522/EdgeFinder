@@ -437,6 +437,16 @@ def parse_dukascopy(text, currencies=False):
     return out
 
 
+def _make_driver(options):
+    """Use the Chromium/ChromeDriver named by the environment (Render); otherwise let Selenium find them (your PC)."""
+    from selenium import webdriver
+    from selenium.webdriver.chrome.service import Service
+    if os.getenv("CHROME_BIN"):
+        options.binary_location = os.getenv("CHROME_BIN")
+    path = os.getenv("CHROMEDRIVER_PATH")
+    return webdriver.Chrome(service=Service(path) if path else Service(), options=options)
+
+
 def _each_frame(driver, action, depth=0):
     try:
         result = action(driver)
@@ -552,7 +562,7 @@ def fetch_dukascopy():
     options.add_argument("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                          "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
     options.page_load_strategy = "eager"
-    driver = webdriver.Chrome(options=options)
+    driver = _make_driver(options)
     out, log = {}, []
     try:
         driver.set_page_load_timeout(40)
@@ -648,7 +658,7 @@ def fetch_myfxbook():
         options.add_argument("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                              "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
         options.page_load_strategy = "eager"
-        driver = webdriver.Chrome(options=options)
+        driver = _make_driver(options)
         try:
             driver.set_page_load_timeout(30)
             try:
@@ -665,7 +675,7 @@ def fetch_myfxbook():
             return out
         errors.append(f"browser read {len(out)} symbols")
     except Exception as exc:
-        errors.append(f"browser: {type(exc).__name__}")
+        errors.append(f"browser: {type(exc).__name__}: {str(exc)[:80]}")
     try:
         r = requests.get(MYFXBOOK_URL, timeout=20, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en"})
         r.raise_for_status()
@@ -725,6 +735,7 @@ def refresh_sentiment():
                 entry.update(slot=slot, data=data, error="")
             except Exception as exc:
                 entry["error"] = f"{type(exc).__name__}: {str(exc)[:150]}"
+                print(f"[sentiment] {key} failed: {entry['error']}", flush=True)
             cache[key] = entry
             _write_json(SENTIMENT_CACHE, cache)
         return cache
@@ -746,11 +757,11 @@ def _start_sentiment_scheduler():
     """Runs the 10:00 / 16:00 refresh even when nobody has the page open (while the app itself is running)."""
     def loop():
         while True:
-            time.sleep(60)
             try:
                 refresh_sentiment()
-            except Exception:
-                pass
+            except Exception as exc:
+                print(f"[sentiment] refresh failed: {type(exc).__name__}: {exc}", flush=True)
+            time.sleep(60)
     thread = threading.Thread(target=loop, daemon=True, name="sentiment-refresh")
     thread.start()
     return thread
@@ -1360,8 +1371,9 @@ def main():
                 results[key] = empty
                 problems.append(f"{label}: {type(exc).__name__}: {str(exc)[:150]}")
 
-        sentiment = refresh_sentiment()
+    # scraping runs in the background so the page never waits for a browser
     _start_sentiment_scheduler()
+    sentiment = _read_json(SENTIMENT_CACHE)
 
     state, missing = _read_state(), [s for s in tickers() if s not in results["prices"]]
     if results["prices"] and missing:
@@ -1388,6 +1400,7 @@ def main():
     rows = build_rows(data, cot, results["prices"], retail=retail)
     add_month_change(rows, results["cot"], results["prices"], yields, retail)
     for p in problems:
+        print(f"[data] {p}", flush=True)
         st.error(p + " - the affected columns are blank, so scores are incomplete.")
     bad = [r for r in report if r["Status"] != "ok"]
     for r in bad:

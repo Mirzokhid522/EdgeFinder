@@ -3,3 +3,8 @@ playwright_session_*/
 
 **/chrome_profile*/
 **/playwright_*/
+
+chrome_profile*/
+playwright_*/
+__pycache__/
+.env
