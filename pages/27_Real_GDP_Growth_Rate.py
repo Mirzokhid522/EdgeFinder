@@ -553,6 +553,8 @@ def scrape_page(page, slug, quarterly, need_from):
 
 def refresh_investing(countries):
     """Open ONE browser, scrape the chosen countries, save. Tries Chromium, Chrome, then Edge if blocked."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     pending = list(countries)
@@ -753,6 +755,8 @@ def te_rows(found, flash):
 
 def refresh_tradingeconomics(countries):
     """Open ONE browser, read the Trading Economics calendar for the chosen countries, save. Chromium, Chrome, Edge."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     pending, problems = list(countries), {}
@@ -859,7 +863,7 @@ def view(country, rec):
     return {
         "src": [letters.get(used.get(l, "").split(" (")[0], "") for l in axis],
         "country": country, "code": cfg["code"],
-        "scrape": bool(cfg["inv"]), "scrape_te": country in TE_SLUGS, "labels": axis,
+        "scrape": False, "scrape_te": country in TE_SLUGS, "labels": axis,
         "values": [rows.get(l, [None, None])[0] for l in axis],
         "forecasts": [rows.get(l, [None, None])[1] for l in axis],
         "prev": {**rec.get("prev", {}), **rec.get("prev_tv", {})}, "summary": rec.get("summary", ""),

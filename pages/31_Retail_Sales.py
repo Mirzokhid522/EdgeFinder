@@ -60,7 +60,7 @@ def find_history_dir():
 
 HISTORY_DIR = find_history_dir()
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
-PRIORITY = ["Trading Economics", "TradingView", "Investing.com", "StatCan", "ABS", "Saved history"]
+PRIORITY = ["TradingView", "Trading Economics", "Investing.com", "StatCan", "ABS", "Saved history"]
 STAGED = PRIORITY[:3]          # sources that keep Flash and Final estimates apart
 INV = "https://www.investing.com/economic-calendar/"
 TE = "https://tradingeconomics.com/"
@@ -502,6 +502,8 @@ def refresh_investing(countries):
     countries = [c for c in countries if c not in official]
     if not countries:
         return
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     pending = list(countries)
@@ -596,6 +598,8 @@ def download_abs():
             return book.content
     except Exception:
         pass
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -797,6 +801,8 @@ def te_rows(found, flash):
 
 def refresh_tradingeconomics(countries):
     """Open ONE browser, read the Trading Economics calendar for the chosen countries, save. Chromium, Chrome, Edge."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     pending, problems = list(countries), {}

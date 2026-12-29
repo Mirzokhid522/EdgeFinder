@@ -1,4 +1,16 @@
 {
+ "investing_previous": {
+  "Oct 2024": 3.8,
+  "Jan 2025": 2.8,
+  "Apr 2025": 2.4,
+  "Jul 2025": 2.4,
+  "Oct 2025": 2.1,
+  "Jan 2026": 3.5,
+  "Apr 2026": 3.6,
+  "Jul 2026": 4.1,
+  "Oct 2026": 3.9,
+  "Dec 2026": 3.9
+ },
  "country": "Australia",
  "match": {
   "Jan 2020": {
@@ -9,10 +21,9 @@
   },
   "Mar 2020": {
    "TradingView": 2.2,
-   "FRED": 2.19,
    "used": 2.2,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Apr 2020": {
    "Investing.com": 2.2,
@@ -22,10 +33,9 @@
   },
   "Jun 2020": {
    "TradingView": -0.3,
-   "FRED": -0.35,
    "used": -0.3,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Jul 2020": {
    "Investing.com": -0.3,
@@ -35,10 +45,9 @@
   },
   "Sep 2020": {
    "TradingView": 0.6,
-   "FRED": 0.69,
    "used": 0.6,
    "used_from": "TradingView",
-   "status": "differ"
+   "status": "single source"
   },
   "Oct 2020": {
    "Investing.com": 0.7,
@@ -48,10 +57,9 @@
   },
   "Dec 2020": {
    "TradingView": 0.9,
-   "FRED": 0.86,
    "used": 0.9,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Jan 2021": {
    "Investing.com": 0.9,
@@ -61,10 +69,9 @@
   },
   "Mar 2021": {
    "TradingView": 1.1,
-   "FRED": 1.11,
    "used": 1.1,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Apr 2021": {
    "Investing.com": 1.1,
@@ -74,10 +81,9 @@
   },
   "Jun 2021": {
    "TradingView": 3.8,
-   "FRED": 3.85,
    "used": 3.8,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Jul 2021": {
    "Investing.com": 3.8,
@@ -87,10 +93,9 @@
   },
   "Sep 2021": {
    "TradingView": 3.1,
-   "FRED": 3.01,
    "used": 3.1,
    "used_from": "TradingView",
-   "status": "differ"
+   "status": "single source"
   },
   "Oct 2021": {
    "Investing.com": 3.0,
@@ -100,10 +105,9 @@
   },
   "Dec 2021": {
    "TradingView": 3.5,
-   "FRED": 3.5,
    "used": 3.5,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Jan 2022": {
    "Investing.com": 3.5,
@@ -113,10 +117,9 @@
   },
   "Mar 2022": {
    "TradingView": 5.1,
-   "FRED": 5.09,
    "used": 5.1,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Apr 2022": {
    "Investing.com": 5.1,
@@ -126,10 +129,9 @@
   },
   "Jun 2022": {
    "TradingView": 6.2,
-   "FRED": 6.14,
    "used": 6.2,
    "used_from": "TradingView",
-   "status": "differ"
+   "status": "single source"
   },
   "Jul 2022": {
    "Investing.com": 6.1,
@@ -139,10 +141,9 @@
   },
   "Sep 2022": {
    "TradingView": 7.3,
-   "FRED": 7.27,
    "used": 7.3,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Oct 2022": {
    "Investing.com": 7.3,
@@ -152,10 +153,9 @@
   },
   "Dec 2022": {
    "TradingView": 7.9,
-   "FRED": 7.83,
    "used": 7.9,
    "used_from": "TradingView",
-   "status": "differ"
+   "status": "single source"
   },
   "Jan 2023": {
    "Investing.com": 7.8,
@@ -165,10 +165,9 @@
   },
   "Mar 2023": {
    "TradingView": 7.0,
-   "FRED": 7.02,
    "used": 7.0,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Apr 2023": {
    "Investing.com": 7.0,
@@ -178,10 +177,9 @@
   },
   "Jun 2023": {
    "TradingView": 6.0,
-   "FRED": 6.03,
    "used": 6.0,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Jul 2023": {
    "Investing.com": 6.0,
@@ -191,10 +189,9 @@
   },
   "Sep 2023": {
    "TradingView": 5.3,
-   "FRED": 5.37,
    "used": 5.3,
    "used_from": "TradingView",
-   "status": "differ"
+   "status": "single source"
   },
   "Oct 2023": {
    "Investing.com": 5.4,
@@ -204,10 +201,9 @@
   },
   "Dec 2023": {
    "TradingView": 4.1,
-   "FRED": 4.05,
    "used": 4.1,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Jan 2024": {
    "Investing.com": 4.1,
@@ -217,7 +213,6 @@
   },
   "Mar 2024": {
    "TradingView": 3.6,
-   "FRED": 3.62,
    "Investing.com": 3.6,
    "used": 3.6,
    "used_from": "TradingView",
@@ -225,10 +220,9 @@
   },
   "Jun 2024": {
    "TradingView": 3.8,
-   "FRED": 3.81,
    "used": 3.8,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "single source"
   },
   "Jul 2024": {
    "Investing.com": 3.8,
@@ -238,7 +232,7 @@
   },
   "Sep 2024": {
    "TradingView": 2.9,
-   "FRED": 2.81,
+   "Investing.com previous": 3.8,
    "used": 2.9,
    "used_from": "TradingView",
    "status": "differ"
@@ -251,10 +245,10 @@
   },
   "Dec 2024": {
    "TradingView": 2.4,
-   "FRED": 2.42,
+   "Investing.com previous": 2.8,
    "used": 2.4,
    "used_from": "TradingView",
-   "status": "match"
+   "status": "differ"
   },
   "Jan 2025": {
    "Investing.com": 2.4,
@@ -264,7 +258,7 @@
   },
   "Mar 2025": {
    "TradingView": 2.4,
-   "FRED": 2.4,
+   "Investing.com previous": 2.4,
    "used": 2.4,
    "used_from": "TradingView",
    "status": "match"
@@ -277,9 +271,10 @@
   },
   "Jun 2025": {
    "TradingView": 2.1,
+   "Investing.com previous": 2.4,
    "used": 2.1,
    "used_from": "TradingView",
-   "status": "single source"
+   "status": "differ"
   },
   "Jul 2025": {
    "Investing.com": 2.1,
@@ -289,9 +284,10 @@
   },
   "Sep 2025": {
    "TradingView": 3.6,
+   "Investing.com previous": 2.1,
    "used": 3.6,
    "used_from": "TradingView",
-   "status": "single source"
+   "status": "differ"
   },
   "Oct 2025": {
    "TradingView": 3.8,
@@ -308,9 +304,10 @@
   },
   "Dec 2025": {
    "TradingView": 3.8,
+   "Investing.com previous": 3.5,
    "used": 3.8,
    "used_from": "TradingView",
-   "status": "single source"
+   "status": "differ"
   },
   "Jan 2026": {
    "TradingView": 3.8,
@@ -327,9 +324,10 @@
   },
   "Mar 2026": {
    "TradingView": 4.6,
+   "Investing.com previous": 3.6,
    "used": 4.6,
    "used_from": "TradingView",
-   "status": "single source"
+   "status": "differ"
   },
   "Apr 2026": {
    "TradingView": 4.2,
@@ -346,9 +344,10 @@
   },
   "Jun 2026": {
    "TradingView": 3.8,
+   "Investing.com previous": 4.1,
    "used": 3.8,
    "used_from": "TradingView",
-   "status": "single source"
+   "status": "differ"
   },
   "Jul 2026": {
    "TradingView": 3.5,
@@ -365,9 +364,10 @@
   },
   "Sep 2026": {
    "TradingView": 4.3,
+   "Investing.com previous": 3.9,
    "used": 4.3,
    "used_from": "TradingView",
-   "status": "single source"
+   "status": "differ"
   },
   "Oct 2026": {
    "TradingView": 4.9,
@@ -375,6 +375,12 @@
    "used": 4.9,
    "used_from": "TradingView",
    "status": "differ"
+  },
+  "Nov 2026": {
+   "Investing.com previous": 3.9,
+   "used": 3.9,
+   "used_from": "Investing.com previous",
+   "status": "single source"
   }
  },
  "sources": {
@@ -730,6 +736,52 @@
    "Oct 2026": [
     3.9,
     3.9
+   ],
+   "Dec 2026": [
+    null,
+    null
+   ]
+  },
+  "Investing.com previous": {
+   "Sep 2024": [
+    3.8,
+    null
+   ],
+   "Dec 2024": [
+    2.8,
+    null
+   ],
+   "Mar 2025": [
+    2.4,
+    null
+   ],
+   "Jun 2025": [
+    2.4,
+    null
+   ],
+   "Sep 2025": [
+    2.1,
+    null
+   ],
+   "Dec 2025": [
+    3.5,
+    null
+   ],
+   "Mar 2026": [
+    3.6,
+    null
+   ],
+   "Jun 2026": [
+    4.1,
+    null
+   ],
+   "Sep 2026": [
+    3.9,
+    null
+   ],
+   "Nov 2026": [
+    3.9,
+    null
    ]
   }
  },
@@ -740,13 +792,14 @@
    "tv": 1796911380.2964127,
    "FRED": 1796911380.2964127,
    "Official": 1796911380.2964127,
-   "investing_at": "2026-12-10T17:04"
+   "investing_at": "2026-12-29T15:33"
   },
   "errors": {
-   "Official": "HTTPError: 404 Client Error: NOT FOUND for url: https://api.db.nomics.world/v22/series/ABS/CPI/6401_1.A2325806C?observations=1"
+   "Official": "HTTPError: 404 Client Error: NOT FOUND for url: https://api.db.nomics.world/v22/series/ABS/CPI/6401_1.A2325806C?observations=1",
+   "Investing.com": "history only loaded back to Oct 2024; click refresh to try again"
   },
   "dates": {
-   "latest": "2026-11-25",
+   "latest": "2026-10-28",
    "next": "2027-01-06"
   }
  }

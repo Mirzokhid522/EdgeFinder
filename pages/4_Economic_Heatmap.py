@@ -1469,7 +1469,7 @@ def update_macro_files(manual=False, currencies=None, use_saved=False, visible=F
             column = _column_of(e["title"])
             if ccy == "AUD" and PREFER_TE[("retail", "AUD")].search(e["title"]):
                 column = "retail"
-            if (not column or e["actual"] is None or not e.get("refdate") or not e["time"]
+            if (not column or e["actual"] is None or not e.get("refdate") or not e["time"] or str(e["time"])[:10] < "2026-12-29"  # TE_SINCE
                     or (column in US_ONLY and ccy != "USD")
                     or (column == "retail" and ccy in RETAIL_YOY)
                     or ((ccy == "USD" or (column == "retail" and ccy in RETAIL_MOM_FROM)) and (column, ccy) in PREFER_TE

@@ -57,7 +57,7 @@ def find_history_dir():
 HISTORY_DIR = find_history_dir()
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 MONTH_RE = re.compile(r"\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s*", re.I)
-PRIORITY = ["Trading Economics", "TradingView", "Investing.com"]
+PRIORITY = ["TradingView", "Trading Economics", "Investing.com"]
 INV = "https://www.investing.com/economic-calendar/"
 TE = "https://tradingeconomics.com/"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -442,6 +442,8 @@ def scrape_page(page, slug, flash, need_from):
 
 def refresh_investing(country):
     """Open ONE browser for this country, scrape Investing.com, save. Tries Chromium, Chrome, then Edge if blocked."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     cfg, rec = COUNTRIES[country], load(country)
@@ -653,6 +655,8 @@ def te_rows(found, flash):
 
 def refresh_tradingeconomics(country):
     """Open ONE browser for this country, read the Trading Economics calendar + summary, save. Chromium, Chrome, Edge."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     cfg, rec = COUNTRIES[country], load(country)
@@ -879,6 +883,8 @@ def write_te_report(rows, country, stages, prev, latest, upcoming):
 def refresh_te_calendar(country):
     """Click on a currency: open one browser on the economic calendar (This Week), save the PMI rows and the next release
     date, close the browser."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     rec = load(country)

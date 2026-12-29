@@ -35,7 +35,7 @@ def find_history_dir():
 
 HISTORY_DIR = find_history_dir()
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
-PRIORITY = ["Trading Economics", "TradingView", "Investing.com", "RBNZ", "Saved history", "Investing.com previous"]   # saved readings
+PRIORITY = ["TradingView", "Trading Economics", "Investing.com", "RBNZ", "Saved history", "Investing.com previous"]   # saved readings
 IGNORED = ("FRED", "Official")   # left in the files, never used
 STAGED = PRIORITY[:3]          # sources that keep Flash and Final estimates apart
 INV = "https://www.investing.com/economic-calendar/"
@@ -446,6 +446,8 @@ def scrape_page(page, slug, quarterly, need_from):
 
 def refresh_investing(countries):
     """Open ONE browser, scrape the chosen countries, save. Tries Chromium, Chrome, then Edge if blocked."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     pending = list(countries)
@@ -654,6 +656,8 @@ def te_rows(found, flash):
 
 def refresh_tradingeconomics(countries):
     """Open ONE browser, read the Trading Economics calendar for the chosen countries, save. Chromium, Chrome, Edge."""
+    if __import__("os").getenv("NO_BROWSER"):
+        return
     from playwright.sync_api import sync_playwright
 
     pending, problems = list(countries), {}
@@ -716,7 +720,7 @@ def view(country, rec):
                  "FRED": "F", "Official": "O",
                  "RBNZ": "O"}.get(used.get(l, "").split(" (")[0], "") for l in axis],
         "country": country, "code": cfg["code"],
-        "scrape": bool(cfg["inv"]), "labels": axis,
+        "scrape": False, "labels": axis,
         "values": [rows.get(l, [None, None])[0] for l in axis],
         "forecasts": [rows.get(l, [None, None])[1] for l in axis],
         "previous": previous_values(rec, rows, axis),
