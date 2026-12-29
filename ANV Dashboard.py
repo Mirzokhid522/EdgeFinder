@@ -440,4 +440,6 @@ _components.html("""
 """ % (json.dumps(_GROUPS), json.dumps(_COLLAPSIBLE)), height=0)
 st.markdown("<style>[data-testid='stElementContainer']:has(iframe[height='0']){display:none}</style>", unsafe_allow_html=True)
 
+import hub_theme
+hub_theme.apply()
 pages.run()
