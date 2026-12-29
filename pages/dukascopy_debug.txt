@@ -674,7 +674,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -1164,7 +1164,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -1654,7 +1654,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -2144,7 +2144,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -2634,7 +2634,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -3124,7 +3124,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -3614,7 +3614,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -4104,7 +4104,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -4594,7 +4594,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -5084,7 +5084,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -5574,7 +5574,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -6064,7 +6064,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -6554,7 +6554,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -7044,7 +7044,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -7534,7 +7534,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -8024,7 +8024,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -8514,7 +8514,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -9004,7 +9004,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -9494,7 +9494,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -9984,7 +9984,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -10474,7 +10474,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -10964,7 +10964,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -11454,7 +11454,7 @@ AUD/CAD
 +45.04%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 
 ===== providers: tab clicked=True, symbols read=7
 Trading
@@ -11722,7 +11722,7 @@ XAU
 +41.62%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -11802,7 +11802,7 @@ XAU
 +41.62%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05
 -----
 Current
 Historical
@@ -11882,4 +11882,4 @@ XAU
 +41.62%
 Non-Forex instruments are CFDs
 Tue, 29 Dec 2026
-14:40:43
+14:50:05

@@ -700,6 +700,30 @@
     "forecast_text": "55",
     "previous_text": "55.5",
     "scored": true
+   },
+   {
+    "title": "Goods Trade Balance Adv",
+    "time": "2026-12-28T13:30:00",
+    "period": "2026-11-01",
+    "actual": -162.7,
+    "forecast": -146.0,
+    "previous": -149.68,
+    "actual_text": "$-162.7B",
+    "forecast_text": "$-146.0B",
+    "previous_text": "$-149.68B",
+    "scored": false
+   },
+   {
+    "title": "Dallas Fed Manufacturing Index",
+    "time": "2026-12-28T15:30:00",
+    "period": "2026-12-01",
+    "actual": -1.9,
+    "forecast": 6.5,
+    "previous": 6.8,
+    "actual_text": "-1.9",
+    "forecast_text": "6.5",
+    "previous_text": "6.8",
+    "scored": false
    }
   ],
   "Other indicators": [
@@ -1149,26 +1173,26 @@
    },
    {
     "title": "Fed Balance Sheet",
-    "time": "2026-12-18T00:30:00",
-    "period": "2026-12-16",
-    "actual": 6.75,
+    "time": "2026-12-28T21:30:00",
+    "period": "2026-12-23",
+    "actual": 0.048,
     "forecast": null,
-    "previous": 6.743,
-    "actual_text": "$6.750T",
+    "previous": 6.75,
+    "actual_text": "$0.048T",
     "forecast_text": "",
-    "previous_text": "$6.743T",
+    "previous_text": "$6.750T",
     "scored": false
    },
    {
     "title": "Reserve Balances with Fed Banks",
-    "time": "2026-12-18T00:30:00",
-    "period": "2026-12-16",
-    "actual": 2.919,
+    "time": "2026-12-28T21:30:00",
+    "period": "2026-12-23",
+    "actual": 3.006,
     "forecast": null,
-    "previous": 3.043,
-    "actual_text": "$2.919T",
+    "previous": 2.919,
+    "actual_text": "$3.006T",
     "forecast_text": "",
-    "previous_text": "$3.043T",
+    "previous_text": "$2.919T",
     "scored": false
    },
    {
@@ -1325,6 +1349,30 @@
     "actual_text": "0.1%",
     "forecast_text": "0.1%",
     "previous_text": "0.3%",
+    "scored": false
+   },
+   {
+    "title": "Retail Inventories Ex Autos MoM Adv",
+    "time": "2026-12-28T13:30:00",
+    "period": "2026-11-01",
+    "actual": -0.3,
+    "forecast": 0.4,
+    "previous": 0.5,
+    "actual_text": "-0.3%",
+    "forecast_text": "0.4%",
+    "previous_text": "0.5%",
+    "scored": false
+   },
+   {
+    "title": "Wholesale Inventories MoM Adv",
+    "time": "2026-12-28T13:30:00",
+    "period": "2026-11-01",
+    "actual": 0.2,
+    "forecast": 0.5,
+    "previous": 1.1,
+    "actual_text": "0.2%",
+    "forecast_text": "0.5%",
+    "previous_text": "1.1%",
     "scored": false
    }
   ]
@@ -2217,15 +2265,51 @@
    },
    {
     "title": "Retail Sales MoM",
-    "time": "2026-11-29T23:50:00",
-    "period": "2026-10-01",
-    "actual": 1.8,
-    "forecast": 0.5,
-    "previous": -0.6,
-    "actual_text": "1.8%",
-    "forecast_text": "0.5%",
-    "previous_text": "-0.6%",
+    "time": "2026-12-27T23:50:00",
+    "period": "2026-11-01",
+    "actual": -0.9,
+    "forecast": -0.3,
+    "previous": 1.9,
+    "actual_text": "-0.9%",
+    "forecast_text": "-0.3%",
+    "previous_text": "1.9%",
     "scored": true
+   },
+   {
+    "title": "Industrial Production MoM Prel",
+    "time": "2026-12-27T23:50:00",
+    "period": "2026-11-01",
+    "actual": 0.2,
+    "forecast": 1.3,
+    "previous": -1.4,
+    "actual_text": "0.2%",
+    "forecast_text": "1.3%",
+    "previous_text": "-1.4%",
+    "scored": false
+   },
+   {
+    "title": "Retail Sales YoY",
+    "time": "2026-12-27T23:50:00",
+    "period": "2026-11-01",
+    "actual": 2.2,
+    "forecast": 2.7,
+    "previous": 3.7,
+    "actual_text": "2.2%",
+    "forecast_text": "2.7%",
+    "previous_text": "3.7%",
+    "scored": false
+   },
+   {
+    "title": "Industrial Production YoY Prel",
+    "time": "2026-12-27T23:50:00",
+    "period": "2026-11-01",
+    "actual": 4.8,
+    "forecast": 1.2,
+    "previous": -0.9,
+    "actual_text": "4.8%",
+    "forecast_text": "1.2%",
+    "previous_text": "-0.9%",
+    "scored": false
    }
   ],
   "Inflation": [

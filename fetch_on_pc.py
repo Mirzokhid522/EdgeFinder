@@ -27,7 +27,7 @@ def sentiment():
 def calendar():
     for path in ROOT.rglob("*.py"):
         if path.name != "fetch_on_pc.py" and "\ndef update_macro_files" in path.read_text(encoding="utf-8-sig", errors="ignore"):
-            written, problems = load(path, "scorecard").update_macro_files()
+            m = load(path, "scorecard"); m.TE_SHOW_BROWSER = True; m.open_te_window(); print("Click the verification now (30 seconds)", flush=True); __import__("time").sleep(30); written, problems = m.update_macro_files(manual=True)
             print("Calendar updates:", len(written))
             for problem in problems:
                 print("  ", problem)
