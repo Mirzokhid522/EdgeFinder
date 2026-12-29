@@ -1,3 +1,4 @@
+import ast
 import json
 from datetime import datetime
 from pathlib import Path
@@ -5,67 +6,65 @@ from pathlib import Path
 import streamlit as st
 import streamlit.components.v1 as components
 
-DATA = Path(__file__).resolve().parent / "pages" / "tv_mom.json"
-RED, BLUE, WHITE, GREY, GOLD = "#f05d5e", "#3b46d1", "#ffffff", "#6b7280", "#f5ab2d"
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "pages" / "tv_mom.json"
+BG = "#141414"
+
+
+def template():
+    """The CARD html from the CPI YoY page, read without running that page."""
+    for path in ROOT.rglob("*.py"):
+        src = path.read_text(encoding="utf-8-sig", errors="ignore")
+        if "Consumer Price Index (CPI)" not in src or "CARD = r" not in src:
+            continue
+        for node in ast.parse(src).body:
+            if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "CARD":
+                card = ast.literal_eval(node.value)
+                return (card.replace("Inflation, year on year", "Change, month on month")
+                            .replace("t.autoSkip = view.many;", "t.autoSkip = true;"))
+    raise RuntimeError("CPI card template not found")
 
 
 def day(text):
-    return datetime.strptime(text[:10], "%Y-%m-%d").strftime("%b %d, %Y") if text else "-"
+    if not text:
+        return "N/A"
+    d = datetime.strptime(text[:10], "%Y-%m-%d")
+    return f"{d:%b} {d.day}, {d.year}"
 
 
 def render(key, title):
+    st.markdown(f"""<style>
+    .stApp {{ background:{BG} !important; }}
+    [class*='st-key-cpisel_'] {{ display:none !important; }}
+    [data-testid='stMainBlockContainer'] {{ max-width:1500px !important; }}
+    </style>""", unsafe_allow_html=True)
     data = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {}
     series = data.get(key, {})
     if not series:
-        st.info("No data saved yet.")
+        st.info(f"No {title} data saved yet.")
         return
-    order = [c for c in ["USD", "EUR", "GBP", "JPY", "AUD", "NZD", "CAD", "CHF"] if c in series]
-    left, right = st.columns(2)
-    ccy = left.selectbox("Currency", order, key=f"ccy_{key}")
-    count = right.selectbox("Range", [12, 24, 36], index=1, key=f"n_{key}",
-                            format_func=lambda n: f"Last {n} readings")
-    rows = sorted(series[ccy].items())[-count:]
+    codes = [c for c in ["USD", "CAD", "EUR", "GBP", "NZD", "AUD", "JPY", "CHF"] if c in series]
+    for c in codes:
+        if st.button(c, key=f"cpisel_{c}"):
+            st.session_state[f"mom_{key}"] = c
+    code = st.session_state.get(f"mom_{key}")
+    code = code if code in codes else codes[0]
 
-    values = [v for _, r in rows for v in (r["actual"], r.get("forecast")) if v is not None] + [0]
-    step = next((s for s in (0.1, 0.2, 0.5, 1, 2, 5, 10, 50) if (max(values) - min(values)) / s <= 7), 100)
-    low = int(min(values) // step) * step
-    high = (int(max(values) // step) + 2) * step
-    y = lambda v: 30 + (high - v) / (high - low) * 500
-    slot = 1270 / len(rows)
-    svg = []
-    for i in range(int(round((high - low) / step)) + 1):
-        v = low + i * step
-        svg.append(f'<line x1="60" x2="1330" y1="{y(v)}" y2="{y(v)}" stroke="#2b2b30"/>'
-                   f'<text x="50" y="{y(v) + 4}" text-anchor="end" fill="#8b8f98">{v:.1f}%</text>')
-    for i, (month, r) in enumerate(rows):
-        a, f = r["actual"], r.get("forecast")
-        x = 60 + slot * (i + 0.5)
-        colour = GREY if f is None else WHITE if abs(a - f) < 0.005 else BLUE if a > f else RED
-        top = min(y(a), y(0), y(f) if f is not None else 9999)
-        d = datetime.strptime(month, "%Y-%m")
-        tip = f"{d:%b %Y} | actual {a}% | forecast {'-' if f is None else f'{f}%'} | released {day(r['released'])}"
-        svg.append(f'<g><title>{tip}</title><rect x="{x - slot * .36}" y="{min(y(a), y(0))}" width="{slot * .72}" '
-                   f'height="{max(abs(y(a) - y(0)), 2)}" fill="{colour}"/>')
-        if f is not None:
-            svg.append(f'<circle cx="{x}" cy="{y(f)}" r="6" fill="{GOLD}" stroke="#141414"/>'
-                       f'<text x="{x}" y="{top - 25}" text-anchor="middle" fill="{GOLD}">{f:.1f}</text>')
-        svg.append(f'<text x="{x}" y="{top - 10}" text-anchor="middle" fill="#fff" font-weight="700">{a:.1f}</text>'
-                   f'<text x="{x}" y="555" text-anchor="middle" fill="#9ca3af">{d:%b}</text>'
-                   f'<text x="{x}" y="571" text-anchor="middle" fill="#9ca3af">{d:%y}</text></g>')
-
-    upcoming = data.get("_next", {}).get(key, {}).get(ccy, {})
-    forecast = upcoming.get("forecast")
-    legend = "".join(f'<span style="margin-right:18px"><b style="color:{c}">{m}</b> {t}</span>' for c, m, t in
-                     ((WHITE, "■", "As expected"), (GOLD, "●", "Forecast"), (RED, "■", "Missed forecast"),
-                      (BLUE, "■", "Beat forecast"), (GREY, "■", "No forecast")))
-    components.html(f"""
-<div style="background:#141414;border:2px solid #3f3f46;border-radius:6px;color:#e5e7eb;font-family:Arial,sans-serif">
- <div style="background:#34343a;padding:12px 18px;display:flex;justify-content:space-between;flex-wrap:wrap">
-  <b style="font-size:22px">{title} · {ccy}</b>
-  <span>Latest Release: <b>{day(rows[-1][1]['released'])}</b> &nbsp; Next Release: <b>{day(upcoming.get('date'))}</b>
-  &nbsp; Next Forecast: <b style="color:{GOLD}">{'-' if forecast is None else f'{forecast}%'}</b></span>
- </div>
- <div style="padding:12px 18px;font-size:14px">{legend}</div>
- <svg viewBox="0 0 1350 585" width="100%" font-size="12">{''.join(svg)}</svg>
- <div style="text-align:right;padding:0 18px 10px;color:#8b8f98;font-size:12px">% change, month on month · Source: TradingView</div>
-</div>""", height=720, scrolling=True)
+    rows = sorted(series[code].items())
+    forecasts = [r.get("forecast") for _, r in rows]
+    upcoming = data.get("_next", {}).get(key, {}).get(code, {})
+    payload = {
+        "title": title, "name": title, "about": f"{title}: change from the previous period (%).",
+        "labels": [f"{datetime.strptime(m, '%Y-%m'):%b %Y}" for m, _ in rows],
+        "actuals": [r["actual"] for _, r in rows], "forecasts": forecasts,
+        "previous": [r.get("previous") for _, r in rows], "src": ["T"] * len(rows),
+        "target": None, "valueDecimals": 2, "defaultFrom": "Jan 2025", "country": code, "countries": codes,
+        "scrape": False, "scrapeTE": False, "teSummary": "", "noGap": True,
+        "latestRelease": day(max(r["released"] for _, r in rows)), "nextRelease": day(upcoming.get("date")),
+        "unitText": "% change, month on month", "mainSource": "TradingView", "sourceLine": "TradingView",
+        "nForecast": sum(f is not None for f in forecasts),
+        "fetchedAt": f"{datetime.fromtimestamp(DATA.stat().st_mtime):%Y-%m-%d %H:%M}",
+        "note": "Values are read from pages/tv_mom.json.",
+    }
+    html = template().replace("__PAGE_BG__", BG).replace("__PAYLOAD__", json.dumps(payload).replace("</", "<\\/"))
+    components.html(html, height=580, scrolling=False)
