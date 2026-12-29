@@ -136,6 +136,12 @@ def main(force=False):
         except Exception as exc:
             print("Sentiment FAILED:", type(exc).__name__, str(exc)[:250])
 
+    if fetched:
+        try:
+            import score_snapshot
+            score_snapshot.run()
+        except Exception as exc:
+            print('Score snapshot FAILED:', str(exc)[:200])
     state["tries"] = tries
     STATE.write_text(json.dumps(state), encoding="utf-8")
     if force:

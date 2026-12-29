@@ -244,6 +244,7 @@ pages = st.navigation({
     "": [                                   # top block, no title (like Dashboard / Calendar in the reference)
         st.Page("pages/2_Top_Setups.py", title="Top Setups", icon=":material/target:", default=True),
         st.Page("pages/4_Economic_Heatmap.py", title="Economic Heatmap", icon=":material/grid_view:"),
+        st.Page("pages/3_Currency_Rank.py", title="Currency Strength", icon=":material/leaderboard:", url_path="currency-rank"),
     ],
     "Macroeconomics": [
         st.Page("pages/49_Economic_Context.py", title="Economic Context", icon=":material/menu_book:", url_path="economic-context"),
