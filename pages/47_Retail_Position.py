@@ -1,6 +1,8 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 import json
+import os
+from pathlib import Path
 import re
 import sqlite3
 import threading
@@ -24,6 +26,7 @@ st.set_page_config(
 PANEL_GREY = "#0F0F0F"
 PAGE_BG = "#000000"
 DB_FILE = "weekly_analysis.db"
+PC_SENTIMENT_CACHE = Path(__file__).resolve().parent / "retail_sentiment_cache.json"
 FXBF_URL = "https://fxbankforecast.com/retail-positioning"
 MYFXBOOK_URL = "https://www.myfxbook.com/community/outlook"
 
@@ -427,7 +430,6 @@ def _parse_myfxbook_row(tr):
   if not sym:
     return None
 
-  # 1) Check explicit data-* attributes if present
   for attr_l, attr_s in [
       ("data-long", "data-short"),
       ("data-longs", "data-shorts"),
@@ -444,7 +446,6 @@ def _parse_myfxbook_row(tr):
         if lp is not None and sp is not None:
           return _finalize_item(inst, sym, lp, sp)
 
-  # 2) Check labeled percentages in text (e.g., "78% Long" / "22% Short" or "22% (78%)")
   low = blob.lower()
   m_l = re.search(r"(\d+(?:\.\d+)?)\s*%\s*(?:long|longs|bullish)", low)
   m_s = re.search(r"(\d+(?:\.\d+)?)\s*%\s*(?:short|shorts|bearish)", low)
@@ -457,7 +458,6 @@ def _parse_myfxbook_row(tr):
       sp = round(100.0 - lp, 2)
     return _finalize_item(inst, sym, lp, sp)
 
-  # 3) Check inline CSS width percentages inside Community Trend bar (Shorts vs Longs)
   widths = []
   for styled in tr.find_all(True):
     st_attr = (styled.get("style") or "").lower()
@@ -468,7 +468,6 @@ def _parse_myfxbook_row(tr):
         widths.append((styled, val))
 
   if len(widths) >= 2:
-    # Usually first segment in Myfxbook Community Trend (Shorts vs Longs) is Short, second is Long
     sp, lp = widths[0][1], widths[1][1]
     return _finalize_item(inst, sym, lp, sp)
 
@@ -553,15 +552,55 @@ SOURCES = {
 }
 
 
-def load_retail_by_source(source_name):
+def _read_pc_sentiment_cache(source_name):
+  if not PC_SENTIMENT_CACHE.exists():
+    return None
+  try:
+    data = json.loads(PC_SENTIMENT_CACHE.read_text(encoding="utf-8"))
+    entry = data.get(source_name)
+    if entry and entry.get("items"):
+      out = dict(entry)
+      out["source_name"] = source_name
+      out["source_url"] = out.get("source_url") or SOURCES[source_name]["url_label"]
+      out["from_pc_cache"] = True
+      out["stale"] = False
+      return out
+  except Exception:
+    pass
+  return None
+
+
+def load_retail_by_source(source_name, force_live=False):
   cfg = SOURCES[source_name]
   cache_key = cfg["cache_key"]
+
+  # 1. Prefer PC-fetched JSON committed to the repo
+  if not force_live:
+    pc_hit = _read_pc_sentiment_cache(source_name)
+    if pc_hit:
+      return pc_hit
+
+  # 2. Online/NO_BROWSER mode: use DB cache instead of launching Chrome
+  if os.getenv("NO_BROWSER") and not force_live:
+    hit = _cache_load(cache_key)
+    if hit and hit[1].get("items"):
+      stale = dict(hit[1])
+      stale["source_name"] = source_name
+      stale["source_url"] = stale.get("source_url") or cfg["url_label"]
+      stale["from_pc_cache"] = False
+      stale["stale"] = True
+      stale["loaded_at"] = hit[0]
+      return stale
+
+  # 3. Fallback live scrape (manual button or local dev)
   with _scrape_lock():
     res = cfg["scraper"]()
     now_ts = time.time()
     if res.get("status") == "Success" and res.get("items"):
       _cache_save(cache_key, res)
       res["source_name"] = source_name
+      res["source_url"] = cfg["url_label"]
+      res["from_pc_cache"] = False
       res["stale"] = False
       res["loaded_at"] = now_ts
       return res
@@ -570,11 +609,15 @@ def load_retail_by_source(source_name):
     if hit and hit[1].get("items"):
       stale = dict(hit[1])
       stale["source_name"] = source_name
+      stale["source_url"] = stale.get("source_url") or cfg["url_label"]
+      stale["from_pc_cache"] = False
       stale["stale"] = True
       stale["loaded_at"] = hit[0]
       return stale
 
     res["source_name"] = source_name
+    res["source_url"] = cfg["url_label"]
+    res["from_pc_cache"] = False
     res["stale"] = False
     res["loaded_at"] = now_ts
     return res
@@ -623,7 +666,10 @@ def save_retail_snapshot(items, source_name):
 if "retail_source" not in st.session_state:
   st.session_state.retail_source = "FXBankForecast"
 
-c_fxbf, c_mfb, _ = st.columns([0.13, 0.11, 0.76])
+if "retail_fetch_mode" not in st.session_state:
+  st.session_state.retail_fetch_mode = "PC Cache"
+
+c_fxbf, c_mfb, c_pc, c_live, _ = st.columns([0.13, 0.11, 0.11, 0.11, 0.54])
 with c_fxbf:
   if st.button(
       "FXBankForecast",
@@ -642,9 +688,28 @@ with c_mfb:
     st.session_state.retail_source = "Myfxbook"
     st.rerun()
 
-selected_source = st.session_state.retail_source
+with c_pc:
+  if st.button(
+      "PC Cache",
+      key="btn_mode_pc",
+      type="primary" if st.session_state.retail_fetch_mode == "PC Cache" else "secondary",
+  ):
+    st.session_state.retail_fetch_mode = "PC Cache"
+    st.rerun()
 
-data_res = load_retail_by_source(selected_source)
+with c_live:
+  if st.button(
+      "Live Scrape",
+      key="btn_mode_live",
+      type="primary" if st.session_state.retail_fetch_mode == "Live Scrape" else "secondary",
+  ):
+    st.session_state.retail_fetch_mode = "Live Scrape"
+    st.rerun()
+
+selected_source = st.session_state.retail_source
+force_live = st.session_state.retail_fetch_mode == "Live Scrape"
+
+data_res = load_retail_by_source(selected_source, force_live=force_live)
 items = data_res.get("items") or []
 
 if data_res.get("status") == "Success" and items and not data_res.get("stale"):
@@ -653,16 +718,20 @@ if data_res.get("status") == "Success" and items and not data_res.get("stale"):
 if data_res.get("status") != "Success" or not items:
   st.error(
       data_res.get("message")
-      or f"Could not scrape live retail positioning data from {SOURCES[selected_source]['url_label']}."
+      or f"Could not load retail positioning data for {SOURCES[selected_source]['url_label']}."
   )
   st.stop()
 
 loaded_at_ms = int((data_res.get("loaded_at") or time.time()) * 1000)
+source_label = (
+    f"{data_res.get('source_url') or SOURCES[selected_source]['url_label']} "
+    f"({'PC Cache' if data_res.get('from_pc_cache') else 'Stale DB Cache' if data_res.get('stale') else data_res.get('method', 'Live')})"
+)
 
 payload_json = json.dumps(
     {
         "items": items,
-        "source_url": SOURCES[selected_source]["url_label"],
+        "source_url": source_label,
         "loaded_at_ms": loaded_at_ms,
     },
     allow_nan=False,
@@ -951,7 +1020,7 @@ retail_html = f"""<!DOCTYPE html>
   </div>
 
   <div class="info-banner" id="infoBanner">
-    Scraped live on page load from <code id="bannerSourceUrl"></code>.
+    Loaded from <code id="bannerSourceUrl"></code> (PC cache first when available).
     Only an exact <strong>50% / 50%</strong> split is <strong>Neutral</strong>; any other split is treated as a contrarian signal (Long &gt; 50% vs Short &gt; 50%).
   </div>
 
