@@ -287,7 +287,7 @@ def save(code, rows, price, partial_reason=None, use_eod_close: bool = False):
 
     merged = dict(existing_rows)
     for d, v in rows.items():
-        if d not in merged:
+        if d not in merged or d < datetime.now(ZoneInfo(zone)).date().isoformat():
             merged[d] = round(float(v), 4)
 
     now_local = datetime.now(ZoneInfo(zone))
@@ -369,7 +369,7 @@ def scrape_update(page, code):
 
     merged = save(
         code,
-        new_entries,
+        recent,
         price,
         partial_reason=problem_with({**old_rows, **new_entries}) or None,
         use_eod_close=True,
