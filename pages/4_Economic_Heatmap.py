@@ -1933,6 +1933,9 @@ def fetch_prices(names, force=False):
     """{symbol: daily close Series}, about 12 years. `names` = ((symbol, Yahoo ticker), ...).
     The long history is downloaded once; later calls only add the last month."""
     cached, state = _read_prices(), _read_state()
+    if (__import__("os").getenv("NO_BROWSER") and cached      # prices from the PC
+            and datetime.now().timestamp() - state.get("updated", 0) < 86400):
+        return cached
     now = datetime.now().timestamp()
     wait = (0 if force else PRICE_REFRESH_SECONDS) if state.get("ok") else PRICE_COOLDOWN_SECONDS
     if now - state.get("tried", 0) < wait:

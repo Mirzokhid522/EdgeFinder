@@ -74,7 +74,12 @@ def extra():
     add_releases.run()
 
 
-for job in (sentiment, calendar, extra):
+def prices():
+    import pc_prices
+    pc_prices.run()
+
+
+for job in (sentiment, calendar, extra, prices):
     print("---", job.__name__, "---", flush=True)
     try:
         job()

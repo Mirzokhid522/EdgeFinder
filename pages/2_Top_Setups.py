@@ -907,6 +907,9 @@ def _download(names, period):
 
 def fetch_prices(names):
     cached, state = _read_prices(), _read_state()
+    if (__import__("os").getenv("NO_BROWSER") and cached      # prices from the PC
+            and datetime.now().timestamp() - state.get("updated", 0) < 86400):
+        return cached
     now = datetime.now().timestamp()
     wait = PRICE_REFRESH_SECONDS if state.get("ok") else PRICE_COOLDOWN_SECONDS
     if now - state.get("tried", 0) < wait:
