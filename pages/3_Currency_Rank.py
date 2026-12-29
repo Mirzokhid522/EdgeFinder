@@ -417,11 +417,11 @@ select{color-scheme:dark;background:#222227;color:#e5e7eb;border:1px solid #3434
 #chart svg{display:block}#chart svg text{fill:#d3d1d7;font-size:12px}
 </style></head><body><div id="page">
 <div class="bar">
-<div><h2>EF Economic Surprise Index - Latest</h2><div class="sub">Asset Scorecard currency scores, -12 to +12 shown as 0 to 100% __NOTE__</div></div>
+<div><h2>Currency Rank - Latest</h2><div class="sub">Asset Scorecard currency scores, -12 to +12 shown as 0 to 100% __NOTE__</div></div>
 <div class="meta"><b>Last Update</b>__LOADED__</div>
 </div>
 <div class="top"><div id="gauges"></div><table id="tbl"></table></div>
-<div class="hist"><div><h2>EF Economic Surprise Index - History</h2><div class="legend" id="legend"></div></div>
+<div class="hist"><div><h2>Currency Rank - History</h2><div class="legend" id="legend"></div></div>
 <select id="range"><option value="30">Last 1 month</option><option value="182" selected>Last 6 months</option><option value="ytd">Year to date</option><option value="365">Last 1 year</option><option value="730">Last 2 years</option></select></div>
 <div id="chart"><svg id="svg"></svg><div id="tip"></div></div>
 </div>

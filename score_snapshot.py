@@ -8,9 +8,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 
 
+def find_scorecard():
+    for base in (ROOT, ROOT.parent / "ANV Dashboard"):
+        for p in base.rglob("*.py"):
+            if p.name != Path(__file__).name and "Asset Scorecard: one symbol broken down" in p.read_text(
+                    encoding="utf-8-sig", errors="ignore")[:200]:
+                return p
+    raise RuntimeError("Asset Scorecard page not found")
+
+
 def run():
-    path = next(p for p in ROOT.rglob("*.py") if p.name != Path(__file__).name
-                and "Asset Scorecard: one symbol broken down" in p.read_text(encoding="utf-8-sig", errors="ignore")[:200])
+    path = find_scorecard()
+    print("Scoring with", path)
     spec = importlib.util.spec_from_file_location("scorecard_lib", path)
     m = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = m
@@ -18,12 +27,9 @@ def run():
 
     records = m.fetch_cot()
     prices = m.fetch_prices(tuple(m.tickers().items()), force=True)
-    if not records or not prices:
-        raise RuntimeError("no COT or price data, scores not saved")
-    try:
-        retail = m.fetch_dukascopy()
-    except Exception as exc:
-        raise RuntimeError(f"no crowd sentiment, scores not saved: {str(exc)[:150]}")
+    retail = m.fetch_dukascopy()
+    if not records or not prices or not retail:
+        raise RuntimeError("COT, price or crowd data missing, scores not saved")
     yields = m.load_yields()
     data, _ = m.load_macro()
     m.add_release_dates(data)
