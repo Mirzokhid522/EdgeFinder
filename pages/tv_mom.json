@@ -1,0 +1,3224 @@
+{
+ "core_cpi": {
+  "EUR": {
+   "2023-12": {
+    "released": "2024-01-17",
+    "actual": 0.5,
+    "forecast": 0.4,
+    "previous": -0.6
+   },
+   "2024-01": {
+    "released": "2024-02-22",
+    "actual": -0.9,
+    "forecast": -1,
+    "previous": 0.5
+   },
+   "2024-03": {
+    "released": "2024-04-17",
+    "actual": 1.1,
+    "forecast": 1.1,
+    "previous": 0.7
+   },
+   "2024-04": {
+    "released": "2024-05-17",
+    "actual": 0.7,
+    "forecast": 0.7,
+    "previous": 1.1
+   },
+   "2024-06": {
+    "released": "2024-07-17",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.4
+   },
+   "2024-07": {
+    "released": "2024-08-20",
+    "actual": -0.2,
+    "forecast": -0.2,
+    "previous": 0.4
+   },
+   "2024-09": {
+    "released": "2024-10-17",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2024-10": {
+    "released": "2024-11-19",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2024-12": {
+    "released": "2025-01-17",
+    "actual": 0.5,
+    "forecast": 0.5,
+    "previous": -0.6
+   },
+   "2025-01": {
+    "released": "2025-02-24",
+    "actual": -0.9,
+    "forecast": -1,
+    "previous": 0.5
+   },
+   "2025-03": {
+    "released": "2025-04-16",
+    "actual": 1,
+    "forecast": 1,
+    "previous": 0.5
+   },
+   "2025-04": {
+    "released": "2025-05-19",
+    "actual": 1,
+    "forecast": 1,
+    "previous": 1
+   },
+   "2025-05": {
+    "released": "2025-06-18",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 1
+   },
+   "2025-06": {
+    "released": "2025-07-17",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": 0
+   },
+   "2025-07": {
+    "released": "2025-08-20",
+    "actual": -0.2,
+    "forecast": -0.2,
+    "previous": 0.4
+   },
+   "2025-08": {
+    "released": "2025-09-17",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": -0.2
+   },
+   "2025-09": {
+    "released": "2025-10-17",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2025-10": {
+    "released": "2025-11-19",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-11": {
+    "released": "2025-12-17",
+    "actual": -0.5,
+    "forecast": -0.5,
+    "previous": 0.3
+   },
+   "2025-12": {
+    "released": "2026-01-19",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": -0.5
+   },
+   "2026-01": {
+    "released": "2026-02-04",
+    "actual": -1.1,
+    "forecast": null,
+    "previous": 0.3
+   },
+   "2026-02": {
+    "released": "2026-03-18",
+    "actual": 0.8,
+    "forecast": 0.8,
+    "previous": -1.1
+   },
+   "2026-03": {
+    "released": "2026-04-16",
+    "actual": 0.8,
+    "forecast": 0.8,
+    "previous": 0.8
+   },
+   "2026-04": {
+    "released": "2026-04-30",
+    "actual": 0.9,
+    "forecast": null,
+    "previous": 0.8
+   },
+   "2026-05": {
+    "released": "2026-06-17",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.9
+   },
+   "2026-07": {
+    "released": "2026-07-01",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2026-06": {
+    "released": "2026-07-17",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2026-08": {
+    "released": "2026-09-17",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0
+   },
+   "2026-09": {
+    "released": "2026-10-16",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2026-10": {
+    "released": "2026-11-04",
+    "actual": 0.3,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2026-11": {
+    "released": "2026-12-17",
+    "actual": -0.7,
+    "forecast": -0.7,
+    "previous": 0.3
+   }
+  },
+  "USD": {
+   "2023-12": {
+    "released": "2024-01-11",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2024-01": {
+    "released": "2024-02-13",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2024-03": {
+    "released": "2024-04-10",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.4
+   },
+   "2024-04": {
+    "released": "2024-05-15",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.4
+   },
+   "2024-06": {
+    "released": "2024-07-11",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2024-07": {
+    "released": "2024-08-14",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2024-09": {
+    "released": "2024-10-10",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2024-10": {
+    "released": "2024-11-13",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2024-12": {
+    "released": "2025-01-15",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2025-01": {
+    "released": "2025-02-12",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2025-03": {
+    "released": "2025-04-10",
+    "actual": 0.1,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2025-04": {
+    "released": "2025-05-13",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-06": {
+    "released": "2025-07-15",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-07": {
+    "released": "2025-08-12",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2025-09": {
+    "released": "2025-10-24",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2025-12": {
+    "released": "2026-01-13",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2026-03": {
+    "released": "2026-04-10",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2026-04": {
+    "released": "2026-05-12",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2026-06": {
+    "released": "2026-07-14",
+    "actual": 0,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2026-07": {
+    "released": "2026-08-12",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0
+   },
+   "2026-08": {
+    "released": "2026-09-11",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2026-09": {
+    "released": "2026-10-14",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2026-10": {
+    "released": "2026-11-10",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.5
+   },
+   "2026-11": {
+    "released": "2026-12-10",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.3
+   }
+  },
+  "CAD": {
+   "2023-12": {
+    "released": "2024-01-16",
+    "actual": -0.5,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2024-01": {
+    "released": "2024-02-20",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": -0.5
+   },
+   "2024-03": {
+    "released": "2024-04-16",
+    "actual": 0.5,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2024-04": {
+    "released": "2024-05-21",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0.5
+   },
+   "2024-05": {
+    "released": "2024-06-25",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2024-06": {
+    "released": "2024-07-16",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": 0.6
+   },
+   "2024-07": {
+    "released": "2024-08-20",
+    "actual": 0.3,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2024-09": {
+    "released": "2024-10-15",
+    "actual": 0,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2024-10": {
+    "released": "2024-11-19",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0
+   },
+   "2024-12": {
+    "released": "2025-01-21",
+    "actual": -0.3,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2025-01": {
+    "released": "2025-02-18",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": -0.3
+   },
+   "2025-03": {
+    "released": "2025-04-15",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.7
+   },
+   "2025-04": {
+    "released": "2025-05-20",
+    "actual": 0.5,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2025-05": {
+    "released": "2025-06-24",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": 0.5
+   },
+   "2025-06": {
+    "released": "2025-07-15",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.6
+   },
+   "2025-07": {
+    "released": "2025-08-19",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2025-08": {
+    "released": "2025-09-16",
+    "actual": 0,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2025-09": {
+    "released": "2025-10-21",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0
+   },
+   "2025-10": {
+    "released": "2025-11-17",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2025-11": {
+    "released": "2025-12-15",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": 0.6
+   },
+   "2025-12": {
+    "released": "2026-01-19",
+    "actual": -0.4,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2026-02": {
+    "released": "2026-03-16",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2026-03": {
+    "released": "2026-04-20",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0.4
+   },
+   "2026-05": {
+    "released": "2026-06-22",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2026-06": {
+    "released": "2026-07-20",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.6
+   },
+   "2026-08": {
+    "released": "2026-09-14",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2026-09": {
+    "released": "2026-10-19",
+    "actual": 0,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2026-11": {
+    "released": "2026-12-14",
+    "actual": -0.3,
+    "forecast": null,
+    "previous": 0.4
+   }
+  },
+  "GBP": {
+   "2023-12": {
+    "released": "2024-01-17",
+    "actual": 0.6,
+    "forecast": 0.4,
+    "previous": -0.3
+   },
+   "2024-01": {
+    "released": "2024-02-14",
+    "actual": -0.9,
+    "forecast": -0.8,
+    "previous": 0.6
+   },
+   "2024-03": {
+    "released": "2024-04-17",
+    "actual": 0.6,
+    "forecast": 0.5,
+    "previous": 0.6
+   },
+   "2024-04": {
+    "released": "2024-05-22",
+    "actual": 0.9,
+    "forecast": 0.7,
+    "previous": 0.6
+   },
+   "2024-06": {
+    "released": "2024-07-17",
+    "actual": 0.2,
+    "forecast": 0.1,
+    "previous": 0.5
+   },
+   "2024-07": {
+    "released": "2024-08-14",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-09": {
+    "released": "2024-10-16",
+    "actual": 0.1,
+    "forecast": 0.3,
+    "previous": 0.4
+   },
+   "2024-10": {
+    "released": "2024-11-20",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2024-12": {
+    "released": "2025-01-15",
+    "actual": 0.3,
+    "forecast": 0.5,
+    "previous": 0
+   },
+   "2025-01": {
+    "released": "2025-02-19",
+    "actual": -0.4,
+    "forecast": -0.5,
+    "previous": 0.3
+   },
+   "2025-02": {
+    "released": "2025-03-26",
+    "actual": 0.4,
+    "forecast": 0.5,
+    "previous": -0.4
+   },
+   "2025-03": {
+    "released": "2025-04-16",
+    "actual": 0.5,
+    "forecast": 0.5,
+    "previous": 0.4
+   },
+   "2025-04": {
+    "released": "2025-05-21",
+    "actual": 1.4,
+    "forecast": 1.2,
+    "previous": 0.5
+   },
+   "2025-05": {
+    "released": "2025-06-18",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 1.4
+   },
+   "2025-06": {
+    "released": "2025-07-16",
+    "actual": 0.4,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2025-07": {
+    "released": "2025-08-20",
+    "actual": 0.2,
+    "forecast": 0.1,
+    "previous": 0.4
+   },
+   "2025-08": {
+    "released": "2025-09-17",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2025-09": {
+    "released": "2025-10-22",
+    "actual": 0,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2025-10": {
+    "released": "2025-11-19",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0
+   },
+   "2025-11": {
+    "released": "2025-12-17",
+    "actual": -0.2,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2025-12": {
+    "released": "2026-01-21",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": -0.2
+   },
+   "2026-02": {
+    "released": "2026-03-25",
+    "actual": 0.6,
+    "forecast": 0.5,
+    "previous": -0.6
+   },
+   "2026-03": {
+    "released": "2026-04-22",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": 0.6
+   },
+   "2026-05": {
+    "released": "2026-06-17",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.7
+   },
+   "2026-06": {
+    "released": "2026-07-22",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2026-08": {
+    "released": "2026-09-16",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2026-09": {
+    "released": "2026-10-21",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2026-11": {
+    "released": "2026-12-16",
+    "actual": -0.2,
+    "forecast": -0.1,
+    "previous": 0.3
+   }
+  }
+ },
+ "cpi": {
+  "CHF": {
+   "2023-12": {
+    "released": "2024-01-08",
+    "actual": 0,
+    "forecast": -0.2,
+    "previous": -0.2
+   },
+   "2024-01": {
+    "released": "2024-02-13",
+    "actual": 0.2,
+    "forecast": 0.6,
+    "previous": 0
+   },
+   "2024-03": {
+    "released": "2024-04-04",
+    "actual": 0,
+    "forecast": 0.3,
+    "previous": 0.6
+   },
+   "2024-04": {
+    "released": "2024-05-02",
+    "actual": 0.3,
+    "forecast": 0.1,
+    "previous": 0
+   },
+   "2024-06": {
+    "released": "2024-07-04",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2024-07": {
+    "released": "2024-08-02",
+    "actual": -0.2,
+    "forecast": -0.2,
+    "previous": 0
+   },
+   "2024-09": {
+    "released": "2024-10-03",
+    "actual": -0.3,
+    "forecast": -0.1,
+    "previous": 0
+   },
+   "2024-10": {
+    "released": "2024-11-01",
+    "actual": -0.1,
+    "forecast": 0,
+    "previous": -0.3
+   },
+   "2024-12": {
+    "released": "2025-01-07",
+    "actual": -0.1,
+    "forecast": -0.1,
+    "previous": -0.1
+   },
+   "2025-01": {
+    "released": "2025-02-13",
+    "actual": -0.1,
+    "forecast": -0.1,
+    "previous": -0.1
+   },
+   "2025-03": {
+    "released": "2025-04-03",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0.6
+   },
+   "2025-04": {
+    "released": "2025-05-05",
+    "actual": 0,
+    "forecast": 0.2,
+    "previous": 0
+   },
+   "2025-06": {
+    "released": "2025-07-03",
+    "actual": 0.2,
+    "forecast": 0,
+    "previous": 0.1
+   },
+   "2025-07": {
+    "released": "2025-08-04",
+    "actual": 0,
+    "forecast": -0.2,
+    "previous": 0.2
+   },
+   "2025-09": {
+    "released": "2025-10-02",
+    "actual": -0.2,
+    "forecast": -0.2,
+    "previous": -0.1
+   },
+   "2025-10": {
+    "released": "2025-11-03",
+    "actual": -0.3,
+    "forecast": -0.1,
+    "previous": -0.2
+   },
+   "2025-12": {
+    "released": "2026-01-08",
+    "actual": 0,
+    "forecast": -0.1,
+    "previous": -0.2
+   },
+   "2026-03": {
+    "released": "2026-04-02",
+    "actual": 0.2,
+    "forecast": 0.5,
+    "previous": 0.6
+   },
+   "2026-04": {
+    "released": "2026-05-05",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2026-06": {
+    "released": "2026-07-02",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2026-07": {
+    "released": "2026-08-03",
+    "actual": -0.1,
+    "forecast": -0.1,
+    "previous": 0
+   },
+   "2026-09": {
+    "released": "2026-10-01",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 0.4
+   },
+   "2026-10": {
+    "released": "2026-11-03",
+    "actual": 0.2,
+    "forecast": 0,
+    "previous": 0
+   }
+  },
+  "USD": {
+   "2023-12": {
+    "released": "2024-01-11",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2024-01": {
+    "released": "2024-02-13",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-03": {
+    "released": "2024-04-10",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.4
+   },
+   "2024-04": {
+    "released": "2024-05-15",
+    "actual": 0.2,
+    "forecast": 0.4,
+    "previous": 0.4
+   },
+   "2024-06": {
+    "released": "2024-07-11",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0
+   },
+   "2024-07": {
+    "released": "2024-08-14",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0
+   },
+   "2024-09": {
+    "released": "2024-10-10",
+    "actual": 0.2,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2024-10": {
+    "released": "2024-11-13",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-12": {
+    "released": "2025-01-15",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2025-01": {
+    "released": "2025-02-12",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2025-03": {
+    "released": "2025-04-10",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2025-04": {
+    "released": "2025-05-13",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0
+   },
+   "2025-06": {
+    "released": "2025-07-15",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-07": {
+    "released": "2025-08-12",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2025-09": {
+    "released": "2025-10-24",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.3
+   },
+   "2025-12": {
+    "released": "2026-01-13",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": null
+   },
+   "2026-03": {
+    "released": "2026-04-10",
+    "actual": 0.9,
+    "forecast": 0.9,
+    "previous": 0.3
+   },
+   "2026-04": {
+    "released": "2026-05-12",
+    "actual": 0.6,
+    "forecast": 0.6,
+    "previous": 0.9
+   },
+   "2026-06": {
+    "released": "2026-07-14",
+    "actual": -0.4,
+    "forecast": -0.1,
+    "previous": 0.5
+   },
+   "2026-07": {
+    "released": "2026-08-12",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": -0.4
+   },
+   "2026-08": {
+    "released": "2026-09-11",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": 0.1
+   },
+   "2026-09": {
+    "released": "2026-10-14",
+    "actual": 0.6,
+    "forecast": 0.6,
+    "previous": 0.4
+   },
+   "2026-10": {
+    "released": "2026-11-10",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.6
+   },
+   "2026-11": {
+    "released": "2026-12-10",
+    "actual": -0.1,
+    "forecast": -0.1,
+    "previous": 0.4
+   }
+  },
+  "CAD": {
+   "2023-12": {
+    "released": "2024-01-16",
+    "actual": -0.3,
+    "forecast": -0.3,
+    "previous": 0.1
+   },
+   "2024-01": {
+    "released": "2024-02-20",
+    "actual": 0,
+    "forecast": 0.4,
+    "previous": -0.3
+   },
+   "2024-03": {
+    "released": "2024-04-16",
+    "actual": 0.6,
+    "forecast": 0.7,
+    "previous": 0.3
+   },
+   "2024-04": {
+    "released": "2024-05-21",
+    "actual": 0.5,
+    "forecast": 0.6,
+    "previous": 0.6
+   },
+   "2024-05": {
+    "released": "2024-06-25",
+    "actual": 0.6,
+    "forecast": 0.3,
+    "previous": 0.5
+   },
+   "2024-06": {
+    "released": "2024-07-16",
+    "actual": -0.1,
+    "forecast": 0,
+    "previous": 0.6
+   },
+   "2024-07": {
+    "released": "2024-08-20",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": -0.1
+   },
+   "2024-09": {
+    "released": "2024-10-15",
+    "actual": -0.4,
+    "forecast": -0.2,
+    "previous": -0.2
+   },
+   "2024-10": {
+    "released": "2024-11-19",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": -0.4
+   },
+   "2024-12": {
+    "released": "2025-01-21",
+    "actual": -0.4,
+    "forecast": -0.4,
+    "previous": 0
+   },
+   "2025-01": {
+    "released": "2025-02-18",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": -0.4
+   },
+   "2025-03": {
+    "released": "2025-04-15",
+    "actual": 0.3,
+    "forecast": 0.6,
+    "previous": 1.1
+   },
+   "2025-04": {
+    "released": "2025-05-20",
+    "actual": -0.1,
+    "forecast": -0.2,
+    "previous": 0.3
+   },
+   "2025-05": {
+    "released": "2025-06-24",
+    "actual": 0.6,
+    "forecast": 0.5,
+    "previous": -0.1
+   },
+   "2025-06": {
+    "released": "2025-07-15",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.6
+   },
+   "2025-07": {
+    "released": "2025-08-19",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-08": {
+    "released": "2025-09-16",
+    "actual": -0.1,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2025-09": {
+    "released": "2025-10-21",
+    "actual": 0.1,
+    "forecast": 0,
+    "previous": -0.1
+   },
+   "2025-10": {
+    "released": "2025-11-17",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2025-11": {
+    "released": "2025-12-15",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2025-12": {
+    "released": "2026-01-19",
+    "actual": -0.2,
+    "forecast": -0.3,
+    "previous": 0.1
+   },
+   "2026-02": {
+    "released": "2026-03-16",
+    "actual": 0.5,
+    "forecast": 0.7,
+    "previous": 0
+   },
+   "2026-03": {
+    "released": "2026-04-20",
+    "actual": 0.9,
+    "forecast": 1.1,
+    "previous": 0.5
+   },
+   "2026-05": {
+    "released": "2026-06-22",
+    "actual": 1,
+    "forecast": 0.8,
+    "previous": 0.4
+   },
+   "2026-06": {
+    "released": "2026-07-20",
+    "actual": -0.4,
+    "forecast": -0.2,
+    "previous": 1
+   },
+   "2026-08": {
+    "released": "2026-09-14",
+    "actual": -0.1,
+    "forecast": 0,
+    "previous": 0.5
+   },
+   "2026-09": {
+    "released": "2026-10-19",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": -0.1
+   },
+   "2026-11": {
+    "released": "2026-12-14",
+    "actual": -0.6,
+    "forecast": -0.4,
+    "previous": 0.2
+   }
+  },
+  "GBP": {
+   "2023-12": {
+    "released": "2024-01-17",
+    "actual": 0.4,
+    "forecast": 0.2,
+    "previous": -0.2
+   },
+   "2024-01": {
+    "released": "2024-02-14",
+    "actual": -0.6,
+    "forecast": -0.3,
+    "previous": 0.4
+   },
+   "2024-03": {
+    "released": "2024-04-17",
+    "actual": 0.6,
+    "forecast": 0.4,
+    "previous": 0.6
+   },
+   "2024-04": {
+    "released": "2024-05-22",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.6
+   },
+   "2024-06": {
+    "released": "2024-07-17",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2024-07": {
+    "released": "2024-08-14",
+    "actual": -0.2,
+    "forecast": -0.1,
+    "previous": 0.1
+   },
+   "2024-09": {
+    "released": "2024-10-16",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2024-10": {
+    "released": "2024-11-20",
+    "actual": 0.6,
+    "forecast": 0.5,
+    "previous": 0
+   },
+   "2024-12": {
+    "released": "2025-01-15",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.1
+   },
+   "2025-01": {
+    "released": "2025-02-19",
+    "actual": -0.1,
+    "forecast": -0.3,
+    "previous": 0.3
+   },
+   "2025-02": {
+    "released": "2025-03-26",
+    "actual": 0.4,
+    "forecast": 0.5,
+    "previous": -0.1
+   },
+   "2025-03": {
+    "released": "2025-04-16",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.4
+   },
+   "2025-04": {
+    "released": "2025-05-21",
+    "actual": 1.2,
+    "forecast": 1,
+    "previous": 0.3
+   },
+   "2025-05": {
+    "released": "2025-06-18",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 1.2
+   },
+   "2025-06": {
+    "released": "2025-07-16",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2025-07": {
+    "released": "2025-08-20",
+    "actual": 0.1,
+    "forecast": -0.1,
+    "previous": 0.3
+   },
+   "2025-08": {
+    "released": "2025-09-17",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-09": {
+    "released": "2025-10-22",
+    "actual": 0,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2025-10": {
+    "released": "2025-11-19",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": 0
+   },
+   "2025-11": {
+    "released": "2025-12-17",
+    "actual": -0.2,
+    "forecast": 0,
+    "previous": 0.4
+   },
+   "2025-12": {
+    "released": "2026-01-21",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": -0.2
+   },
+   "2026-02": {
+    "released": "2026-03-25",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": -0.5
+   },
+   "2026-03": {
+    "released": "2026-04-22",
+    "actual": 0.7,
+    "forecast": 0.6,
+    "previous": 0.4
+   },
+   "2026-05": {
+    "released": "2026-06-17",
+    "actual": 0.2,
+    "forecast": 0.4,
+    "previous": 0.7
+   },
+   "2026-06": {
+    "released": "2026-07-22",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2026-08": {
+    "released": "2026-09-16",
+    "actual": 0.5,
+    "forecast": 0.5,
+    "previous": 0.3
+   },
+   "2026-09": {
+    "released": "2026-10-21",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.5
+   },
+   "2026-11": {
+    "released": "2026-12-16",
+    "actual": -0.3,
+    "forecast": -0.1,
+    "previous": 0.5
+   }
+  },
+  "EUR": {
+   "2023-12": {
+    "released": "2024-01-17",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": -0.6
+   },
+   "2024-01": {
+    "released": "2024-02-22",
+    "actual": -0.4,
+    "forecast": -0.4,
+    "previous": 0.2
+   },
+   "2024-03": {
+    "released": "2024-04-17",
+    "actual": 0.8,
+    "forecast": 0.8,
+    "previous": 0.6
+   },
+   "2024-04": {
+    "released": "2024-05-17",
+    "actual": 0.6,
+    "forecast": 0.6,
+    "previous": 0.8
+   },
+   "2024-06": {
+    "released": "2024-07-17",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-07": {
+    "released": "2024-08-20",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 0.2
+   },
+   "2024-09": {
+    "released": "2024-10-17",
+    "actual": -0.1,
+    "forecast": -0.1,
+    "previous": 0.1
+   },
+   "2024-10": {
+    "released": "2024-11-19",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": -0.1
+   },
+   "2024-12": {
+    "released": "2025-01-17",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": -0.3
+   },
+   "2025-01": {
+    "released": "2025-02-24",
+    "actual": -0.3,
+    "forecast": -0.3,
+    "previous": 0.3
+   },
+   "2025-03": {
+    "released": "2025-04-16",
+    "actual": 0.6,
+    "forecast": 0.6,
+    "previous": 0.4
+   },
+   "2025-04": {
+    "released": "2025-05-19",
+    "actual": 0.6,
+    "forecast": 0.6,
+    "previous": 0.6
+   },
+   "2025-05": {
+    "released": "2025-06-18",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 0.6
+   },
+   "2025-06": {
+    "released": "2025-07-17",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0
+   },
+   "2025-07": {
+    "released": "2025-08-20",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 0.3
+   },
+   "2025-08": {
+    "released": "2025-09-17",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0
+   },
+   "2025-09": {
+    "released": "2025-10-17",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.1
+   },
+   "2025-10": {
+    "released": "2025-11-19",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2025-11": {
+    "released": "2025-12-17",
+    "actual": -0.3,
+    "forecast": -0.3,
+    "previous": 0.2
+   },
+   "2025-12": {
+    "released": "2026-01-19",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": -0.3
+   },
+   "2026-02": {
+    "released": "2026-03-18",
+    "actual": 0.6,
+    "forecast": 0.7,
+    "previous": -0.6
+   },
+   "2026-03": {
+    "released": "2026-04-16",
+    "actual": 1.3,
+    "forecast": 1.2,
+    "previous": 0.6
+   },
+   "2026-05": {
+    "released": "2026-06-17",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 1
+   },
+   "2026-06": {
+    "released": "2026-07-17",
+    "actual": -0.1,
+    "forecast": -0.1,
+    "previous": 0.1
+   },
+   "2026-08": {
+    "released": "2026-09-17",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": 0.2
+   },
+   "2026-09": {
+    "released": "2026-10-16",
+    "actual": 0.6,
+    "forecast": 0.6,
+    "previous": 0.4
+   },
+   "2026-11": {
+    "released": "2026-12-17",
+    "actual": -0.6,
+    "forecast": -0.6,
+    "previous": 0.5
+   }
+  },
+  "JPY": {
+   "2023-12": {
+    "released": "2024-01-18",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0
+   },
+   "2024-01": {
+    "released": "2024-02-26",
+    "actual": 0,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2024-03": {
+    "released": "2024-04-18",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0
+   },
+   "2024-04": {
+    "released": "2024-05-23",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2024-06": {
+    "released": "2024-07-18",
+    "actual": 0.3,
+    "forecast": null,
+    "previous": 0.5
+   },
+   "2024-07": {
+    "released": "2024-08-22",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0.3
+   },
+   "2024-09": {
+    "released": "2024-10-17",
+    "actual": -0.3,
+    "forecast": null,
+    "previous": 0.5
+   },
+   "2024-10": {
+    "released": "2024-11-21",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": -0.3
+   },
+   "2024-11": {
+    "released": "2024-12-19",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": 0.4
+   },
+   "2024-12": {
+    "released": "2025-01-23",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": 0.4
+   },
+   "2025-01": {
+    "released": "2025-02-20",
+    "actual": 0.5,
+    "forecast": null,
+    "previous": 0.6
+   },
+   "2025-02": {
+    "released": "2025-03-20",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": 0.5
+   },
+   "2025-03": {
+    "released": "2025-04-17",
+    "actual": 0.3,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2025-05": {
+    "released": "2025-06-19",
+    "actual": 0.3,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2025-06": {
+    "released": "2025-07-17",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.3
+   },
+   "2025-08": {
+    "released": "2025-09-18",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2025-09": {
+    "released": "2025-10-23",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2025-10": {
+    "released": "2025-11-20",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2025-11": {
+    "released": "2025-12-18",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0.4
+   },
+   "2025-12": {
+    "released": "2026-01-22",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": 0.3
+   },
+   "2026-02": {
+    "released": "2026-03-23",
+    "actual": -0.2,
+    "forecast": null,
+    "previous": -0.2
+   },
+   "2026-03": {
+    "released": "2026-04-23",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": -0.2
+   },
+   "2026-05": {
+    "released": "2026-06-18",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2026-07": {
+    "released": "2026-07-23",
+    "actual": 0.5,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2026-06": {
+    "released": "2026-07-23",
+    "actual": 0.3,
+    "forecast": null,
+    "previous": 0.4
+   },
+   "2026-08": {
+    "released": "2026-09-17",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": 0.5
+   },
+   "2026-09": {
+    "released": "2026-10-22",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0
+   },
+   "2026-11": {
+    "released": "2026-12-17",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0.5
+   }
+  },
+  "AUD": {
+   "2025-09": {
+    "released": "2025-11-26",
+    "actual": 0.5,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2025-10": {
+    "released": "2025-11-26",
+    "actual": 0,
+    "forecast": -0.2,
+    "previous": 0.5
+   },
+   "2025-11": {
+    "released": "2026-01-07",
+    "actual": 0,
+    "forecast": 0.3,
+    "previous": 0
+   },
+   "2025-12": {
+    "released": "2026-01-28",
+    "actual": 1,
+    "forecast": 0.7,
+    "previous": 0
+   },
+   "2026-02": {
+    "released": "2026-03-25",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 0.4
+   },
+   "2026-03": {
+    "released": "2026-04-29",
+    "actual": 1.1,
+    "forecast": 1.3,
+    "previous": 0
+   },
+   "2026-05": {
+    "released": "2026-06-24",
+    "actual": -0.7,
+    "forecast": -0.4,
+    "previous": 0.4
+   },
+   "2026-06": {
+    "released": "2026-07-29",
+    "actual": -0.1,
+    "forecast": 0.2,
+    "previous": -0.7
+   },
+   "2026-08": {
+    "released": "2026-09-30",
+    "actual": 0.4,
+    "forecast": 0.5,
+    "previous": 1
+   },
+   "2026-09": {
+    "released": "2026-10-28",
+    "actual": 0.8,
+    "forecast": 0.7,
+    "previous": 0.4
+   }
+  }
+ },
+ "retail": {
+  "CHF": {
+   "2023-11": {
+    "released": "2024-01-08",
+    "actual": 0.7,
+    "forecast": null,
+    "previous": 0.4
+   },
+   "2023-12": {
+    "released": "2024-01-31",
+    "actual": -0.6,
+    "forecast": null,
+    "previous": 0.7
+   },
+   "2024-02": {
+    "released": "2024-04-02",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": 0.8
+   },
+   "2024-03": {
+    "released": "2024-05-02",
+    "actual": -0.4,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2024-05": {
+    "released": "2024-07-01",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2024-06": {
+    "released": "2024-08-06",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": -0.2
+   },
+   "2024-08": {
+    "released": "2024-10-01",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 2.2
+   },
+   "2024-09": {
+    "released": "2024-11-01",
+    "actual": -0.5,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2024-11": {
+    "released": "2025-01-06",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2024-12": {
+    "released": "2025-01-31",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": -0.04
+   },
+   "2025-02": {
+    "released": "2025-04-01",
+    "actual": -0.7,
+    "forecast": null,
+    "previous": 0.7
+   },
+   "2025-03": {
+    "released": "2025-05-01",
+    "actual": 0.6,
+    "forecast": null,
+    "previous": -1.3
+   },
+   "2025-05": {
+    "released": "2025-07-01",
+    "actual": -0.6,
+    "forecast": null,
+    "previous": -0.2
+   },
+   "2025-06": {
+    "released": "2025-07-31",
+    "actual": 1.5,
+    "forecast": null,
+    "previous": -0.4
+   },
+   "2025-08": {
+    "released": "2025-10-01",
+    "actual": -0.2,
+    "forecast": null,
+    "previous": -0.4
+   },
+   "2025-09": {
+    "released": "2025-10-31",
+    "actual": 0.6,
+    "forecast": 0.2,
+    "previous": -0.2
+   },
+   "2025-11": {
+    "released": "2026-01-05",
+    "actual": -0.1,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2025-12": {
+    "released": "2026-02-02",
+    "actual": 1,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2026-02": {
+    "released": "2026-04-01",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": -1.6
+   },
+   "2026-03": {
+    "released": "2026-05-01",
+    "actual": 0.1,
+    "forecast": null,
+    "previous": -0.1
+   },
+   "2026-05": {
+    "released": "2026-07-01",
+    "actual": 0.5,
+    "forecast": null,
+    "previous": 0.2
+   },
+   "2026-06": {
+    "released": "2026-07-31",
+    "actual": 0.2,
+    "forecast": null,
+    "previous": 0.9
+   },
+   "2026-08": {
+    "released": "2026-10-01",
+    "actual": 0.4,
+    "forecast": null,
+    "previous": 0.1
+   },
+   "2026-09": {
+    "released": "2026-11-02",
+    "actual": -0.7,
+    "forecast": null,
+    "previous": 0.4
+   }
+  },
+  "EUR": {
+   "2023-11": {
+    "released": "2024-01-08",
+    "actual": 0.5,
+    "forecast": -0.3,
+    "previous": 0.4
+   },
+   "2023-12": {
+    "released": "2024-02-06",
+    "actual": -0.4,
+    "forecast": -1,
+    "previous": 0.5
+   },
+   "2024-02": {
+    "released": "2024-04-05",
+    "actual": 0.5,
+    "forecast": -0.4,
+    "previous": 0.1
+   },
+   "2024-03": {
+    "released": "2024-05-07",
+    "actual": 0.1,
+    "forecast": 0.7,
+    "previous": 0.5
+   },
+   "2024-05": {
+    "released": "2024-07-05",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2024-06": {
+    "released": "2024-08-06",
+    "actual": -0.9,
+    "forecast": -0.1,
+    "previous": 0.3
+   },
+   "2024-08": {
+    "released": "2024-10-07",
+    "actual": 1.2,
+    "forecast": 0.2,
+    "previous": 0.8
+   },
+   "2024-09": {
+    "released": "2024-11-07",
+    "actual": 0.5,
+    "forecast": 0.4,
+    "previous": 1.2
+   },
+   "2024-11": {
+    "released": "2025-01-09",
+    "actual": 0.1,
+    "forecast": 0.4,
+    "previous": -0.5
+   },
+   "2024-12": {
+    "released": "2025-02-06",
+    "actual": 0,
+    "forecast": -0.1,
+    "previous": 0.1
+   },
+   "2025-02": {
+    "released": "2025-04-07",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": 0.3
+   },
+   "2025-03": {
+    "released": "2025-05-07",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 0.4
+   },
+   "2025-05": {
+    "released": "2025-07-07",
+    "actual": -0.6,
+    "forecast": -0.6,
+    "previous": 0.9
+   },
+   "2025-06": {
+    "released": "2025-08-06",
+    "actual": 0.8,
+    "forecast": 0.4,
+    "previous": -0.6
+   },
+   "2025-08": {
+    "released": "2025-10-06",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": -0.1
+   },
+   "2025-09": {
+    "released": "2025-11-06",
+    "actual": 0.4,
+    "forecast": 0.2,
+    "previous": -0.1
+   },
+   "2025-11": {
+    "released": "2026-01-09",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2025-12": {
+    "released": "2026-02-05",
+    "actual": 0.1,
+    "forecast": -0.2,
+    "previous": 0
+   },
+   "2026-02": {
+    "released": "2026-04-08",
+    "actual": -0.3,
+    "forecast": -0.2,
+    "previous": 0.2
+   },
+   "2026-03": {
+    "released": "2026-05-07",
+    "actual": 0.8,
+    "forecast": -0.3,
+    "previous": -0.3
+   },
+   "2026-05": {
+    "released": "2026-07-06",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": -0.3
+   },
+   "2026-06": {
+    "released": "2026-08-06",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2026-08": {
+    "released": "2026-10-06",
+    "actual": 0.4,
+    "forecast": 0.2,
+    "previous": -0.7
+   },
+   "2026-09": {
+    "released": "2026-11-06",
+    "actual": -0.7,
+    "forecast": -0.1,
+    "previous": 0.4
+   }
+  },
+  "AUD": {
+   "2023-11": {
+    "released": "2024-01-09",
+    "actual": 1.1,
+    "forecast": 1.2,
+    "previous": -0.4
+   },
+   "2023-12": {
+    "released": "2024-01-30",
+    "actual": -1.6,
+    "forecast": -1.8,
+    "previous": 1.1
+   },
+   "2024-01": {
+    "released": "2024-02-29",
+    "actual": 1,
+    "forecast": 1.5,
+    "previous": -1.6
+   },
+   "2024-02": {
+    "released": "2024-03-28",
+    "actual": 0.5,
+    "forecast": 0.4,
+    "previous": 1
+   },
+   "2024-03": {
+    "released": "2024-04-30",
+    "actual": -0.4,
+    "forecast": 0.2,
+    "previous": 0.5
+   },
+   "2024-04": {
+    "released": "2024-05-28",
+    "actual": 0.5,
+    "forecast": 0.2,
+    "previous": -0.4
+   },
+   "2024-05": {
+    "released": "2024-07-03",
+    "actual": 0.8,
+    "forecast": 0.2,
+    "previous": 0.5
+   },
+   "2024-06": {
+    "released": "2024-07-31",
+    "actual": -0.1,
+    "forecast": 0.2,
+    "previous": 0.8
+   },
+   "2024-08": {
+    "released": "2024-10-01",
+    "actual": 0.7,
+    "forecast": 0.4,
+    "previous": 0.2
+   },
+   "2024-09": {
+    "released": "2024-10-31",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0.7
+   },
+   "2024-11": {
+    "released": "2025-01-09",
+    "actual": 0.6,
+    "forecast": 1,
+    "previous": 0.6
+   },
+   "2024-12": {
+    "released": "2025-02-03",
+    "actual": -0.1,
+    "forecast": -0.7,
+    "previous": 0.6
+   },
+   "2025-02": {
+    "released": "2025-04-01",
+    "actual": 0.1,
+    "forecast": 0.3,
+    "previous": 0.5
+   },
+   "2025-03": {
+    "released": "2025-05-02",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.1
+   },
+   "2025-05": {
+    "released": "2025-07-02",
+    "actual": 0.5,
+    "forecast": 0.4,
+    "previous": 0
+   },
+   "2025-06": {
+    "released": "2025-07-31",
+    "actual": 1.2,
+    "forecast": 0.4,
+    "previous": 0.5
+   }
+  },
+  "USD": {
+   "2023-12": {
+    "released": "2024-01-17",
+    "actual": 0.1,
+    "forecast": 0.4,
+    "previous": -0.2
+   },
+   "2024-01": {
+    "released": "2024-02-15",
+    "actual": -1,
+    "forecast": -0.1,
+    "previous": 0.1
+   },
+   "2024-03": {
+    "released": "2024-04-15",
+    "actual": 0,
+    "forecast": 0.3,
+    "previous": 0.6
+   },
+   "2024-04": {
+    "released": "2024-05-15",
+    "actual": 0.1,
+    "forecast": 0.4,
+    "previous": 0
+   },
+   "2024-06": {
+    "released": "2024-07-16",
+    "actual": -0.2,
+    "forecast": -0.3,
+    "previous": 0.4
+   },
+   "2024-07": {
+    "released": "2024-08-15",
+    "actual": 1.1,
+    "forecast": 0.3,
+    "previous": -0.2
+   },
+   "2024-09": {
+    "released": "2024-10-17",
+    "actual": 0.8,
+    "forecast": 0.3,
+    "previous": -0.4
+   },
+   "2024-10": {
+    "released": "2024-11-15",
+    "actual": 0.9,
+    "forecast": 0.3,
+    "previous": 0.8
+   },
+   "2024-12": {
+    "released": "2025-01-16",
+    "actual": 0.9,
+    "forecast": 0.6,
+    "previous": 0.6
+   },
+   "2025-01": {
+    "released": "2025-02-14",
+    "actual": -0.7,
+    "forecast": -0.1,
+    "previous": 0.9
+   },
+   "2025-03": {
+    "released": "2025-04-16",
+    "actual": 1.6,
+    "forecast": 1.3,
+    "previous": -0.5
+   },
+   "2025-04": {
+    "released": "2025-05-15",
+    "actual": 0.1,
+    "forecast": 0,
+    "previous": 1.6
+   },
+   "2025-06": {
+    "released": "2025-07-17",
+    "actual": 0.9,
+    "forecast": 0.1,
+    "previous": -1.4
+   },
+   "2025-07": {
+    "released": "2025-08-15",
+    "actual": 0.9,
+    "forecast": 0.5,
+    "previous": 0.9
+   },
+   "2025-08": {
+    "released": "2025-09-16",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.9
+   },
+   "2025-09": {
+    "released": "2025-11-25",
+    "actual": 0,
+    "forecast": 0.4,
+    "previous": 0.3
+   },
+   "2025-10": {
+    "released": "2025-12-16",
+    "actual": 0,
+    "forecast": 0.1,
+    "previous": 0
+   },
+   "2025-11": {
+    "released": "2026-01-14",
+    "actual": 0.6,
+    "forecast": 0.4,
+    "previous": 0
+   },
+   "2025-12": {
+    "released": "2026-02-10",
+    "actual": 0.2,
+    "forecast": 0.4,
+    "previous": 0.6
+   },
+   "2026-02": {
+    "released": "2026-04-01",
+    "actual": 0.9,
+    "forecast": 0.5,
+    "previous": -0.6
+   },
+   "2026-03": {
+    "released": "2026-04-21",
+    "actual": 1.7,
+    "forecast": 1.4,
+    "previous": 0.9
+   },
+   "2026-04": {
+    "released": "2026-05-14",
+    "actual": 0.6,
+    "forecast": 0.5,
+    "previous": 1.7
+   },
+   "2026-05": {
+    "released": "2026-06-17",
+    "actual": 1,
+    "forecast": 0.5,
+    "previous": 0.6
+   },
+   "2026-06": {
+    "released": "2026-07-16",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 1
+   },
+   "2026-07": {
+    "released": "2026-08-14",
+    "actual": -0.4,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2026-08": {
+    "released": "2026-09-16",
+    "actual": 1.5,
+    "forecast": 0.8,
+    "previous": -0.4
+   },
+   "2026-09": {
+    "released": "2026-10-15",
+    "actual": 0.8,
+    "forecast": 0.3,
+    "previous": 1.5
+   },
+   "2026-11": {
+    "released": "2026-12-16",
+    "actual": 0,
+    "forecast": 0,
+    "previous": 0.3
+   }
+  },
+  "GBP": {
+   "2023-12": {
+    "released": "2024-01-19",
+    "actual": -3.6,
+    "forecast": -0.5,
+    "previous": 1.5
+   },
+   "2024-01": {
+    "released": "2024-02-16",
+    "actual": 3.3,
+    "forecast": 1.5,
+    "previous": -3.6
+   },
+   "2024-03": {
+    "released": "2024-04-19",
+    "actual": -0.6,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2024-04": {
+    "released": "2024-05-24",
+    "actual": -1.2,
+    "forecast": -0.4,
+    "previous": -0.6
+   },
+   "2024-06": {
+    "released": "2024-07-19",
+    "actual": -1.6,
+    "forecast": -0.4,
+    "previous": 2.4
+   },
+   "2024-07": {
+    "released": "2024-08-16",
+    "actual": 0.8,
+    "forecast": 0.5,
+    "previous": -1.6
+   },
+   "2024-09": {
+    "released": "2024-10-18",
+    "actual": 0.3,
+    "forecast": -0.3,
+    "previous": 0.2
+   },
+   "2024-10": {
+    "released": "2024-11-22",
+    "actual": -0.7,
+    "forecast": -0.3,
+    "previous": 0.3
+   },
+   "2024-11": {
+    "released": "2024-12-20",
+    "actual": 0,
+    "forecast": 0.5,
+    "previous": -0.7
+   },
+   "2024-12": {
+    "released": "2025-01-17",
+    "actual": 0.2,
+    "forecast": 0.4,
+    "previous": 0
+   },
+   "2025-01": {
+    "released": "2025-02-21",
+    "actual": -1.2,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2025-02": {
+    "released": "2025-03-28",
+    "actual": 2.2,
+    "forecast": -0.4,
+    "previous": -1.2
+   },
+   "2025-03": {
+    "released": "2025-04-25",
+    "actual": 0.9,
+    "forecast": -0.4,
+    "previous": 2.2
+   },
+   "2025-05": {
+    "released": "2025-06-20",
+    "actual": -1.8,
+    "forecast": -0.5,
+    "previous": -0.1
+   },
+   "2025-06": {
+    "released": "2025-07-25",
+    "actual": 0.5,
+    "forecast": 1.2,
+    "previous": -1.8
+   },
+   "2025-08": {
+    "released": "2025-09-19",
+    "actual": -0.9,
+    "forecast": 0.3,
+    "previous": 1.5
+   },
+   "2025-09": {
+    "released": "2025-10-24",
+    "actual": 1.5,
+    "forecast": -0.2,
+    "previous": -0.9
+   },
+   "2025-10": {
+    "released": "2025-11-21",
+    "actual": -1.1,
+    "forecast": 0,
+    "previous": 1.5
+   },
+   "2025-11": {
+    "released": "2025-12-19",
+    "actual": -0.5,
+    "forecast": 0.4,
+    "previous": -1.1
+   },
+   "2025-12": {
+    "released": "2026-01-23",
+    "actual": 0.1,
+    "forecast": -0.1,
+    "previous": -0.5
+   },
+   "2026-02": {
+    "released": "2026-03-27",
+    "actual": -0.8,
+    "forecast": -0.7,
+    "previous": 1.7
+   },
+   "2026-03": {
+    "released": "2026-04-24",
+    "actual": 0.4,
+    "forecast": 0.1,
+    "previous": -0.9
+   },
+   "2026-05": {
+    "released": "2026-06-19",
+    "actual": 1.3,
+    "forecast": 0.5,
+    "previous": -1
+   },
+   "2026-06": {
+    "released": "2026-07-24",
+    "actual": 0.4,
+    "forecast": -0.3,
+    "previous": 1.3
+   },
+   "2026-08": {
+    "released": "2026-09-18",
+    "actual": 0.7,
+    "forecast": -0.2,
+    "previous": -0.3
+   },
+   "2026-09": {
+    "released": "2026-10-23",
+    "actual": -0.7,
+    "forecast": -0.1,
+    "previous": 0.7
+   },
+   "2026-11": {
+    "released": "2026-12-18",
+    "actual": 0.3,
+    "forecast": -0.2,
+    "previous": 0.6
+   }
+  },
+  "CAD": {
+   "2023-11": {
+    "released": "2024-01-19",
+    "actual": -0.3,
+    "forecast": 0,
+    "previous": -0.1
+   },
+   "2023-12": {
+    "released": "2024-02-22",
+    "actual": -0.2,
+    "forecast": 0.8,
+    "previous": -0.3
+   },
+   "2024-02": {
+    "released": "2024-04-24",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 1.2
+   },
+   "2024-03": {
+    "released": "2024-05-24",
+    "actual": -0.8,
+    "forecast": 0,
+    "previous": 0.1
+   },
+   "2024-05": {
+    "released": "2024-07-19",
+    "actual": -0.5,
+    "forecast": -0.6,
+    "previous": 0.9
+   },
+   "2024-06": {
+    "released": "2024-08-23",
+    "actual": -0.7,
+    "forecast": -0.3,
+    "previous": -0.5
+   },
+   "2024-08": {
+    "released": "2024-10-25",
+    "actual": -0.3,
+    "forecast": 0.5,
+    "previous": 2
+   },
+   "2024-09": {
+    "released": "2024-11-22",
+    "actual": 1.1,
+    "forecast": 0.4,
+    "previous": -0.3
+   },
+   "2024-10": {
+    "released": "2024-12-20",
+    "actual": 1.1,
+    "forecast": 0.7,
+    "previous": 1.1
+   },
+   "2024-11": {
+    "released": "2025-01-23",
+    "actual": 0,
+    "forecast": 0.2,
+    "previous": 1.1
+   },
+   "2024-12": {
+    "released": "2025-02-21",
+    "actual": 2.6,
+    "forecast": 1.6,
+    "previous": 0
+   },
+   "2025-01": {
+    "released": "2025-03-21",
+    "actual": -0.4,
+    "forecast": -0.4,
+    "previous": 2.6
+   },
+   "2025-02": {
+    "released": "2025-04-25",
+    "actual": -1.7,
+    "forecast": -0.4,
+    "previous": -0.4
+   },
+   "2025-04": {
+    "released": "2025-06-20",
+    "actual": 0.2,
+    "forecast": 0.5,
+    "previous": 1.3
+   },
+   "2025-05": {
+    "released": "2025-07-24",
+    "actual": -1.1,
+    "forecast": -1.1,
+    "previous": 0.2
+   },
+   "2025-07": {
+    "released": "2025-09-19",
+    "actual": -0.6,
+    "forecast": -0.8,
+    "previous": 1.4
+   },
+   "2025-08": {
+    "released": "2025-10-23",
+    "actual": 0.9,
+    "forecast": 1,
+    "previous": -0.6
+   },
+   "2025-09": {
+    "released": "2025-11-21",
+    "actual": -1,
+    "forecast": -0.7,
+    "previous": 0.9
+   },
+   "2025-10": {
+    "released": "2025-12-19",
+    "actual": 0.1,
+    "forecast": 0,
+    "previous": -1
+   },
+   "2025-11": {
+    "released": "2026-01-23",
+    "actual": 1.2,
+    "forecast": 1.2,
+    "previous": 0.1
+   },
+   "2026-01": {
+    "released": "2026-03-20",
+    "actual": 1.3,
+    "forecast": 1.5,
+    "previous": -0.4
+   },
+   "2026-02": {
+    "released": "2026-04-24",
+    "actual": 0.6,
+    "forecast": 0.9,
+    "previous": 1.3
+   },
+   "2026-04": {
+    "released": "2026-06-19",
+    "actual": 0.4,
+    "forecast": 0.6,
+    "previous": 0.9
+   },
+   "2026-05": {
+    "released": "2026-07-23",
+    "actual": 1.1,
+    "forecast": 1,
+    "previous": 0.4
+   },
+   "2026-07": {
+    "released": "2026-09-24",
+    "actual": -1,
+    "forecast": -0.8,
+    "previous": 0.7
+   },
+   "2026-08": {
+    "released": "2026-10-23",
+    "actual": 1.4,
+    "forecast": 1.3,
+    "previous": -1
+   },
+   "2026-10": {
+    "released": "2026-12-18",
+    "actual": -1,
+    "forecast": -1.5,
+    "previous": 0.7
+   }
+  }
+ },
+ "core_retail": {
+  "USD": {
+   "2023-12": {
+    "released": "2024-01-17",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0
+   },
+   "2024-01": {
+    "released": "2024-02-15",
+    "actual": -1.1,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2024-03": {
+    "released": "2024-04-15",
+    "actual": 0.2,
+    "forecast": 0.4,
+    "previous": 0.6
+   },
+   "2024-04": {
+    "released": "2024-05-15",
+    "actual": 0.3,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-06": {
+    "released": "2024-07-16",
+    "actual": 0.5,
+    "forecast": 0,
+    "previous": 0.2
+   },
+   "2024-07": {
+    "released": "2024-08-15",
+    "actual": 0.6,
+    "forecast": 0.1,
+    "previous": 0.5
+   },
+   "2024-09": {
+    "released": "2024-10-17",
+    "actual": 1,
+    "forecast": 0.1,
+    "previous": -0.4
+   },
+   "2024-10": {
+    "released": "2024-11-15",
+    "actual": 0.5,
+    "forecast": 0.3,
+    "previous": 1
+   },
+   "2024-12": {
+    "released": "2025-01-16",
+    "actual": 1,
+    "forecast": 0.4,
+    "previous": 0.1
+   },
+   "2025-01": {
+    "released": "2025-02-14",
+    "actual": -0.4,
+    "forecast": 0.3,
+    "previous": 1
+   },
+   "2025-03": {
+    "released": "2025-04-16",
+    "actual": 0.5,
+    "forecast": 0.3,
+    "previous": 0
+   },
+   "2025-04": {
+    "released": "2025-05-15",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0.5
+   },
+   "2025-06": {
+    "released": "2025-07-17",
+    "actual": 1,
+    "forecast": 0.3,
+    "previous": -0.6
+   },
+   "2025-07": {
+    "released": "2025-08-15",
+    "actual": 0.6,
+    "forecast": 0.3,
+    "previous": 1
+   },
+   "2025-08": {
+    "released": "2025-09-16",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.6
+   },
+   "2025-09": {
+    "released": "2025-11-25",
+    "actual": 0,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2025-10": {
+    "released": "2025-12-16",
+    "actual": 0.2,
+    "forecast": 0.3,
+    "previous": 0
+   },
+   "2025-11": {
+    "released": "2026-01-14",
+    "actual": 0.5,
+    "forecast": 0.4,
+    "previous": 0.2
+   },
+   "2025-12": {
+    "released": "2026-02-10",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.5
+   },
+   "2026-02": {
+    "released": "2026-04-01",
+    "actual": 0.8,
+    "forecast": 0.3,
+    "previous": -0.6
+   },
+   "2026-03": {
+    "released": "2026-04-21",
+    "actual": 1.9,
+    "forecast": 1.4,
+    "previous": 0.8
+   },
+   "2026-04": {
+    "released": "2026-05-14",
+    "actual": 0.9,
+    "forecast": 0.6,
+    "previous": 1.9
+   },
+   "2026-05": {
+    "released": "2026-06-17",
+    "actual": 1,
+    "forecast": 0.5,
+    "previous": 0.9
+   },
+   "2026-06": {
+    "released": "2026-07-16",
+    "actual": -0.3,
+    "forecast": -0.1,
+    "previous": 1
+   },
+   "2026-07": {
+    "released": "2026-08-14",
+    "actual": -0.1,
+    "forecast": 0.2,
+    "previous": -0.3
+   },
+   "2026-08": {
+    "released": "2026-09-16",
+    "actual": 1.6,
+    "forecast": 0.5,
+    "previous": -0.1
+   },
+   "2026-09": {
+    "released": "2026-10-15",
+    "actual": 1.1,
+    "forecast": 0.5,
+    "previous": 1.6
+   },
+   "2026-11": {
+    "released": "2026-12-16",
+    "actual": 0,
+    "forecast": -0.1,
+    "previous": 0.6
+   }
+  },
+  "CAD": {
+   "2023-11": {
+    "released": "2024-01-19",
+    "actual": -0.4,
+    "forecast": -0.1,
+    "previous": 0.1
+   },
+   "2023-12": {
+    "released": "2024-02-22",
+    "actual": -0.6,
+    "forecast": 0.7,
+    "previous": -0.4
+   },
+   "2024-02": {
+    "released": "2024-04-24",
+    "actual": -0.4,
+    "forecast": 0,
+    "previous": 2.2
+   },
+   "2024-03": {
+    "released": "2024-05-24",
+    "actual": -0.5,
+    "forecast": 0.1,
+    "previous": -0.4
+   },
+   "2024-05": {
+    "released": "2024-07-19",
+    "actual": -1.1,
+    "forecast": -0.5,
+    "previous": 2
+   },
+   "2024-06": {
+    "released": "2024-08-23",
+    "actual": -0.4,
+    "forecast": -0.2,
+    "previous": -1.1
+   },
+   "2024-08": {
+    "released": "2024-10-25",
+    "actual": -0.9,
+    "forecast": 0.3,
+    "previous": 1.4
+   },
+   "2024-09": {
+    "released": "2024-11-22",
+    "actual": 1,
+    "forecast": 0.5,
+    "previous": -0.9
+   },
+   "2024-10": {
+    "released": "2024-12-20",
+    "actual": 0.5,
+    "forecast": 0.5,
+    "previous": 1
+   },
+   "2024-11": {
+    "released": "2025-01-23",
+    "actual": -1.2,
+    "forecast": 0.1,
+    "previous": 0.5
+   },
+   "2024-12": {
+    "released": "2025-02-21",
+    "actual": 3.3,
+    "forecast": 1.8,
+    "previous": -1.2
+   },
+   "2025-01": {
+    "released": "2025-03-21",
+    "actual": 0.2,
+    "forecast": -0.2,
+    "previous": 3.3
+   },
+   "2025-02": {
+    "released": "2025-04-25",
+    "actual": 0.2,
+    "forecast": -0.4,
+    "previous": 0.2
+   },
+   "2025-04": {
+    "released": "2025-06-20",
+    "actual": -0.3,
+    "forecast": null,
+    "previous": -0.9
+   },
+   "2025-05": {
+    "released": "2025-07-24",
+    "actual": -0.3,
+    "forecast": -0.3,
+    "previous": -0.3
+   },
+   "2025-07": {
+    "released": "2025-09-19",
+    "actual": -0.8,
+    "forecast": -0.7,
+    "previous": 1.9
+   },
+   "2025-08": {
+    "released": "2025-10-23",
+    "actual": 0.7,
+    "forecast": 1.3,
+    "previous": -0.8
+   },
+   "2025-09": {
+    "released": "2025-11-21",
+    "actual": 0,
+    "forecast": -0.5,
+    "previous": 0.7
+   },
+   "2025-10": {
+    "released": "2025-12-19",
+    "actual": -0.5,
+    "forecast": 0.2,
+    "previous": 0
+   },
+   "2025-11": {
+    "released": "2026-01-23",
+    "actual": 1.9,
+    "forecast": 1.2,
+    "previous": -0.5
+   },
+   "2026-01": {
+    "released": "2026-03-20",
+    "actual": 1.1,
+    "forecast": 1.2,
+    "previous": -0.2
+   },
+   "2026-02": {
+    "released": "2026-04-24",
+    "actual": 0.4,
+    "forecast": 0.8,
+    "previous": 1.1
+   },
+   "2026-04": {
+    "released": "2026-06-19",
+    "actual": 0,
+    "forecast": 0.7,
+    "previous": 1.3
+   },
+   "2026-05": {
+    "released": "2026-07-23",
+    "actual": 1.2,
+    "forecast": 1.4,
+    "previous": 0
+   },
+   "2026-07": {
+    "released": "2026-09-24",
+    "actual": -1,
+    "forecast": -0.5,
+    "previous": 0.6
+   },
+   "2026-08": {
+    "released": "2026-10-23",
+    "actual": 1.4,
+    "forecast": 1,
+    "previous": -1
+   },
+   "2026-10": {
+    "released": "2026-12-18",
+    "actual": -0.4,
+    "forecast": -0.9,
+    "previous": 0.9
+   }
+  }
+ },
+ "pce": {
+  "USD": {
+   "2023-12": {
+    "released": "2024-01-26",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2024-01": {
+    "released": "2024-02-29",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2024-02": {
+    "released": "2024-03-29",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.4
+   },
+   "2024-03": {
+    "released": "2024-04-26",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2024-05": {
+    "released": "2024-06-28",
+    "actual": 0.1,
+    "forecast": 0,
+    "previous": 0.2
+   },
+   "2024-06": {
+    "released": "2024-07-26",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.1
+   },
+   "2024-08": {
+    "released": "2024-09-27",
+    "actual": 0.2,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2024-09": {
+    "released": "2024-10-31",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-11": {
+    "released": "2024-12-20",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2024-12": {
+    "released": "2025-01-31",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-02": {
+    "released": "2025-03-28",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.4
+   },
+   "2025-03": {
+    "released": "2025-04-30",
+    "actual": 0.1,
+    "forecast": 0,
+    "previous": 0.3
+   },
+   "2025-05": {
+    "released": "2025-06-27",
+    "actual": 0.2,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2025-06": {
+    "released": "2025-07-31",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2025-08": {
+    "released": "2025-09-26",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2025-10": {
+    "released": "2026-01-22",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2025-11": {
+    "released": "2026-01-22",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2026-02": {
+    "released": "2026-04-09",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.3
+   },
+   "2026-03": {
+    "released": "2026-04-30",
+    "actual": 0.6,
+    "forecast": 0.7,
+    "previous": 0.3
+   },
+   "2026-05": {
+    "released": "2026-06-25",
+    "actual": 0.4,
+    "forecast": 0.5,
+    "previous": 0.4
+   },
+   "2026-06": {
+    "released": "2026-07-30",
+    "actual": -0.1,
+    "forecast": -0.1,
+    "previous": 0.4
+   },
+   "2026-08": {
+    "released": "2026-09-30",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.1
+   },
+   "2026-09": {
+    "released": "2026-10-29",
+    "actual": 0.5,
+    "forecast": 0.5,
+    "previous": 0.3
+   },
+   "2026-11": {
+    "released": "2026-12-23",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.3
+   }
+  }
+ },
+ "core_pce": {
+  "USD": {
+   "2023-12": {
+    "released": "2024-01-26",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-01": {
+    "released": "2024-02-29",
+    "actual": 0.4,
+    "forecast": 0.4,
+    "previous": 0.1
+   },
+   "2024-02": {
+    "released": "2024-03-29",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.4
+   },
+   "2024-03": {
+    "released": "2024-04-26",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2024-05": {
+    "released": "2024-06-28",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.2
+   },
+   "2024-06": {
+    "released": "2024-07-26",
+    "actual": 0.2,
+    "forecast": 0.1,
+    "previous": 0.1
+   },
+   "2024-08": {
+    "released": "2024-09-27",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2024-09": {
+    "released": "2024-10-31",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2024-11": {
+    "released": "2024-12-20",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2024-12": {
+    "released": "2025-01-31",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.1
+   },
+   "2025-02": {
+    "released": "2025-03-28",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2025-03": {
+    "released": "2025-04-30",
+    "actual": 0.1,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2025-05": {
+    "released": "2025-06-27",
+    "actual": 0.2,
+    "forecast": 0.1,
+    "previous": 0.3
+   },
+   "2025-06": {
+    "released": "2025-07-31",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.2
+   },
+   "2025-08": {
+    "released": "2025-09-26",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2025-10": {
+    "released": "2026-01-22",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2025-11": {
+    "released": "2026-01-22",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.2
+   },
+   "2026-02": {
+    "released": "2026-04-09",
+    "actual": 0.3,
+    "forecast": 0.4,
+    "previous": 0.4
+   },
+   "2026-03": {
+    "released": "2026-04-30",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2026-05": {
+    "released": "2026-06-25",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2026-06": {
+    "released": "2026-07-30",
+    "actual": 0.1,
+    "forecast": 0.2,
+    "previous": 0.3
+   },
+   "2026-08": {
+    "released": "2026-09-30",
+    "actual": 0.3,
+    "forecast": 0.3,
+    "previous": 0.1
+   },
+   "2026-09": {
+    "released": "2026-10-29",
+    "actual": 0.4,
+    "forecast": 0.3,
+    "previous": 0.3
+   },
+   "2026-11": {
+    "released": "2026-12-23",
+    "actual": 0.2,
+    "forecast": 0.2,
+    "previous": 0.3
+   }
+  }
+ }
+}

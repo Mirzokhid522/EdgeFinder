@@ -65,6 +65,11 @@ def read_calendar(currencies):
     sys.path.insert(0, str(ROOT))
     import add_releases
     add_releases.run()
+    try:
+        import tv_mom
+        tv_mom.run()
+    except Exception as exc:
+        print('TradingView MoM FAILED:', str(exc)[:200])
 
 
 def sentiment():
