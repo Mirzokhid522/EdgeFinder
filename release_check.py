@@ -66,6 +66,11 @@ def read_calendar(currencies):
     import add_releases
     add_releases.run()
     try:
+        import tv_cross
+        tv_cross.run()
+    except Exception as exc:
+        print('TradingView cross-country FAILED:', str(exc)[:200])
+    try:
         import tv_mom
         tv_mom.run()
     except Exception as exc:
