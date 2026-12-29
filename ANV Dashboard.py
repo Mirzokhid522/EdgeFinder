@@ -45,13 +45,13 @@ elif st.session_state.get("logo_error"):
 # --- Menu structure used by both the styling and the collapsible menu script below -------------------------------
 _GROUPS = ["Macroeconomics", "Economic Data", "Institutions", "2 Year Bond Yield"]
 _COLLAPSIBLE = [
-    {"parent": "economic-growth-data", "kids": ["real-gdp-growth", "manufacturing-pmi", "services-pmi", "consumer-confidence", "retail-sales", "core-retail-sales"]},
-    {"parent": "inflation-data", "kids": ["cpi-yoy", "core-cpi-yoy", "ppi-yoy", "pce-yoy", "core-pce-yoy"]},
-    {"parent": "cross-country-inflation", "kids": ["cc-cpi", "cc-core-cpi", "cc-ppi"]},
-    {"parent": "labor-market-data", "kids": ["unemployment-rate", "wage-growth", "employment-change", "initial-unemployment-claims", "nonfarm-payrolls", "adp-nonfarm-employment", "jolts"]},
-    {"parent": "interest-rate-data", "kids": ["policy-rate"]},
-    {"parent": "institutional-cot", "kids": ["cot-data-history", "cot-net-positioning", "cot-percentile-rank", "cot-legacy-net-positions", "cot-tff-net-positions"]},
-    {"parent": "retail-sentiment", "kids": ["retail-position", "retail-data-history"]},
+    {"parent": "economic-growth-data", "heading": True, "kids": ["real-gdp-growth", "manufacturing-pmi", "services-pmi", "consumer-confidence", "retail-sales", "core-retail-sales"]},
+    {"parent": "inflation-data", "heading": True, "kids": ["cpi-yoy", "core-cpi-yoy", "ppi-yoy", "pce-yoy", "core-pce-yoy"]},
+    {"parent": "cross-country-inflation", "heading": True, "kids": ["cc-cpi", "cc-core-cpi", "cc-ppi"]},
+    {"parent": "labor-market-data", "heading": True, "kids": ["unemployment-rate", "wage-growth", "employment-change", "initial-unemployment-claims", "nonfarm-payrolls", "adp-nonfarm-employment", "jolts"]},
+    {"parent": "interest-rate-data", "heading": True, "kids": ["policy-rate"]},
+    {"parent": "institutional-cot", "heading": True, "kids": ["cot-data-history", "cot-net-positioning", "cot-percentile-rank", "cot-legacy-net-positions", "cot-tff-net-positions"]},
+    {"parent": "retail-sentiment", "heading": True, "kids": ["retail-position", "retail-data-history"]},
 ]
 # every sub-page of a group gets the same indented look, so the list is built from the menu structure above
 _SUB = ",\n    ".join(f'[data-testid="stSidebarNavLink"][href$="/{k}"]' for g in _COLLAPSIBLE for k in g["kids"])
@@ -379,6 +379,16 @@ _components.html("""
       var want = !!win.__navOpen[g.parent], open = want && !win.__navRail;
       kids.forEach(function (k) { (k.closest('li') || k).style.display = open ? '' : 'none'; });
 
+      // heading-only: a click opens or closes the list and never opens the heading's own page
+      if (g.heading && !p.dataset.headingOnly) {
+        p.dataset.headingOnly = '1';
+        p.style.cursor = 'pointer';
+        p.addEventListener('click', function (e) {
+          e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+          win.__navOpen[g.parent] = !win.__navOpen[g.parent];
+          collapsibles();
+        }, true);
+      }
       var c = p.querySelector('.nav-chev');
       if (!c) {
         c = doc.createElement('span');
