@@ -302,6 +302,42 @@
     "forecast_text": "2.1%",
     "previous_text": "5%",
     "scored": false
+   },
+   {
+    "title": "House Price Index",
+    "time": "2026-12-29T14:00:00",
+    "period": "2026-10-01",
+    "actual": 441.9,
+    "forecast": 444.0,
+    "previous": 444.6,
+    "actual_text": "441.9",
+    "forecast_text": "444",
+    "previous_text": "444.6",
+    "scored": false
+   },
+   {
+    "title": "House Price Index MoM",
+    "time": "2026-12-29T14:00:00",
+    "period": "2026-10-01",
+    "actual": -0.6,
+    "forecast": -0.1,
+    "previous": 0.1,
+    "actual_text": "-0.6%",
+    "forecast_text": "-0.1%",
+    "previous_text": "0.1%",
+    "scored": false
+   },
+   {
+    "title": "House Price Index YoY",
+    "time": "2026-12-29T14:00:00",
+    "period": "2026-10-01",
+    "actual": 1.5,
+    "forecast": 1.7,
+    "previous": 2.6,
+    "actual_text": "1.5%",
+    "forecast_text": "1.7%",
+    "previous_text": "2.6%",
+    "scored": false
    }
   ],
   "Economic growth": [
@@ -729,14 +765,14 @@
   "Other indicators": [
    {
     "title": "Redbook YoY",
-    "time": "2026-12-22T16:55:00",
-    "period": "2026-12-19",
-    "actual": 11.6,
+    "time": "2026-12-29T13:55:00",
+    "period": "2026-12-26",
+    "actual": 12.1,
     "forecast": null,
-    "previous": 9.8,
-    "actual_text": "11.6%",
+    "previous": 11.6,
+    "actual_text": "12.1%",
     "forecast_text": "",
-    "previous_text": "9.8%",
+    "previous_text": "11.6%",
     "scored": false
    },
    {
@@ -1373,6 +1409,30 @@
     "actual_text": "0.2%",
     "forecast_text": "0.5%",
     "previous_text": "1.1%",
+    "scored": false
+   },
+   {
+    "title": "S&P/Case-Shiller Home Price YoY",
+    "time": "2026-12-29T14:00:00",
+    "period": "2026-10-01",
+    "actual": 2.4,
+    "forecast": 2.4,
+    "previous": 2.6,
+    "actual_text": "2.4%",
+    "forecast_text": "2.4%",
+    "previous_text": "2.6%",
+    "scored": false
+   },
+   {
+    "title": "S&P/Case-Shiller Home Price MoM",
+    "time": "2026-12-29T14:00:00",
+    "period": "2026-10-01",
+    "actual": -0.4,
+    "forecast": -0.2,
+    "previous": -0.6,
+    "actual_text": "-0.4%",
+    "forecast_text": "-0.2%",
+    "previous_text": "-0.6%",
     "scored": false
    }
   ]

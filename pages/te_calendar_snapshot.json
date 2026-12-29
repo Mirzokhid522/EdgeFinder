@@ -1,5 +1,5 @@
 {
- "read": "2026-12-29T17:00:12",
+ "read": "2026-12-29T18:27:20",
  "events": {
   "USD": {
    "Fed Bowman Speech|None": {
@@ -2511,13 +2511,13 @@
     "title": "Redbook YoY",
     "time": "2026-12-29T13:55:00",
     "country": "US",
-    "actual": null,
+    "actual": 12.1,
     "month": 12,
     "forecast": null,
     "refdate": "2026-12-26",
     "previous": 11.6,
     "texts": [
-     "",
+     "12.1%",
      "",
      "11.6%"
     ]
@@ -2526,13 +2526,13 @@
     "title": "S&P/Case-Shiller Home Price YoY",
     "time": "2026-12-29T14:00:00",
     "country": "US",
-    "actual": null,
+    "actual": 2.4,
     "month": 10,
     "forecast": 2.4,
     "refdate": "2026-10-01",
     "previous": 2.6,
     "texts": [
-     "",
+     "2.4%",
      "2.4%",
      "2.6%"
     ]
@@ -2541,60 +2541,60 @@
     "title": "House Price Index",
     "time": "2026-12-29T14:00:00",
     "country": "US",
-    "actual": null,
+    "actual": 441.9,
     "month": 10,
     "forecast": 444.0,
     "refdate": "2026-10-01",
-    "previous": 444.4,
+    "previous": 444.6,
     "texts": [
-     "",
+     "441.9",
      "444",
-     "444.4"
+     "444.6"
     ]
    },
    "House Price Index MoM|2026-10-01": {
     "title": "House Price Index MoM",
     "time": "2026-12-29T14:00:00",
     "country": "US",
-    "actual": null,
+    "actual": -0.6,
     "month": 10,
     "forecast": -0.1,
     "refdate": "2026-10-01",
-    "previous": 0.0,
+    "previous": 0.1,
     "texts": [
-     "",
+     "-0.6%",
      "-0.1%",
-     "0%"
+     "0.1%"
     ]
    },
    "House Price Index YoY|2026-10-01": {
     "title": "House Price Index YoY",
     "time": "2026-12-29T14:00:00",
     "country": "US",
-    "actual": null,
+    "actual": 1.5,
     "month": 10,
     "forecast": 1.7,
     "refdate": "2026-10-01",
-    "previous": 2.5,
+    "previous": 2.6,
     "texts": [
-     "",
+     "1.5%",
      "1.7%",
-     "2.5%"
+     "2.6%"
     ]
    },
    "S&P/Case-Shiller Home Price MoM|2026-10-01": {
     "title": "S&P/Case-Shiller Home Price MoM",
     "time": "2026-12-29T14:00:00",
     "country": "US",
-    "actual": null,
+    "actual": -0.4,
     "month": 10,
     "forecast": -0.2,
     "refdate": "2026-10-01",
-    "previous": -0.5,
+    "previous": -0.6,
     "texts": [
-     "",
+     "-0.4%",
      "-0.2%",
-     "-0.5%"
+     "-0.6%"
     ]
    },
    "Dallas Fed Services Index|2026-12-01": {
