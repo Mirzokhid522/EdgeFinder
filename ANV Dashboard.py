@@ -303,6 +303,8 @@ _components.html("""
 (function () {
   var win = window.parent, doc = win.document;
   var titles = %s, groups = %s;
+  if (win.__navObserver) { win.__navObserver.disconnect(); win.__navObserver = null; }
+  doc.querySelectorAll('.nav-toggle, .nav-chev').forEach(function (el) { el.remove(); });
   win.__navOpen = win.__navOpen || {};
   win.__navWasCur = win.__navWasCur || {};
   if (win.__navRail === undefined) {
@@ -401,7 +403,7 @@ _components.html("""
         });
         p.appendChild(c);
       }
-      c.textContent = want ? '\\u25BE' : '\\u25B8';
+      var arrow = want ? '\\u25BE' : '\\u25B8'; if (c.textContent !== arrow) c.textContent = arrow;
     });
   }
 
