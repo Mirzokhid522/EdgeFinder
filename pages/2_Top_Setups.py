@@ -400,8 +400,7 @@ def parse_cot(records):
     return out
 
 
-@st.cache_data(show_spinner=False)
-def fetch_retail():
+def _scrape_retail():
     r = requests.get(RETAIL_URL, timeout=20, headers={
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                       "Chrome/131.0.0.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"})
@@ -416,6 +415,33 @@ def fetch_retail():
             name = link[1].upper()
             out.setdefault(RETAIL_NAME.get(name, name), (float(pct[1]), fetched, "FXBankForecast"))
     return out
+
+
+RETAIL_CACHE = Path(__file__).resolve().parent / "retail_cache.json"
+RETAIL_REFRESH_SECONDS = 3600     # ask the site at most once an hour
+RETAIL_COOLDOWN_SECONDS = 900     # after a refusal (e.g. 429), wait 15 minutes
+
+
+def fetch_retail():
+    """Saved FXBankForecast readings, refreshed at most hourly. A refusal keeps the earlier readings."""
+    saved = _read_json(RETAIL_CACHE)
+    now = time.time()
+    wait = RETAIL_COOLDOWN_SECONDS if saved.get("error") else RETAIL_REFRESH_SECONDS
+    if now - saved.get("tried", 0) >= wait:
+        saved["tried"] = now          # written first, so other visitors don't request at the same time
+        _write_json(RETAIL_CACHE, saved)
+        try:
+            got = _scrape_retail()
+            if not got:
+                raise RuntimeError("no data returned")
+            saved.update(data=got, updated=now, error="")
+        except Exception as exc:
+            saved["error"] = f"{type(exc).__name__}: {str(exc)[:150]}"
+            print(f"[data] FXBankForecast retail: {saved['error']}", flush=True)
+        _write_json(RETAIL_CACHE, saved)
+    if now - saved.get("updated", 0) > 4 * 86400:
+        return {}
+    return saved.get("data", {})
 
 
 def parse_dukascopy(text, currencies=False):
@@ -1354,17 +1380,13 @@ def main():
                 ".stElementContainer:has(style){display:none}"
                 "iframe{border:0;color-scheme:dark}" + SPINNER_CSS + "</style>", unsafe_allow_html=True)
 
-    # No auto refresh: every page load starts from fresh downloads.
-    for f in (fetch_cot, fetch_retail, load_yields):
-        f.clear()
-
     problems, results = [], {}
     with dot_spinner():
         for key, label, fetch, empty in (("cot", "CFTC COT", fetch_cot, []), ("prices", "Yahoo prices", lambda: fetch_prices(tuple(tickers().items())), {}),
                                          ("retail", "FXBankForecast retail", fetch_retail, {})):
             try:
                 results[key] = fetch()
-                if not results[key]:
+                if not results[key] and key != "retail":     # retail is only a backup source
                     problems.append(f"{label}: no data returned")
                     getattr(fetch, "clear", lambda: None)()
             except Exception as exc:
