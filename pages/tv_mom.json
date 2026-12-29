@@ -3220,5 +3220,99 @@
     "previous": 0.3
    }
   }
+ },
+ "_next": {
+  "cpi": {
+   "CHF": {
+    "date": "2027-01-05T07:30:00.000Z",
+    "forecast": null
+   },
+   "AUD": {
+    "date": "2027-01-06T00:30:00.000Z",
+    "forecast": -0.4
+   },
+   "USD": {
+    "date": "2027-01-13T13:30:00.000Z",
+    "forecast": null
+   },
+   "CAD": {
+    "date": "2027-01-18T13:30:00.000Z",
+    "forecast": null
+   },
+   "EUR": {
+    "date": "2027-01-19T10:00:00.000Z",
+    "forecast": null
+   },
+   "GBP": {
+    "date": "2027-01-20T07:00:00.000Z",
+    "forecast": null
+   },
+   "JPY": {
+    "date": "2027-01-21T23:30:00.000Z",
+    "forecast": null
+   }
+  },
+  "retail": {
+   "CHF": {
+    "date": "2027-01-05T07:30:00.000Z",
+    "forecast": null
+   },
+   "EUR": {
+    "date": "2027-01-08T10:00:00.000Z",
+    "forecast": 0.2
+   },
+   "USD": {
+    "date": "2027-01-15T13:30:00.000Z",
+    "forecast": null
+   },
+   "GBP": {
+    "date": "2027-01-22T07:00:00.000Z",
+    "forecast": null
+   },
+   "CAD": {
+    "date": "2027-01-22T13:30:00.000Z",
+    "forecast": null
+   }
+  },
+  "core_cpi": {
+   "EUR": {
+    "date": "2027-01-06T10:00:00.000Z",
+    "forecast": null
+   },
+   "USD": {
+    "date": "2027-01-13T13:30:00.000Z",
+    "forecast": null
+   },
+   "CAD": {
+    "date": "2027-01-18T13:30:00.000Z",
+    "forecast": null
+   },
+   "GBP": {
+    "date": "2027-01-20T07:00:00.000Z",
+    "forecast": null
+   }
+  },
+  "core_retail": {
+   "USD": {
+    "date": "2027-01-15T13:30:00.000Z",
+    "forecast": null
+   },
+   "CAD": {
+    "date": "2027-01-22T13:30:00.000Z",
+    "forecast": null
+   }
+  },
+  "pce": {
+   "USD": {
+    "date": "2027-01-28T13:30:00.000Z",
+    "forecast": null
+   }
+  },
+  "core_pce": {
+   "USD": {
+    "date": "2027-01-28T13:30:00.000Z",
+    "forecast": null
+   }
+  }
  }
 }
