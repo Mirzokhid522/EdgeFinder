@@ -1,3 +1,4 @@
+import loading_screen
 import hide_te
 import one_chrome
 import base64
