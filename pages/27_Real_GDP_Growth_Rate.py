@@ -553,6 +553,7 @@ def scrape_page(page, slug, quarterly, need_from):
 
 def refresh_investing(countries):
     """Open ONE browser, scrape the chosen countries, save. Tries Chromium, Chrome, then Edge if blocked."""
+    return  # Investing.com removed
     if __import__("os").getenv("NO_BROWSER"):
         return
     from playwright.sync_api import sync_playwright

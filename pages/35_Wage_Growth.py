@@ -539,6 +539,7 @@ def scrape_page(page, slug, quarterly, need_from):
 
 def refresh_investing(countries):
     """Open ONE browser, scrape the chosen countries, save. Tries Chromium, Chrome, then Edge if blocked."""
+    return  # Investing.com removed
     from playwright.sync_api import sync_playwright
 
     pending = list(countries)
@@ -752,7 +753,7 @@ def view(country, rec):
         "src": [{"TradingView": "T", "TradingView symbol": "T", "Investing.com": "I", "FRED": "F", "Official": "O",
                  "RBNZ": "O"}.get(used.get(l, "").split(" (")[0], "") for l in axis],
         "country": country, "code": cfg["code"],
-        "scrape": bool(cfg["inv"]) or bool(EXTRA.get(country, (None, None, None))[2]), "labels": axis,
+        "scrape": False or bool(EXTRA.get(country, (None, None, None))[2]), "labels": axis,
         "values": [rows.get(l, [None, None])[0] for l in axis],
         "forecasts": [rows.get(l, [None, None])[1] for l in axis],
         "latest": fmt_date(rec["dates"].get("latest")), "next": fmt_date(rec["dates"].get("next")),

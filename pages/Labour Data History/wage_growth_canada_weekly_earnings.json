@@ -830,9 +830,7 @@
    "FRED": 1797418384.3345459,
    "Official": 1797418384.3345459
   },
-  "errors": {
-   "Investing.com": "TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed"
-  },
+  "errors": {},
   "dates": {
    "latest": "2026-11-26",
    "next": "2026-12-23"

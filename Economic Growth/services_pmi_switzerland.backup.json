@@ -128,7 +128,6 @@
    "TradingEconomics": 1796962535.6126735
   },
   "errors": {
-   "Investing.com": "TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed",
    "Eulerpool API": "RuntimeError: https://api.eulerpool.com/v1/macro/switzerland/services-pmi -> 404; https://api.eulerpool.com/v1/macro/switzerland/services_pmi -> 404; https://api.eulerpool.com/v1/macro/CH/services-pmi -> 404; https://api.eulerpool.com/v1/macro/CH/services_pmi -> 404; https://api.eulerpool.com/api/1/",
    "Eulerpool": "HTTPError: 403 Client Error: Forbidden for url: https://eulerpool.com/macro/switzerland/services-pmi"
   },

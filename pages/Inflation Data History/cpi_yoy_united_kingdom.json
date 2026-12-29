@@ -2356,8 +2356,7 @@
    "investing_at": "2026-12-19T13:06"
   },
   "errors": {
-   "FRED": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPALTT01GBM659N&cosd=2018-12-01",
-   "Investing.com": "history only loaded back to Feb 2021; click refresh to try again"
+   "FRED": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPALTT01GBM659N&cosd=2018-12-01"
   },
   "dates": {
    "latest": "2026-12-16",

@@ -396,6 +396,7 @@ def scrape_page(page, cfg, need_from):
 
 def refresh_investing(country):
     """Open ONE browser for this country, scrape Investing.com, save. Tries Chromium, Chrome, then Edge if blocked."""
+    return  # Investing.com removed
     from playwright.sync_api import sync_playwright
 
     cfg, rec = COUNTRIES[country], load(country)

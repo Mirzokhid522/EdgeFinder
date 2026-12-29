@@ -309,9 +309,7 @@
    "tv": 1797673948.8374057,
    "te_at": "2026-12-16T09:11"
   },
-  "errors": {
-   "Investing.com": "Error: Page.reload: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
-  },
+  "errors": {},
   "dates": {
    "latest": "2026-11-22",
    "next": null,

@@ -496,6 +496,7 @@ def scrape_page(page, cfg, need_from):
 def refresh_investing(countries):
     """The round arrow. Canada / Australia download their official file; the others open ONE browser for
     Investing.com (Chromium, Chrome, then Edge if blocked), save."""
+    return  # Investing.com removed
     official = [c for c in countries if COUNTRIES[c].get("official")]
     for country in official:
         refresh_official(country)
