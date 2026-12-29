@@ -16,6 +16,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # Install Python dependencies first to make rebuilds more efficient.
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
+RUN pip uninstall -y websocket && pip install --no-cache-dir --force-reinstall --no-deps websocket-client
 
 # Copy the application source.
 COPY . .

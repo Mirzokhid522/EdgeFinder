@@ -8,5 +8,5 @@ pillow
 playwright
 selenium
 streamlit_autorefresh
-websocket
 yfinance
+websocket-client
