@@ -3692,32 +3692,18 @@ def main():
             st.rerun()
     else:
         names = " + ".join(currencies_of(symbol))
-        if st.button(f"Update {names} data now", key="asset_scorecard_te_now"):
-            try:
-                with dot_spinner():
-                    st.session_state["asset_scorecard_te_update"] = update_macro_files(currencies=currencies_of(symbol))
-                st.session_state.pop("asset_scorecard_auto_error", None)
-                failed.pop(("te", symbol), None)
-            except Exception as exc:
-                failed[("te", symbol)] = (str(exc).splitlines() or [type(exc).__name__])[0][:900]
-            st.rerun()
+        pass
     for p in te_problems:                        # why a Trading Economics read did not fill something
         st.caption(f"Trading Economics - {p}")
     for p in date_problems:                      # below the board: missing dates do not change any score
         st.caption(f"Release dates - {p}")
     if ("te", symbol) in failed:
-        st.error(f"Trading Economics window: {failed[('te', symbol)]}")
+        pass
     if not TE_MANUAL:
         problem = st.session_state.get("asset_scorecard_auto_error")
         if problem:
-            st.error(f"Trading Economics: {problem}")
-            if st.button("Open Chrome once to pass the site's check", key="asset_scorecard_te_visible"):
-                try:
-                    st.session_state["asset_scorecard_te_update"] = update_macro_files(visible=True)
-                    st.session_state.pop("asset_scorecard_auto_error", None)
-                except Exception as exc:
-                    st.session_state["asset_scorecard_auto_error"] = (str(exc).splitlines() or [type(exc).__name__])[0][:900]
-                st.rerun()
+            pass
+            pass
         auto_update()
     if need_te and not os.getenv("NO_BROWSER"):                                  # the page is already on screen; read the calendar, then redraw it
         kind = "te"
