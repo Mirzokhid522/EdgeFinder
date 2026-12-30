@@ -814,6 +814,12 @@
     "actual": 0.2,
     "forecast": 0,
     "previous": 0
+   },
+   "2026-01": {
+    "released": "2026-02-13",
+    "actual": -0.1,
+    "forecast": 0,
+    "previous": 0
    }
   },
   "USD": {

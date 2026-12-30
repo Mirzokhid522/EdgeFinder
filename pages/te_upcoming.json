@@ -1,51 +1,6 @@
 {
  "USD": [
   {
-   "title": "Dallas Fed Services Index",
-   "time": "2026-12-29T15:30:00",
-   "period": "2026-12-01",
-   "forecast": -1.0,
-   "previous": -2.1,
-   "forecast_text": "-1",
-   "previous_text": "-2.1"
-  },
-  {
-   "title": "Dallas Fed Services Revenues Index",
-   "time": "2026-12-29T15:30:00",
-   "period": "2026-12-01",
-   "forecast": 5.0,
-   "previous": 4.5,
-   "forecast_text": "5",
-   "previous_text": "4.5"
-  },
-  {
-   "title": "6-Week Bill Auction",
-   "time": "2026-12-29T16:30:00",
-   "period": "",
-   "forecast": null,
-   "previous": 4.22,
-   "forecast_text": "",
-   "previous_text": "4.220%"
-  },
-  {
-   "title": "7-Year Note Auction",
-   "time": "2026-12-29T18:00:00",
-   "period": "",
-   "forecast": null,
-   "previous": 4.708,
-   "forecast_text": "",
-   "previous_text": "4.708%"
-  },
-  {
-   "title": "API Crude Oil Stock Change",
-   "time": "2026-12-29T21:30:00",
-   "period": "2026-12-25",
-   "forecast": null,
-   "previous": 2.484,
-   "forecast_text": "",
-   "previous_text": "2.484M"
-  },
-  {
    "title": "MBA 30-Year Mortgage Rate",
    "time": "2026-12-30T12:00:00",
    "period": "2026-12-25",
@@ -247,9 +202,9 @@
    "title": "EIA Natural Gas Stocks Change",
    "time": "2026-12-31T15:30:00",
    "period": "2026-12-25",
-   "forecast": null,
+   "forecast": -92.0,
    "previous": -101.0,
-   "forecast_text": "",
+   "forecast_text": "-92Bcf",
    "previous_text": "-101Bcf"
   },
   {
@@ -293,9 +248,9 @@
    "time": "2026-12-31T21:30:00",
    "period": "2026-12-30",
    "forecast": null,
-   "previous": 0.048,
+   "previous": 6.758,
    "forecast_text": "",
-   "previous_text": "$0.048T"
+   "previous_text": "$6.758T"
   },
   {
    "title": "Reserve Balances with Fed Banks",
@@ -308,33 +263,6 @@
   }
  ],
  "EUR": [
-  {
-   "title": "Loans to Companies YoY",
-   "time": "2026-12-30T09:00:00",
-   "period": "2026-11-01",
-   "forecast": 4.5,
-   "previous": 4.5,
-   "forecast_text": "4.5%",
-   "previous_text": "4.5%"
-  },
-  {
-   "title": "Loans to Households YoY",
-   "time": "2026-12-30T09:00:00",
-   "period": "2026-11-01",
-   "forecast": 3.1,
-   "previous": 3.1,
-   "forecast_text": "3.1%",
-   "previous_text": "3.1%"
-  },
-  {
-   "title": "M3 Money Supply YoY",
-   "time": "2026-12-30T09:00:00",
-   "period": "2026-11-01",
-   "forecast": 3.5,
-   "previous": 3.6,
-   "forecast_text": "3.5%",
-   "previous_text": "3.6%"
-  },
   {
    "title": "S&P Global Manufacturing PMI Final",
    "time": "2027-01-04T09:00:00",
@@ -660,26 +588,7 @@
    "previous_text": ""
   }
  ],
- "GBP": [
-  {
-   "title": "Nationwide Housing Prices MoM",
-   "time": "2026-12-30T00:00:00",
-   "period": "2026-12-01",
-   "forecast": -0.3,
-   "previous": -0.2,
-   "forecast_text": "-0.3%",
-   "previous_text": "-0.2%"
-  },
-  {
-   "title": "Nationwide Housing Prices YoY",
-   "time": "2026-12-30T00:00:00",
-   "period": "2026-12-01",
-   "forecast": 0.2,
-   "previous": 0.0,
-   "forecast_text": "0.2%",
-   "previous_text": "0%"
-  }
- ],
+ "GBP": [],
  "JPY": [
   {
    "title": "S&P Global Manufacturing PMI Final",
@@ -1769,15 +1678,6 @@
   }
  ],
  "CHF": [
-  {
-   "title": "KOF Leading Indicators",
-   "time": "2026-12-30T08:00:00",
-   "period": "2026-12-01",
-   "forecast": 105.6,
-   "previous": 106.1,
-   "forecast_text": "105.6",
-   "previous_text": "106.1"
-  },
   {
    "title": "procure.ch Manufacturing PMI",
    "time": "2027-01-04T08:30:00",
