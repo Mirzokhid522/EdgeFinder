@@ -13,7 +13,7 @@ SERIES = {
     "gdp_qoq": r"^GDP Growth Rate QoQ( (Adv|Prel|Flash|Final|2nd Est\.?|3rd Est\.?))?$",
     "unemployment": r"^Unemployment Rate$",
     "retail_yoy": r"^Retail Sales YoY( (Prel|Flash|Final))?$",
-    "interest_rate": r"Interest Rate Decision$",
+    "interest_rate": r"(Interest Rate Decision|^Interest Rate)$",
 }
 
 
@@ -33,7 +33,7 @@ def run(days=1830):
     now = datetime.now(timezone.utc)
     start, events = now - timedelta(days=days), []
     while start < now:
-        stop = min(start + timedelta(days=90), now)
+        stop = min(start + timedelta(days=30), now)
         r = requests.get("https://economic-calendar.tradingview.com/events",
                          params={"from": start.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                                  "to": stop.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
