@@ -1,4 +1,4 @@
-﻿"""Reads MacroMicro's US rate hike/cut chart in a visible browser and plots it on Economic Surprise.
+"""Reads MacroMicro's US rate hike/cut chart in a visible browser and plots it on Economic Surprise.
 Run from the EdgeFinder-pc folder:  python mm_odds.py"""
 import json, subprocess, sys, time
 from datetime import datetime, timezone
@@ -6,6 +6,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 URL = "https://en.macromicro.me/charts/155995/us-predictionmarket-probability-of-rate-hike-cut"
+CHARTS = {"USD": URL, "AUD": "https://en.macromicro.me/charts/155790/australia-next-rate-move-probability-prediction-marketimplied-forecast"}
 PAGE = Path("pages/7_Economic_Surprise.py")
 OUT = Path("macromicro_odds.json")
 READ = """() => (window.Highcharts?.charts || []).filter(Boolean).flatMap(c => c.series)
@@ -15,7 +16,7 @@ READ = """() => (window.Highcharts?.charts || []).filter(Boolean).flatMap(c => c
    .map(([x, y]) => [typeof x === 'string' ? Date.parse(x) : x, y === null ? null : Number(y)])}))"""
 
 
-def fetch():
+def fetch(url):
     sides = {"hike": {}, "cut": {}}
 
     def collect(found):
@@ -29,9 +30,9 @@ def fetch():
         ctx = p.chromium.launch_persistent_context(str(Path.cwd().parent / "macromicro_profile"),
                                                    channel="msedge", headless=False, no_viewport=True)
         tab = ctx.pages[0] if ctx.pages else ctx.new_page()
-        tab.goto(URL, wait_until="domcontentloaded", timeout=90000)
-        print("Waiting up to 5 minutes. Complete any verification or sign-in in the browser.", flush=True)
-        end = time.time() + 300
+        tab.goto(url, wait_until="domcontentloaded", timeout=90000)
+        print("Waiting up to 15 minutes. Complete any verification or sign-in in the browser.", flush=True)
+        end = time.time() + 900
         found = []
         while time.time() < end and not found:
             time.sleep(3)
@@ -40,11 +41,11 @@ def fetch():
             except Exception:
                 pass                    # the page is reloading after verification
         if found:
-            time.sleep(5)
+            time.sleep(20)
             for label in ("1y", "2y", "All"):       # each range can load more detail
                 try:
-                    tab.get_by_text(label, exact=True).first.click(timeout=5000)
-                    time.sleep(4)
+                    tab.get_by_text(label, exact=True).first.click(timeout=30000)
+                    time.sleep(10)
                     print("Clicked", label)
                 except Exception:
                     print("Could not click", label)
@@ -101,12 +102,25 @@ if not PAGE.exists():
     sys.exit("Run this from the EdgeFinder-pc folder.")
 if git("pull", "--rebase", "--autostash"):
     sys.exit("git pull failed, nothing changed.")
-rows = fetch()
-if not rows:
-    sys.exit("No chart data read, so nothing changed. Send me a screenshot of what the browser showed.")
-print(f"{len(rows)} days, {rows[0][0]} to {rows[-1][0]}: hike {rows[-1][1]}%, cut {rows[-1][2]}%")
+data = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+got = 0
+for ccy, url in CHARTS.items():
+    print(f"\n{ccy}: opening the chart", flush=True)
+    try:
+        rows = fetch(url)
+    except Exception as exc:
+        print(ccy, "FAILED:", exc)
+        continue
+    if rows:
+        data[ccy] = rows
+        got += 1
+        print(f"{ccy} OK: {len(rows)} days, hike {rows[-1][1]}%, cut {rows[-1][2]}%")
+    else:
+        print(ccy, "no chart data read")
+if not got:
+    sys.exit("No chart data read. Send me a screenshot of what the browser showed.")
 page = patched(PAGE.read_text(encoding="utf-8"))
-OUT.write_text(json.dumps({"USD": rows}), encoding="utf-8")
+OUT.write_text(json.dumps(data), encoding="utf-8")
 PAGE.write_text(page, encoding="utf-8")
 files = [str(PAGE), str(OUT), Path(__file__).name]
 git("add", "--", *files)

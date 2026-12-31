@@ -104,8 +104,8 @@ function pairs(){
   $('pairs').innerHTML=list.map(x=>`<tr data-c="${x.other}" class="${x.v>0?'pos':x.v<0?'neg':'zero'}${x.other==cur?' sel':''}"><td>${x.p}</td><td>${x.v}</td></tr>`).join('')}
 const ODDS=__ODDS__;
 function odds(){
-  const rows=ODDS.USD||[],W=1100,H=300,L=34,T=8,B=26;
-  $('oddsTitle').textContent='US probability of next move: rate hike / cut (MacroMicro)';
+  const who=ODDS[cur]?cur:'USD',rows=ODDS[who]||[],W=1100,H=300,L=34,T=8,B=26;
+  $('oddsTitle').textContent=who+' probability of next move: rate hike / cut (MacroMicro)';
   if(!rows.length){$('odds').textContent='No data yet';return}
   const a=at(rows[0][0]),span=Math.max(DAY,at(rows[rows.length-1][0])-a);
   const x=r=>L+(W-L-8)*(at(r[0])-a)/span,y=v=>T+(H-T-B)*(100-v)/100,last=rows[rows.length-1];
