@@ -1,16 +1,16 @@
 {
  "next_index": 0,
- "last_run_at": "2026-12-24T05:44:54",
+ "last_run_at": "2026-12-31T08:19:32",
  "last_currency": "CHF",
  "last_status": {
-  "USD": "NOT UPDATED: no price/table within 15s",
-  "EUR": "NOT UPDATED: no price/table within 15s",
-  "GBP": "NOT UPDATED: no price/table within 15s",
-  "JPY": "NOT UPDATED: no price/table within 15s",
-  "AUD": "NOT UPDATED: no price/table within 15s",
-  "NZD": "NOT UPDATED: no price/table within 15s",
-  "CAD": "NOT UPDATED: no price/table within 15s",
-  "CHF": "NOT UPDATED: no price/table within 15s"
+  "USD": "intraday (15s): price=4.8810, new_days=+5, today_updated=True, latest=2026-12-31",
+  "EUR": "intraday (15s): price=3.0680, new_days=+5, today_updated=True, latest=2026-12-31",
+  "GBP": "intraday (15s): price=4.6601, new_days=+5, today_updated=True, latest=2026-12-31",
+  "JPY": "intraday (15s): price=1.9180, new_days=+5, today_updated=True, latest=2026-12-31",
+  "AUD": "intraday (15s): price=4.6260, new_days=+4, today_updated=True, latest=2026-12-31",
+  "NZD": "EOD close (15s): price=3.9080, new_days=+4, today_updated=True, latest=2026-12-31",
+  "CAD": "intraday (15s): price=3.2420, new_days=+4, today_updated=True, latest=2026-12-31",
+  "CHF": "intraday (15s): price=0.2840, new_days=+4, today_updated=True, latest=2026-12-31"
  },
- "last_duration_sec": 450
+ "last_duration_sec": 415
 }
