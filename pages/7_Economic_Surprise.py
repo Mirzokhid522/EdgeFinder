@@ -46,12 +46,21 @@ select{color-scheme:dark;background:#222227;color:#e5e7eb;border:1px solid #3434
 #chart{position:relative;width:100%;height:330px;background:#101010}
 #tip{position:absolute;display:none;background:#141418;border:1px solid #2f2f38;border-radius:4px;padding:8px 10px;font-size:12px;pointer-events:none;line-height:1.55}
 #chart svg{display:block}#chart svg text{fill:#d3d1d7;font-size:12px}
+.gc{width:100%;max-width:170px;text-align:center;border:1px solid #262a31;border-radius:6px;overflow:hidden;padding-bottom:6px}
+.gl{padding:4px 0}
+.band{font-size:12.5px;font-weight:700;color:#fff;padding:3px 0;margin-bottom:6px}
+#gauges .gc svg{width:92%}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px;margin-top:18px}
+.hcard{border:1px solid #262a31;border-radius:8px;padding:10px 10px 4px}
+.hcard h3{font-size:13px;font-weight:600;text-align:center;color:#d1d5db;margin-bottom:6px}
+.hcard svg{width:100%;display:block}.hcard svg text{fill:#9ca3af;font-size:10px}
 </style></head><body><div id="page">
 <div class="bar">
 <div><h2>Economic Surprise - Latest</h2><div class="sub">Citi Economic Surprise Index via Yardeni. Above zero: data is beating forecasts</div></div>
 <div class="meta"><b>Latest Reading</b>__LOADED__</div>
 </div>
 <div class="top"><div id="gauges"></div><table id="tbl"></table></div>
+<div class="hgrid" id="bars"></div>
 <div class="hist"><div><h2>Economic Surprise - History</h2><div class="legend" id="legend"></div></div>
 <select id="range"><option value="30">Last 1 month</option><option value="182" selected>Last 6 months</option><option value="365">Last 1 year</option><option value="730">Last 2 years</option></select></div>
 <div id="chart"><svg id="svg"></svg><div id="tip"></div></div>
@@ -85,7 +94,7 @@ function gauge(r){
    <circle cx="${cx}" cy="${cy}" r="14" fill="#4a86ee"/>
    <text x="${cx}" y="197" font-size="28" font-weight="700" fill="#111" text-anchor="middle">${signed(r.value)}</text></svg>`;
   const tip=`${r.ccy}\nScore: ${signed(r.value)}\n${r.date}`;
-  return `<div class="gc" data-tip="${tip}"><div class="gl">${r.ccy}</div>${o}<div class="gl">${G.zones[zoneV(r.value)][0]}</div></div>`;
+  return `<div class="gc" data-tip="${tip}"><div class="gl">${r.ccy}</div><div class="band ${r.value>0?"blue":r.value<0?"red":"grey"}">${G.zones[zoneV(r.value)][0]}</div>${o}</div>`;
 }
 const order=['USD','EUR','GBP','JPY','AUD','CAD','CHF'],byc=Object.fromEntries(D.rows.map(r=>[r.ccy,r]));
 $('gauges').innerHTML=order.filter(c=>byc[c]).map(c=>gauge(byc[c])).join('');
@@ -140,6 +149,25 @@ $('chart').onmousemove=e=>{const px=e.clientX-$('chart').getBoundingClientRect()
 $('chart').onmouseleave=()=>{$('tip').style.display='none';const vl=$('vl');if(vl)vl.style.display='none'};
 $('legend').innerHTML=D.rows.map(r=>`<span><i style="background:${D.colors[r.ccy]}"></i>${r.ccy}</span>`).join('');
 $('range').onchange=draw;
+// score history: one bar chart per currency, one column per day (last reading carried forward)
+function bars(){
+  const W=360,H=200,L=28,T=4,B=34,ms=864e5,at=s=>Date.parse(s+'T00:00:00Z');
+  const end=at(D.days[D.days.length-1]),start=Math.max(at(D.days[0]),end-89*ms);
+  const slots=Math.max(30,Math.round((end-start)/ms)+1),first=end-(slots-1)*ms;
+  const y=v=>T+(H-T-B)*(100-Math.max(-100,Math.min(100,v)))/200,w=(W-L)/slots;
+  const zones=[[100,50,'#3f48cc'],[50,25,'#363d9e'],[-25,-50,'#a84a4f'],[-50,-100,'#e55d5d']];
+  $('bars').innerHTML=order.filter(c=>byc[c]).map(c=>{
+    let s=zones.map(z=>`<rect x="${L}" y="${y(z[0])}" width="${W-L}" height="${y(z[1])-y(z[0])}" fill="${z[2]}"/>`).join(''),last=null;
+    for(let i=0;i<slots;i++){
+      const iso=new Date(first+i*ms).toISOString().slice(0,10),k=D.days.indexOf(iso);
+      if(k>=0&&D.series[c][k]!=null)last=D.series[c][k];
+      if(last!=null&&at(iso)>=start)s+=`<rect x="${L+i*w}" y="${Math.min(y(0),y(last))}" width="${w+.3}" height="${Math.abs(y(last)-y(0))}" fill="#d4d4d8" fill-opacity=".92"><title>${lab(iso)}: ${signed(last)}</title></rect>`;
+      if((slots-1-i)%5==0)s+=`<text transform="translate(${L+i*w+w/2},${H-B+12}) rotate(-35)" text-anchor="end">${lab(iso)}</text>`;
+    }
+    [100,50,0,-50,-100].forEach(v=>s+=`<text x="${L-5}" y="${y(v)+3}" text-anchor="end">${v}</text>`);
+    s+=`<line x1="${L}" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="#777"/>`;
+    return `<div class="hcard"><h3>${c} score history</h3><svg viewBox="0 0 ${W} ${H}">${s}</svg></div>`}).join('')}
+bars();
 // the frame grows to fit the page, so nothing scrolls inside it
 const fit=()=>{const f=window.frameElement;if(!f)return;const h=($('page').offsetHeight+4)+'px';f.style.height=h;
   if(f.parentElement){f.parentElement.style.height=h;f.parentElement.style.flex='0 0 auto'}};
