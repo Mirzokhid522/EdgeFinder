@@ -1,5 +1,5 @@
 {
- "read": "2026-12-31T11:50:57",
+ "read": "2026-12-31T16:41:23",
  "events": {
   "USD": {
    "Fed Bowman Speech|None": {
@@ -2931,43 +2931,43 @@
     "title": "Initial Jobless Claims",
     "time": "2026-12-31T13:30:00",
     "country": "US",
-    "actual": null,
+    "actual": 188.0,
     "month": 12,
     "forecast": 185.0,
     "refdate": "2026-12-26",
-    "previous": 181.0,
+    "previous": 182.0,
     "texts": [
-     "",
+     "188K",
      "185K",
-     "181K"
+     "182K"
     ]
    },
    "Continuing Jobless Claims|2026-12-19": {
     "title": "Continuing Jobless Claims",
     "time": "2026-12-31T13:30:00",
     "country": "US",
-    "actual": null,
+    "actual": 1637.0,
     "month": 12,
     "forecast": 1658.0,
     "refdate": "2026-12-19",
-    "previous": 1652.0,
+    "previous": 1638.0,
     "texts": [
-     "",
+     "1637K",
      "1658.0K",
-     "1652K"
+     "1638K"
     ]
    },
    "Jobless Claims 4-week Average|2026-12-26": {
     "title": "Jobless Claims 4-week Average",
     "time": "2026-12-31T13:30:00",
     "country": "US",
-    "actual": null,
+    "actual": 186.25,
     "month": 12,
     "forecast": 186.0,
     "refdate": "2026-12-26",
     "previous": 184.5,
     "texts": [
-     "",
+     "186.25K",
      "186.0K",
      "184.5K"
     ]
