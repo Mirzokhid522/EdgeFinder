@@ -6,7 +6,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 URL = "https://en.macromicro.me/charts/155995/us-predictionmarket-probability-of-rate-hike-cut"
-CHARTS = {"USD": URL, "AUD": "https://en.macromicro.me/charts/155790/australia-next-rate-move-probability-prediction-marketimplied-forecast"}
+CHARTS = {'USD': 'https://en.macromicro.me/charts/155995/us-predictionmarket-probability-of-rate-hike-cut', 'AUD': 'https://en.macromicro.me/charts/155790/australia-next-rate-move-probability-prediction-marketimplied-forecast', 'JPY': 'https://en.macromicro.me/charts/155798/japan-next-rate-move-probability-prediction-marketimplied-forecast', 'CAD': 'https://en.macromicro.me/charts/155793/canada-next-rate-move-probability-prediction-marketimplied-forecast', 'EUR': 'https://en.macromicro.me/collections/43/eu-market-relative/155796/eurozone-next-rate-move-probability-prediction-marketimplied-forecast', 'GBP': 'https://en.macromicro.me/collections/6509/uk-market-relative/155803/uk-next-rate-move-probability-prediction-marketimplied-forecast'}
 PAGE = Path("pages/7_Economic_Surprise.py")
 OUT = Path("macromicro_odds.json")
 READ = """() => (window.Highcharts?.charts || []).filter(Boolean).flatMap(c => c.series)
@@ -32,6 +32,7 @@ def fetch(url):
         tab = ctx.pages[0] if ctx.pages else ctx.new_page()
         tab.goto(url, wait_until="domcontentloaded", timeout=90000)
         print("Waiting up to 15 minutes. Complete any verification or sign-in in the browser.", flush=True)
+        input("Verify in Edge. When the chart shows, press Enter here: ")
         end = time.time() + 900
         found = []
         while time.time() < end and not found:
@@ -104,7 +105,7 @@ if git("pull", "--rebase", "--autostash"):
     sys.exit("git pull failed, nothing changed.")
 data = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
 got = 0
-for ccy, url in CHARTS.items():
+for ccy, url in [(c, u) for c, u in CHARTS.items() if not sys.argv[1:] or c in sys.argv[1:]]:
     print(f"\n{ccy}: opening the chart", flush=True)
     try:
         rows = fetch(url)
@@ -112,7 +113,7 @@ for ccy, url in CHARTS.items():
         print(ccy, "FAILED:", exc)
         continue
     if rows:
-        data[ccy] = rows
+        data[ccy] = sorted({r[0]: r for r in data.get(ccy, []) + rows}.values())
         got += 1
         print(f"{ccy} OK: {len(rows)} days, hike {rows[-1][1]}%, cut {rows[-1][2]}%")
     else:
