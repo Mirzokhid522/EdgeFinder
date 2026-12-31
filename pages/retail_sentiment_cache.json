@@ -294,5 +294,378 @@
         "signal_tone": "bullish"
       }
     ]
+  },
+  "Dukascopy": {
+    "status": "Success",
+    "method": "PC",
+    "source_name": "Dukascopy",
+    "source_url": "dukascopy.com sentiment",
+    "loaded_at": 1798729781.935538,
+    "stale": false,
+    "items": [
+      {
+        "instrument": "AUD/CAD",
+        "symbol": "AUDCAD",
+        "name": "AUD/CAD",
+        "category": "Major Currency Pairs",
+        "long_pct": 72.95,
+        "short_pct": 27.05,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "AUD/CHF",
+        "symbol": "AUDCHF",
+        "name": "AUD/CHF",
+        "category": "Major Currency Pairs",
+        "long_pct": 70.19,
+        "short_pct": 29.81,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "AUD/JPY",
+        "symbol": "AUDJPY",
+        "name": "AUD/JPY",
+        "category": "Major Currency Pairs",
+        "long_pct": 56.8,
+        "short_pct": 43.2,
+        "signal": "NEUTRAL",
+        "signal_label": "Neutral",
+        "signal_tone": "neutral"
+      },
+      {
+        "instrument": "AUD/NZD",
+        "symbol": "AUDNZD",
+        "name": "AUD/NZD",
+        "category": "Major Currency Pairs",
+        "long_pct": 57.5,
+        "short_pct": 42.5,
+        "signal": "NEUTRAL",
+        "signal_label": "Neutral",
+        "signal_tone": "neutral"
+      },
+      {
+        "instrument": "AUD/USD",
+        "symbol": "AUDUSD",
+        "name": "AUD/USD",
+        "category": "Major Currency Pairs",
+        "long_pct": 73.15,
+        "short_pct": 26.85,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "CAD/CHF",
+        "symbol": "CADCHF",
+        "name": "CAD/CHF",
+        "category": "Major Currency Pairs",
+        "long_pct": 48.98,
+        "short_pct": 51.02,
+        "signal": "NEUTRAL",
+        "signal_label": "Neutral",
+        "signal_tone": "neutral"
+      },
+      {
+        "instrument": "CAD/JPY",
+        "symbol": "CADJPY",
+        "name": "CAD/JPY",
+        "category": "Major Currency Pairs",
+        "long_pct": 69.51,
+        "short_pct": 30.49,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "CHF/JPY",
+        "symbol": "CHFJPY",
+        "name": "CHF/JPY",
+        "category": "Major Currency Pairs",
+        "long_pct": 26.69,
+        "short_pct": 73.31,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "EUR/AUD",
+        "symbol": "EURAUD",
+        "name": "EUR/AUD",
+        "category": "Major Currency Pairs",
+        "long_pct": 29.26,
+        "short_pct": 70.74,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "EUR/CAD",
+        "symbol": "EURCAD",
+        "name": "EUR/CAD",
+        "category": "Major Currency Pairs",
+        "long_pct": 70.77,
+        "short_pct": 29.23,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "EUR/CHF",
+        "symbol": "EURCHF",
+        "name": "EUR/CHF",
+        "category": "Major Currency Pairs",
+        "long_pct": 72.09,
+        "short_pct": 27.91,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "EUR/GBP",
+        "symbol": "EURGBP",
+        "name": "EUR/GBP",
+        "category": "Major Currency Pairs",
+        "long_pct": 74.03,
+        "short_pct": 25.97,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "EUR/JPY",
+        "symbol": "EURJPY",
+        "name": "EUR/JPY",
+        "category": "Major Currency Pairs",
+        "long_pct": 70.49,
+        "short_pct": 29.51,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "EUR/NZD",
+        "symbol": "EURNZD",
+        "name": "EUR/NZD",
+        "category": "Major Currency Pairs",
+        "long_pct": 71.6,
+        "short_pct": 28.4,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "EUR/USD",
+        "symbol": "EURUSD",
+        "name": "EUR/USD",
+        "category": "Major Currency Pairs",
+        "long_pct": 63.18,
+        "short_pct": 36.82,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "GBP/AUD",
+        "symbol": "GBPAUD",
+        "name": "GBP/AUD",
+        "category": "Major Currency Pairs",
+        "long_pct": 48.26,
+        "short_pct": 51.74,
+        "signal": "NEUTRAL",
+        "signal_label": "Neutral",
+        "signal_tone": "neutral"
+      },
+      {
+        "instrument": "GBP/CAD",
+        "symbol": "GBPCAD",
+        "name": "GBP/CAD",
+        "category": "Major Currency Pairs",
+        "long_pct": 74.73,
+        "short_pct": 25.27,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "GBP/CHF",
+        "symbol": "GBPCHF",
+        "name": "GBP/CHF",
+        "category": "Major Currency Pairs",
+        "long_pct": 70.78,
+        "short_pct": 29.22,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "GBP/JPY",
+        "symbol": "GBPJPY",
+        "name": "GBP/JPY",
+        "category": "Major Currency Pairs",
+        "long_pct": 74.87,
+        "short_pct": 25.13,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "GBP/NZD",
+        "symbol": "GBPNZD",
+        "name": "GBP/NZD",
+        "category": "Major Currency Pairs",
+        "long_pct": 55.23,
+        "short_pct": 44.77,
+        "signal": "NEUTRAL",
+        "signal_label": "Neutral",
+        "signal_tone": "neutral"
+      },
+      {
+        "instrument": "GBP/USD",
+        "symbol": "GBPUSD",
+        "name": "GBP/USD",
+        "category": "Major Currency Pairs",
+        "long_pct": 39.16,
+        "short_pct": 60.84,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "GOLD",
+        "symbol": "GOLD",
+        "name": "GOLD",
+        "category": "Metals",
+        "long_pct": 68.44,
+        "short_pct": 31.56,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "NZD/CAD",
+        "symbol": "NZDCAD",
+        "name": "NZD/CAD",
+        "category": "Major Currency Pairs",
+        "long_pct": 73.22,
+        "short_pct": 26.78,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "NZD/CHF",
+        "symbol": "NZDCHF",
+        "name": "NZD/CHF",
+        "category": "Major Currency Pairs",
+        "long_pct": 25.57,
+        "short_pct": 74.43,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "NZD/JPY",
+        "symbol": "NZDJPY",
+        "name": "NZD/JPY",
+        "category": "Major Currency Pairs",
+        "long_pct": 71.85,
+        "short_pct": 28.15,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "NZD/USD",
+        "symbol": "NZDUSD",
+        "name": "NZD/USD",
+        "category": "Major Currency Pairs",
+        "long_pct": 72.99,
+        "short_pct": 27.01,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "SILVER",
+        "symbol": "SILVER",
+        "name": "SILVER",
+        "category": "Metals",
+        "long_pct": 71.88,
+        "short_pct": 28.12,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "USD/CAD",
+        "symbol": "USDCAD",
+        "name": "USD/CAD",
+        "category": "Major Currency Pairs",
+        "long_pct": 25.85,
+        "short_pct": 74.15,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "USD/CHF",
+        "symbol": "USDCHF",
+        "name": "USD/CHF",
+        "category": "Major Currency Pairs",
+        "long_pct": 74.55,
+        "short_pct": 25.45,
+        "signal": "BEARISH",
+        "signal_label": "Contrarian Short",
+        "signal_tone": "bearish"
+      },
+      {
+        "instrument": "USD/JPY",
+        "symbol": "USDJPY",
+        "name": "USD/JPY",
+        "category": "Major Currency Pairs",
+        "long_pct": 29.85,
+        "short_pct": 70.15,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "USD/MXN",
+        "symbol": "USDMXN",
+        "name": "USD/MXN",
+        "category": "Exotic Pairs",
+        "long_pct": 30.72,
+        "short_pct": 69.28,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "USD/TRY",
+        "symbol": "USDTRY",
+        "name": "USD/TRY",
+        "category": "Exotic Pairs",
+        "long_pct": 25.76,
+        "short_pct": 74.24,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      },
+      {
+        "instrument": "USD/ZAR",
+        "symbol": "USDZAR",
+        "name": "USD/ZAR",
+        "category": "Exotic Pairs",
+        "long_pct": 29.02,
+        "short_pct": 70.98,
+        "signal": "BULLISH",
+        "signal_label": "Contrarian Long",
+        "signal_tone": "bullish"
+      }
+    ]
   }
 }

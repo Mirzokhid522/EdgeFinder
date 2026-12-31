@@ -1,95 +1,49 @@
-"""Fetches FXBankForecast and Myfxbook retail sentiment on the PC for the app."""
-import ast
+# Builds the Retail Position cache from the saved Dukascopy readings (no scraping).
 import json
-import sys
-import time
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-PAGES = ROOT / "pages"
+PAGES = Path(__file__).resolve().parent / "pages"
 CACHE_FILE = PAGES / "retail_sentiment_cache.json"
-PAGE_FILE = PAGES / "47_Retail_Position.py"
+CCY = {"USD", "EUR", "GBP", "JPY", "AUD", "NZD", "CAD", "CHF"}
+OTHER = {"GOLD", "SILVER", "USOIL", "UKOIL", "DOW"}
 
+def read(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
 
-class _StripStreamlitUI(ast.NodeTransformer):
-    def visit_Expr(self, node):
-        val = node.value
-        if isinstance(val, ast.Call):
-            if isinstance(val.func, ast.Attribute) and isinstance(val.func.value, ast.Name):
-                if val.func.value.id == "st" and val.func.attr in {"set_page_config", "markdown"}:
-                    return None
-            if isinstance(val.func, ast.Name) and val.func.id == "init_db":
-                return None
-        return node
-
-
-def _load_page_module():
-    src = PAGE_FILE.read_text(encoding="utf-8")
-    marker = "# ----------------------------------------------------------------------------\n# Page Load & Rendering"
-    if marker in src:
-        src = src.split(marker, 1)[0]
-
-    tree = ast.parse(src, filename=str(PAGE_FILE))
-    tree = _StripStreamlitUI().visit(tree)
-    ast.fix_missing_locations(tree)
-
-    mod_name = "_retail_sentiment_lib"
-    mod = type(sys)(mod_name)
-    mod.__file__ = str(PAGE_FILE)
-
-    class _StShim:
-        @staticmethod
-        def cache_resource(fn):
-            return fn
-
-    mod.__dict__["st"] = _StShim()
-    exec(compile(tree, str(PAGE_FILE), "exec"), mod.__dict__)
-    sys.modules[mod_name] = mod
-    return mod
-
-
-def run(sources=("Myfxbook",)):
-    mod = _load_page_module()
-    mod.init_db()
-
-    cache = {}
-    if CACHE_FILE.exists():
-        try:
-            cache = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
-        except Exception:
-            cache = {}
-
-    now = time.time()
-    saved_any = False
-    for src_name in sources:
-        cfg = mod.SOURCES.get(src_name)
-        if not cfg:
+def run(*args, **kwargs):
+    data = read(PAGES / "sentiment_cache.json").get("dukascopy", {}).get("data", {})
+    if not data:
+        print("Dukascopy: no saved readings")
+        return False
+    newest = max(v[3] for v in data.values())
+    cache = read(CACHE_FILE)
+    known = {i["symbol"]: i for i in cache.get("FXBankForecast", {}).get("items", [])}
+    items = []
+    for sym, v in sorted(data.items()):
+        pair = len(sym) == 6 and sym[:3] in CCY and sym[3:] in CCY
+        if not (pair or sym in OTHER or sym in known) or newest - v[3] > 86400:
             continue
-        res = cfg["scraper"]()
-        items = res.get("items") or []
-        if res.get("status") == "Success" and items:
-            entry = {
-                "status": "Success",
-                "method": res.get("method", "PC"),
-                "source_name": src_name,
-                "source_url": cfg["url_label"],
-                "loaded_at": now,
-                "stale": False,
-                "items": items,
-            }
-            cache[src_name] = entry
-            mod._cache_save(cfg["cache_key"], entry)
-            mod.save_retail_snapshot(items, src_name)
-            saved_any = True
-            print(f"{src_name}: {len(items)} symbols ({entry['method']})")
-        else:
-            print(f"{src_name}: failed - {res.get('message') or res.get('status')}")
-
-    if saved_any:
-        CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
-        CACHE_FILE.write_text(json.dumps(cache, indent=2), encoding="utf-8")
-    return saved_any
-
+        long = round(float(v[0]), 2)
+        tone = "bearish" if long >= 60 else "bullish" if long <= 40 else "neutral"
+        label = {"bearish": "Contrarian Short", "bullish": "Contrarian Long", "neutral": "Neutral"}[tone]
+        name = f"{sym[:3]}/{sym[3:]}" if pair else sym
+        old = known.get(sym, {})
+        items.append({"instrument": old.get("instrument", name), "symbol": sym, "name": old.get("name", name),
+                      "category": old.get("category", "Major Currency Pairs" if pair else "Other"),
+                      "long_pct": long, "short_pct": round(100 - long, 2),
+                      "signal": tone.upper(), "signal_label": label, "signal_tone": tone})
+    if not items:
+        print("Dukascopy: no matching symbols")
+        return False
+    cache["Dukascopy"] = {"status": "Success", "method": "PC", "source_name": "Dukascopy",
+                          "source_url": "dukascopy.com sentiment", "loaded_at": newest,
+                          "stale": False, "items": items}
+    CACHE_FILE.write_text(json.dumps(cache, indent=2), encoding="utf-8")
+    print(f"Dukascopy: {len(items)} symbols saved for Retail Position")
+    return True
 
 if __name__ == "__main__":
-    sys.exit(0 if run() else 1)
+    raise SystemExit(0 if run() else 1)

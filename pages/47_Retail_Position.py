@@ -538,11 +538,15 @@ def scrape_myfxbook_fresh():
 # ----------------------------------------------------------------------------
 # Interchangeable Loader & Snapshot Persistence
 # ----------------------------------------------------------------------------
+def no_live_scrape():
+    return {"status": "Error", "items": [], "message": "Run pc_sentiment.py to load Dukascopy data."}
+
+
 SOURCES = {
-    "Myfxbook": {
-        "scraper": scrape_myfxbook_fresh,
-        "cache_key": "fresh_retail_myfxbook_v1",
-        "url_label": "myfxbook.com/community/outlook",
+    "Dukascopy": {
+        "scraper": no_live_scrape,
+        "cache_key": "retail_dukascopy_v1",
+        "url_label": "dukascopy.com sentiment",
     },
 }
 
@@ -658,7 +662,7 @@ def save_retail_snapshot(items, source_name):
 # ----------------------------------------------------------------------------
 # Page Load & Rendering
 # ----------------------------------------------------------------------------
-selected_source = "Myfxbook"
+selected_source = "Dukascopy"
 force_live = False
 
 data_res = load_retail_by_source(selected_source, force_live=force_live)

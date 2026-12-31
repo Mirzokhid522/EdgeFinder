@@ -747,7 +747,7 @@ def refresh_sentiment():
         return _read_json(SENTIMENT_CACHE)
     try:
         cache = _read_json(SENTIMENT_CACHE)
-        for key, fetch in (("myfxbook", _myfxbook_readings), ("dukascopy", _dukascopy_readings)):
+        for key, fetch in (("dukascopy", _dukascopy_readings),):
             now = datetime.now(NAIROBI)
             slot = _current_slot(now)
             entry = cache.get(key, {})
@@ -775,7 +775,7 @@ def saved_sentiment(cache):
     """Myfxbook wins; Dukascopy only supplies symbols Myfxbook has no recent reading for."""
     oldest = time.time() - SENTIMENT_MAX_AGE_DAYS * 86400
     out = {}
-    for key in ("dukascopy", "myfxbook"):
+    for key in ("dukascopy",):
         out.update({k: (v[0], v[1], v[2]) for k, v in cache.get(key, {}).get("data", {}).items() if v[3] >= oldest})
     return out
 
