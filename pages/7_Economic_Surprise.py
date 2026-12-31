@@ -20,7 +20,7 @@ h2{font-size:20px;font-weight:700;letter-spacing:.2px;color:#fff}.sub{font-size:
 .meta{text-align:center;line-height:1.25;font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
 .meta b{display:block;font-size:11.5px;font-weight:600;color:#d1d5db}
 .top{display:flex;gap:16px;align-items:stretch;flex-wrap:wrap}
-#gauges{flex:1 1 100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:center;justify-items:center;gap:14px 6px;background:#101010;border:1px solid #262a31;border-radius:8px;padding:12px}
+#gauges{flex:1 1 100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:center;justify-items:center;gap:14px 6px;background:#101010;border:0;border-radius:8px;padding:12px}
 .gc{width:100%;max-width:160px;text-align:center}
 .gl{font-size:13px;font-weight:700;color:#fff;letter-spacing:.5px;margin-bottom:2px}
 #gauges svg{width:100%;display:block;margin:0 auto}
@@ -46,7 +46,7 @@ select{color-scheme:dark;background:#222227;color:#e5e7eb;border:1px solid #3434
 #chart{position:relative;width:100%;height:330px;background:#101010}
 #tip{position:absolute;display:none;background:#141418;border:1px solid #2f2f38;border-radius:4px;padding:8px 10px;font-size:12px;pointer-events:none;line-height:1.55}
 #chart svg{display:block}#chart svg text{fill:#d3d1d7;font-size:12px}
-.gc{width:100%;max-width:170px;text-align:center;border:1px solid #262a31;border-radius:6px;overflow:hidden;padding-bottom:6px}
+.gc{width:100%;max-width:170px;text-align:center}
 .gl{padding:4px 0}
 .band{font-size:12.5px;font-weight:700;color:#fff;padding:3px 0;margin-bottom:6px}
 #gauges .gc svg{width:92%}
@@ -72,7 +72,7 @@ const G=D.gauge, CX=120, CY=118;
 const gp=(theta,rad)=>{const a=theta*Math.PI/180;return (CX+rad*Math.sin(a)).toFixed(1)+','+(CY-rad*Math.cos(a)).toFixed(1)};
 const garc=(a0,a1,rad)=>`M${gp(a0,rad)}A${rad},${rad} 0 0 1 ${gp(a1,rad)}`;
 const toDeg=p=>(p-50)/50*90;                           // position 0-100 -> -90..+90 degrees, 0 points straight up
-const zoneV=v=>v>0?3:v<0?1:2;
+const zoneV=v=>v>=50?4:v>25?3:v<=-50?0:v<-25?1:2;
 const zoneOf=p=>zoneV((p-50)*2);
 const signed=v=>(v>0?'+':'')+v.toFixed(1);
 function gauge(r){
@@ -94,7 +94,7 @@ function gauge(r){
    <circle cx="${cx}" cy="${cy}" r="14" fill="#4a86ee"/>
    <text x="${cx}" y="197" font-size="28" font-weight="700" fill="#111" text-anchor="middle">${signed(r.value)}</text></svg>`;
   const tip=`${r.ccy}\nScore: ${signed(r.value)}\n${r.date}`;
-  return `<div class="gc" data-tip="${tip}"><div class="gl">${r.ccy}</div><div class="band ${r.value>0?"blue":r.value<0?"red":"grey"}">${G.zones[zoneV(r.value)][0]}</div>${o}</div>`;
+  return `<div class="gc" data-tip="${tip}"><div class="gl">${r.ccy}</div><div class="band ${zoneV(r.value)>2?"blue":zoneV(r.value)<2?"red":"grey"}">${G.zones[zoneV(r.value)][0]}</div>${o}</div>`;
 }
 const order=['USD','EUR','GBP','JPY','AUD','CAD','CHF'],byc=Object.fromEntries(D.rows.map(r=>[r.ccy,r]));
 $('gauges').innerHTML=order.filter(c=>byc[c]).map(c=>gauge(byc[c])).join('');
