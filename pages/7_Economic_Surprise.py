@@ -22,7 +22,7 @@ select{color-scheme:dark;width:100%;height:44px;background:#1f1f23;color:#fff;bo
 .card,.panel{border:1px solid #2c2c33;border-radius:8px;overflow:hidden}
 .band{text-align:center;font-size:18px;font-weight:700;color:#fff;padding:9px}
 .blue{background:#3b45d0}.red{background:#f05a5a}.grey{background:#4a4851}
-.dial{display:block;width:84%;margin:12px auto}
+.dial{display:block;width:190px;max-width:100%;margin:10px auto}
 .row{display:flex;justify-content:space-between;align-items:center;padding:0 16px;height:38px}
 .row b{display:inline-block;min-width:104px;text-align:center;line-height:38px;color:#fff}
 .panel{margin-bottom:14px;border:2px solid #3a3a42}
