@@ -1411,7 +1411,7 @@ def main():
         st.warning(f"Yahoo refused the latest price request. Using saved prices from {when}; "
                    f"it will try again in {PRICE_COOLDOWN_SECONDS // 60} minutes.")
 
-    data, report = load_macro()
+    data, report = heatmap_macro()
     yields = load_yields()
     data.update({("yield", c): p for c, p in yields.items()})
     us2y = yields.get("USD", [])
@@ -1452,6 +1452,21 @@ def main():
         parts.append("Prices " + last_price.strftime("%b %d"))
     fresh = {"issues": len(problems), "text": " · ".join(parts)}
     components.html(render_html(rows, fresh), height=WRAP_HEIGHT + 130, scrolling=False)
+
+
+import importlib.util, sys
+
+def heatmap_macro():
+    """Economic Heatmap readings, with the weekly initial jobless claims for claims."""
+    spec = importlib.util.spec_from_file_location("heatmap_data", HERE / "4_Economic_Heatmap.py")
+    m = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = m
+    spec.loader.exec_module(m)
+    m.PREFER_TE[("claims", "USD")] = re.compile(r"^\s*initial jobless claims\s*$", re.I)
+    data, report = m.load_macro()
+    m.add_release_dates(data)
+    m.prefer_te_readings(data)
+    return data, report
 
 
 if __name__ in ("__main__", "__page__", "inflation_page"):
