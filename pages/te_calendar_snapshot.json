@@ -1,5 +1,5 @@
 {
- "read": "2026-12-31T17:14:10",
+ "read": "2026-12-31T17:48:33",
  "events": {
   "USD": {
    "Fed Bowman Speech|None": {
@@ -3580,12 +3580,12 @@
     "country": "EU",
     "actual": null,
     "month": 12,
-    "forecast": 3.6,
+    "forecast": 3.7,
     "refdate": "2026-12-01",
     "previous": 3.7,
     "texts": [
      "",
-     "3.6%",
+     "3.7%",
      "3.7%"
     ]
    },
@@ -3760,12 +3760,12 @@
     "country": "EU",
     "actual": null,
     "month": 11,
-    "forecast": 1.0,
+    "forecast": 0.6,
     "refdate": "2026-11-01",
     "previous": 1.7,
     "texts": [
      "",
-     "1.0%",
+     "0.6%",
      "1.7%"
     ]
    },
@@ -3805,12 +3805,12 @@
     "country": "EU",
     "actual": null,
     "month": 11,
-    "forecast": 0.6,
+    "forecast": 0.3,
     "refdate": "2026-11-01",
     "previous": 0.4,
     "texts": [
      "",
-     "0.6%",
+     "0.3%",
      "0.4%"
     ]
    },
@@ -8418,12 +8418,12 @@
     "country": "CA",
     "actual": null,
     "month": 11,
-    "forecast": 3.7,
+    "forecast": 4.4,
     "refdate": "2026-11-01",
     "previous": 4.55,
     "texts": [
      "",
-     "C$3.7B",
+     "C$4.4B",
      "C$4.55B"
     ]
    },
@@ -8493,12 +8493,12 @@
     "country": "CA",
     "actual": null,
     "month": 12,
-    "forecast": 55.0,
+    "forecast": 55.2,
     "refdate": "2026-12-01",
     "previous": 55.8,
     "texts": [
      "",
-     "55",
+     "55.2",
      "55.8"
     ]
    },
@@ -9652,12 +9652,12 @@
     "country": "CH",
     "actual": null,
     "month": 12,
-    "forecast": 0.0,
+    "forecast": -0.1,
     "refdate": "2026-12-01",
     "previous": -0.3,
     "texts": [
      "",
-     "0.0%",
+     "-0.1%",
      "-0.3%"
     ]
    },

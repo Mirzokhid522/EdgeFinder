@@ -1,0 +1,299 @@
+{
+ "Balance of Trade": {
+  "2026-10-01": {
+   "actual": -18.3,
+   "forecast": -6.7,
+   "previous": -10.9,
+   "texts": [
+    "€-18.3B",
+    "€-6.7B",
+    "€-10.9B"
+   ],
+   "time": "2026-12-16T13:00:00"
+  }
+ },
+ "CPI Final": {
+  "2026-11-01": {
+   "actual": 104.12,
+   "forecast": 104.15,
+   "previous": 104.8,
+   "texts": [
+    "104.12",
+    "104.15",
+    "104.80"
+   ],
+   "time": "2026-12-17T13:00:00"
+  }
+ },
+ "Construction Output YoY": {
+  "2026-10-01": {
+   "actual": -2.9,
+   "forecast": -1.0,
+   "previous": -1.4,
+   "texts": [
+    "-2.9%",
+    "-1.0%",
+    "-1.4%"
+   ],
+   "time": "2026-12-18T13:00:00"
+  }
+ },
+ "Consumer Confidence Flash": {
+  "2026-12-01": {
+   "actual": -16.1,
+   "forecast": -17.0,
+   "previous": -16.9,
+   "texts": [
+    "-16.1",
+    "-17",
+    "-16.9"
+   ],
+   "time": "2026-12-21T18:00:00"
+  }
+ },
+ "Core Inflation Rate YoY Final": {
+  "2026-11-01": {
+   "actual": 2.4,
+   "forecast": 2.4,
+   "previous": 2.6,
+   "texts": [
+    "2.4%",
+    "2.4%",
+    "2.6%"
+   ],
+   "time": "2026-12-17T13:00:00"
+  }
+ },
+ "Current Account": {
+  "2026-10-01": {
+   "actual": 8.5,
+   "forecast": 26.9,
+   "previous": 27.5,
+   "texts": [
+    "€8.5B",
+    "€26.9B",
+    "€27.5B"
+   ],
+   "time": "2026-12-18T12:00:00"
+  }
+ },
+ "Current Account s.a": {
+  "2026-10-01": {
+   "actual": 2.6,
+   "forecast": 10.2,
+   "previous": 10.8,
+   "texts": [
+    "€2.6B",
+    "€10.2B",
+    "€10.8B"
+   ],
+   "time": "2026-12-18T12:00:00"
+  }
+ },
+ "Industrial Production MoM": {
+  "2026-10-01": {
+   "actual": 0.2,
+   "forecast": -0.1,
+   "previous": 0.3,
+   "texts": [
+    "0.2%",
+    "-0.1%",
+    "0.3%"
+   ],
+   "time": "2026-12-15T13:00:00"
+  }
+ },
+ "Industrial Production YoY": {
+  "2026-10-01": {
+   "actual": -0.2,
+   "forecast": -1.2,
+   "previous": -1.5,
+   "texts": [
+    "-0.2%",
+    "-1.2%",
+    "-1.5%"
+   ],
+   "time": "2026-12-15T13:00:00"
+  }
+ },
+ "Inflation Rate MoM Final": {
+  "2026-11-01": {
+   "actual": -0.6,
+   "forecast": -0.6,
+   "previous": 0.5,
+   "texts": [
+    "-0.6%",
+    "-0.6%",
+    "0.5%"
+   ],
+   "time": "2026-12-17T13:00:00"
+  }
+ },
+ "Inflation Rate YoY Final": {
+  "2026-11-01": {
+   "actual": 3.7,
+   "forecast": 3.7,
+   "previous": 4.0,
+   "texts": [
+    "3.7%",
+    "3.7%",
+    "4%"
+   ],
+   "time": "2026-12-17T13:00:00"
+  }
+ },
+ "Labour Cost Index YoY Final": {
+  "2026-09-01": {
+   "actual": 3.5,
+   "forecast": 3.4,
+   "previous": 3.1,
+   "texts": [
+    "3.5%",
+    "3.4%",
+    "3.1%"
+   ],
+   "time": "2026-12-17T13:00:00"
+  }
+ },
+ "Loans to Companies YoY": {
+  "2026-11-01": {
+   "actual": 4.8,
+   "forecast": 4.5,
+   "previous": 4.5,
+   "texts": [
+    "4.8%",
+    "4.5%",
+    "4.5%"
+   ],
+   "time": "2026-12-30T09:00:00"
+  }
+ },
+ "Loans to Households YoY": {
+  "2026-11-01": {
+   "actual": 3.0,
+   "forecast": 3.1,
+   "previous": 3.1,
+   "texts": [
+    "3%",
+    "3.1%",
+    "3.1%"
+   ],
+   "time": "2026-12-30T09:00:00"
+  }
+ },
+ "M3 Money Supply YoY": {
+  "2026-11-01": {
+   "actual": 2.9,
+   "forecast": 3.5,
+   "previous": 3.6,
+   "texts": [
+    "2.9%",
+    "3.5%",
+    "3.6%"
+   ],
+   "time": "2026-12-30T09:00:00"
+  }
+ },
+ "New Car Registrations YoY": {
+  "2026-11-01": {
+   "actual": 7.8,
+   "forecast": 7.5,
+   "previous": 2.6,
+   "texts": [
+    "7.8%",
+    "7.5%",
+    "2.6%"
+   ],
+   "time": "2026-12-22T08:00:00"
+  }
+ },
+ "Retail Sales MoM": {
+  "2026-09-01": {
+   "actual": -0.7,
+   "forecast": -0.1,
+   "previous": 0.4,
+   "texts": [
+    "-0.7%",
+    "-0.1%",
+    "0.4%"
+   ],
+   "time": "2026-11-06T10:00:00"
+  },
+  "2026-10-01": {
+   "actual": 0.4,
+   "forecast": 0.4,
+   "previous": -0.7,
+   "texts": [
+    "0.4%",
+    "0.4%",
+    "-0.7%"
+   ],
+   "time": "2026-12-04T10:00:00"
+  }
+ },
+ "S&P Global Composite PMI Flash": {
+  "2026-12-01": {
+   "actual": 51.3,
+   "forecast": 52.0,
+   "previous": 51.9,
+   "texts": [
+    "51.3",
+    "52",
+    "51.9"
+   ],
+   "time": "2026-12-16T12:00:00"
+  }
+ },
+ "S&P Global Manufacturing PMI Flash": {
+  "2026-12-01": {
+   "actual": 52.1,
+   "forecast": 52.9,
+   "previous": 53.0,
+   "texts": [
+    "52.1",
+    "52.9",
+    "53.0"
+   ],
+   "time": "2026-12-16T12:00:00"
+  }
+ },
+ "S&P Global Services PMI Flash": {
+  "2026-12-01": {
+   "actual": 50.9,
+   "forecast": 51.5,
+   "previous": 51.4,
+   "texts": [
+    "50.9",
+    "51.5",
+    "51.4"
+   ],
+   "time": "2026-12-16T12:00:00"
+  }
+ },
+ "Wage Growth YoY": {
+  "2026-09-01": {
+   "actual": 3.4,
+   "forecast": 3.2,
+   "previous": 3.0,
+   "texts": [
+    "3.4%",
+    "3.2%",
+    "3%"
+   ],
+   "time": "2026-12-17T13:00:00"
+  }
+ },
+ "ZEW Economic Sentiment Index": {
+  "2026-12-01": {
+   "actual": 21.6,
+   "forecast": 23.3,
+   "previous": 26.5,
+   "texts": [
+    "21.6",
+    "23.3",
+    "26.5"
+   ],
+   "time": "2026-12-15T13:00:00"
+  }
+ }
+}

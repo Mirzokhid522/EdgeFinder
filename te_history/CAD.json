@@ -1,0 +1,427 @@
+{
+ "": {
+  "2026-10-01": {
+   "actual": -1.0,
+   "forecast": -1.5,
+   "previous": 0.8,
+   "texts": [
+    "-1%",
+    "-1.5%",
+    "0.8%"
+   ],
+   "time": "2026-12-18T13:30:00"
+  },
+  "2026-11-01": {
+   "actual": -0.2,
+   "forecast": null,
+   "previous": -1.0,
+   "texts": [
+    "-0.2%",
+    "",
+    "-1%"
+   ],
+   "time": "2026-12-18T13:30:00"
+  }
+ },
+ "Average Weekly Earnings YoY": {
+  "2026-10-01": {
+   "actual": 3.8,
+   "forecast": 3.2,
+   "previous": 3.04,
+   "texts": [
+    "3.8%",
+    "3.2%",
+    "3.04%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Budget Balance": {
+  "2026-10-01": {
+   "actual": -0.47,
+   "forecast": -3.0,
+   "previous": -5.14,
+   "texts": [
+    "C$-0.47B",
+    "C$-3.0B",
+    "C$-5.14B"
+   ],
+   "time": "2026-12-24T19:00:00"
+  }
+ },
+ "CFIB Business Barometer": {
+  "2026-12-01": {
+   "actual": 61.4,
+   "forecast": 56.0,
+   "previous": 57.3,
+   "texts": [
+    "61.4",
+    "56",
+    "57.3"
+   ],
+   "time": "2026-12-17T16:00:00"
+  }
+ },
+ "CPI Median YoY": {
+  "2026-11-01": {
+   "actual": 2.0,
+   "forecast": 2.1,
+   "previous": 2.0,
+   "texts": [
+    "2%",
+    "2.1%",
+    "2%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "CPI Trimmed-Mean YoY": {
+  "2026-11-01": {
+   "actual": 1.7,
+   "forecast": 1.9,
+   "previous": 1.8,
+   "texts": [
+    "1.7%",
+    "1.9%",
+    "1.8%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "Capacity Utilization": {
+  "2026-10-01": {
+   "actual": 81.0,
+   "forecast": 81.4,
+   "previous": 81.2,
+   "texts": [
+    "81.0%",
+    "81.4%",
+    "81.2%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "Core Inflation Rate MoM": {
+  "2026-11-01": {
+   "actual": -0.3,
+   "forecast": 0.3,
+   "previous": 0.4,
+   "texts": [
+    "-0.3%",
+    "0.3%",
+    "0.4%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "Core Inflation Rate YoY": {
+  "2026-11-01": {
+   "actual": 1.8,
+   "forecast": 1.9,
+   "previous": 2.0,
+   "texts": [
+    "1.8%",
+    "1.9%",
+    "2%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "Foreign Securities Purchases": {
+  "2026-10-01": {
+   "actual": 28.8,
+   "forecast": 15.48,
+   "previous": 19.51,
+   "texts": [
+    "C$28.8B",
+    "C$15.48B",
+    "C$19.51B"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Foreign Securities Purchases by Canadians": {
+  "2026-10-01": {
+   "actual": -16.86,
+   "forecast": null,
+   "previous": 13.48,
+   "texts": [
+    "C$-16.86B",
+    "",
+    "C$13.48B"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "GDP MoM": {
+  "2026-10-01": {
+   "actual": 0.2,
+   "forecast": 0.2,
+   "previous": 0.2,
+   "texts": [
+    "0.2%",
+    "0.2%",
+    "0.2%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "GDP MoM Prel": {
+  "2026-11-01": {
+   "actual": -0.1,
+   "forecast": 0.1,
+   "previous": 0.2,
+   "texts": [
+    "-0.1%",
+    "0.1%",
+    "0.2%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Housing Starts": {
+  "2026-11-01": {
+   "actual": 258.4,
+   "forecast": 247.5,
+   "previous": 243.4,
+   "texts": [
+    "258.4K",
+    "247.5K",
+    "243.4K"
+   ],
+   "time": "2026-12-15T16:15:00"
+  }
+ },
+ "Inflation Rate MoM": {
+  "2026-11-01": {
+   "actual": -0.6,
+   "forecast": -0.4,
+   "previous": 0.2,
+   "texts": [
+    "-0.6%",
+    "-0.4%",
+    "0.2%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "Inflation Rate YoY": {
+  "2026-11-01": {
+   "actual": 2.4,
+   "forecast": 2.6,
+   "previous": 3.1,
+   "texts": [
+    "2.4%",
+    "2.6%",
+    "3.1%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "Manufacturing Sales MoM Final": {
+  "2026-10-01": {
+   "actual": 2.0,
+   "forecast": 2.2,
+   "previous": 0.0,
+   "texts": [
+    "2%",
+    "2.2%",
+    "0.0%"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "Manufacturing Sales MoM Prel": {
+  "2026-11-01": {
+   "actual": 0.3,
+   "forecast": -1.1,
+   "previous": 2.0,
+   "texts": [
+    "0.3%",
+    "-1.1%",
+    "2%"
+   ],
+   "time": "2026-12-22T16:30:00"
+  }
+ },
+ "New Housing Price Index MoM": {
+  "2026-11-01": {
+   "actual": -0.2,
+   "forecast": -0.1,
+   "previous": -0.2,
+   "texts": [
+    "-0.2%",
+    "-0.1%",
+    "-0.2%"
+   ],
+   "time": "2026-12-22T16:30:00"
+  }
+ },
+ "New Motor Vehicle Sales": {
+  "2026-10-01": {
+   "actual": 165.9,
+   "forecast": 171.0,
+   "previous": 180.5,
+   "texts": [
+    "165.9K",
+    "171.0K",
+    "180.5K"
+   ],
+   "time": "2026-12-14T16:30:00"
+  }
+ },
+ "PPI MoM": {
+  "2026-11-01": {
+   "actual": -2.9,
+   "forecast": -0.1,
+   "previous": 0.4,
+   "texts": [
+    "-2.9%",
+    "-0.1%",
+    "0.4%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "PPI YoY": {
+  "2026-11-01": {
+   "actual": 8.6,
+   "forecast": 11.0,
+   "previous": 12.7,
+   "texts": [
+    "8.6%",
+    "11.0%",
+    "12.7%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Raw Materials Prices MoM": {
+  "2026-11-01": {
+   "actual": -7.2,
+   "forecast": -2.3,
+   "previous": -0.6,
+   "texts": [
+    "-7.2%",
+    "-2.3%",
+    "-0.6%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Raw Materials Prices YoY": {
+  "2026-11-01": {
+   "actual": 14.6,
+   "forecast": 21.0,
+   "previous": 24.0,
+   "texts": [
+    "14.6%",
+    "21.0%",
+    "24%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Retail Sales Ex Autos MoM": {
+  "2026-10-01": {
+   "actual": -0.4,
+   "forecast": -0.9,
+   "previous": 0.9,
+   "texts": [
+    "-0.4%",
+    "-0.9%",
+    "0.9%"
+   ],
+   "time": "2026-12-18T16:30:00"
+  }
+ },
+ "Retail Sales MoM": {
+  "2026-10-01": {
+   "actual": -1.0,
+   "forecast": -1.5,
+   "previous": 0.8,
+   "texts": [
+    "-1%",
+    "-1.5%",
+    "0.8%"
+   ],
+   "time": "2026-12-18T13:30:00"
+  },
+  "2026-11-01": {
+   "actual": -0.2,
+   "forecast": null,
+   "previous": -1.0,
+   "texts": [
+    "-0.2%",
+    "",
+    "-1%"
+   ],
+   "time": "2026-12-18T13:30:00"
+  }
+ },
+ "Retail Sales MoM Final": {
+  "2026-10-01": {
+   "actual": -1.0,
+   "forecast": -1.5,
+   "previous": 0.8,
+   "texts": [
+    "-1%",
+    "-1.5%",
+    "0.8%"
+   ],
+   "time": "2026-12-18T16:30:00"
+  }
+ },
+ "Retail Sales MoM Prel": {
+  "2026-11-01": {
+   "actual": -0.2,
+   "forecast": null,
+   "previous": -1.0,
+   "texts": [
+    "-0.2%",
+    "",
+    "-1%"
+   ],
+   "time": "2026-12-18T16:30:00"
+  }
+ },
+ "Retail Sales YoY": {
+  "2026-10-01": {
+   "actual": 6.1,
+   "forecast": 5.8,
+   "previous": 7.5,
+   "texts": [
+    "6.1%",
+    "5.8%",
+    "7.5%"
+   ],
+   "time": "2026-12-18T16:30:00"
+  }
+ },
+ "Wholesale Sales MoM Final": {
+  "2026-10-01": {
+   "actual": -0.8,
+   "forecast": -1.8,
+   "previous": 0.7,
+   "texts": [
+    "-0.8%",
+    "-1.8%",
+    "0.7%"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "Wholesale Sales MoM Prel": {
+  "2026-11-01": {
+   "actual": 1.3,
+   "forecast": 0.5,
+   "previous": -0.8,
+   "texts": [
+    "1.3%",
+    "0.5%",
+    "-0.8%"
+   ],
+   "time": "2026-12-24T16:30:00"
+  }
+ }
+}

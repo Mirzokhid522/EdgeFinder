@@ -1,0 +1,65 @@
+{
+ "Balance of Trade": {
+  "2026-11-01": {
+   "actual": 3.1,
+   "forecast": 3.5,
+   "previous": 3.1,
+   "texts": [
+    "CHF3.1B",
+    "CHF3.5B",
+    "CHF3.1B"
+   ],
+   "time": "2026-12-17T10:00:00"
+  }
+ },
+ "Economic Sentiment Index": {
+  "2026-12-01": {
+   "actual": 9.8,
+   "forecast": 4.0,
+   "previous": 2.3,
+   "texts": [
+    "9.8",
+    "4",
+    "2.3"
+   ],
+   "time": "2026-12-23T13:00:00"
+  }
+ },
+ "KOF Leading Indicators": {
+  "2026-12-01": {
+   "actual": 103.9,
+   "forecast": 105.6,
+   "previous": 105.4,
+   "texts": [
+    "103.9",
+    "105.6",
+    "105.4"
+   ],
+   "time": "2026-12-30T08:00:00"
+  }
+ },
+ "Retail Sales MoM": {
+  "2026-09-01": {
+   "actual": -0.7,
+   "forecast": 0.2,
+   "previous": 0.6,
+   "texts": [
+    "-0.7%",
+    "0.2%",
+    "0.6%"
+   ],
+   "time": "2026-11-02T07:30:00"
+  },
+  "2026-10-01": {
+   "actual": 1.2,
+   "forecast": -0.4,
+   "previous": -0.3,
+   "texts": [
+    "1.2%",
+    "-0.4%",
+    "-0.3%"
+   ],
+   "time": "2026-12-01T07:30:00"
+  }
+ }
+}

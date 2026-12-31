@@ -1,0 +1,2116 @@
+{
+ "": {
+  "2026-10-01": {
+   "actual": 0.3,
+   "forecast": 0.3,
+   "previous": 0.3,
+   "texts": [
+    "0.3%",
+    "0.3%",
+    "0.3%"
+   ],
+   "time": "2026-11-25T13:30:00"
+  },
+  "2026-11-01": {
+   "actual": 0.2,
+   "forecast": 0.2,
+   "previous": 0.3,
+   "texts": [
+    "0.2%",
+    "0.2%",
+    "0.3%"
+   ],
+   "time": "2026-12-23T13:30:00"
+  }
+ },
+ "15-Year Mortgage Rate": {
+  "2026-12-17": {
+   "actual": 6.55,
+   "forecast": null,
+   "previous": 6.51,
+   "texts": [
+    "6.55%",
+    "",
+    "6.51%"
+   ],
+   "time": "2026-12-17T20:00:00"
+  },
+  "2026-12-24": {
+   "actual": 6.59,
+   "forecast": null,
+   "previous": 6.55,
+   "texts": [
+    "6.59%",
+    "",
+    "6.55%"
+   ],
+   "time": "2026-12-24T20:00:00"
+  }
+ },
+ "30-Year Mortgage Rate": {
+  "2026-12-17": {
+   "actual": 7.15,
+   "forecast": null,
+   "previous": 7.23,
+   "texts": [
+    "7.15%",
+    "",
+    "7.23%"
+   ],
+   "time": "2026-12-17T20:00:00"
+  },
+  "2026-12-24": {
+   "actual": 7.21,
+   "forecast": null,
+   "previous": 7.15,
+   "texts": [
+    "7.21%",
+    "",
+    "7.15%"
+   ],
+   "time": "2026-12-24T20:00:00"
+  }
+ },
+ "ADP Employment Change Weekly": {
+  "2026-11-28": {
+   "actual": 1.25,
+   "forecast": null,
+   "previous": 12.0,
+   "texts": [
+    "1.25K",
+    "",
+    "12.0K"
+   ],
+   "time": "2026-12-15T16:15:00"
+  },
+  "2026-12-05": {
+   "actual": 4.75,
+   "forecast": null,
+   "previous": 2.75,
+   "texts": [
+    "4.75K",
+    "",
+    "2.75K"
+   ],
+   "time": "2026-12-22T16:15:00"
+  }
+ },
+ "API Crude Oil Stock Change": {
+  "2026-12-11": {
+   "actual": -1.432,
+   "forecast": 0.5,
+   "previous": 2.231,
+   "texts": [
+    "-1.432M",
+    "0.5M",
+    "2.231M"
+   ],
+   "time": "2026-12-16T00:50:00"
+  },
+  "2026-12-18": {
+   "actual": 2.484,
+   "forecast": null,
+   "previous": -1.432,
+   "texts": [
+    "2.484M",
+    "",
+    "-1.432M"
+   ],
+   "time": "2026-12-23T02:00:00"
+  },
+  "2026-12-25": {
+   "actual": 8.5,
+   "forecast": -2.1,
+   "previous": 2.484,
+   "texts": [
+    "8.5M",
+    "-2.1M",
+    "2.484M"
+   ],
+   "time": "2026-12-29T22:00:00"
+  }
+ },
+ "Baker Hughes Oil Rig Count": {
+  "2026-12-18": {
+   "actual": 476.0,
+   "forecast": 471.0,
+   "previous": 472.0,
+   "texts": [
+    "476",
+    "471",
+    "472"
+   ],
+   "time": "2026-12-18T21:00:00"
+  },
+  "2026-12-23": {
+   "actual": 477.0,
+   "forecast": null,
+   "previous": 476.0,
+   "texts": [
+    "477",
+    "",
+    "476"
+   ],
+   "time": "2026-12-23T21:00:00"
+  },
+  "2026-12-30": {
+   "actual": 477.0,
+   "forecast": null,
+   "previous": 477.0,
+   "texts": [
+    "477",
+    "",
+    "477"
+   ],
+   "time": "2026-12-30T18:00:00"
+  }
+ },
+ "Baker Hughes Total Rigs Count": {
+  "2026-12-18": {
+   "actual": 612.0,
+   "forecast": null,
+   "previous": 608.0,
+   "texts": [
+    "612",
+    "",
+    "608"
+   ],
+   "time": "2026-12-18T21:00:00"
+  },
+  "2026-12-23": {
+   "actual": 614.0,
+   "forecast": null,
+   "previous": 612.0,
+   "texts": [
+    "614",
+    "",
+    "612"
+   ],
+   "time": "2026-12-23T21:00:00"
+  },
+  "2026-12-30": {
+   "actual": 614.0,
+   "forecast": null,
+   "previous": 614.0,
+   "texts": [
+    "614",
+    "",
+    "614"
+   ],
+   "time": "2026-12-30T18:00:00"
+  }
+ },
+ "Building Permits Final": {
+  "2026-11-01": {
+   "actual": 1.214,
+   "forecast": 1.191,
+   "previous": 1.297,
+   "texts": [
+    "1.214M",
+    "1.191M",
+    "1.297M"
+   ],
+   "time": "2026-12-23T16:00:00"
+  }
+ },
+ "Building Permits MoM Final": {
+  "2026-11-01": {
+   "actual": -6.4,
+   "forecast": -8.2,
+   "previous": -7.2,
+   "texts": [
+    "-6.4%",
+    "-8.2%",
+    "-7.2%"
+   ],
+   "time": "2026-12-23T16:00:00"
+  }
+ },
+ "Building Permits MoM Prel": {
+  "2026-11-01": {
+   "actual": -8.2,
+   "forecast": 0.9,
+   "previous": -7.2,
+   "texts": [
+    "-8.2%",
+    "0.9%",
+    "-7.2%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Building Permits Prel": {
+  "2026-11-01": {
+   "actual": 1.191,
+   "forecast": 1.315,
+   "previous": 1.297,
+   "texts": [
+    "1.191M",
+    "1.315M",
+    "1.297M"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Business Inventories MoM": {
+  "2026-10-01": {
+   "actual": 0.7,
+   "forecast": 0.7,
+   "previous": 0.7,
+   "texts": [
+    "0.7%",
+    "0.7%",
+    "0.7%"
+   ],
+   "time": "2026-12-16T18:00:00"
+  }
+ },
+ "CB Consumer Confidence": {
+  "2026-12-01": {
+   "actual": 92.2,
+   "forecast": 101.6,
+   "previous": 102.4,
+   "texts": [
+    "92.2",
+    "101.6",
+    "102.4"
+   ],
+   "time": "2026-12-22T18:00:00"
+  }
+ },
+ "CB Leading Index MoM": {
+  "2026-11-01": {
+   "actual": -0.5,
+   "forecast": -0.1,
+   "previous": -0.2,
+   "texts": [
+    "-0.5%",
+    "-0.1%",
+    "-0.2%"
+   ],
+   "time": "2026-12-18T18:00:00"
+  }
+ },
+ "Capacity Utilization": {
+  "2026-11-01": {
+   "actual": 76.7,
+   "forecast": 76.7,
+   "previous": 76.9,
+   "texts": [
+    "76.7%",
+    "76.7%",
+    "76.9%"
+   ],
+   "time": "2026-12-16T17:15:00"
+  }
+ },
+ "Chicago Fed National Activity Index": {
+  "2026-11-01": {
+   "actual": -0.15,
+   "forecast": 0.2,
+   "previous": 0.0,
+   "texts": [
+    "-0.15",
+    "0.2",
+    "0.00"
+   ],
+   "time": "2026-12-21T16:30:00"
+  }
+ },
+ "Chicago PMI": {
+  "2026-12-01": {
+   "actual": 53.9,
+   "forecast": 56.6,
+   "previous": 57.4,
+   "texts": [
+    "53.9",
+    "56.6",
+    "57.4"
+   ],
+   "time": "2026-12-30T14:45:00"
+  }
+ },
+ "Continuing Jobless Claims": {
+  "2026-12-05": {
+   "actual": 1683.0,
+   "forecast": 1673.0,
+   "previous": 1653.0,
+   "texts": [
+    "1683K",
+    "1673.0K",
+    "1653K"
+   ],
+   "time": "2026-12-17T16:30:00"
+  },
+  "2026-12-12": {
+   "actual": 1652.0,
+   "forecast": 1695.0,
+   "previous": 1671.0,
+   "texts": [
+    "1652K",
+    "1695.0K",
+    "1671K"
+   ],
+   "time": "2026-12-23T16:30:00"
+  },
+  "2026-12-19": {
+   "actual": 1637.0,
+   "forecast": 1658.0,
+   "previous": 1638.0,
+   "texts": [
+    "1637K",
+    "1658.0K",
+    "1638K"
+   ],
+   "time": "2026-12-31T13:30:00"
+  }
+ },
+ "Core PCE Price Index MoM": {
+  "2026-10-01": {
+   "actual": 0.3,
+   "forecast": 0.3,
+   "previous": 0.3,
+   "texts": [
+    "0.3%",
+    "0.3%",
+    "0.3%"
+   ],
+   "time": "2026-11-25T13:30:00"
+  },
+  "2026-11-01": {
+   "actual": 0.2,
+   "forecast": 0.2,
+   "previous": 0.3,
+   "texts": [
+    "0.2%",
+    "0.2%",
+    "0.3%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Core PCE Price Index YoY": {
+  "2026-11-01": {
+   "actual": 3.4,
+   "forecast": 3.4,
+   "previous": 3.3,
+   "texts": [
+    "3.4%",
+    "3.4%",
+    "3.3%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Core PCE Prices QoQ Final": {
+  "2026-09-01": {
+   "actual": 2.6,
+   "forecast": 2.5,
+   "previous": 3.3,
+   "texts": [
+    "2.6%",
+    "2.5%",
+    "3.3%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Core PPI MoM": {
+  "2026-11-01": {
+   "actual": 0.4,
+   "forecast": 0.2,
+   "previous": 0.0,
+   "texts": [
+    "0.4%",
+    "0.2%",
+    "0%"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "Core PPI YoY": {
+  "2026-11-01": {
+   "actual": 4.9,
+   "forecast": 5.1,
+   "previous": 4.7,
+   "texts": [
+    "4.9%",
+    "5.1%",
+    "4.7%"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "Corporate Profits QoQ Final": {
+  "2026-09-01": {
+   "actual": 3.7,
+   "forecast": 3.8,
+   "previous": 7.7,
+   "texts": [
+    "3.7%",
+    "3.8%",
+    "7.7%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Current Account": {
+  "2026-09-01": {
+   "actual": -361.4,
+   "forecast": -325.0,
+   "previous": -260.0,
+   "texts": [
+    "$-361.4B",
+    "$-325.0B",
+    "$-260B"
+   ],
+   "time": "2026-12-18T16:30:00"
+  }
+ },
+ "Dallas Fed Manufacturing Index": {
+  "2026-12-01": {
+   "actual": -1.9,
+   "forecast": 6.5,
+   "previous": 6.8,
+   "texts": [
+    "-1.9",
+    "6.5",
+    "6.8"
+   ],
+   "time": "2026-12-28T15:30:00"
+  }
+ },
+ "Dallas Fed Services Index": {
+  "2026-12-01": {
+   "actual": -3.5,
+   "forecast": -1.0,
+   "previous": -2.1,
+   "texts": [
+    "-3.5",
+    "-1",
+    "-2.1"
+   ],
+   "time": "2026-12-29T15:30:00"
+  }
+ },
+ "Dallas Fed Services Revenues Index": {
+  "2026-12-01": {
+   "actual": 3.0,
+   "forecast": 5.0,
+   "previous": 4.5,
+   "texts": [
+    "3.0",
+    "5",
+    "4.5"
+   ],
+   "time": "2026-12-29T15:30:00"
+  }
+ },
+ "Durable Goods Orders Ex Transp MoM": {
+  "2026-11-01": {
+   "actual": -0.2,
+   "forecast": 0.5,
+   "previous": 0.5,
+   "texts": [
+    "-0.2%",
+    "0.5%",
+    "0.5%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Durable Goods Orders MoM": {
+  "2026-11-01": {
+   "actual": -1.6,
+   "forecast": -0.6,
+   "previous": 0.1,
+   "texts": [
+    "-1.6%",
+    "-0.6%",
+    "0.1%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Durable Goods Orders ex Defense MoM": {
+  "2026-11-01": {
+   "actual": -2.1,
+   "forecast": 0.2,
+   "previous": 0.4,
+   "texts": [
+    "-2.1%",
+    "0.2%",
+    "0.4%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "EIA Crude Oil Imports Change": {
+  "2026-12-11": {
+   "actual": -1.69,
+   "forecast": null,
+   "previous": 0.92,
+   "texts": [
+    "-1.69M",
+    "",
+    "0.92M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 1.276,
+   "forecast": null,
+   "previous": -1.69,
+   "texts": [
+    "1.276M",
+    "",
+    "-1.69M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": -0.335,
+   "forecast": null,
+   "previous": 1.276,
+   "texts": [
+    "-0.335M",
+    "",
+    "1.276M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Crude Oil Stocks Change": {
+  "2026-12-11": {
+   "actual": -2.074,
+   "forecast": 0.9,
+   "previous": 2.36,
+   "texts": [
+    "-2.074M",
+    "0.9M",
+    "2.36M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 0.828,
+   "forecast": -0.3,
+   "previous": -2.074,
+   "texts": [
+    "0.828M",
+    "-0.3M",
+    "-2.074M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": 4.96,
+   "forecast": -0.5,
+   "previous": 0.828,
+   "texts": [
+    "4.96M",
+    "-0.5M",
+    "0.828M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Cushing Crude Oil Stocks Change": {
+  "2026-12-11": {
+   "actual": -0.257,
+   "forecast": null,
+   "previous": -0.53,
+   "texts": [
+    "-0.257M",
+    "",
+    "-0.53M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 1.218,
+   "forecast": null,
+   "previous": -0.257,
+   "texts": [
+    "1.218M",
+    "",
+    "-0.257M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": -0.039,
+   "forecast": null,
+   "previous": 1.218,
+   "texts": [
+    "-0.039M",
+    "",
+    "1.218M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Distillate Fuel Production Change": {
+  "2026-12-11": {
+   "actual": 0.024,
+   "forecast": null,
+   "previous": -0.059,
+   "texts": [
+    "0.024M",
+    "",
+    "-0.059M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 0.027,
+   "forecast": null,
+   "previous": 0.024,
+   "texts": [
+    "0.027M",
+    "",
+    "0.024M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": -0.028,
+   "forecast": null,
+   "previous": 0.027,
+   "texts": [
+    "-0.028M",
+    "",
+    "0.027M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Distillate Stocks Change": {
+  "2026-12-11": {
+   "actual": 0.637,
+   "forecast": 1.7,
+   "previous": 5.89,
+   "texts": [
+    "0.637M",
+    "1.7M",
+    "5.89M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 1.661,
+   "forecast": 0.6,
+   "previous": 0.637,
+   "texts": [
+    "1.661M",
+    "0.6M",
+    "0.637M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": 4.383,
+   "forecast": 2.6,
+   "previous": 1.661,
+   "texts": [
+    "4.383M",
+    "2.6M",
+    "1.661M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Gasoline Production Change": {
+  "2026-12-11": {
+   "actual": -0.022,
+   "forecast": null,
+   "previous": -0.286,
+   "texts": [
+    "-0.022M",
+    "",
+    "-0.286"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 0.039,
+   "forecast": null,
+   "previous": -0.022,
+   "texts": [
+    "0.039M",
+    "",
+    "-0.022M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": 0.096,
+   "forecast": null,
+   "previous": 0.039,
+   "texts": [
+    "0.096M",
+    "",
+    "0.039M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Gasoline Stocks Change": {
+  "2026-12-11": {
+   "actual": 3.109,
+   "forecast": 2.1,
+   "previous": 4.42,
+   "texts": [
+    "3.109M",
+    "2.1M",
+    "4.42M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 0.877,
+   "forecast": 1.8,
+   "previous": 3.109,
+   "texts": [
+    "0.877M",
+    "1.8M",
+    "3.109M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": -0.463,
+   "forecast": 3.3,
+   "previous": 0.877,
+   "texts": [
+    "-0.463M",
+    "3.3M",
+    "0.877M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Heating Oil Stocks Change": {
+  "2026-12-11": {
+   "actual": 0.159,
+   "forecast": null,
+   "previous": -0.938,
+   "texts": [
+    "0.159M",
+    "",
+    "-0.938M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 0.438,
+   "forecast": null,
+   "previous": 0.159,
+   "texts": [
+    "0.438M",
+    "",
+    "0.159M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": -0.785,
+   "forecast": null,
+   "previous": 0.438,
+   "texts": [
+    "-0.785M",
+    "",
+    "0.438M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "EIA Natural Gas Stocks Change": {
+  "2026-12-11": {
+   "actual": -55.0,
+   "forecast": -43.0,
+   "previous": -23.0,
+   "texts": [
+    "-55Bcf",
+    "-43Bcf",
+    "-23Bcf"
+   ],
+   "time": "2026-12-17T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": -101.0,
+   "forecast": -102.0,
+   "previous": -55.0,
+   "texts": [
+    "-101Bcf",
+    "-102Bcf",
+    "-55Bcf"
+   ],
+   "time": "2026-12-23T20:00:00"
+  }
+ },
+ "EIA Refinery Crude Runs Change": {
+  "2026-12-11": {
+   "actual": -0.272,
+   "forecast": null,
+   "previous": 0.037,
+   "texts": [
+    "-0.272M",
+    "",
+    "0.037M"
+   ],
+   "time": "2026-12-16T18:30:00"
+  },
+  "2026-12-18": {
+   "actual": 0.313,
+   "forecast": null,
+   "previous": -0.272,
+   "texts": [
+    "0.313M",
+    "",
+    "-0.272M"
+   ],
+   "time": "2026-12-23T18:30:00"
+  },
+  "2026-12-25": {
+   "actual": -0.225,
+   "forecast": null,
+   "previous": 0.313,
+   "texts": [
+    "-0.225M",
+    "",
+    "0.313M"
+   ],
+   "time": "2026-12-30T15:30:00"
+  }
+ },
+ "Export Prices MoM": {
+  "2026-11-01": {
+   "actual": -0.7,
+   "forecast": -0.8,
+   "previous": 1.3,
+   "texts": [
+    "-0.7%",
+    "-0.8%",
+    "1.3%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Export Prices YoY": {
+  "2026-11-01": {
+   "actual": 11.9,
+   "forecast": 11.1,
+   "previous": null,
+   "texts": [
+    "11.9%",
+    "11.1%",
+    ""
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Fed Balance Sheet": {
+  "2026-12-16": {
+   "actual": 6.75,
+   "forecast": null,
+   "previous": 6.743,
+   "texts": [
+    "$6.750T",
+    "",
+    "$6.743T"
+   ],
+   "time": "2026-12-18T00:30:00"
+  },
+  "2026-12-23": {
+   "actual": 6.758,
+   "forecast": null,
+   "previous": 6.75,
+   "texts": [
+    "$6.758T",
+    "",
+    "$6.750T"
+   ],
+   "time": "2026-12-28T21:30:00"
+  }
+ },
+ "Foreign Bond Investment": {
+  "2026-10-01": {
+   "actual": -22.8,
+   "forecast": null,
+   "previous": 80.8,
+   "texts": [
+    "$-22.8B",
+    "",
+    "$80.8B"
+   ],
+   "time": "2026-12-16T00:00:00"
+  }
+ },
+ "GDP Growth Rate QoQ Final": {
+  "2026-09-01": {
+   "actual": 4.3,
+   "forecast": 4.3,
+   "previous": 2.2,
+   "texts": [
+    "4.3%",
+    "4.3%",
+    "2.2%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "GDP Price Index QoQ Final": {
+  "2026-09-01": {
+   "actual": 2.0,
+   "forecast": 1.9,
+   "previous": 6.1,
+   "texts": [
+    "2%",
+    "1.9%",
+    "6.1%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "GDP Sales QoQ Final": {
+  "2026-09-01": {
+   "actual": 2.4,
+   "forecast": 2.6,
+   "previous": 2.8,
+   "texts": [
+    "2.4%",
+    "2.6%",
+    "2.8%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Goods Trade Balance Adv": {
+  "2026-11-01": {
+   "actual": -162.7,
+   "forecast": -146.0,
+   "previous": -149.68,
+   "texts": [
+    "$-162.7B",
+    "$-146.0B",
+    "$-149.68B"
+   ],
+   "time": "2026-12-28T13:30:00"
+  }
+ },
+ "House Price Index": {
+  "2026-10-01": {
+   "actual": 441.9,
+   "forecast": 444.0,
+   "previous": 444.6,
+   "texts": [
+    "441.9",
+    "444",
+    "444.6"
+   ],
+   "time": "2026-12-29T14:00:00"
+  }
+ },
+ "House Price Index MoM": {
+  "2026-10-01": {
+   "actual": -0.6,
+   "forecast": -0.1,
+   "previous": 0.1,
+   "texts": [
+    "-0.6%",
+    "-0.1%",
+    "0.1%"
+   ],
+   "time": "2026-12-29T14:00:00"
+  }
+ },
+ "House Price Index YoY": {
+  "2026-10-01": {
+   "actual": 1.5,
+   "forecast": 1.7,
+   "previous": 2.6,
+   "texts": [
+    "1.5%",
+    "1.7%",
+    "2.6%"
+   ],
+   "time": "2026-12-29T14:00:00"
+  }
+ },
+ "Housing Starts": {
+  "2026-11-01": {
+   "actual": 1.191,
+   "forecast": 1.255,
+   "previous": 1.282,
+   "texts": [
+    "1.191M",
+    "1.255M",
+    "1.282M"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Housing Starts MoM": {
+  "2026-11-01": {
+   "actual": -7.1,
+   "forecast": -2.2,
+   "previous": 7.1,
+   "texts": [
+    "-7.1%",
+    "-2.2%",
+    "7.1%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "ISM Manufacturing PMI": {
+  "2026-10-01": {
+   "actual": 55.5,
+   "forecast": 54.6,
+   "previous": 54.5,
+   "texts": [
+    "55.5",
+    "54.6",
+    "54.5"
+   ],
+   "time": "2026-11-02T15:00:00"
+  },
+  "2026-11-01": {
+   "actual": 55.4,
+   "forecast": 55.0,
+   "previous": 55.5,
+   "texts": [
+    "55.4",
+    "55",
+    "55.5"
+   ],
+   "time": "2026-12-01T15:00:00"
+  }
+ },
+ "Import Prices MoM": {
+  "2026-11-01": {
+   "actual": 0.8,
+   "forecast": -0.4,
+   "previous": 1.1,
+   "texts": [
+    "0.8%",
+    "-0.4%",
+    "1.1%"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Import Prices YoY": {
+  "2026-11-01": {
+   "actual": 9.7,
+   "forecast": 7.8,
+   "previous": null,
+   "texts": [
+    "9.7%",
+    "7.8%",
+    ""
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Industrial Production MoM": {
+  "2026-11-01": {
+   "actual": -0.1,
+   "forecast": 0.1,
+   "previous": -0.4,
+   "texts": [
+    "-0.1%",
+    "0.1%",
+    "-0.4%"
+   ],
+   "time": "2026-12-16T17:15:00"
+  }
+ },
+ "Industrial Production YoY": {
+  "2026-11-01": {
+   "actual": 1.8,
+   "forecast": 1.8,
+   "previous": 1.8,
+   "texts": [
+    "1.8%",
+    "1.8%",
+    "1.8%"
+   ],
+   "time": "2026-12-16T17:15:00"
+  }
+ },
+ "Initial Jobless Claims": {
+  "2026-12-12": {
+   "actual": 181.0,
+   "forecast": 194.0,
+   "previous": 195.0,
+   "texts": [
+    "181K",
+    "194K",
+    "195K"
+   ],
+   "time": "2026-12-17T16:30:00"
+  },
+  "2026-12-19": {
+   "actual": 181.0,
+   "forecast": 190.0,
+   "previous": 181.0,
+   "texts": [
+    "181K",
+    "190K",
+    "181K"
+   ],
+   "time": "2026-12-23T16:30:00"
+  },
+  "2026-12-26": {
+   "actual": 188.0,
+   "forecast": 185.0,
+   "previous": 182.0,
+   "texts": [
+    "188K",
+    "185K",
+    "182K"
+   ],
+   "time": "2026-12-31T13:30:00"
+  }
+ },
+ "Jobless Claims 4-week Average": {
+  "2026-12-12": {
+   "actual": 187.0,
+   "forecast": 189.0,
+   "previous": 192.25,
+   "texts": [
+    "187K",
+    "189.0K",
+    "192.25K"
+   ],
+   "time": "2026-12-17T16:30:00"
+  },
+  "2026-12-19": {
+   "actual": 184.5,
+   "forecast": 186.0,
+   "previous": 187.0,
+   "texts": [
+    "184.5K",
+    "186.0K",
+    "187K"
+   ],
+   "time": "2026-12-23T16:30:00"
+  },
+  "2026-12-26": {
+   "actual": 186.25,
+   "forecast": 186.0,
+   "previous": 184.5,
+   "texts": [
+    "186.25K",
+    "186.0K",
+    "184.5K"
+   ],
+   "time": "2026-12-31T13:30:00"
+  }
+ },
+ "Kansas Fed Composite Index": {
+  "2026-12-01": {
+   "actual": 14.0,
+   "forecast": 19.0,
+   "previous": 18.0,
+   "texts": [
+    "14",
+    "19",
+    "18"
+   ],
+   "time": "2026-12-17T19:00:00"
+  }
+ },
+ "Kansas Fed Manufacturing Index": {
+  "2026-12-01": {
+   "actual": 20.0,
+   "forecast": 20.0,
+   "previous": 23.0,
+   "texts": [
+    "20",
+    "20",
+    "23"
+   ],
+   "time": "2026-12-17T19:00:00"
+  }
+ },
+ "MBA 30-Year Mortgage Rate": {
+  "2026-12-11": {
+   "actual": 7.32,
+   "forecast": null,
+   "previous": 7.35,
+   "texts": [
+    "7.32%",
+    "",
+    "7.35%"
+   ],
+   "time": "2026-12-16T15:00:00"
+  },
+  "2026-12-18": {
+   "actual": 7.3,
+   "forecast": null,
+   "previous": 7.32,
+   "texts": [
+    "7.3%",
+    "",
+    "7.32%"
+   ],
+   "time": "2026-12-23T15:00:00"
+  }
+ },
+ "MBA Mortgage Applications": {
+  "2026-12-11": {
+   "actual": -0.9,
+   "forecast": null,
+   "previous": -0.8,
+   "texts": [
+    "-0.9%",
+    "",
+    "-0.8%"
+   ],
+   "time": "2026-12-16T15:00:00"
+  },
+  "2026-12-18": {
+   "actual": -6.0,
+   "forecast": null,
+   "previous": -0.9,
+   "texts": [
+    "-6%",
+    "",
+    "-0.9%"
+   ],
+   "time": "2026-12-23T15:00:00"
+  }
+ },
+ "MBA Mortgage Market Index": {
+  "2026-12-11": {
+   "actual": 200.9,
+   "forecast": null,
+   "previous": 202.8,
+   "texts": [
+    "200.9",
+    "",
+    "202.8"
+   ],
+   "time": "2026-12-16T15:00:00"
+  },
+  "2026-12-18": {
+   "actual": 188.9,
+   "forecast": null,
+   "previous": 200.9,
+   "texts": [
+    "188.9",
+    "",
+    "200.9"
+   ],
+   "time": "2026-12-23T15:00:00"
+  }
+ },
+ "MBA Mortgage Refinance Index": {
+  "2026-12-11": {
+   "actual": 502.7,
+   "forecast": null,
+   "previous": 505.4,
+   "texts": [
+    "502.7",
+    "",
+    "505.4"
+   ],
+   "time": "2026-12-16T15:00:00"
+  },
+  "2026-12-18": {
+   "actual": 477.6,
+   "forecast": null,
+   "previous": 502.7,
+   "texts": [
+    "477.6",
+    "",
+    "502.7"
+   ],
+   "time": "2026-12-23T15:00:00"
+  }
+ },
+ "MBA Purchase Index": {
+  "2026-12-11": {
+   "actual": 148.7,
+   "forecast": null,
+   "previous": 149.0,
+   "texts": [
+    "148.7",
+    "",
+    "149.0"
+   ],
+   "time": "2026-12-16T15:00:00"
+  },
+  "2026-12-18": {
+   "actual": 139.9,
+   "forecast": null,
+   "previous": 148.7,
+   "texts": [
+    "139.9",
+    "",
+    "148.7"
+   ],
+   "time": "2026-12-23T15:00:00"
+  }
+ },
+ "Manufacturing Production MoM": {
+  "2026-11-01": {
+   "actual": -0.2,
+   "forecast": 0.1,
+   "previous": 0.4,
+   "texts": [
+    "-0.2%",
+    "0.1%",
+    "0.4%"
+   ],
+   "time": "2026-12-16T17:15:00"
+  }
+ },
+ "Manufacturing Production YoY": {
+  "2026-11-01": {
+   "actual": 2.0,
+   "forecast": 1.8,
+   "previous": 2.0,
+   "texts": [
+    "2%",
+    "1.8%",
+    "2%"
+   ],
+   "time": "2026-12-16T17:15:00"
+  }
+ },
+ "Michigan 5 Year Inflation Expectations Final": {
+  "2026-12-01": {
+   "actual": 3.2,
+   "forecast": 3.2,
+   "previous": 3.3,
+   "texts": [
+    "3.2%",
+    "3.2%",
+    "3.3%"
+   ],
+   "time": "2026-12-18T18:00:00"
+  }
+ },
+ "Michigan Consumer Expectations Final": {
+  "2026-12-01": {
+   "actual": 58.7,
+   "forecast": 58.8,
+   "previous": 52.9,
+   "texts": [
+    "58.7",
+    "58.8",
+    "52.9"
+   ],
+   "time": "2026-12-18T18:00:00"
+  }
+ },
+ "Michigan Consumer Sentiment Final": {
+  "2026-12-01": {
+   "actual": 56.4,
+   "forecast": 55.8,
+   "previous": 51.5,
+   "texts": [
+    "56.4",
+    "55.8",
+    "51.5"
+   ],
+   "time": "2026-12-18T18:00:00"
+  }
+ },
+ "Michigan Current Conditions Final": {
+  "2026-12-01": {
+   "actual": 52.9,
+   "forecast": 50.8,
+   "previous": 49.4,
+   "texts": [
+    "52.9",
+    "50.8",
+    "49.4"
+   ],
+   "time": "2026-12-18T18:00:00"
+  }
+ },
+ "Michigan Inflation Expectations Final": {
+  "2026-12-01": {
+   "actual": 3.5,
+   "forecast": 3.5,
+   "previous": 3.7,
+   "texts": [
+    "3.5%",
+    "3.5%",
+    "3.7%"
+   ],
+   "time": "2026-12-18T18:00:00"
+  }
+ },
+ "Money Supply": {
+  "2026-11-01": {
+   "actual": 23.62,
+   "forecast": null,
+   "previous": 23.53,
+   "texts": [
+    "$23.62T",
+    "",
+    "$23.53T"
+   ],
+   "time": "2026-12-22T21:00:00"
+  }
+ },
+ "NAHB Housing Market Index": {
+  "2026-12-01": {
+   "actual": 24.0,
+   "forecast": 26.0,
+   "previous": 25.0,
+   "texts": [
+    "24",
+    "26",
+    "25"
+   ],
+   "time": "2026-12-16T18:00:00"
+  }
+ },
+ "NY Empire State Manufacturing Index": {
+  "2026-12-01": {
+   "actual": 15.9,
+   "forecast": 9.5,
+   "previous": 7.8,
+   "texts": [
+    "15.90",
+    "9.5",
+    "7.80"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "NY Fed Services Activity Index": {
+  "2026-12-01": {
+   "actual": -8.3,
+   "forecast": -8.0,
+   "previous": -10.6,
+   "texts": [
+    "-8.3",
+    "-8",
+    "-10.6"
+   ],
+   "time": "2026-12-16T16:30:00"
+  }
+ },
+ "Net Long-term TIC Flows": {
+  "2026-10-01": {
+   "actual": -13.7,
+   "forecast": 164.0,
+   "previous": 160.1,
+   "texts": [
+    "$-13.7B",
+    "$164B",
+    "$160.1B"
+   ],
+   "time": "2026-12-16T00:00:00"
+  }
+ },
+ "New Home Sales": {
+  "2026-11-01": {
+   "actual": 0.562,
+   "forecast": 0.652,
+   "previous": 0.632,
+   "texts": [
+    "0.562M",
+    "0.652M",
+    "0.632M"
+   ],
+   "time": "2026-12-23T18:00:00"
+  }
+ },
+ "New Home Sales MoM": {
+  "2026-11-01": {
+   "actual": -11.1,
+   "forecast": -5.8,
+   "previous": 2.8,
+   "texts": [
+    "-11.1%",
+    "-5.8%",
+    "2.8%"
+   ],
+   "time": "2026-12-23T18:00:00"
+  }
+ },
+ "Non Defense Goods Orders Ex Air": {
+  "2026-11-01": {
+   "actual": -1.5,
+   "forecast": 0.6,
+   "previous": 1.1,
+   "texts": [
+    "-1.5%",
+    "0.6%",
+    "1.1%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Overall Net Capital Flows": {
+  "2026-10-01": {
+   "actual": 19.1,
+   "forecast": null,
+   "previous": 265.6,
+   "texts": [
+    "$19.1B",
+    "",
+    "$265.6B"
+   ],
+   "time": "2026-12-16T00:00:00"
+  }
+ },
+ "PCE Price Index MoM": {
+  "2026-10-01": {
+   "actual": 0.3,
+   "forecast": 0.3,
+   "previous": 0.5,
+   "texts": [
+    "0.3%",
+    "0.3%",
+    "0.5%"
+   ],
+   "time": "2026-11-25T13:30:00"
+  },
+  "2026-11-01": {
+   "actual": 0.1,
+   "forecast": 0.1,
+   "previous": 0.3,
+   "texts": [
+    "0.1%",
+    "0.1%",
+    "0.3%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "PCE Price Index YoY": {
+  "2026-11-01": {
+   "actual": 3.8,
+   "forecast": 3.7,
+   "previous": 3.9,
+   "texts": [
+    "3.8%",
+    "3.7%",
+    "3.9%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "PCE Prices QoQ Final": {
+  "2026-09-01": {
+   "actual": 2.2,
+   "forecast": 2.1,
+   "previous": 5.0,
+   "texts": [
+    "2.2%",
+    "2.1%",
+    "5%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "PPI": {
+  "2026-11-01": {
+   "actual": 159.731,
+   "forecast": 160.0,
+   "previous": 159.931,
+   "texts": [
+    "159.731",
+    "160",
+    "159.931"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "PPI Ex Food, Energy and Trade MoM": {
+  "2026-11-01": {
+   "actual": 0.4,
+   "forecast": 0.3,
+   "previous": 0.4,
+   "texts": [
+    "0.4%",
+    "0.3%",
+    "0.4%"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "PPI Ex Food, Energy and Trade YoY": {
+  "2026-11-01": {
+   "actual": 4.9,
+   "forecast": 4.9,
+   "previous": 4.8,
+   "texts": [
+    "4.9%",
+    "4.9%",
+    "4.8%"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "PPI MoM": {
+  "2026-11-01": {
+   "actual": -0.1,
+   "forecast": -0.2,
+   "previous": 0.1,
+   "texts": [
+    "-0.1%",
+    "-0.2%",
+    "0.1%"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "PPI YoY": {
+  "2026-11-01": {
+   "actual": 5.7,
+   "forecast": 5.9,
+   "previous": 6.3,
+   "texts": [
+    "5.7%",
+    "5.9%",
+    "6.3%"
+   ],
+   "time": "2026-12-15T16:30:00"
+  }
+ },
+ "Pending Home Sales MoM": {
+  "2026-11-01": {
+   "actual": -0.6,
+   "forecast": 0.3,
+   "previous": -4.5,
+   "texts": [
+    "-0.6%",
+    "0.3%",
+    "-4.5%"
+   ],
+   "time": "2026-12-17T18:00:00"
+  }
+ },
+ "Pending Home Sales YoY": {
+  "2026-11-01": {
+   "actual": -18.8,
+   "forecast": -18.0,
+   "previous": -16.7,
+   "texts": [
+    "-18.8%",
+    "-18.0%",
+    "-16.7%"
+   ],
+   "time": "2026-12-17T18:00:00"
+  }
+ },
+ "Personal Income MoM": {
+  "2026-11-01": {
+   "actual": 0.3,
+   "forecast": 0.3,
+   "previous": 0.8,
+   "texts": [
+    "0.3%",
+    "0.3%",
+    "0.8%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Personal Spending MoM": {
+  "2026-11-01": {
+   "actual": 0.4,
+   "forecast": 0.3,
+   "previous": 0.2,
+   "texts": [
+    "0.4%",
+    "0.3%",
+    "0.2%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Philadelphia Fed Manufacturing Index": {
+  "2026-12-01": {
+   "actual": 2.3,
+   "forecast": 12.0,
+   "previous": 6.3,
+   "texts": [
+    "2.3",
+    "12",
+    "6.3"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Philly Fed Business Conditions": {
+  "2026-12-01": {
+   "actual": 26.4,
+   "forecast": null,
+   "previous": 33.6,
+   "texts": [
+    "26.4",
+    "",
+    "33.6"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Philly Fed CAPEX Index": {
+  "2026-12-01": {
+   "actual": 35.1,
+   "forecast": null,
+   "previous": 18.9,
+   "texts": [
+    "35.10",
+    "",
+    "18.90"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Philly Fed Employment": {
+  "2026-12-01": {
+   "actual": 5.3,
+   "forecast": null,
+   "previous": 11.6,
+   "texts": [
+    "5.3",
+    "",
+    "11.6"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Philly Fed New Orders": {
+  "2026-12-01": {
+   "actual": 21.5,
+   "forecast": null,
+   "previous": -0.4,
+   "texts": [
+    "21.5",
+    "",
+    "-0.4"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Philly Fed Prices Paid": {
+  "2026-12-01": {
+   "actual": 51.3,
+   "forecast": null,
+   "previous": 58.2,
+   "texts": [
+    "51.30",
+    "",
+    "58.20"
+   ],
+   "time": "2026-12-17T16:30:00"
+  }
+ },
+ "Real Consumer Spending QoQ Final": {
+  "2026-09-01": {
+   "actual": 3.9,
+   "forecast": 4.3,
+   "previous": 3.8,
+   "texts": [
+    "3.9%",
+    "4.3%",
+    "3.8%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Real Personal Spending MoM": {
+  "2026-11-01": {
+   "actual": 0.3,
+   "forecast": -0.1,
+   "previous": -0.1,
+   "texts": [
+    "0.3%",
+    "-0.1%",
+    "-0.1%"
+   ],
+   "time": "2026-12-23T16:30:00"
+  }
+ },
+ "Redbook YoY": {
+  "2026-12-12": {
+   "actual": 9.8,
+   "forecast": null,
+   "previous": 9.6,
+   "texts": [
+    "9.8%",
+    "",
+    "9.6%"
+   ],
+   "time": "2026-12-15T16:55:00"
+  },
+  "2026-12-19": {
+   "actual": 11.6,
+   "forecast": null,
+   "previous": 9.8,
+   "texts": [
+    "11.6%",
+    "",
+    "9.8%"
+   ],
+   "time": "2026-12-22T16:55:00"
+  },
+  "2026-12-26": {
+   "actual": 12.1,
+   "forecast": null,
+   "previous": 11.6,
+   "texts": [
+    "12.1%",
+    "",
+    "11.6%"
+   ],
+   "time": "2026-12-29T13:55:00"
+  }
+ },
+ "Reserve Balances with Fed Banks": {
+  "2026-12-16": {
+   "actual": 2.919,
+   "forecast": null,
+   "previous": 3.043,
+   "texts": [
+    "$2.919T",
+    "",
+    "$3.043T"
+   ],
+   "time": "2026-12-18T00:30:00"
+  },
+  "2026-12-23": {
+   "actual": 3.006,
+   "forecast": null,
+   "previous": 2.919,
+   "texts": [
+    "$3.006T",
+    "",
+    "$2.919T"
+   ],
+   "time": "2026-12-28T21:30:00"
+  }
+ },
+ "Retail Inventories Ex Autos MoM": {
+  "2026-10-01": {
+   "actual": 0.6,
+   "forecast": 0.6,
+   "previous": 0.7,
+   "texts": [
+    "0.6%",
+    "0.6%",
+    "0.7%"
+   ],
+   "time": "2026-12-16T18:00:00"
+  }
+ },
+ "Retail Inventories Ex Autos MoM Adv": {
+  "2026-11-01": {
+   "actual": -0.3,
+   "forecast": 0.4,
+   "previous": 0.5,
+   "texts": [
+    "-0.3%",
+    "0.4%",
+    "0.5%"
+   ],
+   "time": "2026-12-28T13:30:00"
+  }
+ },
+ "Retail Sales Control Group MoM": {
+  "2026-11-01": {
+   "actual": 0.7,
+   "forecast": 0.4,
+   "previous": 0.4,
+   "texts": [
+    "0.7%",
+    "0.4%",
+    "0.4%"
+   ],
+   "time": "2026-12-16T16:30:00"
+  }
+ },
+ "Retail Sales Ex Autos MoM": {
+  "2026-11-01": {
+   "actual": 0.0,
+   "forecast": -0.1,
+   "previous": 0.6,
+   "texts": [
+    "0%",
+    "-0.1%",
+    "0.6%"
+   ],
+   "time": "2026-12-16T16:30:00"
+  }
+ },
+ "Retail Sales Ex Gas/Autos MoM": {
+  "2026-11-01": {
+   "actual": 0.7,
+   "forecast": 0.2,
+   "previous": 0.4,
+   "texts": [
+    "0.7%",
+    "0.2%",
+    "0.4%"
+   ],
+   "time": "2026-12-16T16:30:00"
+  }
+ },
+ "Retail Sales MoM": {
+  "2026-10-01": {
+   "actual": 0.2,
+   "forecast": 0.2,
+   "previous": 0.8,
+   "texts": [
+    "0.2%",
+    "0.2%",
+    "0.8%"
+   ],
+   "time": "2026-11-17T13:30:00"
+  },
+  "2026-11-01": {
+   "actual": 0.0,
+   "forecast": 0.0,
+   "previous": 0.3,
+   "texts": [
+    "0%",
+    "0%",
+    "0.3%"
+   ],
+   "time": "2026-12-16T13:30:00"
+  }
+ },
+ "Retail Sales YoY": {
+  "2026-11-01": {
+   "actual": 6.2,
+   "forecast": 6.7,
+   "previous": 6.9,
+   "texts": [
+    "6.2%",
+    "6.7%",
+    "6.9%"
+   ],
+   "time": "2026-12-16T16:30:00"
+  }
+ },
+ "Richmond Fed Manufacturing Index": {
+  "2026-12-01": {
+   "actual": 4.0,
+   "forecast": 4.0,
+   "previous": 3.0,
+   "texts": [
+    "4",
+    "4",
+    "3"
+   ],
+   "time": "2026-12-22T18:00:00"
+  }
+ },
+ "Richmond Fed Manufacturing Shipments Index": {
+  "2026-12-01": {
+   "actual": 7.0,
+   "forecast": 2.0,
+   "previous": 2.0,
+   "texts": [
+    "7",
+    "2",
+    "2"
+   ],
+   "time": "2026-12-22T18:00:00"
+  }
+ },
+ "Richmond Fed Services Revenues Index": {
+  "2026-12-01": {
+   "actual": -8.0,
+   "forecast": -6.0,
+   "previous": -7.0,
+   "texts": [
+    "-8",
+    "-6",
+    "-7"
+   ],
+   "time": "2026-12-22T18:00:00"
+  }
+ },
+ "S&P Global Composite PMI Flash": {
+  "2026-12-01": {
+   "actual": 51.3,
+   "forecast": 54.9,
+   "previous": 53.7,
+   "texts": [
+    "51.3",
+    "54.9",
+    "53.7"
+   ],
+   "time": "2026-12-16T17:45:00"
+  }
+ },
+ "S&P Global Manufacturing PMI Flash": {
+  "2026-12-01": {
+   "actual": 52.2,
+   "forecast": 54.0,
+   "previous": 53.8,
+   "texts": [
+    "52.2",
+    "54.0",
+    "53.8"
+   ],
+   "time": "2026-12-16T17:45:00"
+  }
+ },
+ "S&P Global Services PMI Flash": {
+  "2026-12-01": {
+   "actual": 51.7,
+   "forecast": 54.5,
+   "previous": 53.8,
+   "texts": [
+    "51.7",
+    "54.5",
+    "53.8"
+   ],
+   "time": "2026-12-16T17:45:00"
+  }
+ },
+ "S&P/Case-Shiller Home Price MoM": {
+  "2026-10-01": {
+   "actual": -0.4,
+   "forecast": -0.2,
+   "previous": -0.6,
+   "texts": [
+    "-0.4%",
+    "-0.2%",
+    "-0.6%"
+   ],
+   "time": "2026-12-29T14:00:00"
+  }
+ },
+ "S&P/Case-Shiller Home Price YoY": {
+  "2026-10-01": {
+   "actual": 2.4,
+   "forecast": 2.4,
+   "previous": 2.6,
+   "texts": [
+    "2.4%",
+    "2.4%",
+    "2.6%"
+   ],
+   "time": "2026-12-29T14:00:00"
+  }
+ },
+ "Wholesale Inventories MoM Adv": {
+  "2026-11-01": {
+   "actual": 0.2,
+   "forecast": 0.5,
+   "previous": 1.1,
+   "texts": [
+    "0.2%",
+    "0.5%",
+    "1.1%"
+   ],
+   "time": "2026-12-28T13:30:00"
+  }
+ }
+}

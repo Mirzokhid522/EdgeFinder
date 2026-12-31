@@ -1,0 +1,258 @@
+{
+ "": {
+  "2026-06-01": {
+   "actual": -0.5,
+   "forecast": 0.1,
+   "previous": 1.0,
+   "texts": [
+    "-0.5%",
+    "0.1%",
+    "1.0%"
+   ],
+   "time": "2026-08-23T22:45:00"
+  },
+  "2026-09-01": {
+   "actual": 2.2,
+   "forecast": 0.5,
+   "previous": -0.4,
+   "texts": [
+    "2.2%",
+    "0.5%",
+    "-0.4%"
+   ],
+   "time": "2026-11-22T21:45:00"
+  }
+ },
+ "ANZ Business Confidence": {
+  "2026-12-01": {
+   "actual": 54.3,
+   "forecast": 58.0,
+   "previous": 57.0,
+   "texts": [
+    "54.3",
+    "58",
+    "57.0"
+   ],
+   "time": "2026-12-18T03:00:00"
+  }
+ },
+ "ANZ Roy Morgan Consumer Confidence": {
+  "2026-12-01": {
+   "actual": 95.1,
+   "forecast": 99.4,
+   "previous": 100.2,
+   "texts": [
+    "95.1",
+    "99.4",
+    "100.2"
+   ],
+   "time": "2026-12-18T00:25:00"
+  }
+ },
+ "Balance of Trade": {
+  "2026-11-01": {
+   "actual": -1.341,
+   "forecast": -1.63,
+   "previous": -2.84,
+   "texts": [
+    "NZ$-1.341B",
+    "NZ$-1.63B",
+    "NZ$-2.84B"
+   ],
+   "time": "2026-12-18T00:45:00"
+  }
+ },
+ "Composite NZ PCI": {
+  "2026-11-01": {
+   "actual": 52.4,
+   "forecast": 52.9,
+   "previous": 53.2,
+   "texts": [
+    "52.4",
+    "52.9",
+    "53.2"
+   ],
+   "time": "2026-12-14T00:30:00"
+  }
+ },
+ "Credit Card Spending YoY": {
+  "2026-11-01": {
+   "actual": 1.8,
+   "forecast": 6.0,
+   "previous": 4.9,
+   "texts": [
+    "1.8%",
+    "6.0%",
+    "4.9%"
+   ],
+   "time": "2026-12-21T05:00:00"
+  }
+ },
+ "Current Account": {
+  "2026-09-01": {
+   "actual": -9.33,
+   "forecast": -9.5,
+   "previous": -1.84,
+   "texts": [
+    "NZ$-9.33B",
+    "NZ$-9.5B",
+    "NZ$-1.84B"
+   ],
+   "time": "2026-12-16T00:45:00"
+  }
+ },
+ "Electronic Retail Card Spending MoM": {
+  "2026-11-01": {
+   "actual": -0.5,
+   "forecast": 0.5,
+   "previous": -0.7,
+   "texts": [
+    "-0.5%",
+    "0.5%",
+    "-0.7%"
+   ],
+   "time": "2026-12-14T00:45:00"
+  }
+ },
+ "Electronic Retail Card Spending YoY": {
+  "2026-11-01": {
+   "actual": -3.3,
+   "forecast": -0.9,
+   "previous": 0.3,
+   "texts": [
+    "-3.3%",
+    "-0.9%",
+    "0.3%"
+   ],
+   "time": "2026-12-14T00:45:00"
+  }
+ },
+ "Exports": {
+  "2026-11-01": {
+   "actual": 7.36,
+   "forecast": 8.1,
+   "previous": 6.87,
+   "texts": [
+    "NZ$7.36B",
+    "NZ$8.1B",
+    "NZ$6.87B"
+   ],
+   "time": "2026-12-18T00:45:00"
+  }
+ },
+ "Food Inflation YoY": {
+  "2026-11-01": {
+   "actual": 3.2,
+   "forecast": 2.5,
+   "previous": 2.3,
+   "texts": [
+    "3.2%",
+    "2.5%",
+    "2.3%"
+   ],
+   "time": "2026-12-18T00:45:00"
+  }
+ },
+ "GDP Growth Rate QoQ": {
+  "2026-09-01": {
+   "actual": 0.3,
+   "forecast": 0.5,
+   "previous": 0.0,
+   "texts": [
+    "0.3%",
+    "0.5%",
+    "0%"
+   ],
+   "time": "2026-12-17T00:45:00"
+  }
+ },
+ "GDP Growth Rate YoY": {
+  "2026-09-01": {
+   "actual": 1.7,
+   "forecast": 2.1,
+   "previous": 2.3,
+   "texts": [
+    "1.7%",
+    "2.1%",
+    "2.3%"
+   ],
+   "time": "2026-12-17T00:45:00"
+  }
+ },
+ "Global Dairy Trade Price Index": {
+  "2026-12-15": {
+   "actual": -3.0,
+   "forecast": null,
+   "previous": -3.6,
+   "texts": [
+    "-3%",
+    "",
+    "-3.6%"
+   ],
+   "time": "2026-12-15T17:10:00"
+  }
+ },
+ "Imports": {
+  "2026-11-01": {
+   "actual": 8.7,
+   "forecast": 9.5,
+   "previous": 9.71,
+   "texts": [
+    "NZ$8.7B",
+    "NZ$9.5B",
+    "NZ$9.71B"
+   ],
+   "time": "2026-12-18T00:45:00"
+  }
+ },
+ "Retail Sales QoQ": {
+  "2026-06-01": {
+   "actual": -0.5,
+   "forecast": 0.1,
+   "previous": 1.0,
+   "texts": [
+    "-0.5%",
+    "0.1%",
+    "1.0%"
+   ],
+   "time": "2026-08-23T22:45:00"
+  },
+  "2026-09-01": {
+   "actual": 2.2,
+   "forecast": 0.5,
+   "previous": -0.4,
+   "texts": [
+    "2.2%",
+    "0.5%",
+    "-0.4%"
+   ],
+   "time": "2026-11-22T21:45:00"
+  }
+ },
+ "Services NZ PSI": {
+  "2026-11-01": {
+   "actual": 51.0,
+   "forecast": 51.5,
+   "previous": 51.6,
+   "texts": [
+    "51",
+    "51.5",
+    "51.6"
+   ],
+   "time": "2026-12-14T00:30:00"
+  }
+ },
+ "Westpac Consumer Confidence": {
+  "2026-12-01": {
+   "actual": 91.4,
+   "forecast": 88.1,
+   "previous": 89.5,
+   "texts": [
+    "91.4",
+    "88.1",
+    "89.5"
+   ],
+   "time": "2026-12-16T01:00:00"
+  }
+ }
+}
