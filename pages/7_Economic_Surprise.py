@@ -11,7 +11,7 @@ ZONES = [["Very Bearish", "#e02f36"], ["Bearish", "#f8605f"], ["Neutral", "#c9cc
          ["Bullish", "#5a5ae0"], ["Very Bullish", "#7a7aff"]]
 
 PAGE = r"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
-:root{--card:#0f0f0f;--head:#1a1a21;--txt:#e4e4ea;--mut:#9ca3af;--blue:#4040c0;--red:#f8605f;--grey:#23232b}
+:root{--card:#101010;--head:#1a1a21;--txt:#e4e4ea;--mut:#9ca3af;--blue:#4040c0;--red:#f8605f;--grey:#23232b}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:transparent;color:var(--txt);font:13px/1.35 Roboto,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow:hidden}
 #page{background:var(--card);border-radius:8px;padding:14px 16px 16px}
@@ -21,7 +21,7 @@ h2{font-size:20px;font-weight:700;letter-spacing:.2px;color:#fff}.sub{font-size:
 .meta b{display:block;font-size:11.5px;font-weight:600;color:#d1d5db}
 .top{display:flex;gap:16px;align-items:stretch;flex-wrap:wrap}
 #gauges{flex:1 1 100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:center;justify-items:center;gap:14px 6px;background:#101010;border:1px solid #262a31;border-radius:8px;padding:12px}
-.gc{width:100%;max-width:200px;text-align:center}
+.gc{width:100%;max-width:160px;text-align:center}
 .gl{font-size:13px;font-weight:700;color:#fff;letter-spacing:.5px;margin-bottom:2px}
 #gauges svg{width:100%;display:block;margin:0 auto}
 .g-needle{transform:rotate(var(--a));animation:gsweep .9s cubic-bezier(.2,.8,.2,1)}
@@ -29,12 +29,12 @@ h2{font-size:20px;font-weight:700;letter-spacing:.2px;color:#fff}.sub{font-size:
 @media(max-width:900px){#gauges{grid-template-columns:repeat(3,minmax(0,1fr))}}
 #gtip{position:fixed;display:none;z-index:50;pointer-events:none;white-space:pre-line;max-width:320px;background:#000000;color:#ffffff;border:1px solid #1f2320;border-radius:8px;padding:8px 11px;font-size:12px;line-height:1.5}
 [data-tip]{cursor:help}
-#tbl{flex:1 1 100%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums;background:#111818;border-radius:8px;overflow:hidden}
-#tbl th{height:52px;background:#111818;color:#9aa0a0;font-size:12.5px;font-weight:600;line-height:1.25;cursor:pointer;user-select:none;border-bottom:1px solid #1f2626}
+#tbl{flex:1 1 100%;border:1px solid #262a31;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums;background:#101010;border-radius:8px;overflow:hidden}
+#tbl th{height:52px;background:#101010;color:#9aa0a0;font-size:12.5px;font-weight:600;line-height:1.25;cursor:pointer;user-select:none;border-bottom:1px solid #1f2626}
 #tbl th:hover{color:#d1d5db}
 #tbl td{height:38px;padding:0 6px;font-size:13.5px;font-weight:500;color:#fff;border:0}
 #tbl th:first-child,#tbl td.chg{width:130px}
-#tbl td.chg{background:#111818}
+#tbl td.chg{background:#101010}
 #tbl td u{text-decoration:underline;text-underline-offset:3px}
 .blue{background:var(--blue)}.red{background:var(--red)}.grey{background:var(--grey)}
 .up{color:#6a6af0}.down{color:#f0565b}.z{color:#8b9090}
@@ -43,7 +43,7 @@ h2{font-size:20px;font-weight:700;letter-spacing:.2px;color:#fff}.sub{font-size:
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .legend i{display:inline-block;width:22px;height:3px}
 select{color-scheme:dark;background:#222227;color:#e5e7eb;border:1px solid #34343c;border-radius:4px;height:30px;width:230px;padding:0 9px;font:500 11.5px Roboto,"Segoe UI",sans-serif;cursor:pointer;outline:none}
-#chart{position:relative;width:100%;height:330px;background:#0f0f0f}
+#chart{position:relative;width:100%;height:330px;background:#101010}
 #tip{position:absolute;display:none;background:#141418;border:1px solid #2f2f38;border-radius:4px;padding:8px 10px;font-size:12px;pointer-events:none;line-height:1.55}
 #chart svg{display:block}#chart svg text{fill:#d3d1d7;font-size:12px}
 </style></head><body><div id="page">
@@ -63,7 +63,7 @@ const G=D.gauge, CX=120, CY=118;
 const gp=(theta,rad)=>{const a=theta*Math.PI/180;return (CX+rad*Math.sin(a)).toFixed(1)+','+(CY-rad*Math.cos(a)).toFixed(1)};
 const garc=(a0,a1,rad)=>`M${gp(a0,rad)}A${rad},${rad} 0 0 1 ${gp(a1,rad)}`;
 const toDeg=p=>(p-50)/50*90;                           // position 0-100 -> -90..+90 degrees, 0 points straight up
-const zoneV=v=>v>=50?4:v>25?3:v<=-50?0:v<-25?1:2;
+const zoneV=v=>v>0?3:v<0?1:2;
 const zoneOf=p=>zoneV((p-50)*2);
 const signed=v=>(v>0?'+':'')+v.toFixed(1);
 function gauge(r){
@@ -123,7 +123,6 @@ function draw(){const W=$('chart').clientWidth||900,H=330,L=44,R=20,T=14,B=34,n=
   const lim=Math.max(50,Math.ceil(Math.max(...all.map(Math.abs))/25)*25);
   const x=i=>days.length<2?(L+W-R)/2:L+(W-L-R)*i/(days.length-1),y=v=>T+(H-T-B)*(lim-v)/(2*lim);let s='';
   [-lim,-lim/2,0,lim/2,lim].forEach(v=>s+=`<text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text><line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#ffffff${v==0?'55':'18'}"/>`);
-  [[25,'#6a6af0','Bullish (+25 or more)',-5],[-25,'#f0565b','Bearish (-25 or less)',14]].forEach(a=>s+=`<line x1="${L}" x2="${W-R}" y1="${y(a[0])}" y2="${y(a[0])}" stroke="${a[1]}" stroke-dasharray="6 4"/><text x="${L+6}" y="${y(a[0])+a[3]}">${a[2]}</text>`);
   [...new Set([0,1,2,3,4,5].map(k=>Math.round(k*(days.length-1)/5)))].forEach(i=>s+=`<text x="${x(i)}" y="${H-10}" text-anchor="middle">${lab(days[i])}</text>`);
   D.rows.forEach(r=>{const pts=D.series[r.ccy].slice(from).map((v,i)=>v==null?null:[x(i),y(v)]).filter(Boolean);
     if(pts.length>1)s+=`<path d="${curve(pts)}" fill="none" stroke="${D.colors[r.ccy]}" stroke-width="2.4"/>`;
