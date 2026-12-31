@@ -53,7 +53,9 @@ td.bias{color:#fff;width:28%}
 <div class="right">
 <div class="panel"><div class="head"><div id="barTitle"></div><span id="barBias"></span></div><div class="body" id="bars"></div></div>
 <div class="panel"><table><thead><tr><th>Currency</th><th>Bias</th><th>Score</th><th>Change</th><th>Date</th></tr></thead><tbody id="all"></tbody></table></div>
-</div></div></div>
+</div></div>
+<div class="panel" style="margin-top:14px"><div class="head"><div id="oddsTitle"></div><span id="oddsNow"></span></div><div class="body" id="odds"></div></div>
+</div>
 <script>
 const D=__PAYLOAD__,$=id=>document.getElementById(id);
 const NAMES={USD:'United States',EUR:'Eurozone',GBP:'United Kingdom',JPY:'Japan',AUD:'Australia',CAD:'Canada',CHF:'Switzerland'};
@@ -100,7 +102,20 @@ function pairs(){
     .map(p=>({p,b:byc[p.slice(0,3)],q:byc[p.slice(3)],other:p.replace('USD','')}))
     .filter(x=>x.b&&x.q).map(x=>({...x,v:Math.round(x.b.value-x.q.value)})).sort((a,b)=>b.v-a.v);
   $('pairs').innerHTML=list.map(x=>`<tr data-c="${x.other}" class="${x.v>0?'pos':x.v<0?'neg':'zero'}${x.other==cur?' sel':''}"><td>${x.p}</td><td>${x.v}</td></tr>`).join('')}
+const ODDS=__ODDS__;
+function odds(){
+  const rows=ODDS.USD||[],W=1100,H=300,L=34,T=8,B=26;
+  $('oddsTitle').textContent='US probability of next move: rate hike / cut (MacroMicro)';
+  if(!rows.length){$('odds').textContent='No data yet';return}
+  const a=at(rows[0][0]),span=Math.max(DAY,at(rows[rows.length-1][0])-a);
+  const x=r=>L+(W-L-8)*(at(r[0])-a)/span,y=v=>T+(H-T-B)*(100-v)/100,last=rows[rows.length-1];
+  let s=[0,25,50,75,100].map(v=>`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#2c2c33"/>`+text(L-6,y(v)+4,v,'end',11,'#9ca3af')).join('');
+  for(let i=0;i<6;i++){const r=rows[Math.round(i*(rows.length-1)/5)];s+=text(x(r),H-8,lab(r[0])+' '+r[0].slice(2,4),i?i<5?'middle':'end':'start',11,'#9ca3af')}
+  [[1,'#3fb0e0'],[2,'#ea5b43']].forEach(([k,c])=>s+=`<polyline fill="none" stroke="${c}" stroke-width="2" points="${rows.map(r=>x(r).toFixed(1)+','+y(r[k]).toFixed(1)).join(' ')}"/>`);
+  $('oddsNow').innerHTML=`<b style="color:#3fb0e0">Hike ${last[1]}%</b> &nbsp; <b style="color:#ea5b43">Cut ${last[2]}%</b>`;
+  $('odds').innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`}
 function show(){
+  odds();
   pairs();
   const r=byc[cur],rank=D.rows.findIndex(x=>x.ccy==cur)+1;
   $('ccy').value=cur;$('band').className='band '+tone(r.value);$('band').textContent=word(r.value);$('dial').innerHTML=dial(r.value);
@@ -166,6 +181,8 @@ def main():
                 "iframe{border:0;color-scheme:normal}</style>", unsafe_allow_html=True)
     latest = date.fromisoformat(data["days"][-1])
     html = PAGE.replace("__LOADED__", f"{latest:%d %b %Y}").replace("__PAYLOAD__", json.dumps(data))
+    saved = Path(__file__).resolve().parent.parent / "macromicro_odds.json"
+    html = html.replace("__ODDS__", saved.read_text(encoding="utf-8") if saved.exists() else "{}")
     components.html(html, height=1100, scrolling=False)
 
 
