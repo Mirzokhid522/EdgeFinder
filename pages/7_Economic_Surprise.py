@@ -1,59 +1,100 @@
-# Economic Surprise page (written by surprise_update.py, so edit it there)
+# Economic Surprise: our own chart and gauge, built from surprise_index.json
 import json
+from datetime import date
 from pathlib import Path
 
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-NAMES = {"USD": "United States", "EUR": "Eurozone", "JPY": "Japan", "GBP": "United Kingdom",
+ORDER = ["USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF"]
+NAMES = {"USD": "United States", "EUR": "Eurozone", "GBP": "United Kingdom", "JPY": "Japan",
          "AUD": "Australia", "CAD": "Canada", "CHF": "Switzerland"}
-GREEN, RED = "#2ecc71", "#ff4d5e"
-
-st.title("Economic Surprise Index")
-st.caption("Above zero: data has been beating forecasts. Below zero: data has been missing them.")
+BLUE, RED, GREY, GOLD, BG = "#4a6cf7", "#f0474f", "#9a9da6", "#f5b400", "#131313"
+LEVEL = 25  # above +25 is strong, below -25 is weak
 
 file = Path(__file__).resolve().parents[1] / "surprise_index.json"
+st.title("Economic Surprise Tracker")
 if not file.exists():
     st.info("No data yet. Run surprise_update.py")
     st.stop()
 data = json.loads(file.read_text(encoding="utf-8"))["currencies"]
-
-rows = []
-for ccy, series in data.items():
-    now = series[-1]
-    change = round(now["value"] - series[-2]["value"], 1) if len(series) > 1 else None
-    rows.append({"Currency": ccy, "Country": NAMES.get(ccy, ccy), "Index": now["value"],
-                 "Change": change, "Date": now["date"]})
-rows.sort(key=lambda r: -r["Index"])
-
-for col, r in zip(st.columns(len(rows)), rows):
-    col.metric(r["Currency"], f"{r['Index']:+.1f}", r["Change"])
-
-strong, weak = rows[0], rows[-1]
-st.markdown(f"**Strongest:** {strong['Currency']} ({strong['Index']:+.1f}) &nbsp; "
-            f"**Weakest:** {weak['Currency']} ({weak['Index']:+.1f})")
+codes = [c for c in ORDER if data.get(c)]
+if not codes:
+    st.info("No data yet. Run surprise_update.py")
+    st.stop()
 
 
-def style(fig, title):
-    fig.update_layout(title=title, template="plotly_dark", height=420,
-                      paper_bgcolor="#131313", plot_bgcolor="#131313",
-                      margin=dict(l=20, r=20, t=50, b=20))
-    fig.add_hline(y=0, line_color="#666")
+def tone(v):
+    return BLUE if v > LEVEL else RED if v < -LEVEL else GREY
+
+
+def bias(v):
+    return "Strong" if v > LEVEL else "Weak" if v < -LEVEL else "Neutral"
+
+
+def gauge(value, previous, title, height):
+    limit = max(100, int(abs(value) // 50 + 1) * 50)
+    fig = go.Figure(go.Indicator(
+        mode="gauge+number" + ("+delta" if previous is not None else ""),
+        value=value,
+        number={"valueformat": "+.1f", "font": {"color": tone(value)}},
+        delta={"reference": previous, "valueformat": "+.1f"} if previous is not None else None,
+        title={"text": title},
+        gauge={"axis": {"range": [-limit, limit]},
+               "bar": {"color": "#ffffff", "thickness": 0.2},
+               "steps": [{"range": [-limit, -LEVEL], "color": RED},
+                         {"range": [-LEVEL, LEVEL], "color": "#3a3c42"},
+                         {"range": [LEVEL, limit], "color": BLUE}]}))
+    fig.update_layout(height=height, template="plotly_dark", paper_bgcolor=BG,
+                      margin=dict(l=25, r=25, t=60, b=10))
     return fig
 
 
-bar = go.Figure(go.Bar(x=[r["Currency"] for r in rows], y=[r["Index"] for r in rows],
-                       marker_color=[GREEN if r["Index"] > 0 else RED for r in rows],
-                       text=[f"{r['Index']:+.1f}" for r in rows], textposition="outside"))
-st.plotly_chart(style(bar, "Ranking"))
+first = min(date.fromisoformat(data[c][0]["date"]) for c in codes)
+last = max(date.fromisoformat(data[c][-1]["date"]) for c in codes)
+left, right = st.columns([1, 2])
+ccy = left.selectbox("Currency", codes, format_func=lambda c: f"{c} - {NAMES[c]}")
+picked = right.date_input("Date range", (first, last), min_value=first, max_value=last)
+start, end = picked if len(picked) == 2 else (picked[0], last)
 
-history = go.Figure()
-for ccy, series in data.items():
-    history.add_scatter(x=[p["date"] for p in series], y=[p["value"] for p in series],
-                        name=ccy, mode="lines+markers")
-history.update_xaxes(type="date")
-st.plotly_chart(style(history, "History"))
+series = [p for p in data[ccy] if start.isoformat() <= p["date"] <= end.isoformat()]
+if not series:
+    st.info("No readings in that date range.")
+    st.stop()
+now = series[-1]
+earlier = [p for p in data[ccy] if p["date"] < now["date"]]
+previous = earlier[-1]["value"] if earlier else None
 
-st.dataframe(pd.DataFrame(rows), hide_index=True)
-st.caption("Source: Citigroup Economic Surprise Index, via Yardeni Research.")
+chart, dial = st.columns([7, 3])
+line = go.Figure(go.Scatter(
+    x=[p["date"] for p in series], y=[p["value"] for p in series], mode="lines+markers",
+    name=f"{ccy} surprise score", line=dict(color=GOLD, width=2), marker=dict(size=7)))
+line.add_hline(y=LEVEL, line_dash="dash", line_color=BLUE,
+               annotation_text="Strong (+25 or more)", annotation_position="top left")
+line.add_hline(y=-LEVEL, line_dash="dash", line_color=RED,
+               annotation_text="Weak (-25 or less)", annotation_position="bottom left")
+line.add_hline(y=0, line_color="#555")
+line.update_xaxes(type="date", tickformat="%b %d, %Y")
+line.update_layout(height=360, template="plotly_dark", paper_bgcolor=BG, plot_bgcolor=BG,
+                   showlegend=True, legend=dict(orientation="h", y=1.12, x=0),
+                   margin=dict(l=20, r=20, t=40, b=20))
+chart.plotly_chart(line)
+dial.plotly_chart(gauge(now["value"], previous, f"{ccy} - {bias(now['value'])}", 320))
+dial.caption(f"Score for {date.fromisoformat(now['date']):%d %b %Y}")
+
+st.subheader("Latest score, all currencies")
+latest = sorted(codes, key=lambda c: -data[c][-1]["value"])
+for row in range(0, len(latest), 4):
+    for col, c in zip(st.columns(4), latest[row:row + 4]):
+        s = data[c]
+        col.plotly_chart(gauge(s[-1]["value"], s[-2]["value"] if len(s) > 1 else None,
+                               f"{c} - {bias(s[-1]['value'])}", 250), key=f"gauge_{c}")
+
+table = pd.DataFrame({c: {p["date"]: p["value"] for p in data[c]} for c in codes})
+table = table.sort_index(ascending=False).rename_axis("Date")
+with st.expander("Daily history"):
+    st.dataframe(table)
+    st.download_button("Download CSV", table.to_csv(), "surprise_history.csv", "text/csv")
+
+st.caption("Data: Citigroup Economic Surprise Index, read daily from Yardeni Research.")

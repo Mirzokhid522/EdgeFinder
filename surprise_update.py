@@ -1,4 +1,4 @@
-﻿"""Citi Economic Surprise Index for EdgeFinder. Put this file in the EdgeFinder-pc folder.
+"""Citi Economic Surprise Index for EdgeFinder. Put this file in the EdgeFinder-pc folder.
     python surprise_update.py
 Installs what it needs, reads the values, creates the Economic Surprise page,
 commits, pushes and schedules itself daily. Safe to run again.
@@ -181,7 +181,7 @@ def add_page():
 
 
 def publish():
-    files = [p.relative_to(ROOT).as_posix() for p in (OUT, PAGE, MENU, ROOT / "pages" / "3_Currency_Rank.py", Path(__file__).resolve()) if p.exists()]
+    files = [p.relative_to(ROOT).as_posix() for p in (OUT,) if p.exists()]
     run("git", "add", "--", *files)
     if run("git", "diff", "--cached", "--quiet", "--", *files):
         run("git", "commit", "-m", "Update surprise index", "--", *files)
@@ -198,7 +198,6 @@ def schedule():
 if __name__ == "__main__":
     install()
     missed = fetch()
-    add_page()
     publish()
     schedule()
     print("Done." if not missed else "Done, but these failed: " + ", ".join(missed))
