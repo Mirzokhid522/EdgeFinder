@@ -37,6 +37,10 @@ td{height:36px;border-top:1px solid #222228}
 tbody tr{cursor:pointer}tbody tr:hover{background:#222228}tr.on{background:#2b2b33}
 td.bias{color:#fff;width:28%}
 .up{color:#4db2ff}.down{color:#f0565b}
+.pairs{margin-top:14px}.pairs th{background:#222227;font-style:normal;font-weight:700;font-size:13px;padding:8px 6px}
+.pairs td{height:33px;border:0;color:#e4e4ea}.pairs tbody tr:hover{filter:brightness(1.15)}
+.pairs tr.pos{background:#3f48c4}.pairs tr.neg{background:#b4636a}.pairs tr.zero{background:#4a4851}
+.pairs tr.sel td{font-weight:700;box-shadow:inset 0 2px #fff,inset 0 -2px #fff}
 </style></head><body><div id="page">
 <div class="brand">
 <svg viewBox="0 0 40 40" width="40" height="40"><path d="M4 36V22h8v14zM16 36V13h8v23zM28 36V4h8v32z" fill="#e8453f"/></svg>
@@ -44,7 +48,8 @@ td.bias{color:#fff;width:28%}
 <em>Latest reading: __LOADED__</em></div>
 <div class="grid">
 <div class="left"><select id="ccy"></select>
-<div class="card"><div class="band" id="band"></div><div id="dial"></div><div id="rows"></div></div></div>
+<div class="card"><div class="band" id="band"></div><div id="dial"></div><div id="rows"></div></div>
+<div class="card pairs"><table><thead><tr><th>Asset</th><th>Eco Score (relative to counter currency)</th></tr></thead><tbody id="pairs"></tbody></table></div></div>
 <div class="right">
 <div class="panel"><div class="head"><div id="barTitle"></div><span id="barBias"></span></div><div class="body" id="bars"></div></div>
 <div class="panel"><table><thead><tr><th>Currency</th><th>Bias</th><th>Score</th><th>Change</th><th>Date</th></tr></thead><tbody id="all"></tbody></table></div>
@@ -89,7 +94,14 @@ function barChart(c){
   }
   [100,50,0,-50,-100].forEach(v=>s+=text(L-6,y(v)+4,v,'end',11,'#9ca3af'));
   return `<svg viewBox="0 0 ${W} ${H}">${s}<line x1="${L}" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="#777"/></svg>`}
+// US dollar pairs: base currency's surprise score minus the quote currency's
+function pairs(){
+  const list=['USDCAD','USDJPY','USDCHF','EURUSD','NZDUSD','AUDUSD','GBPUSD']
+    .map(p=>({p,b:byc[p.slice(0,3)],q:byc[p.slice(3)],other:p.replace('USD','')}))
+    .filter(x=>x.b&&x.q).map(x=>({...x,v:Math.round(x.b.value-x.q.value)})).sort((a,b)=>b.v-a.v);
+  $('pairs').innerHTML=list.map(x=>`<tr data-c="${x.other}" class="${x.v>0?'pos':x.v<0?'neg':'zero'}${x.other==cur?' sel':''}"><td>${x.p}</td><td>${x.v}</td></tr>`).join('')}
 function show(){
+  pairs();
   const r=byc[cur],rank=D.rows.findIndex(x=>x.ccy==cur)+1;
   $('ccy').value=cur;$('band').className='band '+tone(r.value);$('band').textContent=word(r.value);$('dial').innerHTML=dial(r.value);
   $('rows').innerHTML=[['Surprise score',`<b class="${tone(r.value)}">${signed(r.value)}</b>`],['Change vs previous',`<b>${chg(r.d)}</b>`],
@@ -99,6 +111,7 @@ function show(){
   $('all').innerHTML=D.rows.map(x=>`<tr data-c="${x.ccy}" class="${x.ccy==cur?'on':''}"><td>${x.ccy}</td><td class="bias ${tone(x.value)}">${word(x.value)}</td><td>${signed(x.value)}</td><td>${chg(x.d)}</td><td>${lab(x.date)}</td></tr>`).join('')}
 $('ccy').innerHTML=Object.keys(NAMES).filter(c=>byc[c]).map(c=>`<option value="${c}">Symbol: ${c} - ${NAMES[c]}</option>`).join('');
 $('ccy').onchange=e=>{cur=e.target.value;show()};
+$('pairs').onclick=e=>{const t=e.target.closest('tr');if(t){cur=t.dataset.c;show()}};
 $('all').onclick=e=>{const t=e.target.closest('tr');if(t){cur=t.dataset.c;show()}};
 // the frame grows to fit the page, so nothing scrolls inside it
 const fit=()=>{const f=window.frameElement;if(!f)return;const h=($('page').offsetHeight+4)+'px';f.style.height=h;
