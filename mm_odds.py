@@ -6,7 +6,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 URL = "https://en.macromicro.me/charts/155995/us-predictionmarket-probability-of-rate-hike-cut"
-CHARTS = {'USD': 'https://en.macromicro.me/charts/155995/us-predictionmarket-probability-of-rate-hike-cut', 'AUD': 'https://en.macromicro.me/charts/155790/australia-next-rate-move-probability-prediction-marketimplied-forecast', 'JPY': 'https://en.macromicro.me/charts/155798/japan-next-rate-move-probability-prediction-marketimplied-forecast', 'CAD': 'https://en.macromicro.me/charts/155793/canada-next-rate-move-probability-prediction-marketimplied-forecast', 'EUR': 'https://en.macromicro.me/collections/43/eu-market-relative/155796/eurozone-next-rate-move-probability-prediction-marketimplied-forecast', 'GBP': 'https://en.macromicro.me/collections/6509/uk-market-relative/155803/uk-next-rate-move-probability-prediction-marketimplied-forecast'}
+CHARTS = {'USD': 'https://en.macromicro.me/charts/155995/us-predictionmarket-probability-of-rate-hike-cut', 'AUD': 'https://en.macromicro.me/charts/155790/australia-next-rate-move-probability-prediction-marketimplied-forecast', 'JPY': 'https://en.macromicro.me/charts/155798/japan-next-rate-move-probability-prediction-marketimplied-forecast', 'CAD': 'https://en.macromicro.me/charts/155793/canada-next-rate-move-probability-prediction-marketimplied-forecast', 'GBP': 'https://en.macromicro.me/charts/155803/uk-next-rate-move-probability-prediction-marketimplied-forecast', 'CHF': 'https://en.macromicro.me/charts/159473/switzerland-predictionmarket-probability-of-rate-hike-cut', 'EUR': 'https://en.macromicro.me/collections/43/eu-market-relative/155796/eurozone-next-rate-move-probability-prediction-marketimplied-forecast'}
 PAGE = Path("pages/7_Economic_Surprise.py")
 OUT = Path("macromicro_odds.json")
 READ = """() => (window.Highcharts?.charts || []).filter(Boolean).flatMap(c => c.series)
@@ -27,12 +27,12 @@ def fetch(url):
                     sides[side][datetime.fromtimestamp(x / 1000, timezone.utc).date().isoformat()] = round(y, 1)
 
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(str(Path.cwd().parent / "macromicro_profile"),
-                                                   channel="msedge", headless=False, no_viewport=True)
+        ctx = p.chromium.launch_persistent_context(str(Path.cwd().parent / "macromicro_chrome"),
+                                                   channel="chrome", headless=False, no_viewport=True)
         tab = ctx.pages[0] if ctx.pages else ctx.new_page()
         tab.goto(url, wait_until="domcontentloaded", timeout=90000)
         print("Waiting up to 15 minutes. Complete any verification or sign-in in the browser.", flush=True)
-        input("Verify in Edge. When the chart shows, press Enter here: ")
+        input("Verify in Chrome. When the chart shows, press Enter here: ")
         end = time.time() + 900
         found = []
         while time.time() < end and not found:
