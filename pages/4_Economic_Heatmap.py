@@ -2455,14 +2455,8 @@ def crowd_signal(symbol, cells, tips, retail):
     body, tip = '<div class="muted">No retail data</div>', tips["crowd"]
     if symbol in retail:
         long, as_of, _ = retail[symbol][:3]
-        earlier = retail[symbol][3] if len(retail[symbol]) > 3 else [None, None, None]     # 6 hours, 1 day, 5 days ago
-        day1 = round(long - earlier[1], 2) if earlier[1] is not None else retail_change(symbol, long)
-        day5 = round(long - earlier[2], 2) if earlier[2] is not None else None
-        change = lambda v: "-" if v is None else f'<span class="t{tone(v)}">{v:+.2f}%</span>'
         body = (f'<div class="cbar"><i class="l" style="width:{long:.2f}%">{long:.2f}%</i>'
-                f'<i class="s" style="width:{100 - long:.2f}%">{100 - long:.2f}%</i></div>'
-                f'<div class="slab"><span>Bullish sentiment</span><span>Bearish sentiment</span></div>'
-                f'<div class="muted">Long % change: 1D {change(day1)} &nbsp; 5D {change(day5)}</div>')
+                f'<i class="s" style="width:{100 - long:.2f}%">{100 - long:.2f}%</i></div>')
     return (f'<td class="signal" colspan="4" rowspan="3" title="{escape(tip)}"><div class="shead">'
             f'<span>Crowd sentiment signal</span><span class="bw {tone(score)}">{word(score)}</span></div>'
             f'<div class="sbody">{body}</div></td>')
