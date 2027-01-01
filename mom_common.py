@@ -8,7 +8,7 @@ import streamlit.components.v1 as components
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "pages" / "tv_mom.json"
-BG = "#141414"
+BG = "#101010"
 
 
 def template():

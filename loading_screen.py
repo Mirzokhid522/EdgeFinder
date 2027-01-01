@@ -6,7 +6,7 @@ import streamlit as st
 STYLE = """<style>
 @property --load { syntax: "<integer>"; initial-value: 0; inherits: true; }
 @keyframes load { 0% {--load: 0} 30% {--load: 60} 60% {--load: 85} 100% {--load: 99} }
-.one-second { position: fixed; inset: 0; z-index: 9999999; background: #0f1012; color: #fff; display: flex;
+.one-second { position: fixed; inset: 0; z-index: 9999999; background: #101010; color: #fff; display: flex;
   flex-direction: column; align-items: center; justify-content: center; gap: 18px;
   font: 700 20px Arial, Helvetica, sans-serif; animation: load 8s linear forwards; }
 .one-second .track { width: min(460px, 80vw); height: 22px; border: 1px solid #8a8a8a; border-radius: 4px; padding: 1px; }

@@ -2,7 +2,7 @@
 import streamlit as st
 import streamlit.components.v1 as components
 
-PAGE, BOX, LINE, HEAD = "#07080a", "#101010", "#262a31", "#16181d"
+PAGE, BOX, LINE, HEAD = "#101010", "#101010", "#262a31", "#101010"
 
 APP_CSS = f"""<style>
 html body #root .stApp, html body #root [data-testid='stAppViewContainer'], html body #root [data-testid='stMain'],

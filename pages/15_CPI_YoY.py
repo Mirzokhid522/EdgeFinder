@@ -745,7 +745,7 @@ def view(country, rec):
 
 
 CARD_TITLE = 'Consumer Price Index (CPI)'
-PAGE_BG = '#141414'   # same background as the Asset Scorecard
+PAGE_BG = '#101010'   # same background as the Asset Scorecard
 
 CARD = r"""
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
@@ -758,11 +758,11 @@ CARD = r"""
   .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; padding:6px 10px; background:#3a3940; }
   .ttl { font-size:18px; font-weight:700; color:#fff; }
   .ico { display:inline-block; position:relative; width:18px; height:18px; border-radius:50%; text-align:center; font-size:12px;
-         line-height:18px; font-weight:700; margin-left:10px; color:#141414; vertical-align:middle; cursor:help; outline:none; }
+         line-height:18px; font-weight:700; margin-left:10px; color:#101010; vertical-align:middle; cursor:help; outline:none; }
   .i1 { background:#e5a11c; } .i2 { background:#f05f5e; }
   .tip { display:none; position:absolute; top:18px; left:-10px; width:340px; padding-top:8px; z-index:60;
          text-align:left; font-weight:400; font-size:14px; line-height:1.5; color:#fff; cursor:default; }
-  .tipbox { background:#000; border:1px solid #555; padding:10px 12px; max-height:340px; overflow:auto; color-scheme:dark; }
+  .tipbox { background:#101010; border:1px solid #555; padding:10px 12px; max-height:340px; overflow:auto; color-scheme:dark; }
   .ico:hover .tip, .ico:focus .tip, .ico:focus-within .tip { display:block; }
   .tipbox h4 { margin:0 0 6px; font-size:14.5px; }
   .tipbox p { margin:0 0 8px; }
@@ -786,7 +786,7 @@ CARD = r"""
   .rp.open { display:block; }
   .rp label { display:block; font-size:12px; color:#8c97ab; margin:0 0 4px; text-transform:uppercase; letter-spacing:.08em; }
   .rp .row { display:flex; gap:10px; margin-bottom:12px; } .rp .row > div { flex:1; }
-  .rp select { color-scheme:dark; width:100%; background:#141414; color:#fff; border:1px solid #2a2a2e; border-radius:4px; padding:6px; font:14.5px Inter,"Segoe UI",sans-serif; }
+  .rp select { color-scheme:dark; width:100%; background:#101010; color:#fff; border:1px solid #2a2a2e; border-radius:4px; padding:6px; font:14.5px Inter,"Segoe UI",sans-serif; }
   .presets { display:flex; flex-wrap:wrap; gap:6px; }
   .presets button { background:#48474f; color:#fff; border:0; border-radius:999px; padding:3px 11px; font:600 12.5px Inter,"Segoe UI",sans-serif; cursor:pointer; }
   .presets button:hover { background:#3d46d1; }
@@ -869,7 +869,7 @@ CARD = r"""
          const a = view.actuals[i], f = view.forecasts[i];
          const fy = has(f) ? ys.getPixelForValue(f) : null;
          // white text, or dark where it sits on a white bar
-         const ink = y => barColour(a, f) === WHITE && y > Math.min(bar.y, bar.base) && y < Math.max(bar.y, bar.base) ? '#141414' : WHITE;
+         const ink = y => barColour(a, f) === WHITE && y > Math.min(bar.y, bar.base) && y < Math.max(bar.y, bar.base) ? '#101010' : WHITE;
          if (has(a)) {
              const up = a >= 0, tall = Math.abs(bar.y - ys.getPixelForValue(0)) >= 20;
              let y = tall ? bar.y + (up ? 11 : -11) : bar.y + (up ? -10 : 10);
@@ -907,7 +907,7 @@ CARD = r"""
      },
      plugins:{
        legend:{ display:false },
-       tooltip:{ backgroundColor:'#000000', borderColor:'#555555', borderWidth:1, cornerRadius:0, padding:11,
+       tooltip:{ backgroundColor:'#101010', borderColor:'#555555', borderWidth:1, cornerRadius:0, padding:11,
            titleColor:'#ffffff', titleFont:{ size:14, weight:'700' }, titleMarginBottom:10,
            bodyColor:'#e5e7eb', bodyFont:{ size:14 }, bodySpacing:8, footerColor:'#e5e7eb', footerFont:{ size:14, weight:'400' }, footerMarginTop:12,
            boxWidth:6, boxHeight:6, boxPadding:6, usePointStyle:false, caretSize:0,

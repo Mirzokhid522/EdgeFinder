@@ -23,8 +23,8 @@ st.set_page_config(
     layout="wide",
 )
 
-PANEL_GREY = "#0F0F0F"
-PAGE_BG = "#000000"
+PANEL_GREY = "#101010"
+PAGE_BG = "#101010"
 DB_FILE = "weekly_analysis.db"
 PC_SENTIMENT_CACHE = Path(__file__).resolve().parent / "retail_sentiment_cache.json"
 FXBF_URL = "https://fxbankforecast.com/retail-positioning"
@@ -799,7 +799,7 @@ retail_html = f"""<!DOCTYPE html>
     max-width: 215px;
   }}
   .select-wrap select option {{
-    background: #18181d;
+    background: #101010;
     color: #ffffff;
   }}
 
@@ -836,7 +836,7 @@ retail_html = f"""<!DOCTYPE html>
 
   .info-banner {{
     display: none;
-    background: #17171d;
+    background: #101010;
     border-left: 3px solid #3b82f6;
     color: #d1d5db;
     font-size: 11.5px;
@@ -885,7 +885,7 @@ retail_html = f"""<!DOCTYPE html>
   .track-wrap {{
     position: relative;
     height: 24px;
-    background: #141418;
+    background: #101010;
     border-radius: 2px;
     overflow: hidden;
     display: flex;

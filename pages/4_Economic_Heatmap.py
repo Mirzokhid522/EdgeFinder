@@ -2396,7 +2396,7 @@ def _donut(score, size, rng=2.0, label=None):
                    f'<path d="M{cx - 6},{cy}L{cx},{cy - 68}L{cx + 6},{cy}Z" fill="#2f6fd6"/></g>')
     shown = "\u2014" if score is None else f"{score:+d}" if score else "0"
     out.append(f'<circle cx="{cx}" cy="{cy}" r="10" fill="#2f6fd6" stroke="#1d4a96" stroke-width="2"/>'
-               f'<text x="{cx}" y="170" font-size="28" font-weight="700" fill="#111111" text-anchor="middle">{shown}</text></svg>')
+               f'<text x="{cx}" y="170" font-size="28" font-weight="700" fill="#101010" text-anchor="middle">{shown}</text></svg>')
     return "".join(out)
 
 
@@ -3297,13 +3297,13 @@ UI_DIR = HERE / "asset_scorecard_ui"
 UI_HTML = """<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
  :root{color-scheme:dark}
  *{box-sizing:border-box}
- body{margin:0;padding:0 8px 8px;background:#141414;color:#e4e5e9;font:15px Inter,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
+ body{margin:0;padding:0 8px 8px;background:#101010;color:#e4e5e9;font:15px Inter,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
  .brand{display:flex;align-items:center;gap:10px;padding:8px 2px}
  .brand b{display:block;font-size:18px;line-height:1.2} .brand i{display:block;font-size:12.5px;color:#b4b4bb}
  .brand em{margin-left:auto;align-self:flex-end;font-size:12.5px;color:#8b8f98;text-align:right}
  .grid{display:grid;grid-template-columns:29% minmax(0,1fr);gap:10px;align-items:start}
  .grid>div{min-width:0}
- .box{background:#141414;border:1px solid #262626;border-radius:6px;margin:0 0 8px;overflow:hidden}
+ .box{background:#101010;border:1px solid #262626;border-radius:6px;margin:0 0 8px;overflow:hidden}
  .title{padding:9px 12px;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#8c97ab}
  /* symbol picker */
  .top{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:4px}
@@ -3326,7 +3326,7 @@ UI_HTML = """<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
  .sc{display:flex;justify-content:space-between;align-items:center;font-size:17px;height:28px}
  .sc b{width:29%;height:100%;line-height:28px;text-align:center;font-weight:400;color:#fff}
  .sc b.p1{background:#363b7e} .sc b.p2{background:#3f47cb} .sc b.n1{background:#90474b} .sc b.n2{background:#ed6261}
- .box.history{background:#141414;border:0;padding:0 8px}
+ .box.history{background:#101010;border:0;padding:0 8px}
  .htitle{text-align:center;font-style:italic;font-size:21px;color:#b4b4bb;padding:16px 0 12px}
  .hist{width:100%;display:block;overflow:visible} .hist text{fill:#9d9da5;font-size:13px}
  /* tables */
@@ -3364,9 +3364,9 @@ UI_HTML = """<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
  .tp{color:#4cb8f5} .tn{color:#f0565b} .tz{color:#9a9da6}
  .rev{font-size:12px;font-weight:600}
  .soon{color:#fff;font-weight:700}
- .coming{display:inline-block;background:#ffd60a;color:#111;font-weight:700;border-radius:3px;padding:0 5px;line-height:19px;white-space:nowrap}
+ .coming{display:inline-block;background:#ffd60a;color:#101010;font-weight:700;border-radius:3px;padding:0 5px;line-height:19px;white-space:nowrap}
  .muted,small{color:#8b8f98} small{font-size:12.5px}
- #tip{position:fixed;display:none;z-index:50;pointer-events:none;white-space:pre-line;max-width:320px;background:#000;color:#fff;border:1px solid #555;padding:8px 11px;font-size:14px;line-height:1.5}
+ #tip{position:fixed;display:none;z-index:50;pointer-events:none;white-space:pre-line;max-width:320px;background:#101010;color:#fff;border:1px solid #555;padding:8px 11px;font-size:14px;line-height:1.5}
  [data-tip]{cursor:pointer}
  .g-needle{transform:rotate(var(--a));animation:gsweep .9s cubic-bezier(.2,.8,.2,1)}
  @keyframes gsweep{from{transform:rotate(-120deg)}}
@@ -3575,7 +3575,7 @@ def main():
         st.set_page_config(page_title="Asset Scorecard", layout="wide")
     except Exception:
         pass                                      # already set by a parent app
-    st.markdown("<style>.stApp{background:#141414 !important}"
+    st.markdown("<style>.stApp{background:#101010 !important}"
                 "[data-testid='stHeader'],[data-testid='stToolbar'],[data-testid='stDecoration']{display:none !important}"
                 ".block-container,[data-testid='stMainBlockContainer']{max-width:1340px !important;padding-top:0 !important;"
                 "padding-left:28px !important;padding-right:28px !important;"

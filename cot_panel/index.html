@@ -7,13 +7,13 @@
   html, body {
     margin: 0;
     padding: 0;
-    background: #000000 !important;
+    background: #101010 !important;
     color: #f3f4f6;
     font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   }
 
   .cot-card {
-    background: #0F0F0F;
+    background: #101010;
     border: 1px solid #26292e;
     border-radius: 12px;
     padding: 20px 24px 16px 24px;
@@ -185,7 +185,7 @@
 
   .line-swatch { width: 20px; height: 3px; background: #facc15; display: inline-block; }
   .mb-box {
-    background: #0F0F0F;
+    background: #101010;
     border: none;
     border-radius: 0;
     padding: 0;
@@ -325,7 +325,7 @@ function draw() {
   const plotH = Math.max(130, H - padT - padB);
 
   ctx.clearRect(0, 0, W, H);
-  ctx.fillStyle = "#0F0F0F";
+  ctx.fillStyle = "#101010";
   ctx.fillRect(0, 0, W, H);
 
   const ohlcEl = document.getElementById("ohlcLine");

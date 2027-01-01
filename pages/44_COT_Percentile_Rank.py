@@ -14,8 +14,8 @@ st.set_page_config(
     layout="wide",
 )
 
-PANEL_GREY = "#0F0F0F"
-PAGE_BG = "#000000"
+PANEL_GREY = "#101010"
+PAGE_BG = "#101010"
 CACHE_TTL = 900
 
 st.markdown(
@@ -299,7 +299,7 @@ def build_percentile_payload(legacy_rows):
 LOADER_HTML = """
 <style>
 .cot-loader{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;
-  pointer-events:none;background:#000000}
+  pointer-events:none;background:#101010}
 .cot-loader .card{background:transparent;padding:14px 22px 12px 22px;text-align:center}
 .cot-loader .dots{display:flex;justify-content:center;gap:9px;margin-bottom:9px}
 .cot-loader .dots i{width:10px;height:10px;border-radius:50%;display:block;
@@ -481,7 +481,7 @@ percentile_html = """<!DOCTYPE html>
   }
   .symbol-wrap select option,
   .symbol-wrap select optgroup {
-    background: #18181d;
+    background: #101010;
     color: #ffffff;
   }
 
@@ -541,7 +541,7 @@ percentile_html = """<!DOCTYPE html>
   /* Help banner */
   .info-banner {
     display: none;
-    background: #17171d;
+    background: #101010;
     border-left: 3px solid #f59e0b;
     color: #d1d5db;
     font-size: 11.5px;
@@ -732,7 +732,7 @@ function renderChart() {
       plugins: {
         legend: { display: false },
         tooltip: {
-          backgroundColor: "#141419",
+          backgroundColor: "#101010",
           titleColor: "#ffffff",
           bodyColor: "#e5e7eb",
           borderColor: "#2f2f3a",

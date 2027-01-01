@@ -766,8 +766,8 @@ def view(country, rec):
 
 
 CARD_TITLE = 'Wage Growth, Year on Year'
-CARD_BG = '#151517'
-PAGE_BG = '#000000'   # one deep color for the whole page (top bar included); the card keeps CARD_BG
+CARD_BG = '#101010'
+PAGE_BG = '#101010'   # one deep color for the whole page (top bar included); the card keeps CARD_BG
 
 CARD = r"""
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
@@ -776,7 +776,7 @@ CARD = r"""
 <style>
   html, body.inf-body { background:__PAGE_BG__ !important; margin:0; padding:0; color:#e6e6e8;
       font-family:Roboto,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif; }
-  html body.inf-body .inf-card { background:#151517 !important; padding:24px 32px 22px; border-radius:0; position:relative; box-sizing:border-box; }
+  html body.inf-body .inf-card { background:#101010 !important; padding:24px 32px 22px; border-radius:0; position:relative; box-sizing:border-box; }
   .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
   .ttl { font-size:22px; font-weight:400; color:#fff; letter-spacing:-.01em; }
   .ico { display:inline-block; position:relative; width:18px; height:18px; border-radius:50%; text-align:center; font-size:12px;

@@ -14,8 +14,8 @@ st.set_page_config(
     layout="wide",
 )
 
-PANEL_GREY = "#0F0F0F"
-PAGE_BG = "#000000"
+PANEL_GREY = "#101010"
+PAGE_BG = "#101010"
 CACHE_TTL = 900
 
 st.markdown(
@@ -346,7 +346,7 @@ def build_history_payload(legacy_rows):
 LOADER_HTML = """
 <style>
 .cot-loader{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;
-  pointer-events:none;background:#000000}
+  pointer-events:none;background:#101010}
 .cot-loader .card{background:transparent;padding:14px 22px 12px 22px;text-align:center}
 .cot-loader .dots{display:flex;justify-content:center;gap:9px;margin-bottom:9px}
 .cot-loader .dots i{width:10px;height:10px;border-radius:50%;display:block;
@@ -535,7 +535,7 @@ cot_panel_html = """<!DOCTYPE html>
   }
   .symbol-wrap select option,
   .symbol-wrap select optgroup {
-    background: #18181c;
+    background: #101010;
     color: #ffffff;
   }
 
@@ -590,7 +590,7 @@ cot_panel_html = """<!DOCTYPE html>
   /* Help banner */
   .info-banner {
     display: none;
-    background: #17171c;
+    background: #101010;
     border-left: 3px solid #3b82f6;
     color: #d1d5db;
     font-size: 11.5px;
@@ -604,7 +604,7 @@ cot_panel_html = """<!DOCTYPE html>
     max-height: 220px;
     overflow-y: auto;
     border: 1px solid #262630;
-    background: #111115;
+    background: #101010;
   }
   table.cot-tbl {
     width: 100%;
@@ -643,7 +643,7 @@ cot_panel_html = """<!DOCTYPE html>
     text-shadow: 0 1px 1px rgba(0, 0, 0, 0.45);
   }
   table.cot-tbl tbody td.td-date {
-    background: #15151a;
+    background: #101010;
     color: #e5e7eb;
     font-weight: 500;
     text-shadow: none;
@@ -907,7 +907,7 @@ function renderChart(h) {
       plugins: {
         legend: { display: false },
         tooltip: {
-          backgroundColor: "#141418",
+          backgroundColor: "#101010",
           titleColor: "#ffffff",
           bodyColor: "#e5e7eb",
           borderColor: "#2f2f38",

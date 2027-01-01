@@ -177,7 +177,7 @@ def dial(part, label):
         out.append(f'<path class="g-needle" style="--a:{deg:.1f}deg;transform-origin:100px 100px" '
                    f'd="M95,100L100,30L105,100L100,120Z" fill="#e8603c"/>')
     out.append(f'<circle cx="100" cy="100" r="13" fill="#3b82f6" stroke="#8a8a8a" stroke-width="2"/>'
-               f'<text x="100" y="168" font-size="23" fill="#111" text-anchor="middle">'
+               f'<text x="100" y="168" font-size="23" fill="#101010" text-anchor="middle">'
                f'{"—" if part is None else f"{part:.0%}"}</text></svg>')
     return "".join(out)
 
@@ -252,13 +252,13 @@ MASCOT = ('<svg viewBox="0 0 90 96" width="62" height="66" style="display:block;
           '<ellipse cx="55" cy="78" rx="8" ry="3.4" fill="#3437c0"/>'
           '<circle cx="45" cy="46" r="29" fill="#4f8cf5"/><ellipse cx="45" cy="57" rx="17" ry="15" fill="#b9d0fb" fill-opacity=".55"/>'
           '<circle cx="35" cy="40" r="8" fill="#fff"/><circle cx="55" cy="40" r="8" fill="#fff"/>'
-          '<circle cx="37" cy="41" r="3.6" fill="#060605"/><circle cx="57" cy="41" r="3.6" fill="#060605"/>'
-          '<path d="M41 52 Q45 57 49 52" fill="none" stroke="#060605" stroke-width="2.2" stroke-linecap="round"/></g></svg>')
+          '<circle cx="37" cy="41" r="3.6" fill="#101010"/><circle cx="57" cy="41" r="3.6" fill="#101010"/>'
+          '<path d="M41 52 Q45 57 49 52" fill="none" stroke="#101010" stroke-width="2.2" stroke-linecap="round"/></g></svg>')
 MASCOT_CSS = (".ecb-hop{animation:ecb-hop .55s ease-in-out infinite alternate}"
               ".ecb-sh{animation:ecb-sh .55s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}"
               "@keyframes ecb-hop{to{transform:translateY(-14px)}}@keyframes ecb-sh{to{transform:scale(.7);opacity:.5}}")
 LOADER = f"<div class='ec-load'><div class='ec-box'>{MASCOT}<span>LOADING...</span></div></div>"
-LOADER_CSS = (".ec-load{position:fixed;inset:0;z-index:99999;background:#141414;display:flex;justify-content:center;align-items:center;animation:ecgone 0s 12s forwards}@keyframes ecgone{to{visibility:hidden}}"
+LOADER_CSS = (".ec-load{position:fixed;inset:0;z-index:99999;background:#101010;display:flex;justify-content:center;align-items:center;animation:ecgone 0s 12s forwards}@keyframes ecgone{to{visibility:hidden}}"
               ".ec-box{display:flex;flex-direction:column;align-items:center;gap:12px}"
               ".ec-box span{color:#8b8f98;font:700 21px Inter,Roboto,Arial,sans-serif;letter-spacing:.14em}" + MASCOT_CSS)
 
@@ -267,7 +267,7 @@ UI_HTML = """<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
  @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap');
  :root{color-scheme:dark}
  *{box-sizing:border-box}
- body{margin:0;background:#141414;color:#d6d7dc;font:14px Inter,"Segoe UI",Roboto,sans-serif}
+ body{margin:0;background:#101010;color:#d6d7dc;font:14px Inter,"Segoe UI",Roboto,sans-serif}
  .frame{padding:12px 6px 16px}
  .title{font-size:21px;margin-bottom:10px}
  .pick{position:relative;max-width:260px;margin-bottom:10px}
@@ -278,11 +278,11 @@ UI_HTML = """<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
  .item{display:flex;padding:4px 10px 4px 4px;cursor:pointer} .item:hover,.item.on{background:#1f1f22}
  .item i{width:18px;font-style:normal;text-align:center} .item span{flex:1} .item b{font-weight:400}
  .scroll{overflow-x:auto}
- table{width:100%;border-collapse:collapse;background:#141414}
+ table{width:100%;border-collapse:collapse;background:#101010}
  th{background:#1f1f22}
  table.heat{min-width:860px;table-layout:fixed}
  th{font-weight:400;font-size:15px;padding:8px 6px;border:1px solid #262626;text-align:center}
- th:first-child{text-align:left} th.gap{border:0;padding:0;background:#141414}
+ th:first-child{text-align:left} th.gap{border:0;padding:0;background:#101010}
  td{padding:7px 8px;font-size:14.5px;border-bottom:1px solid #262626;overflow-wrap:anywhere}
  td.gap{border:0;padding:0} .total td{border:0;padding-top:10px;padding-bottom:10px} .total td.fill{font-size:16px}
  .c{text-align:center} .recent{color:#f5a93a}
@@ -293,13 +293,13 @@ UI_HTML = """<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
  table.scores td,table.scores th{text-align:center;border:0;padding:6px;font-size:13.5px}
  table.scores .head th{background:#1f1f22;font-weight:700}
  .scores tr.p{background:#3f48c4} .scores tr.n{background:#b4626a} .scores tr.z{background:#64676d}
- .coming{display:inline-block;background:#ffd60a;color:#111;font-weight:700;border-radius:3px;padding:0 6px;white-space:nowrap}
+ .coming{display:inline-block;background:#ffd60a;color:#101010;font-weight:700;border-radius:3px;padding:0 6px;white-space:nowrap}
  .note{color:#98999f;font-size:11.5px;padding-top:10px}
  .g-needle{transform:rotate(var(--a));animation:gsweep .9s cubic-bezier(.2,.8,.2,1)}
  @keyframes gsweep{from{transform:rotate(-130deg)}}
  svg{max-width:100%;height:auto}
  @media(max-width:900px){.lower{grid-template-columns:1fr}}
- #tip{position:fixed;display:none;z-index:50;pointer-events:none;white-space:pre-line;max-width:320px;background:#000000;color:#ffffff;border:1px solid #1f2320;border-radius:8px;padding:8px 11px;font-size:12px;line-height:1.5}
+ #tip{position:fixed;display:none;z-index:50;pointer-events:none;white-space:pre-line;max-width:320px;background:#101010;color:#ffffff;border:1px solid #1f2320;border-radius:8px;padding:8px 11px;font-size:12px;line-height:1.5}
  [data-tip]{cursor:help}
  .ldr{display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;min-height:320px;color:#ffffff}
  .ldr span{color:#8b8f98;font-weight:700;font-size:21px;letter-spacing:.14em}
@@ -377,7 +377,7 @@ def main():
         st.set_page_config(page_title="Economic Context", layout="wide")
     except Exception:
         pass                                      # already set by a parent app
-    st.markdown("<style>.stApp,[data-testid='stHeader']{background:#141414 !important}"
+    st.markdown("<style>.stApp,[data-testid='stHeader']{background:#101010 !important}"
                 "[data-testid='stHeader']{height:0;min-height:0}[data-testid='stToolbar']{display:none}"
                 ".block-container,[data-testid='stMainBlockContainer']{max-width:1340px;padding:0 1rem 1rem !important}"
                 "iframe{border:0;color-scheme:dark}" + LOADER_CSS + "</style>", unsafe_allow_html=True)

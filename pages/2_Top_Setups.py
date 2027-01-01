@@ -1147,7 +1147,7 @@ PAGE = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><style>
   :root { color-scheme:dark; }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:#141414; color:#e4e5e9; font:15px Inter,"Segoe UI",Roboto,sans-serif; font-variant-numeric:tabular-nums; padding:0 8px 8px; }
+  body { background:#101010; color:#e4e5e9; font:15px Inter,"Segoe UI",Roboto,sans-serif; font-variant-numeric:tabular-nums; padding:0 8px 8px; }
   .top { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding:8px 2px 10px; }
   .brand { display:flex; align-items:center; gap:10px; }
   .logo { height:40px; width:auto; display:block; }
@@ -1160,14 +1160,14 @@ PAGE = r"""<!DOCTYPE html>
   #q::placeholder { color:#e4e5e9; opacity:1; }
   select:focus, #q:focus { border-color:#5f5fe6; }
   select option { background:#1f1f22; color:#e4e5e9; }
-  .panel { background:#141414; border:2px solid #45444c; border-radius:2px; overflow:hidden; }
+  .panel { background:#101010; border:2px solid #45444c; border-radius:2px; overflow:hidden; }
   .wrap { overflow:auto; height:__WRAP__px; }
   table { width:100%; min-width:1900px; table-layout:fixed; border-collapse:separate; border-spacing:0; }
   th { background:#3a3940; color:#d4d4da; font-size:14.5px; font-style:italic; font-weight:400; height:42px; padding:3px 4px; position:sticky; top:31px; z-index:2; cursor:pointer; white-space:nowrap; text-align:center; vertical-align:middle; line-height:1.2; }
   .lb { position:relative; display:inline-block; } .ar { position:absolute; left:100%; margin-left:3px; font-style:normal; font-size:9px; top:3px; }
   th.band { top:0; height:31px; cursor:default; font-size:15.5px; padding:0 4px; border-top:2px solid #45444c; }
   th.gb { border-left:2px solid #45444c; }
-  .chg { position:sticky; left:0; width:64px; min-width:64px; text-align:center; background:#141414; z-index:1; }
+  .chg { position:sticky; left:0; width:64px; min-width:64px; text-align:center; background:#101010; z-index:1; }
   .sym { position:sticky; left:64px; min-width:96px; z-index:1; }
   th.sym { background:#3a3940; }
   th.chg { z-index:5; } th.sym { z-index:4; }
@@ -1183,11 +1183,11 @@ PAGE = r"""<!DOCTYPE html>
   .v.p1, .v.p2 { background:#3d46d1; } .v.n1, .v.n2 { background:#f05f5e; } .v.z { background:#48474f; } .v.na { background:#48474f; }
   .foot { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-top:8px; padding:0 2px; font-size:12.5px; color:#8b8f98; }
   .key { display:flex; gap:14px; align-items:center; } .key i { display:inline-block; width:11px; height:11px; border-radius:3px; margin-right:5px; vertical-align:-1px; }
-  #tip { position:fixed; display:none; z-index:50; pointer-events:none; white-space:pre-line; max-width:320px; background:#000000; color:#ffffff; border:1px solid #555555; padding:8px 11px; font-size:14px; line-height:1.5; }
+  #tip { position:fixed; display:none; z-index:50; pointer-events:none; white-space:pre-line; max-width:320px; background:#101010; color:#ffffff; border:1px solid #555555; padding:8px 11px; font-size:14px; line-height:1.5; }
   [data-tip] { cursor:help; }
   .wrap::-webkit-scrollbar { width:11px; height:11px; }
-  .wrap::-webkit-scrollbar-track, .wrap::-webkit-scrollbar-corner { background:#141414; }
-  .wrap::-webkit-scrollbar-thumb { background:#4a4a4a; border-radius:6px; border:2px solid #141414; }
+  .wrap::-webkit-scrollbar-track, .wrap::-webkit-scrollbar-corner { background:#101010; }
+  .wrap::-webkit-scrollbar-thumb { background:#4a4a4a; border-radius:6px; border:2px solid #101010; }
 </style></head><body>
 <div class="top">
   <div class="brand"><img class="mark" alt="" src="data:image/png;base64,__ICON__"><h1>Top Setups</h1></div>
@@ -1371,9 +1371,9 @@ def main():
     except Exception:
         pass
     st.markdown("<style>.stApp,[data-testid='stAppViewContainer'],[data-testid='stMain'],[data-testid='stHeader']"
-                "{background:#141414 !important}"
+                "{background:#101010 !important}"
                 "[data-testid='stSidebar'],[data-testid='stSidebar'] > div,[data-testid='stSidebarContent']"
-                "{background:#141414 !important;border:0 !important;box-shadow:none !important}"
+                "{background:#101010 !important;border:0 !important;box-shadow:none !important}"
                 "[data-testid='stHeader'] *"
                 "{color:#d5d5da !important}"
                 ".block-container{max-width:100% !important;padding:0 1.5rem 1rem 0 !important}"

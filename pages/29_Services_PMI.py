@@ -1180,7 +1180,7 @@ def view(country, rec):
     }
 
 
-PAGE_BG = '#000000'   # one deep color for the whole page (top bar included); the card keeps its own #151517
+PAGE_BG = '#101010'   # one deep color for the whole page (top bar included); the card keeps its own #101010
 
 
 CARD = r"""
@@ -1190,7 +1190,7 @@ CARD = r"""
 <style>
   html, body.inf-body { background:__PAGE_BG__ !important; margin:0; padding:0; color:#e4e4ea;
       font-family:Roboto,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif; }
-  html body.inf-body .inf-card { background:#151517 !important; padding:14px 16px 16px; border-radius:8px; position:relative; box-sizing:border-box; }
+  html body.inf-body .inf-card { background:#101010 !important; padding:14px 16px 16px; border-radius:8px; position:relative; box-sizing:border-box; }
   .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; padding-bottom:10px; border-bottom:1px solid #222228; }
   .ttl { font-size:20px; font-weight:700; color:#fff; letter-spacing:.2px; }
   .ico { display:inline-block; position:relative; width:18px; height:18px; border-radius:50%; text-align:center; font-size:12px;
@@ -1198,7 +1198,7 @@ CARD = r"""
   .i1 { background:#e5a11c; } .i2 { background:#f8605f; }
   .tip { display:none; position:absolute; top:18px; left:-10px; width:340px; padding-top:8px; z-index:60;
          text-align:left; font-weight:400; font-size:12.5px; line-height:1.5; color:#e5e7eb; cursor:default; }
-  .tipbox { background:#18181c; border:1px solid #34343c; border-radius:6px; padding:12px 14px; max-height:340px; overflow:auto; color-scheme:dark; box-shadow:0 8px 24px rgba(0,0,0,.45); }
+  .tipbox { background:#101010; border:1px solid #34343c; border-radius:6px; padding:12px 14px; max-height:340px; overflow:auto; color-scheme:dark; box-shadow:0 8px 24px rgba(0,0,0,.45); }
   .ico:hover .tip, .ico:focus .tip, .ico:focus-within .tip { display:block; }
   .tipbox h4 { margin:0 0 6px; font-size:13.5px; font-weight:700; color:#fff; }
   .tipbox p { margin:0 0 8px; color:#d1d5db; }
@@ -1207,7 +1207,7 @@ CARD = r"""
   .tipbox .sw { display:inline-block; width:12px; height:10px; margin-right:6px; border-radius:2px; vertical-align:middle; }
   .tipbox .hl { color:#fff; font-weight:600; } .tipbox .up { color:#6f9bff; } .tipbox .dn { color:#ff6b6b; }
   .tip.ex { width:430px; }
-  .tip.ex .tipbox { background:#18181c; border:1px solid #34343c; border-radius:6px; padding:14px 16px; max-height:380px; font-size:13px; line-height:1.6; color:#fff; }
+  .tip.ex .tipbox { background:#101010; border:1px solid #34343c; border-radius:6px; padding:14px 16px; max-height:380px; font-size:13px; line-height:1.6; color:#fff; }
   .tip.ex .tipbox p { color:#fff; margin:0 0 14px; } .tip.ex .tipbox p:last-child { margin-bottom:0; }
   .tip.ex .tipbox p.tesum { margin:0; text-align:justify; }
   .tipbox .srcin { font-size:11.5px; color:#b9b7bb; font-weight:400; }
@@ -1218,7 +1218,7 @@ CARD = r"""
   .rwrap { position:relative; }
   button.pill { font-family:inherit; cursor:pointer; text-align:left; display:flex; justify-content:space-between; gap:12px; align-items:center; }
   button.pill:hover, button.pill.open { background:#2f2f37; } .caret { font-size:10px; color:#d1d5db; }
-  .rp { display:none; position:absolute; right:0; top:calc(100% + 6px); width:290px; background:#18181c; border:1px solid #34343c;
+  .rp { display:none; position:absolute; right:0; top:calc(100% + 6px); width:290px; background:#101010; border:1px solid #34343c;
         border-radius:6px; padding:14px; z-index:70; box-shadow:0 8px 24px rgba(0,0,0,.45); }
   .rp.open { display:block; }
   .rp label { display:block; font-size:11px; color:#9ca3af; margin:0 0 4px; text-transform:uppercase; letter-spacing:.04em; }
@@ -1354,7 +1354,7 @@ CARD = r"""
      },
      plugins:{
        legend:{ display:false },
-       tooltip:{ backgroundColor:'#141418', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12,
+       tooltip:{ backgroundColor:'#101010', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12,
            titleColor:'#ffffff', titleFont:{ size:12, weight:'700' }, titleMarginBottom:10,
            bodyColor:'#e5e7eb', bodyFont:{ size:11 }, bodySpacing:8, footerColor:'#e5e7eb', footerFont:{ size:11, weight:'400' }, footerMarginTop:12,
            boxWidth:6, boxHeight:6, boxPadding:6, usePointStyle:false, caretSize:0,

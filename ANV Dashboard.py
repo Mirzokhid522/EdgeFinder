@@ -59,7 +59,7 @@ _CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 :root {
-    --bg: #0d0d0d;  --panel: #131313;  --card: #111113;  --line: #2b2b2e;
+    --bg: #101010;  --panel: #101010;  --card: #101010;  --line: #2b2b2e;
     --text: #ececf0;  --muted: #8b8f98;  --accent: #a86bf5;  --accent-soft: #2a0752;
 }
 html, body, .stApp, .stApp button, .stApp input, .stApp textarea, .stApp select {
@@ -80,8 +80,8 @@ h2, h3 { color: #fff !important; font-weight: 600 !important; letter-spacing: -0
 ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
 
 /* ---------- Sidebar ---------- */
-[data-testid="stSidebar"] { background-color: #131313; border-right: 1px solid var(--line); }
-[data-testid="stSidebar"] > div:first-child { background-color: #131313; }
+[data-testid="stSidebar"] { background-color: #101010; border-right: 1px solid var(--line); }
+[data-testid="stSidebar"] > div:first-child { background-color: #101010; }
 [data-testid="stSidebarHeader"] { padding: 14px 16px !important; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
 [data-testid="stSidebarHeader"] img, [data-testid="stSidebarHeader"] [data-testid="stLogo"] { height: 2.6rem !important; width: auto !important; }
 
@@ -167,12 +167,12 @@ __SUB_ACTIVE__ { border-left-color: var(--accent) !important; box-shadow: none !
 
 /* ---------- Content widgets ---------- */
 .stButton > button, .stDownloadButton > button {
-    background: #17171a; color: var(--text); border: 1px solid #2a2a30; border-radius: 4px; font-weight: 500;
+    background: #101010; color: var(--text); border: 1px solid #2a2a30; border-radius: 4px; font-weight: 500;
     transition: border-color .15s ease, background-color .15s ease;
 }
 .stButton > button:hover, .stDownloadButton > button:hover { border-color: var(--accent); color: #fff; background: #1c1c20; }
 [data-baseweb="select"] > div, [data-baseweb="input"], .stTextInput input, .stNumberInput input, .stDateInput input {
-    background-color: #131316 !important; border-color: #2a2a30 !important; border-radius: 4px !important;
+    background-color: #101010 !important; border-color: #2a2a30 !important; border-radius: 4px !important;
 }
 [data-testid="stMetric"] { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px; }
 [data-testid="stMetricLabel"] { color: var(--muted); }
@@ -189,7 +189,7 @@ hr { border-color: var(--line) !important; }
 /* ================= Sidebar: Render layout ================= */
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap');
 [data-testid="stSidebar"]:not(.nav-rail) { width: 298px !important; min-width: 298px !important; max-width: 298px !important; }
-[data-testid="stSidebar"] { background: #131313 !important; }
+[data-testid="stSidebar"] { background: #101010 !important; }
 [data-testid="stSidebarContent"] { padding: 0 !important; }
 [data-testid="stSidebarHeader"] { margin: 0 0 12px 0 !important; padding: 0 !important; height: 62px !important; width: 100% !important;
     justify-content: flex-start !important; align-items: stretch !important; border-bottom: 1px solid #3a3a3d; }
@@ -226,7 +226,7 @@ __SUBSEL_P__ { font-size: 14px !important; }
 
 /* footer with the Collapse row */
 .nav-toggle { left: 0; right: 0; bottom: 0; transform: none; height: 55px; display: flex; align-items: center; gap: 10px; padding: 0 22px;
-    background: #131313; border: 0; border-top: 1px solid #3a3a3d; border-radius: 0; font-size: 14px; color: #c4c4c8; }
+    background: #101010; border: 0; border-top: 1px solid #3a3a3d; border-radius: 0; font-size: 14px; color: #c4c4c8; }
 .nav-toggle:hover { background: #1c1c1f; }
 .nav-rail .nav-toggle { justify-content: center; padding: 0; }
 .nav-rail .nav-toggle span { display: none; }

@@ -402,7 +402,7 @@ quad();
 const pb=k=>window.parent.document.querySelector('.st-key-'+k+' button');
 $('fb').onclick=()=>{const b=pb('gmri_refresh');if(b){$('fb').classList.add('spin');b.click();}};
 </script></body></html>"""
-PAGE_BG = "#000000"
+PAGE_BG = "#101010"
 
 
 def main():

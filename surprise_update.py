@@ -68,7 +68,7 @@ st.markdown(f"**Strongest:** {strong['Currency']} ({strong['Index']:+.1f}) &nbsp
 
 def style(fig, title):
     fig.update_layout(title=title, template="plotly_dark", height=420,
-                      paper_bgcolor="#131313", plot_bgcolor="#131313",
+                      paper_bgcolor="#101010", plot_bgcolor="#101010",
                       margin=dict(l=20, r=20, t=50, b=20))
     fig.add_hline(y=0, line_color="#666")
     return fig

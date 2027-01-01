@@ -498,7 +498,7 @@ def view(country, rec):
     }
 
 
-PAGE_BG = '#000000'
+PAGE_BG = '#101010'
 
 CARD = r"""
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">

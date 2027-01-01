@@ -22,7 +22,7 @@ INFO_TEXT = "Retail Sales, Year on Year by country."
 HELP_TEXT = "Pick countries and a time range to compare. Hover the chart for values and release dates."
 SOURCE = "TradingView"
 PALETTE = ["#38b6e8", "#ef4b3f", "#f5b93b", "#5fc450", "#8b6a5c", "#b07be0", "#2fc4b2", "#e87aa6"]
-PAGE_BG = "#000000"     # the page; the card itself is #0f0f0f, as on Consumer Confidence
+PAGE_BG = "#101010"     # the page; the card itself is #101010, as on Consumer Confidence
 DEFAULT_RANGE = "5Y"
 CHECK_EVERY = "30s"  # how often the open page looks for new data
 # -----------------------------------------------------------------------------
@@ -114,14 +114,14 @@ CARD = r"""<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
   html, body { background:__PAGE_BG__; margin:0; padding:0; color:#e4e4ea; font-family:Roboto,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif; }
-  .card { background:#0f0f0f; padding:14px 16px 16px; border-radius:8px; box-sizing:border-box; }
+  .card { background:#101010; padding:14px 16px 16px; border-radius:8px; box-sizing:border-box; }
   .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; padding-bottom:10px; border-bottom:1px solid #222228; }
   .ttl { font-size:20px; font-weight:700; color:#fff; letter-spacing:.2px; }
   .ico { display:inline-block; position:relative; width:18px; height:18px; border-radius:50%; text-align:center; font-size:12px; line-height:18px;
          font-weight:700; margin-left:10px; color:#232428; vertical-align:middle; cursor:help; outline:none; }
   .i1 { background:#e5a11c; } .i2 { background:#f8605f; }
   .tip { display:none; position:absolute; top:18px; left:-10px; width:300px; padding-top:8px; z-index:60; text-align:left; font-weight:400; font-size:12.5px; line-height:1.5; }
-  .tip div { background:#18181c; border:1px solid #34343c; border-radius:6px; padding:12px 14px; color:#d1d5db; box-shadow:0 8px 24px rgba(0,0,0,.45); }
+  .tip div { background:#101010; border:1px solid #34343c; border-radius:6px; padding:12px 14px; color:#d1d5db; box-shadow:0 8px 24px rgba(0,0,0,.45); }
   .ico:hover .tip, .ico:focus .tip { display:block; }
   .pills { display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:flex-end; }
   .rel { text-align:right; font-size:11px; color:#9ca3af; line-height:1.5; white-space:nowrap; } .rel b { color:#e5e7eb; font-weight:600; }
@@ -129,7 +129,7 @@ CARD = r"""<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
   button.pill { background:#222227; color:#e5e7eb; font:11.5px Roboto,sans-serif; height:30px; padding:0 10px; border:1px solid #34343c; border-radius:4px;
                 min-width:150px; display:flex; justify-content:space-between; align-items:center; gap:12px; cursor:pointer; }
   button.pill:hover, button.pill.open { background:#2f2f37; } .caret { font-size:10px; color:#d1d5db; }
-  .pop { display:none; position:absolute; right:0; top:calc(100% + 6px); background:#18181c; border:1px solid #34343c; border-radius:6px; padding:14px;
+  .pop { display:none; position:absolute; right:0; top:calc(100% + 6px); background:#101010; border:1px solid #34343c; border-radius:6px; padding:14px;
          z-index:70; box-shadow:0 8px 24px rgba(0,0,0,.45); }
   .pop.open { display:block; }
   #cpop { min-width:190px; } #cpop label { display:flex; gap:9px; align-items:center; padding:4px 0; font-size:13px; cursor:pointer; white-space:nowrap; }
@@ -193,7 +193,7 @@ const chart = new Chart($('c'), {
           ticks:{ color:'#9ca3af', font:{ size:11.5 }, padding:8, callback:v => +v.toFixed(2) + '%' } }
     },
     plugins:{ legend:{ display:false },
-      tooltip:{ backgroundColor:'#141418', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12, titleColor:'#fff',
+      tooltip:{ backgroundColor:'#101010', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12, titleColor:'#fff',
         titleFont:{ size:12, weight:'700' }, titleMarginBottom:10, bodyColor:'#e5e7eb', bodyFont:{ size:11 }, bodySpacing:8,
         boxWidth:6, boxHeight:6, boxPadding:6, caretSize:0, filter:i => has(i.raw.y),
         callbacks:{ title:i => i.length ? D.labels[i[0].parsed.x] : '',

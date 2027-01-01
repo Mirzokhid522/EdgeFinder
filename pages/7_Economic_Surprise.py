@@ -13,7 +13,7 @@ ZONES = [["Very Bearish", "#e02f36"], ["Bearish", "#f8605f"], ["Neutral", "#c9cc
 PAGE = r"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:transparent;color:#e4e4ea;font:14px/1.35 Inter,Roboto,"Segoe UI",sans-serif;overflow:hidden}
-#page{background:#141414;padding:8px 8px 14px}
+#page{background:#101010;padding:8px 8px 14px}
 .brand{display:flex;gap:14px;align-items:center;padding:0 4px 10px}.brand h2{font-size:22px;color:#fff}
 .brand i{font-size:13px;color:#9ca3af}.brand em{margin-left:auto;font-size:12px;color:#9ca3af}
 .grid{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
@@ -42,7 +42,7 @@ td.bias{color:#fff;width:28%}
 .pairs tr.pos{background:#3f48c4}.pairs tr.neg{background:#b4636a}.pairs tr.zero{background:#4a4851}
 .pairs tr.sel td{font-weight:700;box-shadow:inset 0 2px #fff,inset 0 -2px #fff}
 .right{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}.right>.panel{flex:1 1 320px;min-width:0}
-.right>.history{flex:1 1 300px;min-width:0;background:#141414;padding:0 8px}.history svg{display:block;width:100%}
+.right>.history{flex:1 1 300px;min-width:0;background:#101010;padding:0 8px}.history svg{display:block;width:100%}
 .htitle{text-align:center;font-style:italic;font-size:21px;color:#b4b4bb;padding:16px 0 12px}
 </style></head><body><div id="page">
 <div class="brand">
@@ -79,9 +79,9 @@ function dial(v){
     +arc(-120,-30,'#e8453f')+arc(-30,30,'#d4d4d6')+arc(30,120,'#2f3fd0');
   for(let d=-120;d<=120;d+=12)s+=`<path d="M${pt(d,73)}L${pt(d,79)}" stroke="#555" stroke-width="1.2"/>`;
   const bold='font-weight="700"';
-  s+=text(c,64,'Neutral','middle',13,'#111',bold)+text(60,129,'Bear','middle',13,'#111',bold)+text(182,129,'Bull','middle',13,'#111',bold)
+  s+=text(c,64,'Neutral','middle',13,'#101010',bold)+text(60,129,'Bear','middle',13,'#101010',bold)+text(182,129,'Bull','middle',13,'#101010',bold)
    +`<path d="M${pt(a-90,5)}L${pt(a,80)}L${pt(a+90,5)}Z" fill="#2f6fd8"/><circle cx="${c}" cy="${c}" r="13" fill="#2f6fd8" stroke="#1d4f9e" stroke-width="2"/>`
-   +text(c,201,signed(v),'middle',34,'#111',bold);
+   +text(c,201,signed(v),'middle',34,'#101010',bold);
   return `<svg class="dial" viewBox="0 0 240 240">${s}</svg>`}
 const byc=Object.fromEntries(D.rows.map(r=>[r.ccy,r]));
 let cur=byc.USD?'USD':D.rows[0].ccy;
@@ -219,7 +219,7 @@ def main():
     if not data["rows"]:
         st.info("No data yet. Run surprise_update.py")
         return
-    st.markdown("<style>.stApp,[data-testid='stMain']{background:#000 !important}"
+    st.markdown("<style>.stApp,[data-testid='stMain']{background:#101010 !important}"
                 "[data-testid='stMainBlockContainer']{max-width:1500px !important;padding-top:2.5rem !important}"
                 "iframe{border:0;color-scheme:normal}</style>", unsafe_allow_html=True)
     latest = date.fromisoformat(data["days"][-1])

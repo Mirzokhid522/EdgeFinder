@@ -37,8 +37,8 @@ def _make_page_icon():
 
 st.set_page_config(page_title="Commitment of Traders", page_icon=_make_page_icon(), layout="wide")
 
-PANEL_GREY = "#0F0F0F"   # Onyx: block background for the header bar, every chart and the table
-PAGE_BG = "#000000"      # black page; cover block, charts and table sit on Onyx panels (same layout as the Economics page)
+PANEL_GREY = "#101010"   # Onyx: block background for the header bar, every chart and the table
+PAGE_BG = "#101010"      # black page; cover block, charts and table sit on Onyx panels (same layout as the Economics page)
 CACHE_TTL = 900          # seconds the CFTC data stays cached
 
 st.markdown(

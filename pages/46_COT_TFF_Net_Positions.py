@@ -13,8 +13,8 @@ st.set_page_config(
     layout="wide",
 )
 
-PANEL_GREY = "#0F0F0F"
-PAGE_BG = "#000000"
+PANEL_GREY = "#101010"
+PAGE_BG = "#101010"
 CACHE_TTL = 900
 
 st.markdown(
@@ -423,7 +423,7 @@ tff_net_html = """<!DOCTYPE html>
   }
   .symbol-wrap select option,
   .symbol-wrap select optgroup {
-    background: #18181d;
+    background: #101010;
     color: #ffffff;
   }
 
@@ -485,7 +485,7 @@ tff_net_html = """<!DOCTYPE html>
   /* Help banner */
   .info-banner {
     display: none;
-    background: #17171d;
+    background: #101010;
     border-left: 3px solid #22c55e;
     color: #d1d5db;
     font-size: 11.5px;
@@ -734,7 +734,7 @@ function renderChart() {
       plugins: {
         legend: { display: false },
         tooltip: {
-          backgroundColor: "#141419",
+          backgroundColor: "#101010",
           titleColor: "#ffffff",
           bodyColor: "#e5e7eb",
           borderColor: "#2f2f3a",

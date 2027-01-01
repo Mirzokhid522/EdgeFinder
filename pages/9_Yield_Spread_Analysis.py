@@ -54,8 +54,8 @@ LOCK_FILE = OUT_DIR / ".update.lock"
 AUTO_LOG = OUT_DIR / "auto_update.log"      # what the hidden updates did, one line each
 LOCK_STALE_SECONDS = 30 * 60       # a lock older than this is a leftover from a crash and is ignored
 
-PANEL_GREY = "#0F0F0F"
-PAGE_BG = "#000000"
+PANEL_GREY = "#101010"
+PAGE_BG = "#101010"
 
 CHARTJS_URLS = [
     "https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js",
@@ -999,7 +999,7 @@ iframe { background: transparent !important; color-scheme: normal; }
   }
   .symbol-wrap select option,
   .symbol-wrap select optgroup {
-    background: #18181d;
+    background: #101010;
     color: #ffffff;
   }
 
@@ -1061,7 +1061,7 @@ iframe { background: transparent !important; color-scheme: normal; }
   /* Help banner */
   .info-banner {
     display: none;
-    background: #17171d;
+    background: #101010;
     border-left: 3px solid #2563eb;
     color: #d1d5db;
     font-size: 11.5px;
@@ -1270,7 +1270,7 @@ function renderChart() {
       plugins: {
         legend: { display: false },
         tooltip: {
-          backgroundColor: "#141419",
+          backgroundColor: "#101010",
           titleColor: "#ffffff",
           bodyColor: "#e5e7eb",
           borderColor: "#2f2f3a",
