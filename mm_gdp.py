@@ -32,14 +32,11 @@ READ = r"""() => {
 
 def fetch(url=URL):
     with sync_playwright() as p:
-        options = dict(user_data_dir=str(ROOT.parent / "macromicro_chrome"), headless=False, no_viewport=True)
-        try:
-            context = p.chromium.launch_persistent_context(channel="chrome", **options)
-        except Exception:
-            context = p.chromium.launch_persistent_context(**options)
+        options = dict(user_data_dir=str(ROOT.parent / "macromicro_edge"), headless=False, no_viewport=True)
+        context = p.chromium.launch_persistent_context(channel="msedge", **options)
         tab = context.pages[0] if context.pages else context.new_page()
         tab.goto(url, wait_until="domcontentloaded", timeout=120000)
-        input("Verify in Chrome if asked. When the GDP chart shows, press Enter here: ")
+        input("Verify in Edge if asked. When the GDP chart shows, press Enter here: ")
         data = tab.evaluate(READ)
         if not data:
             print("Charts found:", tab.evaluate(
