@@ -88,19 +88,19 @@ let cur=byc.USD?'USD':D.rows[0].ccy;
 function barChart(c){
   // same as the heatmap's Score history: one bar per calendar day, changing only when a new reading arrives
   const byDay={};D.days.forEach((d,i)=>{if(D.series[c][i]!=null)byDay[d]=D.series[c][i]});
-  const end=Math.max(Date.now()-Date.now()%DAY,at(D.days[D.days.length-1])),n=61,W=405,H=275,head=6,foot=50,mid=head+H/2,step=W/n;
+  const end=Math.max(Date.now()-Date.now()%DAY,at(D.days[D.days.length-1])),first=Math.max(at(Object.keys(byDay).sort()[0]),end-60*DAY),n=Math.round((end-first)/DAY)+1,W=405,H=275,head=6,foot=50,mid=head+H/2,step=W/n;
   const top=Math.max(100,...Object.values(byDay).map(Math.abs)),y=v=>mid-v/top*H/2;
   let s=[[top,50,'#3f47cb'],[50,25,'#39419e'],[-25,-50,'#b65251'],[-50,-top,'#ed6261']]
     .map(z=>`<rect x="0" y="${y(z[0])}" width="${W}" height="${y(z[1])-y(z[0])}" fill="${z[2]}"/>`).join('');
   s+=[top,50,25,-25,-50,-top].map(v=>`<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#c9c9d0" stroke-opacity=".45" stroke-dasharray="2 3"/>`).join('');
   let last=null;
-  D.days.forEach(d=>{if(at(d)<end-(n-1)*DAY&&byDay[d]!=null)last=byDay[d]});
+  D.days.forEach(d=>{if(at(d)<first&&byDay[d]!=null)last=byDay[d]});
   for(let i=0;i<n;i++){
-    const d=new Date(end-(n-1-i)*DAY).toISOString().slice(0,10),x=i*step,fresh=byDay[d]!=null;
+    const d=new Date(first+i*DAY).toISOString().slice(0,10),x=i*step,fresh=byDay[d]!=null;
     if(fresh)last=byDay[d];
     if(last!=null)s+=`<g><title>${lab(d)}\nScore: ${signed(last)}${fresh?' (updated)':''}</title><rect x="${x}" y="${head}" width="${step}" height="${H}" fill="transparent"/><rect x="${x}" y="${Math.min(y(last),mid)}" width="${step+.3}" height="${Math.max(1,Math.abs(y(last)-mid))}" fill="#bdbdbd" stroke="#d0d0d0" stroke-width=".5"/></g>`;
-    if((n-1-i)%6==0&&x>20)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
-  return `<svg viewBox="0 0 ${W} ${head+H+foot}">${s}</svg>`}
+    if(i%Math.ceil(n/9)==0)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
+  return `<svg viewBox="-22 0 ${W+22} ${head+H+foot}">${s}</svg>`}
 // US dollar pairs: base currency's surprise score minus the quote currency's
 function pairs(){
   const list=['USDCAD','USDJPY','USDCHF','EURUSD','NZDUSD','AUDUSD','GBPUSD']
