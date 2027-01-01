@@ -14,7 +14,7 @@ st.title("USA Economy")
 
 
 def fetch():
-    with st.spinner("Reading MacroMicro. A Edge window will open on this PC..."):
+    with st.spinner("Reading MacroMicro. A Firefox window will open on this PC..."):
         run = subprocess.run([sys.executable, str(ROOT / "mm_gdp.py")], capture_output=True, text=True)
     if run.returncode:
         st.error((run.stderr or run.stdout).strip()[-600:])

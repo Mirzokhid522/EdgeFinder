@@ -1,4 +1,4 @@
-"""Reads MacroMicro's US Real GDP chart in a visible Edge window."""
+"""Reads MacroMicro's US Real GDP chart in a visible Firefox window."""
 import datetime as dt
 import json
 import sys
@@ -30,12 +30,12 @@ READ = r"""() => {
 
 def fetch():
     with sync_playwright() as p:
-        context = p.chromium.launch_persistent_context(
-            str(ROOT.parent / "macromicro_edge"), channel="msedge", headless=False, no_viewport=True)
+        context = p.firefox.launch_persistent_context(
+            str(ROOT.parent / "macromicro_firefox"), headless=False, no_viewport=True)
         try:
             tab = context.pages[0] if context.pages else context.new_page()
             tab.goto(URL, wait_until="domcontentloaded", timeout=120000)
-            print("Waiting for the chart (up to 5 minutes). If Edge asks you to verify, do it there.")
+            print("Waiting for the chart (up to 5 minutes). If Firefox asks you to verify, do it there.")
             end = time.time() + 300
             while time.time() < end:
                 try:
@@ -55,7 +55,7 @@ if __name__ == "__main__":
     try:
         data = fetch()
     except Error as problem:
-        sys.exit("Edge could not be read. Close any MacroMicro Edge window and try again.\n"
+        sys.exit("Firefox could not be read. Close any MacroMicro Firefox window and try again.\n"
                  + str(problem).splitlines()[0])
     if not data:
         sys.exit("The GDP chart was not found. Nothing saved.")
