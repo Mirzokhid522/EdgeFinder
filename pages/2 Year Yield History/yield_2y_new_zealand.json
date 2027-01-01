@@ -2,9 +2,9 @@
  "currency": "NZD",
  "country": "New Zealand",
  "source": "https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data",
- "updated": "2026-12-31T08:24:59",
- "running_price": 3.908,
- "closing_price": 3.908,
+ "updated": "2027-01-01T07:49:40",
+ "running_price": 3.93,
+ "closing_price": 3.93,
  "eod_close_applied": true,
  "partial": true,
  "data": {
@@ -1512,7 +1512,8 @@
   "2026-12-24": 3.925,
   "2026-12-29": 3.923,
   "2026-12-30": 3.93,
-  "2026-12-31": 3.908
+  "2026-12-31": 3.908,
+  "2027-01-01": 3.93
  },
  "incomplete_reason": "history only starts 2020-11-20"
 }

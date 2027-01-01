@@ -2,9 +2,9 @@
  "currency": "EUR",
  "country": "Germany",
  "source": "https://www.investing.com/rates-bonds/germany-2-year-bond-yield-historical-data",
- "updated": "2026-12-31T08:21:27",
- "running_price": 3.068,
- "closing_price": 3.068,
+ "updated": "2027-01-01T07:48:20",
+ "running_price": 3.074,
+ "closing_price": 3.074,
  "eod_close_applied": false,
  "partial": false,
  "data": {
@@ -1859,6 +1859,7 @@
   "2026-12-28": 3.073,
   "2026-12-29": 3.088,
   "2026-12-30": 3.068,
-  "2026-12-31": 3.068
+  "2026-12-31": 3.074,
+  "2027-01-01": 3.074
  }
 }

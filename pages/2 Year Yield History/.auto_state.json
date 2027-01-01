@@ -1,16 +1,16 @@
 {
  "next_index": 0,
- "last_run_at": "2026-12-31T08:19:32",
+ "last_run_at": "2027-01-01T07:47:36",
  "last_currency": "CHF",
  "last_status": {
-  "USD": "intraday (15s): price=4.8810, new_days=+5, today_updated=True, latest=2026-12-31",
-  "EUR": "intraday (15s): price=3.0680, new_days=+5, today_updated=True, latest=2026-12-31",
-  "GBP": "intraday (15s): price=4.6601, new_days=+5, today_updated=True, latest=2026-12-31",
-  "JPY": "intraday (15s): price=1.9180, new_days=+5, today_updated=True, latest=2026-12-31",
-  "AUD": "intraday (15s): price=4.6260, new_days=+4, today_updated=True, latest=2026-12-31",
-  "NZD": "EOD close (15s): price=3.9080, new_days=+4, today_updated=True, latest=2026-12-31",
-  "CAD": "intraday (15s): price=3.2420, new_days=+4, today_updated=True, latest=2026-12-31",
-  "CHF": "intraday (15s): price=0.2840, new_days=+4, today_updated=True, latest=2026-12-31"
+  "USD": "EOD close (15s): price=4.9830, new_days=+0, today_updated=True, latest=2026-12-31",
+  "EUR": "intraday (15s): price=3.0740, new_days=+1, today_updated=True, latest=2027-01-01",
+  "GBP": "intraday (15s): price=4.7204, new_days=+1, today_updated=True, latest=2027-01-01",
+  "JPY": "intraday (15s): price=1.9200, new_days=+0, today_updated=True, latest=2027-01-01",
+  "AUD": "intraday (15s): price=4.6260, new_days=+0, today_updated=False, latest=2027-01-01",
+  "NZD": "EOD close (15s): price=3.9300, new_days=+0, today_updated=False, latest=2027-01-01",
+  "CAD": "EOD close (15s): price=3.3320, new_days=+0, today_updated=True, latest=2026-12-31",
+  "CHF": "intraday (15s): price=0.2840, new_days=+1, today_updated=True, latest=2027-01-01"
  },
- "last_duration_sec": 415
+ "last_duration_sec": 150
 }

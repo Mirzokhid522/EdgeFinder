@@ -2,9 +2,9 @@
  "currency": "GBP",
  "country": "United Kingdom",
  "source": "https://www.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
- "updated": "2026-12-31T08:21:49",
- "running_price": 4.6601,
- "closing_price": 4.6601,
+ "updated": "2027-01-01T07:48:45",
+ "running_price": 4.7204,
+ "closing_price": 4.7204,
  "eod_close_applied": false,
  "partial": false,
  "data": {
@@ -2073,6 +2073,7 @@
   "2026-12-28": 4.6601,
   "2026-12-29": 4.6896,
   "2026-12-30": 4.6601,
-  "2026-12-31": 4.6601
+  "2026-12-31": 4.7204,
+  "2027-01-01": 4.7204
  }
 }

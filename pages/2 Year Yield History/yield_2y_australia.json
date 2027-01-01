@@ -2,7 +2,7 @@
  "currency": "AUD",
  "country": "Australia",
  "source": "https://www.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data",
- "updated": "2026-12-31T08:23:55",
+ "updated": "2027-01-01T07:49:26",
  "running_price": 4.626,
  "closing_price": 4.626,
  "eod_close_applied": false,
@@ -2163,7 +2163,8 @@
   "2026-12-24": 4.593,
   "2026-12-28": 4.568,
   "2026-12-29": 4.613,
-  "2026-12-30": 4.612,
-  "2026-12-31": 4.626
+  "2026-12-30": 4.628,
+  "2026-12-31": 4.626,
+  "2027-01-01": 4.626
  }
 }

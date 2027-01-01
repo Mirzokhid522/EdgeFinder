@@ -2,10 +2,10 @@
  "currency": "CAD",
  "country": "Canada",
  "source": "https://www.investing.com/rates-bonds/canada-2-year-bond-yield-historical-data",
- "updated": "2026-12-31T08:25:47",
- "running_price": 3.242,
- "closing_price": 3.242,
- "eod_close_applied": false,
+ "updated": "2027-01-01T07:49:51",
+ "running_price": 3.332,
+ "closing_price": 3.332,
+ "eod_close_applied": true,
  "partial": false,
  "data": {
   "2020-01-02": 1.662,
@@ -1753,6 +1753,6 @@
   "2026-12-24": 3.241,
   "2026-12-29": 3.26,
   "2026-12-30": 3.242,
-  "2026-12-31": 3.242
+  "2026-12-31": 3.332
  }
 }

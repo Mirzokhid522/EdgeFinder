@@ -2,10 +2,10 @@
  "currency": "USD",
  "country": "United States",
  "source": "https://www.investing.com/rates-bonds/u.s.-2-year-bond-yield-historical-data",
- "updated": "2026-12-31T08:20:45",
- "running_price": 4.881,
- "closing_price": 4.881,
- "eod_close_applied": false,
+ "updated": "2027-01-01T07:48:04",
+ "running_price": 4.983,
+ "closing_price": 4.983,
+ "eod_close_applied": true,
  "partial": false,
  "data": {
   "2020-01-01": 1.571,
@@ -1816,6 +1816,6 @@
   "2026-12-28": 4.856,
   "2026-12-29": 4.864,
   "2026-12-30": 4.839,
-  "2026-12-31": 4.881
+  "2026-12-31": 4.983
  }
 }
