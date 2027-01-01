@@ -11,53 +11,53 @@ ZONES = [["Very Bearish", "#e02f36"], ["Bearish", "#f8605f"], ["Neutral", "#c9cc
          ["Bullish", "#5a5ae0"], ["Very Bullish", "#7a7aff"]]
 
 PAGE = r"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+/* heatmap design */
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:transparent;color:#e4e4ea;font:14px/1.35 Inter,Roboto,"Segoe UI",sans-serif;overflow:hidden}
-#page{background:#101010;padding:8px 8px 14px}
-.brand{display:flex;gap:14px;align-items:center;padding:0 4px 10px}.brand h2{font-size:22px;color:#fff}
-.brand i{font-size:13px;color:#9ca3af}.brand em{margin-left:auto;font-size:12px;color:#9ca3af}
-.grid{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
-.left{flex:0 0 340px;max-width:100%}.right{flex:1 1 320px;min-width:0}
-select{color-scheme:dark;width:100%;height:44px;background:#1f1f23;color:#fff;border:1px solid #2c2c33;border-radius:8px;padding:0 12px;font:600 15px inherit;cursor:pointer;margin-bottom:6px}
-.card,.panel{border:1px solid #2c2c33;border-radius:8px;overflow:hidden}
-.band{text-align:center;font-size:18px;font-weight:700;color:#fff;padding:9px}
-.blue{background:#3b45d0}.red{background:#f05a5a}.grey{background:#4a4851}
-.dial{display:block;width:190px;max-width:100%;margin:10px auto}
-.row{display:flex;justify-content:space-between;align-items:center;padding:0 16px;height:38px}
-.row b{display:inline-block;min-width:104px;text-align:center;line-height:38px;color:#fff}
-.panel{margin-bottom:14px;border:2px solid #3a3a42}
-.head{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#3a3a42;padding:9px 14px;font-style:italic;color:#e4e4ea}
-.head span{font-style:normal;font-weight:700}
-.head .tools{display:flex;gap:8px;font-style:normal}
-.tools select,.tools button{width:auto;height:28px;margin:0;font:500 12px inherit;border-radius:4px;padding:0 10px;background:#222227;color:#e5e7eb;border:1px solid #4a4851;cursor:pointer}
-.body{padding:10px}.body svg{display:block;width:100%}
-table{width:100%;border-collapse:collapse;text-align:center}
-th{background:#3a3a42;font-style:italic;font-weight:400;padding:8px}
-td{height:36px;border-top:1px solid #222228}
-tbody tr{cursor:pointer}tbody tr:hover{background:#222228}tr.on{background:#2b2b33}
-td.bias{color:#fff;width:28%}
-.up{color:#4db2ff}.down{color:#f0565b}
-.pairs{margin-top:14px}.pairs th{background:#222227;font-style:normal;font-weight:700;font-size:13px;padding:8px 6px}
-.pairs td{height:33px;border:0;color:#e4e4ea}.pairs tbody tr:hover{filter:brightness(1.15)}
-.pairs tr.pos{background:#3f48c4}.pairs tr.neg{background:#b4636a}.pairs tr.zero{background:#4a4851}
-.pairs tr.sel td{font-weight:700;box-shadow:inset 0 2px #fff,inset 0 -2px #fff}
-.right{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}.right>.panel{flex:1 1 320px;min-width:0}
-.right>.history{flex:1 1 300px;min-width:0;background:#101010;padding:0 8px}.history svg{display:block;width:100%}
+body{background:#101010;color:#e4e5e9;font:15px Inter,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;overflow:hidden}
+#page{padding:0 8px 10px}
+.brand{display:flex;align-items:center;gap:10px;padding:8px 2px}
+.brand b{display:block;font-size:18px;line-height:1.2}.brand i{display:block;font-size:12.5px;color:#b4b4bb}
+.brand em{margin-left:auto;align-self:flex-end;font-size:12.5px;color:#8b8f98}
+.grid{display:grid;grid-template-columns:33% minmax(0,1fr);gap:10px;align-items:start}
+.grid>div{min-width:0}
+select{color-scheme:dark;width:100%;height:38px;background:#1f1f22;color:#fff;border:1px solid #2a2a2e;border-radius:8px;padding:0 10px;font:600 15px Inter,"Segoe UI",sans-serif;cursor:pointer;margin-bottom:6px}
+.card{border:1px solid #262626;border-radius:6px;overflow:hidden;margin-bottom:8px}
+.band{text-align:center;font-size:17px;font-weight:600;color:#fff;padding:6px}
+.blue{background:#3d46d1}.red{background:#f05f5e}.grey{background:#48474f}
+.band.grey{background:#262626}
+.dial{display:block;width:100%;max-width:300px;margin:0 auto;padding:10px 0}
+#rows{padding:6px 4px 8px 10px}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:17px;height:28px}
+.row b{width:29%;height:100%;line-height:28px;text-align:center;font-weight:400;color:#fff}
+.history{padding:0 8px;margin-bottom:8px}.history svg{display:block;width:100%}
 .htitle{text-align:center;font-style:italic;font-size:21px;color:#b4b4bb;padding:16px 0 12px}
+.panel{border:2px solid #45444c;border-radius:2px;margin-bottom:8px;overflow:hidden}
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#3a3940;min-height:33px;padding:4px 8px;font-size:15.5px;font-style:italic;color:#d4d4da}
+.head span{font-style:normal;font-size:14.5px;white-space:nowrap}
+.body{padding:8px}.body svg{display:block;width:100%}
+table{width:100%;border-collapse:collapse;text-align:center}
+th{background:#3a3940;color:#d4d4da;font-size:15.5px;font-style:italic;font-weight:400;height:31px;padding:2px 4px;line-height:1.15}
+th:first-child,td:first-child{text-align:left;padding-left:8px}
+td{height:28px;font-size:14.5px;padding:1px 4px;white-space:nowrap}
+tbody tr{cursor:pointer}tbody tr:hover,tr.on,tr.sel{background:#1f1f22}
+tr.on td:first-child,tr.sel td:first-child{font-weight:700;box-shadow:inset 3px 0 #fff}
+td.bias{color:#fff;font-weight:500;width:28%}
+.up{color:#4cb8f5}.down{color:#f0565b}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style></head><body><div id="page">
 <div class="brand">
 __BRAND__
-<div><h2>Economic Surprise</h2><i>Citi Economic Surprise Index via Yardeni. Above zero: data is beating forecasts</i></div>
+<div><b>Economic Surprise</b><i>Citi Economic Surprise Index via Yardeni. Above zero: data is beating forecasts</i></div>
 <em>Latest reading: __LOADED__</em></div>
 <div class="grid">
 <div class="left"><select id="ccy"></select>
 <div class="card"><div class="band" id="band"></div><div id="dial"></div><div id="rows"></div></div>
-<div class="card pairs"><table><thead><tr><th>Asset</th><th>Eco Score (relative to counter currency)</th></tr></thead><tbody id="pairs"></tbody></table></div></div>
-<div class="right">
 <div class="history"><div class="htitle">Score history</div><div id="bars"></div></div>
+<div class="panel"><table><thead><tr><th>Currency pair</th><th>Bias</th><th>Eco score</th></tr></thead><tbody id="pairs"></tbody></table></div></div>
+<div class="right">
+<div class="panel"><div class="head"><div id="oddsTitle"></div><span id="oddsNow"></span></div><div class="body" id="odds"></div></div>
 <div class="panel"><table><thead><tr><th>Currency</th><th>Bias</th><th>Score</th><th>Change</th><th>Date</th></tr></thead><tbody id="all"></tbody></table></div>
 </div></div>
-<div class="panel" style="margin-top:14px"><div class="head"><div id="oddsTitle"></div><span id="oddsNow"></span></div><div class="body" id="odds"></div></div>
 </div>
 <script>
 const D=__PAYLOAD__,$=id=>document.getElementById(id);
@@ -90,8 +90,7 @@ function barChart(c){
   const box=$('bars');
   const byDay={};D.days.forEach((d,i)=>{if(D.series[c][i]!=null)byDay[d]=D.series[c][i]});
   const end=Math.max(Date.now()-Date.now()%DAY,at(D.days[D.days.length-1])),n=61,W=box.clientWidth||405,head=6,foot=50,step=W/n;
-  const room=document.querySelector('.left .card').getBoundingClientRect().bottom-box.getBoundingClientRect().top;
-  const H=Math.max(240,Math.round(room-head-foot)),mid=head+H/2;
+  const H=Math.round(W*275/405),mid=head+H/2;
   const top=Math.max(100,...Object.values(byDay).map(Math.abs)),y=v=>mid-v/top*H/2;
   let s=[[top,50,'#3f47cb'],[50,25,'#39419e'],[-25,-50,'#b65251'],[-50,-top,'#ed6261']]
     .map(z=>`<rect x="0" y="${y(z[0])}" width="${W}" height="${y(z[1])-y(z[0])}" fill="${z[2]}"/>`).join('');
@@ -103,7 +102,7 @@ function barChart(c){
     if(fresh)last=byDay[d];
     if(last!=null){pts.push({d,v:last,fresh,x:x+step/2});
       s+=`<rect x="${x}" y="${Math.min(y(last),mid)}" width="${step+.3}" height="${Math.max(1,Math.abs(y(last)-mid))}" fill="#bdbdbd" stroke="#d0d0d0" stroke-width=".5"/>`}
-    if((n-1-i)%every==0&&x>20)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
+    if((n-1-i)%every==0&&x>34)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
   box.style.position='relative';
   box.innerHTML=`<svg viewBox="0 0 ${W} ${head+H+foot}">${s}<g id="hcross" style="display:none"><line id="hvl" y1="${head}" y2="${head+H}" stroke="#fff"/><line id="hhl" x1="0" x2="${W}" stroke="#fff" stroke-opacity=".6"/><circle id="hdot" r="4" fill="#ffd24a" stroke="#222"/></g></svg><div id="htip" style="display:none;position:absolute;pointer-events:none;background:#fff;color:#222;border-radius:4px;padding:8px 12px;font-size:13px;white-space:nowrap;box-shadow:0 2px 10px #000a"></div>`;
   const svg=box.querySelector('svg'),tip=$('htip'),cross=$('hcross');
@@ -123,16 +122,16 @@ function barChart(c){
   svg.onpointerleave=()=>{cross.style.display='none';tip.style.display='none'}}
 // redraw when the window width changes
 let barW=0;
-new ResizeObserver(()=>{const w=$('bars').clientWidth;if(w&&w!==barW){barW=w;barChart(cur)}}).observe($('bars'));
+new ResizeObserver(()=>{const w=$('bars').clientWidth;if(w&&w!==barW){barW=w;barChart(cur);odds()}}).observe($('bars'));
 // US dollar pairs: base currency's surprise score minus the quote currency's
 function pairs(){
   const list=['USDCAD','USDJPY','USDCHF','EURUSD','NZDUSD','AUDUSD','GBPUSD']
     .map(p=>({p,b:byc[p.slice(0,3)],q:byc[p.slice(3)],other:p.replace('USD','')}))
     .filter(x=>x.b&&x.q).map(x=>({...x,v:Math.round(x.b.value-x.q.value)})).sort((a,b)=>b.v-a.v);
-  $('pairs').innerHTML=list.map(x=>`<tr data-c="${x.other}" class="${x.v>0?'pos':x.v<0?'neg':'zero'}${x.other==cur?' sel':''}"><td>${x.p}</td><td>${x.v}</td></tr>`).join('')}
+  $('pairs').innerHTML=list.map(x=>`<tr data-c="${x.other}" class="${x.other==cur?'sel':''}"><td>${x.p}</td><td class="bias ${tone(x.v)}">${word(x.v)}</td><td>${x.v}</td></tr>`).join('')}
 const ODDS=__ODDS__;
 function odds(){
-  const who=ODDS[cur]?cur:'USD',rows=ODDS[who]||[],W=1100,H=300,L=34,T=8,B=26;
+  const who=ODDS[cur]?cur:'USD',rows=ODDS[who]||[],W=Math.max(320,($('odds').clientWidth||1116)-16),H=380,L=34,T=8,B=26;
   $('oddsTitle').textContent=who+' probability of next move: rate hike / cut (MacroMicro)';
   if(!rows.length){$('odds').textContent='No data yet';return}
   const a=at(rows[0][0]),span=Math.max(DAY,at(rows[rows.length-1][0])-a);
@@ -220,7 +219,7 @@ def main():
         st.info("No data yet. Run surprise_update.py")
         return
     st.markdown("<style>.stApp,[data-testid='stMain']{background:#101010 !important}"
-                "[data-testid='stMainBlockContainer']{max-width:1500px !important;padding-top:2.5rem !important}"
+                "[data-testid='stMainBlockContainer']{max-width:1340px !important;padding-left:28px !important;padding-right:28px !important}"
                 "iframe{border:0;color-scheme:normal}</style>", unsafe_allow_html=True)
     latest = date.fromisoformat(data["days"][-1])
     html = PAGE.replace("__BRAND__", __import__("brand").img(40)).replace("__LOADED__", f"{latest:%d %b %Y}").replace("__PAYLOAD__", json.dumps(data))
