@@ -125,6 +125,20 @@ function barChart(c){
 // redraw when the window width changes
 let barW=0;
 new ResizeObserver(()=>{const w=$('bars').clientWidth;if(w&&w!==barW){barW=w;barChart(cur);odds()}}).observe($('bars'));
+// click a currency pair to see its score history
+document.addEventListener('click',e=>{
+  const row=e.target.closest('#pairs tr');
+  if(!row)return;
+  e.stopPropagation();
+  const p=row.cells[0].textContent.trim().replace('/',''),a=D.series[p.slice(0,3)],b=D.series[p.slice(3)];
+  if(!a||!b)return;
+  let x=null,y=null;
+  D.series[p]=D.days.map((d,i)=>{if(a[i]!=null)x=a[i];if(b[i]!=null)y=b[i];return x==null||y==null?null:Math.round((x-y)*10)/10});
+  barChart(p);
+  delete D.series[p];
+  document.querySelector('.htitle').textContent=p+' score history';
+},true);
+document.addEventListener('change',()=>{document.querySelector('.htitle').textContent='Score history'});
 // US dollar pairs: base currency's surprise score minus the quote currency's
 function pairs(){
   const list=['USDCAD','USDJPY','USDCHF','EURUSD','NZDUSD','AUDUSD','GBPUSD']
