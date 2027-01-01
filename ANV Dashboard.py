@@ -1,4 +1,3 @@
-import loading_screen
 import hide_te
 import one_chrome
 import base64
@@ -443,4 +442,5 @@ st.markdown("<style>[data-testid='stElementContainer']:has(iframe[height='0']){d
 
 import hub_theme
 hub_theme.apply()
+st.html("<style>.one-second,.ringspin,.dotspin,.spokes,.cot-loader,[data-testid=stSpinner],[data-testid=stStatusWidget],[data-testid=stSkeleton]{display:none !important}[data-stale=true]{opacity:1 !important}</style>")  # hide loading symbols
 pages.run()
