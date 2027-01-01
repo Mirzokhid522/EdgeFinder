@@ -64,9 +64,9 @@ for code, slug in CODES.items():
     d = read(YIELDS / f"yield_2y_{slug}.json").get("data", {})
     last = max(d) if d else None
     print(ok(code not in stale_yields()), f"2Y {code}: {d.get(last)} on {last}")
-top = read("pages/sentiment_cache.json").get("myfxbook", {}).get("data", {})
+top = read("pages/sentiment_cache.json").get("dukascopy", {}).get("data", {})
 print(ok(any(v[3] >= START for v in top.values())), "Sentiment, Top Setups")
-print(ok(read("pages/retail_sentiment_cache.json").get("Myfxbook", {}).get("loaded_at", 0) >= START),
+print(ok(read("pages/retail_sentiment_cache.json").get("Dukascopy", {}).get("loaded_at", 0) >= START),
       "Sentiment, Retail Position")
 
 wanted = ["pages/price_cache.csv", "pages/price_cache_state.json", "pages/sentiment_cache.json",
