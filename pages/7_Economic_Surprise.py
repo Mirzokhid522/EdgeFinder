@@ -25,7 +25,7 @@ select{color-scheme:dark;width:100%;height:38px;background:#1f1f22;color:#fff;bo
 .band{text-align:center;font-size:17px;font-weight:600;color:#fff;padding:6px}
 .blue{background:#3d46d1}.red{background:#f05f5e}.grey{background:#48474f}
 .band.grey{background:#262626}
-.dial{display:block;width:100%;max-width:300px;margin:0 auto;padding:10px 0}
+.dial{display:block;width:100%;max-width:200px;margin:0 auto;padding:10px 0}
 #rows{padding:6px 4px 8px 10px}
 .row{display:flex;justify-content:space-between;align-items:center;font-size:17px;height:28px}
 .row b{width:29%;height:100%;line-height:28px;text-align:center;font-weight:400;color:#fff}
@@ -55,9 +55,9 @@ __BRAND__
 <div class="history"><div class="htitle">Score history</div><div id="bars"></div></div>
 <div class="panel"><table><thead><tr><th>Currency pair</th><th>Bias</th><th>Eco score</th></tr></thead><tbody id="pairs"></tbody></table></div></div>
 <div class="right">
-<div class="panel"><div class="head"><div id="oddsTitle"></div><span id="oddsNow"></span></div><div class="body" id="odds"></div></div>
 <div class="panel"><table><thead><tr><th>Currency</th><th>Bias</th><th>Score</th><th>Change</th><th>Date</th></tr></thead><tbody id="all"></tbody></table></div>
 </div></div>
+<div class="panel wide"><div class="head"><div id="oddsTitle"></div><span id="oddsNow"></span></div><div class="body" id="odds"></div></div>
 </div>
 <script>
 const D=__PAYLOAD__,$=id=>document.getElementById(id);
@@ -133,7 +133,7 @@ function pairs(){
   $('pairs').innerHTML=list.map(x=>`<tr data-c="${x.other}" class="${x.other==cur?'sel':''}"><td>${x.p}</td><td class="bias ${tone(x.v)}">${word(x.v)}</td><td>${x.v}</td></tr>`).join('')}
 const ODDS=__ODDS__;
 function odds(){
-  const who=ODDS[cur]?cur:'USD',rows=ODDS[who]||[],W=Math.max(320,($('odds').clientWidth||1116)-16),H=380,L=34,T=8,B=26;
+  const who=ODDS[cur]?cur:'USD',rows=ODDS[who]||[],W=Math.max(320,($('odds').clientWidth||1116)-16),H=420,L=34,T=8,B=26;
   $('oddsTitle').textContent=who+' probability of next move: rate hike / cut (MacroMicro)';
   if(!rows.length){$('odds').textContent='No data yet';return}
   const a=at(rows[0][0]),span=Math.max(DAY,at(rows[rows.length-1][0])-a);
