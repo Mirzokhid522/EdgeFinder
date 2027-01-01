@@ -11,8 +11,7 @@ import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent.parent
-
-# FRED series id -> (legend name, line colour)
+LATEST, NEXT = "Dec 23, 2026", "Jan 28, 2027"  # update after each GDP release
 SHARES = {
     "DPCERE1Q156NBEA": ("Consumption", "#35a7d9"),
     "A011RE1Q156NBEA": ("Residential Investment", "#ef553b"),
@@ -21,10 +20,16 @@ SHARES = {
     "B020RE1Q156NBEA": ("Exports", "#8d86c9"),
     "B021RE1Q156NBEA": ("Imports", "#5fd0d6"),
 }
-QOQ = "A191RL1Q225SBEA"  # real GDP, SAAR, change from preceding quarter
-YOY = "A191RO1Q156NBEA"  # real GDP, change from the same quarter a year ago
-QOQ_NAME = "US Real GDP (SAAR, % change from preceding period)"
-YOY_NAME = "US Real GDP (SA, YoY)"
+QOQ = "A191RL1Q225SBEA"
+YOY = "A191RO1Q156NBEA"
+BLUE, RED = "#35a7d9", "#ef553b"
+CSS = """<style>
+.st-key-card_real,.st-key-card_share{background:#111;border:1px solid #2a2a2a;border-radius:12px;padding:22px}
+.st-key-card_real h3,.st-key-card_real p,.st-key-card_share h3,.st-key-card_share p{color:#eee}
+.note{text-align:right;color:#999;font-style:italic;font-size:14px;border-top:1px solid #262626;padding-top:12px}
+.leg{display:flex;flex-wrap:wrap;gap:22px;color:#eee}
+.leg i{display:inline-block;width:15px;height:15px;margin-right:8px;vertical-align:-2px}
+</style>"""
 
 
 def api_key():
@@ -60,7 +65,6 @@ def fred(series_id, _key):
 
 
 def recessions(usrec):
-    """Start and end of each recession from the monthly 0/1 series."""
     bands, start = [], None
     for date, value in zip(usrec["date"], usrec["value"]):
         if value == 1 and start is None:
@@ -81,8 +85,34 @@ def window(span, first, last):
     return max(first, last - pd.DateOffset(years=int(span[:-1])))
 
 
+def quarter(d):
+    return f"Q{d.quarter} {d.year}"
+
+
+def header(title, key, first, last):
+    st.subheader(title)
+    c1, c2, c3 = st.columns([2, 1, 2], vertical_alignment="center")
+    c1.markdown(f"Latest Release: **{LATEST}**  \nNext Release: **{NEXT}**")
+    c2.selectbox("Country", ["USD"], key=key + "_country", label_visibility="collapsed")
+    span = c3.selectbox("Date range", ["All", "YTD", "2y", "3y", "5y", "10y"], key=key + "_range",
+                        format_func=lambda s: f"{quarter(window(s, first, last))} - {quarter(last)} ({s})",
+                        label_visibility="collapsed")
+    return window(span, first, last)
+
+
+def legend(unit, items):
+    keys = "".join(f'<span><i style="background:{c}"></i>{n}</span>' for n, c in items)
+    st.markdown(f'<div class="note">{unit}</div><div class="leg">{keys}</div>', unsafe_allow_html=True)
+
+
 def x_axis(start, end):
-    return alt.X("date:T", title=None, scale=alt.Scale(domain=[start.isoformat(), end.isoformat()]))
+    pad = pd.Timedelta(days=50)
+    return alt.X("date:T", title=None, axis=alt.Axis(grid=False),
+                 scale=alt.Scale(domain=[(start - pad).isoformat(), (end + pad).isoformat()]))
+
+
+def y_axis(**extra):
+    return alt.Y("value:Q", title="Percent", axis=alt.Axis(labelExpr="datum.label + '%'"), **extra)
 
 
 def shading(bands, start, end):
@@ -92,71 +122,56 @@ def shading(bands, start, end):
             .encode(x=alt.X("from:T", title=None), x2="to:T"))
 
 
-def zoom(key):
-    return st.radio("Zoom", ["All", "YTD", "2y", "3y", "5y", "10y"], horizontal=True, key=key)
-
-
-def legend(names, colours):
-    return alt.Color("series:N", title=None, scale=alt.Scale(domain=names, range=colours),
-                     legend=alt.Legend(orient="bottom", columns=3, labelLimit=0))
-
-
 def show(chart):
-    try:
-        st.altair_chart(chart, width="stretch")
-    except TypeError:  # older Streamlit
-        st.altair_chart(chart, use_container_width=True)
+    chart = (chart.properties(height=420, background="#111111")
+             .configure_view(strokeWidth=0)
+             .configure_axis(labelColor="#aaaaaa", titleColor="#aaaaaa", gridColor="#262626",
+                             domain=False, ticks=False))
+    st.altair_chart(chart, theme=None, use_container_width=True)
 
 
-def components_chart(key, bands):
-    st.subheader("US - GDP by Component (% of GDP)")
-    data = pd.concat([fred(sid, key).assign(series=name) for sid, (name, _) in SHARES.items()])
-    first, last = data["date"].min(), data["date"].max()
-    start = window(zoom("zoom_share"), first, last)
-    end = last + pd.DateOffset(months=3)
-    data = data[data["date"] >= start]
-    names = [n for n, _ in SHARES.values()]
-    colours = [c for _, c in SHARES.values()]
-    lines = alt.Chart(data).mark_line(strokeWidth=2, clip=True).encode(
-        x=x_axis(start, end),
-        y=alt.Y("value:Q", title="Percent"),
-        color=legend(names, colours),
-        tooltip=[alt.Tooltip("date:T", format="%b %Y"), "series:N", alt.Tooltip("value:Q", format=".1f")])
-    show(alt.layer(shading(bands, start, end), lines).properties(height=430))
-    latest = data[data["date"] == last]
-    st.caption(f"Latest: Q{last.quarter} {last.year}. " + ", ".join(
-        f"{row.series} {row.value:.1f}%" for row in latest.itertuples()) + ". Source: FRED.")
+TIPS = [alt.Tooltip("date:T", format="%b %Y"), "series:N", alt.Tooltip("value:Q", format=".1f")]
 
 
 def real_gdp_chart(key, bands):
-    st.subheader("US - Real GDP")
-    qoq = fred(QOQ, key).assign(series=QOQ_NAME)
-    yoy = fred(YOY, key).assign(series=YOY_NAME)
-    first = pd.Timestamp("1980-01-01")
-    last = max(qoq["date"].max(), yoy["date"].max())
-    start = window(zoom("zoom_real"), first, last)
-    end = last + pd.DateOffset(months=3)
+    qoq = fred(QOQ, key).assign(series="Quarter on quarter, annualized")
+    yoy = fred(YOY, key).assign(series="Year on year")
+    first, last = pd.Timestamp("1980-01-01"), qoq["date"].max()
+    start = header("US - Real GDP", "real", first, last)
     qoq = qoq[qoq["date"] >= start]
     yoy = yoy[yoy["date"] >= start]
-    # the right axis is 2.5 times tighter than the left, so both share one zero line
+    legend("% change, real GDP (FRED)", [("Quarter on quarter, annualized (left)", BLUE),
+                                         ("Year on year (right)", RED), ("Recession", "#555")])
     top = (max(qoq["value"].abs().max(), 2.5 * yoy["value"].abs().max()) or 1) * 1.1
-    colour = legend([QOQ_NAME, YOY_NAME], ["#35a7d9", "#ef553b"])
-    tips = [alt.Tooltip("date:T", format="%b %Y"), "series:N", alt.Tooltip("value:Q", format=".1f")]
-    bars = alt.Chart(qoq).mark_bar(size=max(2, min(18, 600 // max(len(qoq), 1))), clip=True).encode(
-        x=x_axis(start, end),
-        y=alt.Y("value:Q", title="Percent", scale=alt.Scale(domain=[-top, top], nice=False)),
-        color=colour, tooltip=tips)
-    line = alt.Chart(yoy).mark_line(strokeWidth=2.5, clip=True).encode(
-        x=x_axis(start, end),
-        y=alt.Y("value:Q", title="Percent", scale=alt.Scale(domain=[-top / 2.5, top / 2.5], nice=False)),
-        color=colour, tooltip=tips)
-    chart = alt.layer(alt.layer(shading(bands, start, end), bars), line)
-    show(chart.resolve_scale(y="independent").properties(height=430))
-    st.caption(f"Latest: Q{last.quarter} {last.year}. Quarterly annualised "
-               f"{qoq['value'].iloc[-1]:.1f}%, year on year {yoy['value'].iloc[-1]:.1f}%. Source: FRED.")
+    left = y_axis(scale=alt.Scale(domain=[-top, top], nice=False))
+    base = alt.Chart(qoq).encode(x=x_axis(start, last), y=left, tooltip=TIPS)
+    layers = [shading(bands, start, last),
+              base.mark_bar(color=BLUE, clip=True, size=max(2, min(40, 700 // max(len(qoq), 1))))]
+    if len(qoq) <= 20:
+        layers.append(base.mark_text(dy=-8, color="white", fontWeight="bold")
+                      .encode(text=alt.Text("value:Q", format=".1f")))
+    line = alt.Chart(yoy).mark_line(color=RED, strokeWidth=2.5, clip=True).encode(
+        x=x_axis(start, last), y=y_axis(scale=alt.Scale(domain=[-top / 2.5, top / 2.5], nice=False)),
+        tooltip=TIPS)
+    show(alt.layer(alt.layer(*layers), line).resolve_scale(y="independent"))
+
+
+def components_chart(key, bands):
+    data = pd.concat([fred(sid, key).assign(series=name) for sid, (name, _) in SHARES.items()])
+    first, last = data["date"].min(), data["date"].max()
+    start = header("US - GDP by Component", "share", first, last)
+    data = data[data["date"] >= start]
+    items = list(SHARES.values())
+    legend("% of GDP (FRED)", items + [("Recession", "#555")])
+    colour = alt.Color("series:N", legend=None,
+                       scale=alt.Scale(domain=[n for n, _ in items], range=[c for _, c in items]))
+    lines = alt.Chart(data).mark_line(strokeWidth=2.5, clip=True).encode(
+        x=x_axis(start, last), y=y_axis(), color=colour, tooltip=TIPS)
+    show(alt.layer(shading(bands, start, last), lines))
 
 
 def main():
+    st.markdown(CSS, unsafe_allow_html=True)
     st.title("USA Economy")
     key = api_key()
     if not key:
@@ -166,11 +181,12 @@ def main():
         fred.clear()
     try:
         bands = recessions(fred("USREC", key))
-        real_gdp_chart(key, bands)
-        components_chart(key, bands)
+        with st.container(key="card_real"):
+            real_gdp_chart(key, bands)
+        with st.container(key="card_share"):
+            components_chart(key, bands)
     except RuntimeError as problem:
         st.error(str(problem))
 
 
 main()
-
