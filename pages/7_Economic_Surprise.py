@@ -41,6 +41,9 @@ td.bias{color:#fff;width:28%}
 .pairs td{height:33px;border:0;color:#e4e4ea}.pairs tbody tr:hover{filter:brightness(1.15)}
 .pairs tr.pos{background:#3f48c4}.pairs tr.neg{background:#b4636a}.pairs tr.zero{background:#4a4851}
 .pairs tr.sel td{font-weight:700;box-shadow:inset 0 2px #fff,inset 0 -2px #fff}
+.right{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}.right>.panel{flex:1 1 320px;min-width:0}
+.right>.history{flex:0 1 421px;min-width:0;background:#141414;padding:0 8px}.history svg{display:block;width:100%}
+.htitle{text-align:center;font-style:italic;font-size:21px;color:#b4b4bb;padding:16px 0 12px}
 </style></head><body><div id="page">
 <div class="brand">
 <svg viewBox="0 0 40 40" width="40" height="40"><path d="M4 36V22h8v14zM16 36V13h8v23zM28 36V4h8v32z" fill="#e8453f"/></svg>
@@ -51,7 +54,7 @@ td.bias{color:#fff;width:28%}
 <div class="card"><div class="band" id="band"></div><div id="dial"></div><div id="rows"></div></div>
 <div class="card pairs"><table><thead><tr><th>Asset</th><th>Eco Score (relative to counter currency)</th></tr></thead><tbody id="pairs"></tbody></table></div></div>
 <div class="right">
-<div class="panel"><div class="head"><div id="barTitle"></div><span id="barBias"></span></div><div class="body" id="bars"></div></div>
+<div class="history"><div class="htitle">Score history</div><div id="bars"></div></div>
 <div class="panel"><table><thead><tr><th>Currency</th><th>Bias</th><th>Score</th><th>Change</th><th>Date</th></tr></thead><tbody id="all"></tbody></table></div>
 </div></div>
 <div class="panel" style="margin-top:14px"><div class="head"><div id="oddsTitle"></div><span id="oddsNow"></span></div><div class="body" id="odds"></div></div>
@@ -83,19 +86,21 @@ function dial(v){
 const byc=Object.fromEntries(D.rows.map(r=>[r.ccy,r]));
 let cur=byc.USD?'USD':D.rows[0].ccy;
 function barChart(c){
-  const W=720,H=270,L=34,T=8,B=40,end=at(D.days[D.days.length-1]),start=Math.max(at(D.days[0]),end-89*DAY);
-  const slots=Math.max(30,Math.round((end-start)/DAY)+1),first=end-(slots-1)*DAY,w=(W-L)/slots;
-  const y=v=>T+(H-T-B)*(100-Math.max(-100,Math.min(100,v)))/200;
-  let s=[[100,50,'#3f48cc'],[50,25,'#363d9e'],[-25,-50,'#a84a4f'],[-50,-100,'#e55d5d']]
-    .map(z=>`<rect x="${L}" y="${y(z[0])}" width="${W-L}" height="${y(z[1])-y(z[0])}" fill="${z[2]}"/>`).join(''),last=null;
-  for(let i=0;i<slots;i++){
-    const iso=new Date(first+i*DAY).toISOString().slice(0,10),k=D.days.indexOf(iso);
-    if(k>=0&&D.series[c][k]!=null)last=D.series[c][k];
-    if(last!=null&&at(iso)>=start)s+=`<rect x="${L+i*w}" y="${Math.min(y(0),y(last))}" width="${w+.3}" height="${Math.abs(y(last)-y(0))}" fill="#d4d4d8" fill-opacity=".92"><title>${lab(iso)}: ${signed(last)}</title></rect>`;
-    if((slots-1-i)%5==0)s+=text(0,0,lab(iso),'end',11,'#9ca3af',`transform="translate(${L+i*w+w/2},${H-B+14}) rotate(-35)"`);
-  }
-  [100,50,0,-50,-100].forEach(v=>s+=text(L-6,y(v)+4,v,'end',11,'#9ca3af'));
-  return `<svg viewBox="0 0 ${W} ${H}">${s}<line x1="${L}" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="#777"/></svg>`}
+  // same as the heatmap's Score history: one bar per calendar day, changing only when a new reading arrives
+  const byDay={};D.days.forEach((d,i)=>{if(D.series[c][i]!=null)byDay[d]=D.series[c][i]});
+  const end=Math.max(Date.now()-Date.now()%DAY,at(D.days[D.days.length-1])),n=61,W=405,H=275,head=6,foot=50,mid=head+H/2,step=W/n;
+  const top=Math.max(100,...Object.values(byDay).map(Math.abs)),y=v=>mid-v/top*H/2;
+  let s=[[top,50,'#3f47cb'],[50,25,'#39419e'],[-25,-50,'#b65251'],[-50,-top,'#ed6261']]
+    .map(z=>`<rect x="0" y="${y(z[0])}" width="${W}" height="${y(z[1])-y(z[0])}" fill="${z[2]}"/>`).join('');
+  s+=[top,50,25,-25,-50,-top].map(v=>`<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#c9c9d0" stroke-opacity=".45" stroke-dasharray="2 3"/>`).join('');
+  let last=null;
+  D.days.forEach(d=>{if(at(d)<end-(n-1)*DAY&&byDay[d]!=null)last=byDay[d]});
+  for(let i=0;i<n;i++){
+    const d=new Date(end-(n-1-i)*DAY).toISOString().slice(0,10),x=i*step,fresh=byDay[d]!=null;
+    if(fresh)last=byDay[d];
+    if(last!=null)s+=`<g><title>${lab(d)}\nScore: ${signed(last)}${fresh?' (updated)':''}</title><rect x="${x}" y="${head}" width="${step}" height="${H}" fill="transparent"/><rect x="${x}" y="${Math.min(y(last),mid)}" width="${step+.3}" height="${Math.max(1,Math.abs(y(last)-mid))}" fill="#bdbdbd" stroke="#d0d0d0" stroke-width=".5"/></g>`;
+    if((n-1-i)%6==0&&x>20)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
+  return `<svg viewBox="0 0 ${W} ${head+H+foot}">${s}</svg>`}
 // US dollar pairs: base currency's surprise score minus the quote currency's
 function pairs(){
   const list=['USDCAD','USDJPY','USDCHF','EURUSD','NZDUSD','AUDUSD','GBPUSD']
@@ -137,7 +142,7 @@ function show(){
   $('rows').innerHTML=[['Surprise score',`<b class="${tone(r.value)}">${signed(r.value)}</b>`],['Change vs previous',`<b>${chg(r.d)}</b>`],
     ['Strength rank',`<b>${rank} of ${D.rows.length}</b>`],['Reading date',`<b>${lab(r.date)}</b>`]]
     .map(a=>`<div class="row"><span>${a[0]}</span>${a[1]}</div>`).join('');
-  $('barTitle').textContent=cur+' score history';$('barBias').textContent=word(r.value);$('bars').innerHTML=barChart(cur);
+  $('bars').innerHTML=barChart(cur);
   $('all').innerHTML=D.rows.map(x=>`<tr data-c="${x.ccy}" class="${x.ccy==cur?'on':''}"><td>${x.ccy}</td><td class="bias ${tone(x.value)}">${word(x.value)}</td><td>${signed(x.value)}</td><td>${chg(x.d)}</td><td>${lab(x.date)}</td></tr>`).join('')}
 $('ccy').innerHTML=Object.keys(NAMES).filter(c=>byc[c]).map(c=>`<option value="${c}">Symbol: ${c} - ${NAMES[c]}</option>`).join('');
 $('ccy').onchange=e=>{cur=e.target.value;show()};
