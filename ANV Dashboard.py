@@ -244,8 +244,6 @@ pages = st.navigation({
         st.Page("pages/2_Top_Setups.py", title="Top Setups", icon=":material/target:", default=True),
         st.Page("pages/4_Economic_Heatmap.py", title="Economic Heatmap", icon=":material/grid_view:"),
         st.Page("pages/7_Economic_Surprise.py", title="Economic Surprise", icon=":material/query_stats:", url_path="economic-surprise"),
-        st.Page("pages/61_Journal.py", title="Journal", icon=":material/book:", url_path="journal"),
-        st.Page("pages/60_Trade_Journal.py", title="Trade Journal", url_path="trade-journal"),
     ],
     "Macroeconomics": [
         st.Page("pages/49_Economic_Context.py", title="Economic Context", icon=":material/menu_book:", url_path="economic-context"),
