@@ -113,7 +113,22 @@ function odds(){
   for(let i=0;i<6;i++){const r=rows[Math.round(i*(rows.length-1)/5)];s+=text(x(r),H-8,lab(r[0])+' '+r[0].slice(2,4),i?i<5?'middle':'end':'start',11,'#9ca3af')}
   [[1,'#3fb0e0'],[2,'#ea5b43']].forEach(([k,c])=>s+=`<polyline fill="none" stroke="${c}" stroke-width="2" points="${rows.map(r=>x(r).toFixed(1)+','+y(r[k]).toFixed(1)).join(' ')}"/>`);
   $('oddsNow').innerHTML=`<b style="color:#3fb0e0">Hike ${last[1]}%</b> &nbsp; <b style="color:#ea5b43">Cut ${last[2]}%</b>`;
-  $('odds').innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`}
+  const box=$('odds');box.style.position='relative';
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}<g id="cross" style="display:none"><line id="vl" y1="${T}" y2="${H-B}" stroke="#9ca3af"/><line id="hl" x1="${L}" x2="${W-8}" stroke="#6b7280"/><circle id="d1" r="4" fill="#3fb0e0"/><circle id="d2" r="4" fill="#ea5b43"/></g></svg><div id="tip" style="display:none;position:absolute;pointer-events:none;background:#fff;color:#222;border-radius:4px;padding:8px 12px;font-size:13px;white-space:nowrap;box-shadow:0 2px 10px #000a"></div>`;
+  const svg=box.querySelector('svg'),tip=$('tip'),cross=$('cross');
+  const set=(id,o)=>Object.entries(o).forEach(([k,v])=>$(id).setAttribute(k,v));
+  svg.style.touchAction='pan-y';
+  svg.onpointermove=svg.onpointerdown=e=>{
+    const r=svg.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*H/r.height;
+    const p=rows.reduce((m,q)=>Math.abs(x(q)-mx)<Math.abs(x(m)-mx)?q:m),px=x(p),hy=Math.max(T,Math.min(H-B,my));
+    cross.style.display='';set('vl',{x1:px,x2:px});set('hl',{y1:hy,y2:hy});set('d1',{cx:px,cy:y(p[1])});set('d2',{cx:px,cy:y(p[2])});
+    const day=new Date(at(p[0])).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+    tip.innerHTML=`<div style="color:#666;font-size:12px">${day}</div><div><span style="color:#3fb0e0">&#9679;</span> Next Move Hike Probability: <b>${p[1]}</b></div><div><span style="color:#ea5b43">&#9679;</span> Next Move Cut Probability: <b>${p[2]}</b></div>`;
+    tip.style.display='block';
+    const o=box.getBoundingClientRect(),left=r.left-o.left+px*r.width/W,top=r.top-o.top+hy*r.height/H;
+    tip.style.left=Math.max(0,left+tip.offsetWidth+14>box.clientWidth?left-tip.offsetWidth-14:left+14)+'px';
+    tip.style.top=Math.max(0,Math.min(box.clientHeight-tip.offsetHeight,top-tip.offsetHeight/2))+'px'};
+  svg.onpointerleave=()=>{cross.style.display='none';tip.style.display='none'}}
 function show(){
   odds();
   pairs();
