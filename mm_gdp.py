@@ -1,4 +1,4 @@
-"""Reads MacroMicro's US Real GDP chart in a visible browser. Run again to refresh."""
+﻿"""Reads MacroMicro's US Real GDP chart in a visible browser. Run again to refresh."""
 import datetime as dt
 import json
 import subprocess
