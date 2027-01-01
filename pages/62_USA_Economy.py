@@ -174,5 +174,3 @@ def main():
 
 main()
 
-from usa_gdp_card import render
-render()
