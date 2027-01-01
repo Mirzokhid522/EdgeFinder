@@ -1,60 +1,6 @@
 {
  "USD": [
   {
-   "title": "MBA 30-Year Mortgage Rate",
-   "time": "2026-12-30T12:00:00",
-   "period": "2026-12-25",
-   "forecast": null,
-   "previous": 7.3,
-   "forecast_text": "",
-   "previous_text": "7.3%"
-  },
-  {
-   "title": "MBA Mortgage Applications",
-   "time": "2026-12-30T12:00:00",
-   "period": "2026-12-25",
-   "forecast": null,
-   "previous": -6.0,
-   "forecast_text": "",
-   "previous_text": "-6%"
-  },
-  {
-   "title": "MBA Mortgage Market Index",
-   "time": "2026-12-30T12:00:00",
-   "period": "2026-12-25",
-   "forecast": null,
-   "previous": 188.9,
-   "forecast_text": "",
-   "previous_text": "188.9"
-  },
-  {
-   "title": "MBA Mortgage Refinance Index",
-   "time": "2026-12-30T12:00:00",
-   "period": "2026-12-25",
-   "forecast": null,
-   "previous": 477.6,
-   "forecast_text": "",
-   "previous_text": "477.6"
-  },
-  {
-   "title": "MBA Purchase Index",
-   "time": "2026-12-30T12:00:00",
-   "period": "2026-12-25",
-   "forecast": null,
-   "previous": 139.9,
-   "forecast_text": "",
-   "previous_text": "139.9"
-  },
-  {
-   "title": "FOMC Minutes",
-   "time": "2026-12-30T19:00:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
-  },
-  {
    "title": "EIA Natural Gas Stocks Change",
    "time": "2026-12-31T15:30:00",
    "period": "2026-12-25",
@@ -98,24 +44,6 @@
    "previous": 7.21,
    "forecast_text": "",
    "previous_text": "7.21%"
-  },
-  {
-   "title": "Fed Balance Sheet",
-   "time": "2026-12-31T21:30:00",
-   "period": "2026-12-30",
-   "forecast": null,
-   "previous": 6.758,
-   "forecast_text": "",
-   "previous_text": "$6.758T"
-  },
-  {
-   "title": "Reserve Balances with Fed Banks",
-   "time": "2026-12-31T21:30:00",
-   "period": "2026-12-30",
-   "forecast": null,
-   "previous": 3.006,
-   "forecast_text": "",
-   "previous_text": "$3.006T"
   }
  ],
  "EUR": [
@@ -476,9 +404,9 @@
    "title": "Mortgage Approvals",
    "time": "2027-01-05T09:30:00",
    "period": "2026-11-01",
-   "forecast": 53.8,
+   "forecast": 55.0,
    "previous": 54.42,
-   "forecast_text": "53.8K",
+   "forecast_text": "55K",
    "previous_text": "54.42K"
   },
   {
@@ -494,18 +422,18 @@
    "title": "M4 Money Supply MoM",
    "time": "2027-01-05T09:30:00",
    "period": "2026-11-01",
-   "forecast": 0.2,
+   "forecast": 0.3,
    "previous": 0.2,
-   "forecast_text": "0.2%",
+   "forecast_text": "0.3%",
    "previous_text": "0.2%"
   },
   {
    "title": "Net Lending to Individuals MoM",
    "time": "2027-01-05T09:30:00",
    "period": "2026-11-01",
-   "forecast": 5.1,
+   "forecast": 5.5,
    "previous": 5.9,
-   "forecast_text": "£5.1B",
+   "forecast_text": "£5.5B",
    "previous_text": "£5.9B"
   },
   {
@@ -539,9 +467,9 @@
    "title": "S&P Global Construction PMI",
    "time": "2027-01-07T09:30:00",
    "period": "2026-12-01",
-   "forecast": 43.4,
+   "forecast": 42.0,
    "previous": 43.0,
-   "forecast_text": "43.4",
+   "forecast_text": "42",
    "previous_text": "43.0"
   },
   {
@@ -575,9 +503,9 @@
    "title": "Lloyds House Price Index MoM",
    "time": "2027-01-08T07:00:00",
    "period": "2026-12-01",
-   "forecast": 0.2,
+   "forecast": 0.3,
    "previous": 0.2,
-   "forecast_text": "0.2%",
+   "forecast_text": "0.3%",
    "previous_text": "0.2%"
   },
   {
@@ -876,6 +804,24 @@
    "previous": 0.1,
    "forecast_text": "",
    "previous_text": "0.1%"
+  },
+  {
+   "title": "PPI Output YoY",
+   "time": "2027-01-20T07:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 5.0,
+   "forecast_text": "",
+   "previous_text": "5%"
+  },
+  {
+   "title": "Retail Price Index MoM",
+   "time": "2027-01-20T07:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.2,
+   "forecast_text": "",
+   "previous_text": "-0.2%"
   }
  ],
  "JPY": [
@@ -1654,6 +1600,105 @@
    "previous": -19.0,
    "forecast_text": "",
    "previous_text": "-19"
+  },
+  {
+   "title": "Inflation Rate MoM",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 0.6,
+   "previous": null,
+   "forecast_text": "0.6%",
+   "previous_text": ""
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 4.3,
+   "previous": null,
+   "forecast_text": "4.3%",
+   "previous_text": ""
+  },
+  {
+   "title": "RBA Trimmed Mean CPI MoM",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "RBA Trimmed Mean CPI YoY",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 3.6,
+   "previous": null,
+   "forecast_text": "3.6%",
+   "previous_text": ""
+  },
+  {
+   "title": "CPI",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 105.3,
+   "previous": null,
+   "forecast_text": "105.3",
+   "previous_text": ""
+  },
+  {
+   "title": "Quarterly Inflation Rate QoQ",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 1.2,
+   "previous": 1.3,
+   "forecast_text": "1.2%",
+   "previous_text": "1.3%"
+  },
+  {
+   "title": "Quarterly Inflation Rate YoY",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 4.6,
+   "previous": 3.9,
+   "forecast_text": "4.6%",
+   "previous_text": "3.9%"
+  },
+  {
+   "title": "Quarterly RBA Trimmed Mean CPI QoQ",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 0.7,
+   "previous": 1.0,
+   "forecast_text": "0.7%",
+   "previous_text": "1%"
+  },
+  {
+   "title": "Quarterly RBA Trimmed Mean CPI YoY",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": 3.6,
+   "previous": 3.7,
+   "forecast_text": "3.6%",
+   "previous_text": "3.7%"
+  },
+  {
+   "title": "RBA Weighted Median CPI MoM",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "RBA Weighted Median CPI YoY",
+   "time": "2027-01-27T00:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
   }
  ],
  "NZD": [
@@ -1809,6 +1854,33 @@
    "previous": null,
    "forecast_text": "",
    "previous_text": ""
+  },
+  {
+   "title": "Inflation Rate QoQ",
+   "time": "2027-01-26T21:45:00",
+   "period": "2026-12-01",
+   "forecast": 1.2,
+   "previous": 0.7,
+   "forecast_text": "1.2%",
+   "previous_text": "0.7%"
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "time": "2027-01-26T21:45:00",
+   "period": "2026-12-01",
+   "forecast": 4.3,
+   "previous": 3.7,
+   "forecast_text": "4.3%",
+   "previous_text": "3.7%"
+  },
+  {
+   "title": "Credit Card Spending YoY",
+   "time": "2027-01-27T02:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.8,
+   "forecast_text": "",
+   "previous_text": "1.8%"
   }
  ],
  "CAD": [
@@ -1820,33 +1892,6 @@
    "previous": 50.1,
    "forecast_text": "50.9",
    "previous_text": "50.1"
-  },
-  {
-   "title": "Balance of Trade",
-   "time": "2027-01-06T13:30:00",
-   "period": "2026-11-01",
-   "forecast": 4.4,
-   "previous": 4.55,
-   "forecast_text": "C$4.4B",
-   "previous_text": "C$4.55B"
-  },
-  {
-   "title": "Exports",
-   "time": "2027-01-06T13:30:00",
-   "period": "2026-11-01",
-   "forecast": 76.0,
-   "previous": 77.39,
-   "forecast_text": "C$76.0B",
-   "previous_text": "C$77.39B"
-  },
-  {
-   "title": "Imports",
-   "time": "2027-01-06T13:30:00",
-   "period": "2026-11-01",
-   "forecast": 72.3,
-   "previous": 72.85,
-   "forecast_text": "C$72.3B",
-   "previous_text": "C$72.85B"
   },
   {
    "title": "S&P Global Composite PMI",
@@ -1876,6 +1921,33 @@
    "previous_text": "3.154%"
   },
   {
+   "title": "Balance of Trade",
+   "time": "2027-01-07T13:30:00",
+   "period": "2026-11-01",
+   "forecast": 4.4,
+   "previous": 4.55,
+   "forecast_text": "C$4.4B",
+   "previous_text": "C$4.55B"
+  },
+  {
+   "title": "Exports",
+   "time": "2027-01-07T13:30:00",
+   "period": "2026-11-01",
+   "forecast": 76.0,
+   "previous": 77.39,
+   "forecast_text": "C$76.0B",
+   "previous_text": "C$77.39B"
+  },
+  {
+   "title": "Imports",
+   "time": "2027-01-07T13:30:00",
+   "period": "2026-11-01",
+   "forecast": 72.3,
+   "previous": 72.85,
+   "forecast_text": "C$72.3B",
+   "previous_text": "C$72.85B"
+  },
+  {
    "title": "Ivey PMI s.a",
    "time": "2027-01-07T15:00:00",
    "period": "2026-12-01",
@@ -1897,18 +1969,18 @@
    "title": "Unemployment Rate",
    "time": "2027-01-08T13:30:00",
    "period": "2026-12-01",
-   "forecast": 6.4,
+   "forecast": 6.6,
    "previous": 6.4,
-   "forecast_text": "6.4%",
+   "forecast_text": "6.6%",
    "previous_text": "6.4%"
   },
   {
    "title": "Employment Change",
    "time": "2027-01-08T13:30:00",
    "period": "2026-12-01",
-   "forecast": 18.0,
+   "forecast": 15.6,
    "previous": 23.9,
-   "forecast_text": "18.0K",
+   "forecast_text": "15.6K",
    "previous_text": "23.9K"
   },
   {
