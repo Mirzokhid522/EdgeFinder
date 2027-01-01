@@ -31,7 +31,7 @@ def api_key():
     if os.environ.get("FRED_API_KEY"):
         return os.environ["FRED_API_KEY"].strip().strip("\"',")
     files = []
-    for folder in (ROOT, ROOT / ".streamlit", ROOT.parent):
+    for folder in (ROOT / "pages", ROOT, ROOT / ".streamlit", ROOT.parent):
         for pattern in (".env", "*.env", ".env.*", "environment*", "secrets.toml"):
             files += sorted(folder.glob(pattern))
     for file in files:
