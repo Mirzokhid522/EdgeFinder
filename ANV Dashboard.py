@@ -247,7 +247,6 @@ pages = st.navigation({
     ],
     "Macroeconomics": [
         st.Page("pages/49_Economic_Context.py", title="Economic Context", icon=":material/menu_book:", url_path="economic-context"),
-        st.Page("pages/63_Other_Economies.py", title="Other Economies", icon=":material/language:", url_path="other-economies"),
         st.Page("pages/62_US_Economy.py", title="US Economy", icon=":material/flag:", url_path="us-economy"),
         st.Page("pages/64_US_GDP.py", title="GDP", url_path="us-gdp"),
     ],
