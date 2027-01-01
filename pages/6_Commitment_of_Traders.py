@@ -212,7 +212,7 @@ def header_html(loaded_at):
   last_ms = int(loaded_at * 1000)
   return (
       HEADER_HTML.replace("__PANEL__", PANEL_GREY)
-      .replace("__LOGO__", _logo_html())
+      .replace("__LOGO__", __import__("brand").img(40))
       .replace("__INFO__", esc(HEADER_INFO, quote=True))
       .replace("__LAST__", str(last_ms))
       .replace("__NEXT__", str(last_ms + CACHE_TTL * 1000))

@@ -443,4 +443,22 @@ st.markdown("<style>[data-testid='stElementContainer']:has(iframe[height='0']){d
 import hub_theme
 hub_theme.apply()
 st.html("<style>.one-second,.ringspin,.dotspin,.spokes,.cot-loader,[data-testid=stSpinner],[data-testid=stStatusWidget],[data-testid=stSkeleton]{display:none !important}[data-stale=true]{opacity:1 !important}</style>")  # hide loading symbols
+# brand bar: every page starts like Top Setups, with your logo beside the page name
+def _brand_bar():
+  import html
+  import brand
+  st.html(
+      "<style>"
+      "html body #root [data-testid='stHeader']{height:0 !important;min-height:0 !important}"
+      "html body #root [data-testid='stMainBlockContainer']{padding-top:.5rem !important}"
+      "[data-testid='stElementContainer']:has([data-testid='stMarkdownContainer']>style:only-child){display:none}"
+      "</style>")
+  # these pages already have a heading of their own with the logo in it
+  if pages.title in ("Top Setups", "Economic Heatmap", "Economic Surprise", "Institutional COT Reports"):
+    return
+  st.html("<div style=\"display:flex;align-items:center;gap:10px;padding:2px 0;font:700 19px Inter,'Segoe UI',"
+          "sans-serif;color:#ececf0\">" + brand.img(40) + html.escape(pages.title) + "</div>")
+
+
+_brand_bar()
 pages.run()

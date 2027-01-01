@@ -46,7 +46,7 @@ td.bias{color:#fff;width:28%}
 .htitle{text-align:center;font-style:italic;font-size:21px;color:#b4b4bb;padding:16px 0 12px}
 </style></head><body><div id="page">
 <div class="brand">
-<svg viewBox="0 0 40 40" width="40" height="40"><path d="M4 36V22h8v14zM16 36V13h8v23zM28 36V4h8v32z" fill="#e8453f"/></svg>
+__BRAND__
 <div><h2>Economic Surprise</h2><i>Citi Economic Surprise Index via Yardeni. Above zero: data is beating forecasts</i></div>
 <em>Latest reading: __LOADED__</em></div>
 <div class="grid">
@@ -223,7 +223,7 @@ def main():
                 "[data-testid='stMainBlockContainer']{max-width:1500px !important;padding-top:2.5rem !important}"
                 "iframe{border:0;color-scheme:normal}</style>", unsafe_allow_html=True)
     latest = date.fromisoformat(data["days"][-1])
-    html = PAGE.replace("__LOADED__", f"{latest:%d %b %Y}").replace("__PAYLOAD__", json.dumps(data))
+    html = PAGE.replace("__BRAND__", __import__("brand").img(40)).replace("__LOADED__", f"{latest:%d %b %Y}").replace("__PAYLOAD__", json.dumps(data))
     saved = Path(__file__).resolve().parent.parent / "macromicro_odds.json"
     html = html.replace("__ODDS__", saved.read_text(encoding="utf-8") if saved.exists() else "{}")
     components.html(html, height=1100, scrolling=False)

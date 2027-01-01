@@ -1756,6 +1756,8 @@ def _read_table(driver, currencies, seen, wait=20):
 
 @st.cache_data(ttl=900, show_spinner=False)
 def fetch_dukascopy():
+    """{our symbol: (long %, time fetched, source, [long % 6 hours ago, 1 day ago, 5 days ago])}: consumers for pairs
+    and assets, providers for single currencies. The Historical tab lists Last update, 6 hours ago, 1 day ago, 5 days ago."""
     if os.getenv("NO_BROWSER"):
         try:
             cache = json.loads((HERE / "sentiment_cache.json").read_text(encoding="utf-8"))
@@ -1765,8 +1767,6 @@ def fetch_dukascopy():
         for key in ("dukascopy", "myfxbook"):
             out.update({k: tuple(v[:3]) for k, v in cache.get(key, {}).get("data", {}).items()})
         return out
-    """{our symbol: (long %, time fetched, source, [long % 6 hours ago, 1 day ago, 5 days ago])}: consumers for pairs
-    and assets, providers for single currencies. The Historical tab lists Last update, 6 hours ago, 1 day ago, 5 days ago."""
     from selenium import webdriver
     options = webdriver.ChromeOptions()
     for arg in ("--no-sandbox", "--disable-dev-shm-usage", "--disable-blink-features=AutomationControlled",
@@ -3514,8 +3514,8 @@ def render(row, rows, data, cot, prices, retail, history, rebuilt):
         macro = "".join(macro_panel(t, k, symbol, cells, tips, data) for t, k in SECTIONS)
     right = re.sub(r'</table><table class="box"><colgroup>.*?</colgroup>', "", top + macro)     # draw them as one table
     right = re.sub(r' title="[^"]*"', "", right)          # no hover labels on the indicators
-    mark = ('<svg viewBox="0 0 40 40" width="40" height="40"><path d="M4 36V22h8v14zM16 36V13h8v23zM28 36V4h8v32z" '
-            'fill="#e8453f"/></svg>')
+    import brand
+    mark = brand.img(40)
     brand = (f'<div class="brand">{mark}<div><b>{escape(BRAND_TITLE)}</b><i>{escape(BRAND_SUB)}</i></div>'
              f"<em><span class='coming'>Yellow date</span> = coming release</em></div>")
     return (brand
