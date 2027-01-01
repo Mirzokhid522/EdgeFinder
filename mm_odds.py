@@ -27,12 +27,12 @@ def fetch(url):
                     sides[side][datetime.fromtimestamp(x / 1000, timezone.utc).date().isoformat()] = round(y, 1)
 
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(str(Path.cwd().parent / "macromicro_edge"),
-                                                   channel="msedge", headless=False, no_viewport=True)
+        ctx = p.chromium.launch_persistent_context(str(Path.cwd().parent / "macromicro_chrome"),
+                                                   channel="chrome", headless=False, no_viewport=True)
         tab = ctx.pages[0] if ctx.pages else ctx.new_page()
         tab.goto(url, wait_until="domcontentloaded", timeout=90000)
         print("Waiting up to 15 minutes. Complete any verification or sign-in in the browser.", flush=True)
-        input("Verify in Edge. When the chart shows, press Enter here: ")
+        input("Verify in Chrome. When the chart shows, press Enter here: ")
         end = time.time() + 900
         found = []
         while time.time() < end and not found:
@@ -114,6 +114,7 @@ for ccy, url in [(c, u) for c, u in CHARTS.items() if not sys.argv[1:] or c in s
         continue
     if rows:
         data[ccy] = sorted({r[0]: r for r in data.get(ccy, []) + rows}.values())
+        OUT.write_text(json.dumps(data), encoding='utf-8')
         got += 1
         print(f"{ccy} OK: {len(rows)} days, hike {rows[-1][1]}%, cut {rows[-1][2]}%")
     else:
