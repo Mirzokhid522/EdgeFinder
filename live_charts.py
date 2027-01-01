@@ -11,6 +11,7 @@ def chart_url(pair):
 
 
 PANEL = ('<div class="panel"><div class="head"><div id="liveTitle">EUR/USD live chart (Dukascopy)</div></div>'
+         '<div style="padding:8px 10px;font-size:14.5px;font-weight:600;color:#fff;background:#262626">Follow the daily trend; enter on a pullback or break and retest (1H or 4H).</div>'
          '<iframe id="live" src="' + chart_url("EUR/USD") + '" '
          'style="display:block;width:100%;height:600px;border:0;background:#fff"></iframe></div>')
 
