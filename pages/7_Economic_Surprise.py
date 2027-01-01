@@ -224,7 +224,7 @@ def main():
                 "[data-testid='stMainBlockContainer']{max-width:1340px !important;padding-left:28px !important;padding-right:28px !important}"
                 "iframe{border:0;color-scheme:normal}</style>", unsafe_allow_html=True)
     latest = date.fromisoformat(data["days"][-1])
-    html = PAGE.replace("__BRAND__", __import__("brand").img(40)).replace("__LOADED__", f"{latest:%d %b %Y}").replace("__PAYLOAD__", json.dumps(data))
+    html = __import__("live_charts").add(PAGE).replace("__BRAND__", __import__("brand").img(40)).replace("__LOADED__", f"{latest:%d %b %Y}").replace("__PAYLOAD__", json.dumps(data))
     saved = Path(__file__).resolve().parent.parent / "macromicro_odds.json"
     html = html.replace("__ODDS__", saved.read_text(encoding="utf-8") if saved.exists() else "{}")
     components.html(html, height=1100, scrolling=False)
