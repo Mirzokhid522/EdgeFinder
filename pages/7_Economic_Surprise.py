@@ -17,7 +17,7 @@ body{background:transparent;color:#e4e4ea;font:14px/1.35 Inter,Roboto,"Segoe UI"
 .brand{display:flex;gap:14px;align-items:center;padding:0 4px 10px}.brand h2{font-size:22px;color:#fff}
 .brand i{font-size:13px;color:#9ca3af}.brand em{margin-left:auto;font-size:12px;color:#9ca3af}
 .grid{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
-.left{flex:0 0 340px;max-width:100%}.right{flex:1 1 460px;min-width:0}
+.left{flex:0 0 340px;max-width:100%}.right{flex:1 1 320px;min-width:0}
 select{color-scheme:dark;width:100%;height:44px;background:#1f1f23;color:#fff;border:1px solid #2c2c33;border-radius:8px;padding:0 12px;font:600 15px inherit;cursor:pointer;margin-bottom:6px}
 .card,.panel{border:1px solid #2c2c33;border-radius:8px;overflow:hidden}
 .band{text-align:center;font-size:18px;font-weight:700;color:#fff;padding:9px}
@@ -42,7 +42,7 @@ td.bias{color:#fff;width:28%}
 .pairs tr.pos{background:#3f48c4}.pairs tr.neg{background:#b4636a}.pairs tr.zero{background:#4a4851}
 .pairs tr.sel td{font-weight:700;box-shadow:inset 0 2px #fff,inset 0 -2px #fff}
 .right{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}.right>.panel{flex:1 1 320px;min-width:0}
-.right>.history{flex:0 1 421px;min-width:0;background:#141414;padding:0 8px}.history svg{display:block;width:100%}
+.right>.history{flex:1 1 300px;min-width:0;background:#141414;padding:0 8px}.history svg{display:block;width:100%}
 .htitle{text-align:center;font-style:italic;font-size:21px;color:#b4b4bb;padding:16px 0 12px}
 </style></head><body><div id="page">
 <div class="brand">
@@ -86,21 +86,44 @@ function dial(v){
 const byc=Object.fromEntries(D.rows.map(r=>[r.ccy,r]));
 let cur=byc.USD?'USD':D.rows[0].ccy;
 function barChart(c){
-  // same as the heatmap's Score history: one bar per calendar day, changing only when a new reading arrives
+  // one bar per calendar day, sized to fill the space beside the gauge, with the same hover as the rate chart
+  const box=$('bars');
   const byDay={};D.days.forEach((d,i)=>{if(D.series[c][i]!=null)byDay[d]=D.series[c][i]});
-  const end=Math.max(Date.now()-Date.now()%DAY,at(D.days[D.days.length-1])),n=61,W=405,H=275,head=6,foot=50,mid=head+H/2,step=W/n;
+  const end=Math.max(Date.now()-Date.now()%DAY,at(D.days[D.days.length-1])),n=61,W=box.clientWidth||405,head=6,foot=50,step=W/n;
+  const room=document.querySelector('.left .card').getBoundingClientRect().bottom-box.getBoundingClientRect().top;
+  const H=Math.max(240,Math.round(room-head-foot)),mid=head+H/2;
   const top=Math.max(100,...Object.values(byDay).map(Math.abs)),y=v=>mid-v/top*H/2;
   let s=[[top,50,'#3f47cb'],[50,25,'#39419e'],[-25,-50,'#b65251'],[-50,-top,'#ed6261']]
     .map(z=>`<rect x="0" y="${y(z[0])}" width="${W}" height="${y(z[1])-y(z[0])}" fill="${z[2]}"/>`).join('');
   s+=[top,50,25,-25,-50,-top].map(v=>`<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#c9c9d0" stroke-opacity=".45" stroke-dasharray="2 3"/>`).join('');
-  let last=null;
+  let last=null;const pts=[],every=Math.max(6,Math.ceil(34/step));
   D.days.forEach(d=>{if(at(d)<end-(n-1)*DAY&&byDay[d]!=null)last=byDay[d]});
   for(let i=0;i<n;i++){
     const d=new Date(end-(n-1-i)*DAY).toISOString().slice(0,10),x=i*step,fresh=byDay[d]!=null;
     if(fresh)last=byDay[d];
-    if(last!=null)s+=`<g><title>${lab(d)}\nScore: ${signed(last)}${fresh?' (updated)':''}</title><rect x="${x}" y="${head}" width="${step}" height="${H}" fill="transparent"/><rect x="${x}" y="${Math.min(y(last),mid)}" width="${step+.3}" height="${Math.max(1,Math.abs(y(last)-mid))}" fill="#bdbdbd" stroke="#d0d0d0" stroke-width=".5"/></g>`;
-    if((n-1-i)%6==0&&x>20)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
-  return `<svg viewBox="0 0 ${W} ${head+H+foot}">${s}</svg>`}
+    if(last!=null){pts.push({d,v:last,fresh,x:x+step/2});
+      s+=`<rect x="${x}" y="${Math.min(y(last),mid)}" width="${step+.3}" height="${Math.max(1,Math.abs(y(last)-mid))}" fill="#bdbdbd" stroke="#d0d0d0" stroke-width=".5"/>`}
+    if((n-1-i)%every==0&&x>20)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
+  box.style.position='relative';
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${head+H+foot}">${s}<g id="hcross" style="display:none"><line id="hvl" y1="${head}" y2="${head+H}" stroke="#fff"/><line id="hhl" x1="0" x2="${W}" stroke="#fff" stroke-opacity=".6"/><circle id="hdot" r="4" fill="#ffd24a" stroke="#222"/></g></svg><div id="htip" style="display:none;position:absolute;pointer-events:none;background:#fff;color:#222;border-radius:4px;padding:8px 12px;font-size:13px;white-space:nowrap;box-shadow:0 2px 10px #000a"></div>`;
+  const svg=box.querySelector('svg'),tip=$('htip'),cross=$('hcross');
+  const set=(id,o)=>Object.entries(o).forEach(([k,v])=>$(id).setAttribute(k,v));
+  svg.style.touchAction='pan-y';
+  svg.onpointermove=svg.onpointerdown=e=>{
+    if(!pts.length)return;
+    const r=svg.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*(head+H+foot)/r.height;
+    const p=pts.reduce((m,q)=>Math.abs(q.x-mx)<Math.abs(m.x-mx)?q:m),hy=Math.max(head,Math.min(head+H,my));
+    cross.style.display='';set('hvl',{x1:p.x,x2:p.x});set('hhl',{y1:hy,y2:hy});set('hdot',{cx:p.x,cy:y(p.v)});
+    const day=new Date(at(p.d)).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+    tip.innerHTML=`<div style="color:#666;font-size:12px">${day}</div><div><span style="color:${p.v<0?'#f05a5a':'#3b45d0'}">&#9679;</span> ${c} Surprise Score: <b>${signed(p.v)}</b>${p.fresh?' (updated)':''}</div>`;
+    tip.style.display='block';
+    const o=box.getBoundingClientRect(),left=r.left-o.left+p.x*r.width/W,topPx=r.top-o.top+hy*r.height/(head+H+foot);
+    tip.style.left=Math.max(0,left+tip.offsetWidth+14>box.clientWidth?left-tip.offsetWidth-14:left+14)+'px';
+    tip.style.top=Math.max(0,Math.min(box.clientHeight-tip.offsetHeight,topPx-tip.offsetHeight/2))+'px'};
+  svg.onpointerleave=()=>{cross.style.display='none';tip.style.display='none'}}
+// redraw when the window width changes
+let barW=0;
+new ResizeObserver(()=>{const w=$('bars').clientWidth;if(w&&w!==barW){barW=w;barChart(cur)}}).observe($('bars'));
 // US dollar pairs: base currency's surprise score minus the quote currency's
 function pairs(){
   const list=['USDCAD','USDJPY','USDCHF','EURUSD','NZDUSD','AUDUSD','GBPUSD']
@@ -142,7 +165,7 @@ function show(){
   $('rows').innerHTML=[['Surprise score',`<b class="${tone(r.value)}">${signed(r.value)}</b>`],['Change vs previous',`<b>${chg(r.d)}</b>`],
     ['Strength rank',`<b>${rank} of ${D.rows.length}</b>`],['Reading date',`<b>${lab(r.date)}</b>`]]
     .map(a=>`<div class="row"><span>${a[0]}</span>${a[1]}</div>`).join('');
-  $('bars').innerHTML=barChart(cur);
+  barChart(cur);
   $('all').innerHTML=D.rows.map(x=>`<tr data-c="${x.ccy}" class="${x.ccy==cur?'on':''}"><td>${x.ccy}</td><td class="bias ${tone(x.value)}">${word(x.value)}</td><td>${signed(x.value)}</td><td>${chg(x.d)}</td><td>${lab(x.date)}</td></tr>`).join('')}
 $('ccy').innerHTML=Object.keys(NAMES).filter(c=>byc[c]).map(c=>`<option value="${c}">Symbol: ${c} - ${NAMES[c]}</option>`).join('');
 $('ccy').onchange=e=>{cur=e.target.value;show()};
