@@ -442,7 +442,7 @@ st.markdown("<style>[data-testid='stElementContainer']:has(iframe[height='0']){d
 
 import hub_theme
 hub_theme.apply()
-st.html("<style>.one-second,.ringspin,.dotspin,.spokes,.cot-loader,[data-testid=stSpinner],[data-testid=stStatusWidget],[data-testid=stSkeleton]{display:none !important}[data-stale=true]{opacity:1 !important}</style>")  # hide loading symbols
+st.html("<style>.one-second,.ringspin,.dotspin,.spokes,.cot-loader,.ec-load,[data-testid=stSpinner],[data-testid=stStatusWidget],[data-testid=stSkeleton]{display:none !important}[data-stale=true]{opacity:1 !important}.stApp[data-test-script-state=running]::after{content:'';position:fixed;top:calc(50% - 20px);left:calc(50% - 20px);width:40px;height:40px;z-index:999999;pointer-events:none;border-radius:50%;box-sizing:border-box;border:4px solid rgba(255,255,255,.18);border-top-color:#fff;border-right-color:#fff;animation:pagering .8s linear infinite}@keyframes pagering{to{transform:rotate(360deg)}}</style>")  # hide loading symbols
 # brand bar: every page starts like Top Setups, with your logo beside the page name
 def _brand_bar():
   import html
