@@ -96,13 +96,15 @@ function barChart(c){
     .map(z=>`<rect x="0" y="${y(z[0])}" width="${W}" height="${y(z[1])-y(z[0])}" fill="${z[2]}"/>`).join('');
   s+=[top,50,25,-25,-50,-top].map(v=>`<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#c9c9d0" stroke-opacity=".45" stroke-dasharray="2 3"/>`).join('');
   let last=null;const pts=[],every=Math.max(6,Math.ceil(34/step));
-  D.days.forEach(d=>{if(at(d)<end-(n-1)*DAY&&byDay[d]!=null)last=byDay[d]});
+  const first=Math.max(at(Object.keys(byDay).sort()[0]),end-(n-1)*DAY);
+  D.days.forEach(d=>{if(at(d)<first&&byDay[d]!=null)last=byDay[d]});
   for(let i=0;i<n;i++){
-    const d=new Date(end-(n-1-i)*DAY).toISOString().slice(0,10),x=i*step,fresh=byDay[d]!=null;
+    const d=new Date(first+i*DAY).toISOString().slice(0,10),x=i*step,fresh=byDay[d]!=null;
     if(fresh)last=byDay[d];
-    if(last!=null){pts.push({d,v:last,fresh,x:x+step/2});
+    if(last!=null&&at(d)<=end){pts.push({d,v:last,fresh,x:x+step/2});
       s+=`<rect x="${x}" y="${Math.min(y(last),mid)}" width="${step+.3}" height="${Math.max(1,Math.abs(y(last)-mid))}" fill="#bdbdbd" stroke="#d0d0d0" stroke-width=".5"/>`}
-    if((n-1-i)%every==0&&x>34)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
+    if(!i)s+=text(0,head+H+16,lab(d),'start',11,'#b4b4bb');
+    if(i>every&&i%every==0&&x>34)s+=text(0,0,lab(d),'end',11,'#b4b4bb',`transform="translate(${x+step/2},${head+H+14}) rotate(-30)"`)}
   box.style.position='relative';
   box.innerHTML=`<svg viewBox="0 0 ${W} ${head+H+foot}">${s}<g id="hcross" style="display:none"><line id="hvl" y1="${head}" y2="${head+H}" stroke="#fff"/><line id="hhl" x1="0" x2="${W}" stroke="#fff" stroke-opacity=".6"/><circle id="hdot" r="4" fill="#ffd24a" stroke="#222"/></g></svg><div id="htip" style="display:none;position:absolute;pointer-events:none;background:#fff;color:#222;border-radius:4px;padding:8px 12px;font-size:13px;white-space:nowrap;box-shadow:0 2px 10px #000a"></div>`;
   const svg=box.querySelector('svg'),tip=$('htip'),cross=$('hcross');
