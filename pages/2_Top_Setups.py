@@ -144,6 +144,14 @@ def find_files():
     return found
 
 
+# Initial jobless claims: TradingView only, from the file of the Initial Unemployment Claims page
+CLAIMS_FILE = HERE.parent / "Labor Market" / "initial_jobless_claims_usa.json"
+
+
+def tradingview_only(raw):
+    return {"sources": {"TradingView": (raw.get("sources") or {}).get("TradingView", {})}}
+
+
 USD_ISM_FILES = {"mpmi": ["ism_manufacturing_pmi", "ism_manufacturing", "manufacturing_pmi_ism", "ism_mpmi"],
                  "spmi": ["ism_services_pmi", "ism_services", "ism_non_manufacturing_pmi", "ism_non_manufacturing",
                           "services_pmi_ism", "ism_spmi"]}
@@ -153,6 +161,8 @@ USD_ISM_NAME = {"mpmi": r"ism.*manufactur|manufactur.*ism",
 
 def pick_file(files, column, country):
     preferred, must, must_not = FILE_RULES[column]
+    if column == "claims" and CLAIMS_FILE.is_file():
+        return [CLAIMS_FILE]
     if country == CCY_COUNTRY["USD"] and column in USD_ISM_FILES:
         for prefix in USD_ISM_FILES[column]:
             if (prefix, country) in files:
@@ -235,6 +245,8 @@ def latest_reading(path, column=None, as_of=None):
         raw = json.loads(path.read_text(encoding="utf-8-sig"))
         if column in USD_ISM_FILES and path.name.lower().endswith("_usa.json") and "ism" not in path.name.lower():
             raw = ism_only(raw)
+        if path.name == CLAIMS_FILE.name:
+            raw = tradingview_only(raw)
         rows = combine(raw)
         released = sorted((lab for lab, v in rows.items() if v[0] is not None
                            and (as_of is None or released_by(lab, column, as_of))), key=date_key)
@@ -1286,7 +1298,7 @@ def add_month_change(rows, records, prices, yields, retail, today=None):
     today); otherwise it is left out of both sides. The old scores are saved per day, so reloads reuse them.
     """
     past = (today or date.today()) - timedelta(days=DELTA_DAYS)
-    key = f"{SCORE_VERSION}:{past.isoformat()}"
+    key = f"{SCORE_VERSION}:tv-claims:{past.isoformat()}"
     saved = _read_json(THEN_CACHE)
     if saved.get("key") == key and all(k in saved for k in ("full", "ex_crowd", "crowd")):
         full, ex_crowd, crowd_then = saved["full"], saved["ex_crowd"], set(saved["crowd"])
@@ -1462,7 +1474,6 @@ def heatmap_macro():
     m = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = m
     spec.loader.exec_module(m)
-    m.PREFER_TE[("claims", "USD")] = re.compile(r"^\s*initial jobless claims\s*$", re.I)
     data, report = m.load_macro()
     m.add_release_dates(data)
     m.prefer_te_readings(data)

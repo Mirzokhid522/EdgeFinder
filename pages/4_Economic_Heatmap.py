@@ -185,6 +185,14 @@ def find_files():
     return found
 
 
+# Initial jobless claims: TradingView only, from the file of the Initial Unemployment Claims page
+CLAIMS_FILE = HERE.parent / "Labor Market" / "initial_jobless_claims_usa.json"
+
+
+def tradingview_only(raw):
+    return {"sources": {"TradingView": (raw.get("sources") or {}).get("TradingView", {})}}
+
+
 USD_ISM_FILES = {"mpmi": ["ism_manufacturing_pmi", "ism_manufacturing", "manufacturing_pmi_ism", "ism_mpmi"],
                  "spmi": ["ism_services_pmi", "ism_services", "ism_non_manufacturing_pmi", "ism_non_manufacturing",
                           "services_pmi_ism", "ism_spmi"]}
@@ -213,6 +221,8 @@ def _is_sp_global(path):
 
 def pick_file(files, column, country, day=None):
     preferred, must, must_not = FILE_RULES[column]
+    if column == "claims" and CLAIMS_FILE.is_file():
+        return [CLAIMS_FILE]
     mom_ccy = next((c for c in RETAIL_MOM_FROM if column == "retail" and country == CCY_COUNTRY[c]), None)
     old_mom = mom_ccy is not None and day is not None and day < RETAIL_MOM_FROM[mom_ccy]
     if mom_ccy and not old_mom:                                     # now: the MoM file, never the YoY one
@@ -306,7 +316,8 @@ def combine(raw):
 @st.cache_resource(ttl=3600, show_spinner=False)
 def _file_rows(path, mtime):
     """Parsed rows of one macro file. Keyed on the file's modified time, so an edited file is read again."""
-    return combine(json.loads(Path(path).read_text(encoding="utf-8-sig")))
+    raw = json.loads(Path(path).read_text(encoding="utf-8-sig"))
+    return combine(tradingview_only(raw) if Path(path).name == CLAIMS_FILE.name else raw)
 
 
 @st.cache_resource(ttl=3600, show_spinner=False)
@@ -1477,6 +1488,8 @@ def update_macro_files(manual=False, currencies=None, use_saved=False, visible=F
                 continue
             groups.setdefault((column, str(e["refdate"])[:10]), []).append(e)
         for (column, refdate), candidates in groups.items():
+            if column == "claims":        # TradingView only: nothing is written into the claims file
+                continue
             paths = pick_file(files, column, country) or []
             if not paths and column == "retail" and ccy == "NZD":     # say so instead of skipping silently
                 problems.append(f"NZD Retail Sales QoQ: read, but not written to a file because there is no "
@@ -2288,7 +2301,7 @@ VERY = 3                       # a section total of this size or more reads "Ver
 NAMES = {"gdp": "GDP Growth QoQ", "mpmi": "Manufacturing PMI", "spmi": "Service PMI", "retail": "Retail Sales YoY",
          "conf": "Consumer Confidence", "cpi": "CPI YoY", "ppi": "PPI YoY", "pce": "PCE YoY",
          "rate": "Interest Rates", "nfp": "Non-Farm Payroll", "unemp": "Unemployment Rate %",
-         "claims": "Jobless Claims 4-Week Avg", "adp": "ADP Employment Change", "jolts": "JOLTS Job Openings"}
+         "claims": "Initial Jobless Claims", "adp": "ADP Employment Change", "jolts": "JOLTS Job Openings"}
 SECTIONS = [("Economic growth", ["gdp", "mpmi", "spmi", "retail", "conf"]),
             ("Inflation", ["cpi", "ppi", "pce", "rate"]),
             ("Jobs market", ["nfp", "unemp", "claims", "adp", "jolts"])]
@@ -2651,6 +2664,8 @@ def revision(ccy, reading=None, column=None, info=None, title=None):
     """The revision of a row's previous figure, or None when it was not revised (or cannot be told).
     'now' is the Previous the calendar shows with the latest release; 'was' is what was first released for that period:
     the saved calendar release of the period before, else the data file's own earlier value."""
+    if column == "claims":                                  # no Trading Economics revision on claims
+        return None
     events = [e for e in saved_te_events([ccy]).get(ccy, [])
               if e.get("refdate") and e.get("actual") is not None and row_matches(ccy, e["title"], column, info, title)]
     if reading and reading.get("label"):                    # only the release of the period the row is showing
@@ -2850,7 +2865,7 @@ PREFER_TE.update({(column, "USD"): re.compile(rf"^\s*(?:{title})", re.I) for col
     "spmi": r"ism (?:services|non.manufacturing) pmi", "retail": r"retail sales mom",
     "conf": r"cb consumer confidence", "cpi": r"inflation rate yoy", "pce": r"pce price index yoy",
     "nfp": r"non.?farm payrolls\s*$", "unemp": r"unemployment rate\s*$",
-    "claims": r"(?:initial )?jobless claims 4.week average", "adp": r"adp employment change\s*$",
+    "adp": r"adp employment change\s*$",
     "jolts": r"jolts? job openings\s*$"}.items()})
 
 def _period_label(column, period):
@@ -2916,7 +2931,7 @@ USD_NAMES = {"gdp": "Real GDP Growth Rate",
              "retail": "Retail Sales MoM", "conf": "CB Consumer Confidence Index",
              "cpi": "CPI YoY", "ppi": "PPI YoY", "pce": "PCE YoY",
              "nfp": "Nonfarm Payrolls", "unemp": "Unemployment Rate",
-             "claims": "Initial Jobless Claims 4-Week Avg.",
+             "claims": "Initial Jobless Claims",
              "adp": "ADP Nonfarm Employment",
              "jolts": "JOLTS Total Nonfarm Job Openings"}
 # Calendar titles are compared in lower case with the punctuation turned into spaces ('CPI Trimmed-Mean YoY' ->
