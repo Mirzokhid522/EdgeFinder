@@ -198,6 +198,9 @@ def old_values(node, rows):
 
 def unmix(country, rec):
     """Readings saved before Flash and Final were kept apart become fallback only, and TradingView is re-read."""
+    if country == "Australia":    # Investing.com AUD is the quarterly CPI, not the monthly one
+        for src in ("Investing.com", "Investing.com previous"):
+            rec["sources"].pop(src, None)
     if COUNTRIES[country].get("flash"):
         for src in ("TradingView", "Investing.com"):
             if src in rec["sources"]:
