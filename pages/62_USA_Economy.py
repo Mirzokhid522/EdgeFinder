@@ -62,9 +62,9 @@ GDP_RELEASE_ID = 53  # FRED release "Gross Domestic Product"
 
 
 @st.cache_data(ttl=6 * 3600, show_spinner=False)
-def gdp_release_dates(_key):
-    """(latest, next) GDP release dates from FRED's release calendar."""
-    query = urlencode({"release_id": GDP_RELEASE_ID, "api_key": _key, "file_type": "json",
+def gdp_release_dates(_key, release_id=GDP_RELEASE_ID):
+    """(latest, next) release dates from FRED's release calendar."""
+    query = urlencode({"release_id": release_id, "api_key": _key, "file_type": "json",
                        "include_release_dates_with_no_data": "true", "sort_order": "desc", "limit": 60})
     try:
         with urlopen("https://api.stlouisfed.org/fred/release/dates?" + query, timeout=30) as reply:
@@ -252,6 +252,180 @@ def component_chart(key, style, release):
          style)
 
 
+# ---------------------------------------------------------------- CPI (FRED, seasonally adjusted)
+CPI_RELEASE_ID = 10  # FRED release "Consumer Price Index"
+CPI_ITEMS = [
+    ("CPI", "CPIAUCSL"), ("Food & Beverage", "CPIFABSL"), ("Energy", "CPIENGSL"), ("Core CPI", "CPILFESL"),
+    ("Apparel", "CPIAPPSL"), ("Used Cars and Trucks", "CUSR0000SETA02"), ("New Vehicles", "CUSR0000SETA01"),
+    ("Shelter", "CUSR0000SAH1"), ("Transportation Services", "CUSR0000SAS4"),
+    ("Medical Care Services", "CUSR0000SAM2"), ("Recreation", "CPIRECSL"), ("Education & Communication", "CPIEDUSL"),
+]
+
+# header of the GDP card, reused so every chart on the page has the same design
+HEADER = CARD.split('  <div class="chart-container">')[0]
+
+COMMON_JS = r"""
+const D = __PAYLOAD__;
+const $ = id => document.getElementById(id);
+$('ttl').textContent = D.title; $('src').textContent = D.unit;
+$('relL').textContent = D.latest; $('relN').textContent = D.next;
+$('tip1').innerHTML = '<h4>' + D.title + '</h4><p>' + D.about + '</p>';
+$('ref').onclick = () => { const b = window.parent.document.querySelector('.st-key-usa_gdp_refresh button'); if (b) b.click(); };
+const fit = () => { const f = window.frameElement; if (f) f.style.height = Math.max(560, document.querySelector('.inf-card').offsetHeight + 4) + 'px'; };
+new ResizeObserver(fit).observe(document.querySelector('.inf-card'));
+const tick = { color:'#9ca3af', font:{ size:11.5 } };
+const tooltip = { backgroundColor:'#101010', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12,
+  callbacks:{ label:c => c.dataset.label + ': ' + Number(c.raw).toFixed(2) + '%' } };
+// clickable legend: a switched-off series turns grey
+function legend(series, marker, toggle) {
+  $('lgd').innerHTML = '';
+  series.forEach((c, i) => {
+    const el = document.createElement('span'); el.style.cursor = 'pointer';
+    el.innerHTML = '<i class="' + marker(i) + '" style="background:' + c.color + '"></i>' + c.name;
+    el.style.opacity = c.hidden ? .35 : 1;
+    el.onclick = () => { c.hidden = !c.hidden; el.style.opacity = c.hidden ? .35 : 1; toggle(i, c.hidden); };
+    $('lgd').appendChild(el);
+  });
+}
+"""
+
+TREND_JS = r"""
+const N = D.labels.length;
+let s = 0, e = N - 1, view = { rec:[] };
+$('presets').innerHTML = [['6m', 6], ['YTD', 'ytd'], ['1y', 12], ['2y', 24], ['3y', 36], ['5y', 60], ['10y', 120], ['All', 0]]
+  .map(p => '<button type="button" data-n="' + p[1] + '">' + p[0] + '</button>').join('');
+$('tip2').innerHTML = '<h4>Latest: ' + D.labels[N - 1] + '</h4><p>' +
+  D.lines.concat(D.bars).map(c => c.name + ': ' + (c.data[N - 1] === null ? 'n/a' : c.data[N - 1].toFixed(2) + '%')).join('<br>') + '</p>';
+const shade = { id:'shade', beforeDatasetsDraw(ch) {
+  const x = ch.scales.x, a = ch.chartArea, w = a.width / Math.max(1, view.rec.length), ctx = ch.ctx;
+  ctx.save(); ctx.fillStyle = 'rgba(139,143,152,.18)';
+  view.rec.forEach((r, i) => { if (r) ctx.fillRect(x.getPixelForValue(i) - w / 2, a.top, w + .5, a.height); });
+  ctx.restore(); } };
+const panel = (id, type, series, showX) => new Chart($(id), {
+  type, plugins:[shade],
+  data:{ labels:[], datasets:series.map(c => ({ label:c.name, data:[], borderColor:c.color, backgroundColor:c.color,
+         borderWidth:type === 'line' ? 2 : 0, pointRadius:0, pointHoverRadius:4, barPercentage:0.84, categoryPercentage:1.0 })) },
+  options:{ responsive:true, maintainAspectRatio:false, animation:false, interaction:{ mode:'index', intersect:false },
+    scales:{
+      x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ display:showX, maxRotation:0 }, tick) },
+      y:{ beginAtZero:true, border:{ display:false }, grid:{ color:'#222228', drawTicks:false }, afterFit:a => { a.width = 62; },
+          title:{ display:true, text:'Percent', color:'#9ca3af', font:{ size:10.5 } },
+          ticks:Object.assign({ padding:8, maxTicksLimit:6, callback:v => +v.toFixed(2) + '%' }, tick) } },
+    plugins:{ legend:{ display:false }, tooltip } }
+});
+const upper = panel('c', 'line', D.lines, false), lower = panel('c2', 'bar', D.bars, true);
+const all = D.lines.concat(D.bars);
+legend(all, i => i < D.lines.length ? 'kb' : 'kd', (i, hidden) => {
+  const ch = i < D.lines.length ? upper : lower;
+  ch.setDatasetVisibility(i < D.lines.length ? i : i - D.lines.length, !hidden); ch.update('none'); });
+function apply() {
+  const cut = a => a.slice(s, e + 1), labels = cut(D.labels), long = labels.length > 36;
+  view = { rec:cut(D.rec) };
+  [[upper, D.lines], [lower, D.bars]].forEach(([ch, series]) => {
+    ch.data.labels = labels; series.forEach((c, i) => { ch.data.datasets[i].data = cut(c.data); });
+    const every = Math.max(1, Math.ceil(labels.length / 180)) * (labels.length > 120 ? 2 : 1);
+    ch.options.scales.x.ticks.autoSkip = !long;
+    ch.options.scales.x.ticks.callback = (v, i) => !long ? labels[i]
+      : (labels[i].startsWith('Jan') && +labels[i].slice(-4) % every === 0 ? labels[i].slice(-4) : '');
+    ch.update('none'); });
+  $('selFrom').value = s; $('selTo').value = e;
+  $('rangeTxt').textContent = D.labels[s] + ' - ' + D.labels[e];
+}
+D.labels.forEach((l, i) => { $('selFrom').add(new Option(l, i)); $('selTo').add(new Option(l, i)); });
+$('selFrom').onchange = ev => { s = +ev.target.value; if (s > e) e = s; apply(); };
+$('selTo').onchange = ev => { e = +ev.target.value; if (e < s) s = e; apply(); };
+$('presets').onclick = ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  e = N - 1;
+  if (b.dataset.n === 'ytd') s = D.labels.findIndex(l => l.slice(-4) === D.labels[N - 1].slice(-4));
+  else { const k = +b.dataset.n; s = k ? Math.max(0, N - k) : 0; }
+  apply();
+};
+$('rangeBtn').onclick = ev => { ev.stopPropagation(); $('rp').classList.toggle('open'); $('rangeBtn').classList.toggle('open'); };
+document.addEventListener('click', ev => { if (!ev.target.closest('.rwrap')) { $('rp').classList.remove('open'); $('rangeBtn').classList.remove('open'); } });
+apply();
+"""
+
+ITEMS_JS = r"""
+document.querySelector('.rwrap').style.display = 'none';   // months are switched on and off in the legend
+const last = D.series[D.series.length - 1];
+$('tip2').innerHTML = '<h4>' + last.name + '</h4><p>' +
+  D.labels.map((l, i) => l + ': ' + (last.data[i] === null ? 'n/a' : last.data[i].toFixed(2) + '%')).join('<br>') + '</p>';
+const values = { id:'values', afterDatasetsDraw(ch) {
+  const ctx = ch.ctx; ctx.save(); ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle'; ctx.font = '700 10.5px Roboto, sans-serif';
+  ch.data.datasets.forEach((set, d) => {
+    if (!ch.isDatasetVisible(d)) return;
+    ch.getDatasetMeta(d).data.forEach((bar, i) => {
+      const v = set.data[i]; if (v === null) return;
+      ctx.textAlign = v < 0 ? 'right' : 'left';
+      ctx.fillText(v.toFixed(2), bar.x + (v < 0 ? -5 : 5), bar.y);
+    }); });
+  ctx.restore(); } };
+const chart = new Chart($('c'), {
+  type:'bar', plugins:[values],
+  data:{ labels:D.labels, datasets:D.series.map(c => ({ label:c.name, data:c.data, hidden:c.hidden, backgroundColor:c.color,
+         borderWidth:0, borderRadius:3, barPercentage:0.84, categoryPercentage:0.82 })) },
+  options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ right:24 } },
+    interaction:{ mode:'index', intersect:false, axis:'y' },
+    scales:{
+      x:{ grace:'8%', grid:{ color:'#222228', drawTicks:false }, border:{ display:false },
+          ticks:Object.assign({ includeBounds:false, callback:v => +v.toFixed(2) + '%' }, tick) },
+      y:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ autoSkip:false }, tick) } },
+    plugins:{ legend:{ display:false }, tooltip } }
+});
+legend(D.series, () => 'kd', (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
+"""
+
+
+def card(style, payload, containers, script):
+    html = (HEADER.replace("__STYLE__", style) + containers + "\n</div>\n<script>" + COMMON_JS + script
+            + "</script></body></html>")
+    st.components.v1.html(html.replace("__PAYLOAD__", json.dumps(payload)), height=580, scrolling=False)
+
+
+def monthly(series_id, key):
+    """Monthly index with unpublished months (such as Oct 2025) kept as blanks, so changes use the right months."""
+    return fred(series_id, key).set_index("date")["value"].asfreq("MS")
+
+
+def change(index, months, annualise=False):
+    ratio = index / index.shift(months)
+    return ((ratio ** (12 / months) if annualise else ratio) - 1) * 100
+
+
+def cpi_trend(key, style, release):
+    cpi, core = monthly("CPIAUCSL", key), monthly("CPILFESL", key)
+    data = pd.concat({
+        "yoy": change(cpi, 12), "core_yoy": change(core, 12), "core_6m": change(core, 6, True),
+        "core_3m": change(core, 3, True), "mom": change(cpi, 1), "core_mom": change(core, 1)}, axis=1).loc["2000-01-01":]
+    usrec = fred("USREC", key)
+    hit = set(usrec.loc[usrec["value"] == 1, "date"].dt.to_period("M"))
+    line = lambda name, colour, column: {"name": name, "color": colour, "data": numbers(data[column])}
+    card(style, {
+        "title": "US - CPI (Annualized Percent Change)", **release, "unit": "Percent, seasonally adjusted. Source: FRED",
+        "about": "US consumer prices from FRED. Top: year on year and annualized changes. Bottom: month on month.",
+        "labels": [f"{d:%b %Y}" for d in data.index], "rec": [d.to_period("M") in hit for d in data.index],
+        "lines": [line("CPI (SA, YoY)", "#f7b83d", "yoy"), line("Core CPI (SA, YoY)", "#c9c9d6", "core_yoy"),
+                  line("Core CPI (SA, 6-Month Annualized)", "#ea5a3d", "core_6m"),
+                  line("Core CPI (SA, 3-Month Annualized)", "#3daedb", "core_3m")],
+        "bars": [line("CPI (SA, MoM)", "#17c3b2", "mom"), line("Core CPI (SA, MoM)", "#c3c386", "core_mom")],
+    }, '  <div class="chart-container" style="height:260px"><canvas id="c"></canvas></div>\n'
+       '  <div class="chart-container" style="height:160px"><canvas id="c2"></canvas></div>', TREND_JS)
+
+
+def cpi_items(key, style, release, months, title):
+    """months = 12 for year on year, 1 for month on month. Shows the last three published months."""
+    data = pd.DataFrame({name: change(monthly(sid, key), months) for name, sid in CPI_ITEMS}).dropna(how="all")
+    recent = data.tail(3)
+    colours = ["#8d86c9", "#ea5a3d", "#3daedb"][-len(recent):]
+    series = [{"name": f"{day:%Y-%m}", "color": colour, "hidden": i < len(recent) - 2, "data": numbers(recent.loc[day])}
+              for i, (day, colour) in enumerate(zip(recent.index, colours))]
+    card(style, {"title": title, **release, "unit": "Percent, seasonally adjusted. Source: FRED",
+                 "about": "Change in each part of the US consumer price index. Click a month in the legend to show it.",
+                 "labels": [name for name, _ in CPI_ITEMS], "series": series},
+         '  <div class="chart-container"><canvas id="c"></canvas></div>', ITEMS_JS)
+
+
 # page width and spacing of the GDP Growth Rate page (the app adds the logo heading itself)
 PAGE_CSS = f"""<style>
 html body [data-testid='stMainBlockContainer'] {{ max-width:1500px !important; width:calc(100% - 3rem) !important;
@@ -261,6 +435,7 @@ html body [data-testid='stMainBlockContainer'] [data-testid='stVerticalBlock'] {
 html body [data-testid='stApp'], html body [data-testid='stMain'] {{ background:{PAGE_BG} !important; }}
 html body iframe {{ background:{PAGE_BG} !important; border:0 !important; color-scheme:dark; margin-bottom:16px; }}
 .st-key-usa_gdp_refresh {{ display:none !important; }}
+.st-key-usa_section {{ margin:6px 0 12px; }}
 </style>"""
 
 
@@ -273,12 +448,19 @@ def main():
     if st.button("Refresh from FRED", key="usa_gdp_refresh"):
         fred.clear()
         gdp_release_dates.clear()
+    section = st.segmented_control("Section", ["GDP", "CPI"], default="GDP", key="usa_section",
+                                   label_visibility="collapsed") or "GDP"
     try:
-        latest, following = gdp_release_dates(key)
+        latest, following = gdp_release_dates(key, GDP_RELEASE_ID if section == "GDP" else CPI_RELEASE_ID)
         release = {"latest": latest, "next": following}
         style = growth_style()
-        growth_chart(key, style, release)
-        component_chart(key, style, release)
+        if section == "GDP":
+            growth_chart(key, style, release)
+            component_chart(key, style, release)
+        else:
+            cpi_trend(key, style, release)
+            cpi_items(key, style, release, 12, "US - CPI Items (YoY)")
+            cpi_items(key, style, release, 1, "US - CPI Items (MoM)")
     except RuntimeError as problem:
         st.error(str(problem))
 
