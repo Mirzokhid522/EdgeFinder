@@ -290,44 +290,53 @@ function legend(series, marker, toggle) {
 """
 
 TREND_JS = r"""
-const N = D.labels.length;
-let s = 0, e = N - 1, view = { rec:[] };
+const N = D.labels.length, LINE = D.type === 'line';
+let s = D.span ? Math.max(0, N - D.span) : 0, e = N - 1, view = { rec:[] };
 $('presets').innerHTML = [['6m', 6], ['YTD', 'ytd'], ['1y', 12], ['2y', 24], ['3y', 36], ['5y', 60], ['10y', 120], ['All', 0]]
   .map(p => '<button type="button" data-n="' + p[1] + '">' + p[0] + '</button>').join('');
 $('tip2').innerHTML = '<h4>Latest: ' + D.labels[N - 1] + '</h4><p>' +
-  D.lines.concat(D.bars).map(c => c.name + ': ' + (c.data[N - 1] === null ? 'n/a' : c.data[N - 1].toFixed(2) + '%')).join('<br>') + '</p>';
+  D.series.map(c => c.name + ': ' + (c.data[N - 1] === null ? 'n/a' : c.data[N - 1].toFixed(2) + '%')).join('<br>') + '</p>';
 const shade = { id:'shade', beforeDatasetsDraw(ch) {
   const x = ch.scales.x, a = ch.chartArea, w = a.width / Math.max(1, view.rec.length), ctx = ch.ctx;
   ctx.save(); ctx.fillStyle = 'rgba(139,143,152,.18)';
   view.rec.forEach((r, i) => { if (r) ctx.fillRect(x.getPixelForValue(i) - w / 2, a.top, w + .5, a.height); });
   ctx.restore(); } };
-const panel = (id, type, series, showX) => new Chart($(id), {
-  type, plugins:[shade],
-  data:{ labels:[], datasets:series.map(c => ({ label:c.name, data:[], borderColor:c.color, backgroundColor:c.color,
-         borderWidth:type === 'line' ? 2 : 0, pointRadius:0, pointHoverRadius:4, barPercentage:0.84, categoryPercentage:1.0 })) },
-  options:{ responsive:true, maintainAspectRatio:false, animation:false, interaction:{ mode:'index', intersect:false },
+// values on the bars of short ranges, as on the GDP chart
+const values = { id:'values', afterDatasetsDraw(ch) {
+  if (LINE || ch.data.labels.length > 12) return;
+  const ctx = ch.ctx; ctx.save(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = '700 10.5px Roboto, sans-serif';
+  ch.data.datasets.forEach((set, d) => {
+    if (!ch.isDatasetVisible(d)) return;
+    ch.getDatasetMeta(d).data.forEach((bar, i) => {
+      const v = set.data[i]; if (v === null) return;
+      ctx.fillText(v.toFixed(2), bar.x, bar.y + (v < 0 ? 8 : -8));
+    }); });
+  ctx.restore(); } };
+const chart = new Chart($('c'), {
+  type:D.type, plugins:[shade, values],
+  data:{ labels:[], datasets:D.series.map(c => ({ label:c.name, data:[], borderColor:c.color, backgroundColor:c.color,
+         borderWidth:LINE ? 2 : 0, pointRadius:0, pointHoverRadius:4, spanGaps:true,
+         barPercentage:0.84, categoryPercentage:0.9, maxBarThickness:90 })) },
+  options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
+    interaction:{ mode:'index', intersect:false },
     scales:{
-      x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ display:showX, maxRotation:0 }, tick) },
-      y:{ beginAtZero:true, border:{ display:false }, grid:{ color:'#222228', drawTicks:false }, afterFit:a => { a.width = 62; },
+      x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ maxRotation:0 }, tick) },
+      y:{ beginAtZero:true, grace:'8%', border:{ display:false }, grid:{ display:false },
           title:{ display:true, text:'Percent', color:'#9ca3af', font:{ size:10.5 } },
-          ticks:Object.assign({ padding:8, maxTicksLimit:6, callback:v => +v.toFixed(2) + '%' }, tick) } },
+          ticks:Object.assign({ padding:8, includeBounds:false, callback:v => +v.toFixed(2) + '%' }, tick) } },
     plugins:{ legend:{ display:false }, tooltip } }
 });
-const upper = panel('c', 'line', D.lines, false), lower = panel('c2', 'bar', D.bars, true);
-const all = D.lines.concat(D.bars);
-legend(all, i => i < D.lines.length ? 'kb' : 'kd', (i, hidden) => {
-  const ch = i < D.lines.length ? upper : lower;
-  ch.setDatasetVisibility(i < D.lines.length ? i : i - D.lines.length, !hidden); ch.update('none'); });
+legend(D.series, () => 'kb', (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
 function apply() {
   const cut = a => a.slice(s, e + 1), labels = cut(D.labels), long = labels.length > 36;
   view = { rec:cut(D.rec) };
-  [[upper, D.lines], [lower, D.bars]].forEach(([ch, series]) => {
-    ch.data.labels = labels; series.forEach((c, i) => { ch.data.datasets[i].data = cut(c.data); });
-    const every = Math.max(1, Math.ceil(labels.length / 180)) * (labels.length > 120 ? 2 : 1);
-    ch.options.scales.x.ticks.autoSkip = !long;
-    ch.options.scales.x.ticks.callback = (v, i) => !long ? labels[i]
-      : (labels[i].startsWith('Jan') && +labels[i].slice(-4) % every === 0 ? labels[i].slice(-4) : '');
-    ch.update('none'); });
+  chart.data.labels = labels; D.series.forEach((c, i) => { chart.data.datasets[i].data = cut(c.data); });
+  const every = labels.length > 180 ? 2 : 1, t = chart.options.scales.x.ticks;
+  t.autoSkip = !long;
+  t.callback = (v, i) => !long ? labels[i]
+    : (labels[i].startsWith('Jan') && +labels[i].slice(-4) % every === 0 ? labels[i].slice(-4) : '');
+  chart.update('none');
   $('selFrom').value = s; $('selTo').value = e;
   $('rangeTxt').textContent = D.labels[s] + ' - ' + D.labels[e];
 }
@@ -352,28 +361,36 @@ const last = D.series[D.series.length - 1];
 $('tip2').innerHTML = '<h4>' + last.name + '</h4><p>' +
   D.labels.map((l, i) => l + ': ' + (last.data[i] === null ? 'n/a' : last.data[i].toFixed(2) + '%')).join('<br>') + '</p>';
 const values = { id:'values', afterDatasetsDraw(ch) {
-  const ctx = ch.ctx; ctx.save(); ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle'; ctx.font = '700 10.5px Roboto, sans-serif';
+  const ctx = ch.ctx; ctx.save(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ch.data.datasets.forEach((set, d) => {
     if (!ch.isDatasetVisible(d)) return;
     ch.getDatasetMeta(d).data.forEach((bar, i) => {
       const v = set.data[i]; if (v === null) return;
-      ctx.textAlign = v < 0 ? 'right' : 'left';
-      ctx.fillText(v.toFixed(2), bar.x + (v < 0 ? -5 : 5), bar.y);
+      ctx.font = '700 ' + Math.max(9, Math.min(11, bar.width * 0.36)) + 'px Roboto, sans-serif';
+      ctx.fillText(v.toFixed(2), bar.x, bar.y + (v < 0 ? 8 : -8));
     }); });
   ctx.restore(); } };
+// long item names are broken into short lines under their columns
+const wrap = name => name.split(' ').reduce((lines, word) => {
+  const lastLine = lines[lines.length - 1];
+  if (lastLine && (lastLine + ' ' + word).length <= 14) lines[lines.length - 1] = lastLine + ' ' + word;
+  else lines.push(word);
+  return lines; }, []);
 const chart = new Chart($('c'), {
   type:'bar', plugins:[values],
-  data:{ labels:D.labels, datasets:D.series.map(c => ({ label:c.name, data:c.data, hidden:c.hidden, backgroundColor:c.color,
-         borderWidth:0, borderRadius:3, barPercentage:0.84, categoryPercentage:0.82 })) },
-  options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ right:24 } },
-    interaction:{ mode:'index', intersect:false, axis:'y' },
+  data:{ labels:D.labels.map(wrap), datasets:D.series.map(c => ({ label:c.name, data:c.data, hidden:c.hidden,
+         backgroundColor:c.color, borderWidth:0, barPercentage:0.9, categoryPercentage:0.84, maxBarThickness:90 })) },
+  options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
+    interaction:{ mode:'index', intersect:false },
     scales:{
-      x:{ grace:'8%', grid:{ color:'#222228', drawTicks:false }, border:{ display:false },
-          ticks:Object.assign({ includeBounds:false, callback:v => +v.toFixed(2) + '%' }, tick) },
-      y:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ autoSkip:false }, tick) } },
-    plugins:{ legend:{ display:false }, tooltip } }
+      x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ autoSkip:false, maxRotation:0 }, tick) },
+      y:{ beginAtZero:true, grace:'8%', border:{ display:false }, grid:{ display:false },
+          title:{ display:true, text:'Percent', color:'#9ca3af', font:{ size:10.5 } },
+          ticks:Object.assign({ padding:8, includeBounds:false, callback:v => +v.toFixed(2) + '%' }, tick) } },
+    plugins:{ legend:{ display:false }, tooltip:Object.assign({}, tooltip, {
+      callbacks:Object.assign({ title:i => D.labels[i[0].dataIndex] }, tooltip.callbacks) }) } }
 });
-legend(D.series, () => 'kd', (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
+legend(D.series, () => 'kb', (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
 """
 
 
@@ -401,23 +418,26 @@ def cpi_trend(key, style, release):
     usrec = fred("USREC", key)
     hit = set(usrec.loc[usrec["value"] == 1, "date"].dt.to_period("M"))
     line = lambda name, colour, column: {"name": name, "color": colour, "data": numbers(data[column])}
-    card(style, {
-        "title": "US - CPI (Annualized Percent Change)", **release, "unit": "Percent, seasonally adjusted. Source: FRED",
-        "about": "US consumer prices from FRED. Top: year on year and annualized changes. Bottom: month on month.",
-        "labels": [f"{d:%b %Y}" for d in data.index], "rec": [d.to_period("M") in hit for d in data.index],
-        "lines": [line("CPI (SA, YoY)", "#f7b83d", "yoy"), line("Core CPI (SA, YoY)", "#c9c9d6", "core_yoy"),
-                  line("Core CPI (SA, 6-Month Annualized)", "#ea5a3d", "core_6m"),
-                  line("Core CPI (SA, 3-Month Annualized)", "#3daedb", "core_3m")],
-        "bars": [line("CPI (SA, MoM)", "#17c3b2", "mom"), line("Core CPI (SA, MoM)", "#c3c386", "core_mom")],
-    }, '  <div class="chart-container" style="height:260px"><canvas id="c"></canvas></div>\n'
-       '  <div class="chart-container" style="height:160px"><canvas id="c2"></canvas></div>', TREND_JS)
+    shared = {**release, "unit": "Percent, seasonally adjusted. Source: FRED",
+              "labels": [f"{d:%b %Y}" for d in data.index], "rec": [d.to_period("M") in hit for d in data.index]}
+    box = '  <div class="chart-container"><canvas id="c"></canvas></div>'
+    card(style, {**shared, "type": "line", "span": 0, "title": "US - CPI (Annualized Percent Change)",
+                 "about": "US consumer prices from FRED: year on year and annualized changes. "
+                          "Lines join across October 2025, when no CPI was published.",
+                 "series": [line("CPI (SA, YoY)", "#f7b83d", "yoy"), line("Core CPI (SA, YoY)", "#c9c9d6", "core_yoy"),
+                            line("Core CPI (SA, 6-Month Annualized)", "#ea5a3d", "core_6m"),
+                            line("Core CPI (SA, 3-Month Annualized)", "#3daedb", "core_3m")]}, box, TREND_JS)
+    card(style, {**shared, "type": "bar", "span": 12, "title": "US - CPI (Month on Month)",
+                 "about": "Change in US consumer prices from the month before.",
+                 "series": [line("CPI (SA, MoM)", "#1a73e8", "mom"), line("Core CPI (SA, MoM)", "#f5a623", "core_mom")]},
+         box, TREND_JS)
 
 
 def cpi_items(key, style, release, months, title):
     """months = 12 for year on year, 1 for month on month. Shows the last three published months."""
     data = pd.DataFrame({name: change(monthly(sid, key), months) for name, sid in CPI_ITEMS}).dropna(how="all")
     recent = data.tail(3)
-    colours = ["#8d86c9", "#ea5a3d", "#3daedb"][-len(recent):]
+    colours = ["#8e9099", "#f5a623", "#1a73e8"][-len(recent):]
     series = [{"name": f"{day:%Y-%m}", "color": colour, "hidden": i < len(recent) - 2, "data": numbers(recent.loc[day])}
               for i, (day, colour) in enumerate(zip(recent.index, colours))]
     card(style, {"title": title, **release, "unit": "Percent, seasonally adjusted. Source: FRED",
