@@ -1,5 +1,5 @@
 {
- "read": "2027-01-02T11:44:47",
+ "read": "2027-01-02T17:46:01",
  "events": {
   "USD": {
    "Fed Bowman Speech|None": {
@@ -4087,6 +4087,96 @@
    "S&P Global Services PMI Flash|2027-01-01": {
     "title": "S&P Global Services PMI Flash",
     "time": "2027-01-22T09:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "Economic Sentiment|2027-01-01": {
+    "title": "Economic Sentiment",
+    "time": "2027-01-28T10:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "Consumer Confidence Final|2027-01-01": {
+    "title": "Consumer Confidence Final",
+    "time": "2027-01-28T10:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "Consumer Inflation Expectations|2027-01-01": {
+    "title": "Consumer Inflation Expectations",
+    "time": "2027-01-28T10:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "Industrial Sentiment|2027-01-01": {
+    "title": "Industrial Sentiment",
+    "time": "2027-01-28T10:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "Selling Price Expectations|2027-01-01": {
+    "title": "Selling Price Expectations",
+    "time": "2027-01-28T10:00:00",
+    "country": "EU",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "Services Sentiment|2027-01-01": {
+    "title": "Services Sentiment",
+    "time": "2027-01-28T10:00:00",
     "country": "EU",
     "actual": null,
     "month": 1,
@@ -9266,6 +9356,21 @@
      "",
      ""
     ]
+   },
+   "Average Weekly Earnings YoY|2026-11-01": {
+    "title": "Average Weekly Earnings YoY",
+    "time": "2027-01-28T13:30:00",
+    "country": "CA",
+    "actual": null,
+    "month": 11,
+    "forecast": null,
+    "refdate": "2026-11-01",
+    "previous": 3.8,
+    "texts": [
+     "",
+     "",
+     "3.8%"
+    ]
    }
   },
   "NZD": {
@@ -10124,6 +10229,21 @@
      "",
      "CHF 4B",
      "CHF3.1B"
+    ]
+   },
+   "Economic Sentiment Index|2027-01-01": {
+    "title": "Economic Sentiment Index",
+    "time": "2027-01-28T00:00:00",
+    "country": "CH",
+    "actual": null,
+    "month": 1,
+    "forecast": null,
+    "refdate": "2027-01-01",
+    "previous": 9.8,
+    "texts": [
+     "",
+     "",
+     "9.8"
     ]
    }
   }
