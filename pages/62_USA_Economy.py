@@ -160,7 +160,7 @@ const bar = c => ({ type:'bar', label:c.name, data:[], backgroundColor:c.color, 
 const datasets = GROWTH
   ? [bar(D.series[0]), { type:'line', label:D.series[1].name, data:[], borderColor:D.series[1].color,
       backgroundColor:D.series[1].color, borderWidth:2.5, pointBorderWidth:0, order:1,
-      pointRadius:() => view.labels.length > 30 ? 0 : 5, pointHoverRadius:6 }]
+      showLine:false, pointRadius:() => view.labels.length > 30 ? 2 : 5, pointHoverRadius:6 }]
   : D.series.map(bar);
 const axis = extra => Object.assign({ beginAtZero:true, grace:'6%', stacked:!GROWTH, grid:{ display:false }, border:{ display:false },
   title:{ display:true, text:D.axis, color:'#9ca3af', font:{ size:10.5 } },
@@ -168,7 +168,9 @@ const axis = extra => Object.assign({ beginAtZero:true, grace:'6%', stacked:!GRO
 const scales = { x:{ stacked:!GROWTH, grid:{ display:false }, border:{ color:'#a9a7ae' },
                      ticks:{ color:'#9ca3af', font:{ size:11.5 }, maxRotation:0, maxTicksLimit:16 } },
                  y:axis({}) };
-if (GROWTH) scales.y1 = axis({ position:'right', display:false, title:{ display:false } });
+// every card reserves the same room for both axes, so all plots are the same size
+scales.x.afterFit = sc => { sc.height = 54; };
+scales.y.afterFit = sc => { sc.width = 66; };
 const chart = new Chart($('c'), {
   data:{ labels:[], datasets },
   options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
@@ -184,15 +186,6 @@ function apply() {
   view = { labels:cut(D.labels), series:D.series.map(c => cut(c.data)), rec:cut(D.rec || []) };
   chart.data.labels = view.labels;
   D.series.forEach((c, i) => { chart.data.datasets[i].data = c.name === 'Imports' ? view.series[i].map(v => -v) : view.series[i]; });
-  if (GROWTH) {
-    // short ranges: dots on the one axis, as on the Growth Rate page; long ranges: a line on its own right axis
-    const many = view.labels.length > 30, line = chart.data.datasets[1], o = chart.options.scales;
-    line.showLine = many; line.yAxisID = many ? 'y1' : 'y';
-    o.y1.display = many;
-    const top = Math.max(1, ...view.series[0].map(v => Math.abs(v || 0)), ...view.series[1].map(v => 2.5 * Math.abs(v || 0))) * 1.1;
-    o.y.min = many ? -top : undefined; o.y.max = many ? top : undefined;
-    o.y1.min = -top / 2.5; o.y1.max = top / 2.5;
-  }
   chart.update('none');
   $('selFrom').value = s; $('selTo').value = e;
   $('rangeTxt').textContent = D.labels[s] + ' - ' + D.labels[e];
@@ -306,7 +299,8 @@ const show = v => v === null || v === undefined ? 'n/a' : Number(v).toFixed(D.de
 const tick = { color:'#9ca3af', font:{ size:11.5 } };
 const tooltip = { backgroundColor:'#101010', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12,
   callbacks:{ label:c => c.dataset.label + ': ' + show(c.raw) } };
-const yAxis = () => ({ beginAtZero:true, grace:'8%', border:{ display:false }, grid:{ display:false },
+const plotX = sc => { sc.height = 54; };
+const yAxis = () => ({ afterFit:sc => { sc.width = 66; }, beginAtZero:true, grace:'8%', border:{ display:false }, grid:{ display:false },
   title:{ display:true, text:D.axis, color:'#9ca3af', font:{ size:10.5 } },
   ticks:Object.assign({ padding:8, includeBounds:false, callback:v => +v.toFixed(2) + D.suffix }, tick) });
 // clickable legend: a switched-off series turns grey
@@ -323,8 +317,8 @@ function legend(series, toggle) {
 """
 
 TREND_JS = r"""
-const N = D.labels.length, LINE = D.type === 'line';
-let s = D.span ? Math.max(0, N - D.span) : 0, e = N - 1, view = { rec:[] };
+const N = D.labels.length;
+let s = Math.max(0, N - 12), e = N - 1, view = { rec:[] };
 $('presets').innerHTML = [['6m', 6], ['YTD', 'ytd'], ['1y', 12], ['2y', 24], ['3y', 36], ['5y', 60], ['10y', 120], ['All', 0]]
   .map(p => '<button type="button" data-n="' + p[1] + '">' + p[0] + '</button>').join('');
 $('tip2').innerHTML = '<h4>Latest: ' + D.labels[N - 1] + '</h4><p>' +
@@ -335,24 +329,24 @@ const shade = { id:'shade', beforeDatasetsDraw(ch) {
   view.rec.forEach((r, i) => { if (r) ctx.fillRect(x.getPixelForValue(i) - w / 2, a.top, w + .5, a.height); });
   ctx.restore(); } };
 const values = { id:'values', afterDatasetsDraw(ch) {
-  if (LINE || ch.data.labels.length > 12) return;
+  if (ch.data.labels.length > 12) return;
   const ctx = ch.ctx; ctx.save(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.font = '700 10.5px Roboto, sans-serif';
   ch.data.datasets.forEach((set, d) => {
     if (!ch.isDatasetVisible(d)) return;
     ch.getDatasetMeta(d).data.forEach((bar, i) => {
       const v = set.data[i]; if (v === null) return;
+      ctx.font = '700 ' + Math.max(8.5, Math.min(11, bar.width * 0.36)) + 'px Roboto, sans-serif';
       ctx.fillText(v.toFixed(D.decimals), bar.x, bar.y + (v < 0 ? 8 : -8));
     }); });
   ctx.restore(); } };
 const chart = new Chart($('c'), {
-  type:D.type, plugins:[shade, values],
+  type:'bar', plugins:[shade, values],
   data:{ labels:[], datasets:D.series.map(c => ({ label:c.name, data:[], borderColor:c.color, backgroundColor:c.color,
-         borderWidth:LINE ? 2 : 0, pointRadius:0, pointHoverRadius:4, spanGaps:true,
-         barPercentage:0.84, categoryPercentage:0.9, maxBarThickness:90 })) },
+         borderWidth:0,
+         barPercentage:0.9, categoryPercentage:0.84, maxBarThickness:90 })) },
   options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
     interaction:{ mode:'index', intersect:false },
-    scales:{ x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ maxRotation:0 }, tick) }, y:yAxis() },
+    scales:{ x:{ afterFit:plotX, grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ maxRotation:0 }, tick) }, y:yAxis() },
     plugins:{ legend:{ display:false }, tooltip } }
 });
 legend(D.series, (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
@@ -360,6 +354,8 @@ function apply() {
   const cut = a => a.slice(s, e + 1), labels = cut(D.labels), long = labels.length > 36;
   view = { rec:cut(D.rec) };
   chart.data.labels = labels; D.series.forEach((c, i) => { chart.data.datasets[i].data = cut(c.data); });
+  // on long ranges the bars of each month sit tight together so they stay visible
+  chart.data.datasets.forEach(set => { set.barPercentage = long ? 1 : 0.9; set.categoryPercentage = long ? 1 : 0.84; });
   const every = labels.length > 180 ? 2 : 1, t = chart.options.scales.x.ticks;
   t.autoSkip = !long;
   t.callback = (v, i) => !long ? labels[i]
@@ -409,7 +405,7 @@ const chart = new Chart($('c'), {
          backgroundColor:c.color, borderWidth:0, barPercentage:0.9, categoryPercentage:0.84, maxBarThickness:90 })) },
   options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
     interaction:{ mode:'index', intersect:false },
-    scales:{ x:{ grid:{ display:false }, border:{ color:'#a9a7ae' },
+    scales:{ x:{ afterFit:plotX, grid:{ display:false }, border:{ color:'#a9a7ae' },
                  ticks:{ color:'#9ca3af', font:{ size:10.5 }, autoSkip:false, maxRotation:0 } }, y:yAxis() },
     plugins:{ legend:{ display:false }, tooltip:Object.assign({}, tooltip, {
       callbacks:Object.assign({ title:i => D.labels[i[0].dataIndex] }, tooltip.callbacks) }) } }
@@ -434,13 +430,13 @@ def change(index, months, annualise=False):
     return ((ratio ** (12 / months) if annualise else ratio) - 1) * 100
 
 
-def trend(key, style, release, title, about, kind, series, span=0, unit="Percent, seasonally adjusted",
+def trend(key, style, release, title, about, series, unit="Percent, seasonally adjusted",
           axis="Percent", suffix="%", decimals=2, start="2000-01-01"):
-    """One line or bar card over time. series is a list of (name, colour, monthly pandas Series)."""
+    """One bar card over time. series is a list of (name, colour, monthly pandas Series)."""
     data = pd.concat({name: values for name, _, values in series}, axis=1).loc[start:].dropna(how="all")
     usrec = fred("USREC", key)
     hit = set(usrec.loc[usrec["value"] == 1, "date"].dt.to_period("M"))
-    card(style, {"title": title, "about": about, **release, "type": kind, "span": span, "unit": unit + ". Source: FRED",
+    card(style, {"title": title, "about": about, **release, "unit": unit + ". Source: FRED",
                  "axis": axis, "suffix": suffix, "decimals": decimals,
                  "labels": [f"{d:%b %Y}" for d in data.index], "rec": [d.to_period("M") in hit for d in data.index],
                  "series": [{"name": name, "color": colour, "data": numbers(data[name])} for name, colour, _ in series]},
@@ -468,12 +464,12 @@ def prices(key, style, release, name, total_id, core_id, groups):
     """CPI and PCE share one layout."""
     total, core = monthly(total_id, key), monthly(core_id, key)
     trend(key, style, release, f"US - {name} (Annualized Percent Change)",
-          "Year on year and annualized changes. Lines join across months that were not published.", "line",
+          "Year on year and annualized changes.",
           [(f"{name} (SA, YoY)", GOLD, change(total, 12)), (f"Core {name} (SA, YoY)", GREY, change(core, 12)),
            (f"Core {name} (SA, 6-Month Annualized)", RED, change(core, 6, True)),
            (f"Core {name} (SA, 3-Month Annualized)", SKY, change(core, 3, True))])
-    trend(key, style, release, f"US - {name} (Month on Month)", "Change from the month before.", "bar",
-          [(f"{name} (SA, MoM)", BLUE, change(total, 1)), (f"Core {name} (SA, MoM)", ORANGE, change(core, 1))], span=12)
+    trend(key, style, release, f"US - {name} (Month on Month)", "Change from the month before.",
+          [(f"{name} (SA, MoM)", BLUE, change(total, 1)), (f"Core {name} (SA, MoM)", ORANGE, change(core, 1))])
     items(key, style, release, f"US - {name} Items (YoY)", "Change from a year earlier.", groups, OVER_YEAR)
     items(key, style, release, f"US - {name} Items (MoM)", "Change from the month before.", groups, OVER_MONTH)
 
@@ -482,12 +478,12 @@ def retail(key, style, release):
     total, core = monthly("RSAFS", key), monthly("RSFSXMV", key)
     unit = "Percent, seasonally adjusted, not adjusted for inflation"
     trend(key, style, release, "US - Retail Sales (Annualized Percent Change)", "Year on year and annualized changes.",
-          "line", [("Retail Sales (YoY)", GOLD, change(total, 12)), ("Ex Motor Vehicles (YoY)", GREY, change(core, 12)),
+          [("Retail Sales (YoY)", GOLD, change(total, 12)), ("Ex Motor Vehicles (YoY)", GREY, change(core, 12)),
                    ("Ex Motor Vehicles (6-Month Annualized)", RED, change(core, 6, True)),
                    ("Ex Motor Vehicles (3-Month Annualized)", SKY, change(core, 3, True))], unit=unit)
-    trend(key, style, release, "US - Retail Sales (Month on Month)", "Change from the month before.", "bar",
+    trend(key, style, release, "US - Retail Sales (Month on Month)", "Change from the month before.",
           [("Retail Sales (MoM)", BLUE, change(total, 1)), ("Ex Motor Vehicles (MoM)", ORANGE, change(core, 1))],
-          span=12, unit=unit)
+          unit=unit)
     items(key, style, release, "US - Retail Sales by Category (YoY)", "Change from a year earlier.",
           RETAIL_ITEMS, OVER_YEAR, unit=unit)
     items(key, style, release, "US - Retail Sales by Category (MoM)", "Change from the month before.",
@@ -497,9 +493,9 @@ def retail(key, style, release):
 def unemployment(key, style, release):
     rate, wide = monthly("UNRATE", key), monthly("U6RATE", key)
     trend(key, style, release, "US - Unemployment Rate", "U-3 is the headline rate. U-6 adds underemployed people.",
-          "line", [("Unemployment Rate (U-3)", GOLD, rate), ("Underemployment Rate (U-6)", SKY, wide)], decimals=1)
-    trend(key, style, release, "US - Unemployment Rate (Monthly)", "The headline rate, month by month.", "bar",
-          [("Unemployment Rate (U-3)", BLUE, rate)], span=12, decimals=1)
+          [("Unemployment Rate (U-3)", GOLD, rate), ("Underemployment Rate (U-6)", SKY, wide)], decimals=1)
+    trend(key, style, release, "US - Unemployment Rate (Monthly)", "The headline rate, month by month.",
+          [("Unemployment Rate (U-3)", BLUE, rate)], decimals=1)
     items(key, style, release, "US - Unemployment Rate by Group", "Unemployment rate of each group.",
           JOBLESS_GROUPS, lambda s: s, decimals=1)
 
@@ -508,12 +504,12 @@ def payrolls(key, style, release):
     total, private = monthly("PAYEMS", key).diff(), monthly("USPRIV", key).diff()
     jobs = {"unit": "Change in jobs, thousands, seasonally adjusted", "axis": "Thousands of jobs",
             "suffix": "K", "decimals": 0}
-    trend(key, style, release, "US - Nonfarm Payrolls (Average Change)", "Average monthly job gains.", "line",
+    trend(key, style, release, "US - Nonfarm Payrolls (Average Change)", "Average monthly job gains.",
           [("3-Month Average", SKY, total.rolling(3, min_periods=2).mean()),
            ("6-Month Average", RED, total.rolling(6, min_periods=4).mean()),
-           ("12-Month Average", GOLD, total.rolling(12, min_periods=9).mean())], span=60, **jobs)
-    trend(key, style, release, "US - Nonfarm Payrolls (Monthly Change)", "Jobs added or lost each month.", "bar",
-          [("Nonfarm Payrolls", BLUE, total), ("Private Payrolls", ORANGE, private)], span=12, **jobs)
+           ("12-Month Average", GOLD, total.rolling(12, min_periods=9).mean())], **jobs)
+    trend(key, style, release, "US - Nonfarm Payrolls (Monthly Change)", "Jobs added or lost each month.",
+          [("Nonfarm Payrolls", BLUE, total), ("Private Payrolls", ORANGE, private)], **jobs)
     items(key, style, release, "US - Payrolls by Industry", "Monthly change in jobs in each industry.",
           PAYROLL_INDUSTRIES, lambda s: s.diff(), **jobs)
 
@@ -527,7 +523,16 @@ html body [data-testid='stMainBlockContainer'] [data-testid='stVerticalBlock'] {
 html body [data-testid='stApp'], html body [data-testid='stMain'] {{ background:{PAGE_BG} !important; }}
 html body iframe {{ background:{PAGE_BG} !important; border:0 !important; color-scheme:dark; margin-bottom:16px; }}
 .st-key-usa_gdp_refresh {{ display:none !important; }}
-.st-key-usa_section {{ max-width:280px; margin:6px 0 12px; }}
+/* the section drop-down, drawn like the "Country: USD" box */
+.st-key-usa_section svg {{ fill:#fff !important; color:#fff !important; }}
+.st-key-usa_section {{ width:250px !important; margin:6px 0 12px; }}
+.st-key-usa_section [data-baseweb='select'] > div, .st-key-usa_section [data-testid='stSelectbox'] > div > div {{
+    background:#222227 !important; border:1px solid #34343c !important; border-radius:4px !important;
+    min-height:30px !important; height:30px !important; cursor:pointer; font-size:11.5px !important; }}
+.st-key-usa_section [data-testid='stSelectbox'] > div > div::before {{ content:'Section:'; color:#d1d5db;
+    font-size:11.5px; align-self:center; padding-left:10px; white-space:nowrap; }}
+.st-key-usa_section input, .st-key-usa_section [data-baseweb='select'] div {{ font-size:11.5px !important;
+    font-weight:700; color:#fff !important; line-height:1.2 !important; }}
 </style>"""
 
 
