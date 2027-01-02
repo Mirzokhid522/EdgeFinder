@@ -432,6 +432,26 @@ def retail_mom(ccy, day):
             "released": (date.fromisoformat(str(e["time"])[:10]), TE_SOURCE), "name": e["title"]}
 
 
+def chart_claims():
+    """Latest release exactly as the Initial Unemployment Claims chart shows it, using that page's own code."""
+    page = HERE / "37_Initial_Unemployment_Claims.py"
+    ns = {"__name__": "claims_chart", "__file__": str(page)}
+    code = page.read_text(encoding="utf-8-sig").rsplit("main()", 1)[0]      # everything except drawing the page
+    exec(compile(code, str(page), "exec"), ns)
+    view = ns["sync_country"]("USA")                    # the chart's data; asks TradingView when 5 minutes old
+    shown = [(lab, a, f) for lab, a, f in zip(view["labels"], view["values"], view["forecasts"]) if a is not None]
+    label, actual, forecast = shown[-1]
+    previous = view["prev"].get(label, shown[-2][1])
+    reading = {"label": label, "actual": actual, "forecast": forecast, "previous": previous,
+               "rows": [a for _, a, _ in shown]}
+    dates = ns["load"]("USA")["dates"]
+    if dates.get("latest"):
+        reading["released"] = (date.fromisoformat(dates["latest"]), "TradingView")
+    if dates.get("next"):
+        reading["next"] = date.fromisoformat(dates["next"])
+    return reading
+
+
 def load_macro(today=None):
     """{(column, currency): reading} plus a report of what was found.
     With `today` set, only releases already out on that day are used."""
@@ -470,6 +490,11 @@ def load_macro(today=None):
                            "Previous": reading["previous"] if reading else None,
                            "Compared with": benchmark(reading)[1] if reading and column != "rate" else "",
                            "File": f"{path.parent.name}/{path.name}" if path else ""})
+    if as_of is None:                                    # claims: the same figures as the claims chart
+        try:
+            data[("claims", "USD")] = chart_claims()
+        except Exception as exc:
+            st.warning(f"Jobless claims chart data could not be read: {type(exc).__name__}: {str(exc)[:100]}")
     return data, report
 
 
