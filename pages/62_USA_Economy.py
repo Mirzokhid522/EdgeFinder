@@ -7,30 +7,23 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import urlopen
 
-import altair as alt
 import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent.parent
-LATEST, NEXT = "Dec 23, 2026", "Jan 28, 2027"  # update after each GDP release
+PAGE_BG = "#101010"
+
+# FRED series id -> (legend name, colour)
 SHARES = {
-    "DPCERE1Q156NBEA": ("Consumption", "#35a7d9"),
-    "A011RE1Q156NBEA": ("Residential Investment", "#ef553b"),
-    "A008RE1Q156NBEA": ("Non-residential Investment", "#f5b942"),
-    "A822RE1Q156NBEA": ("Government Expenditure", "#6cc663"),
-    "B020RE1Q156NBEA": ("Exports", "#8d86c9"),
-    "B021RE1Q156NBEA": ("Imports", "#5fd0d6"),
+    "DPCERE1Q156NBEA": ("Consumption", "#1a73e8"),
+    "A011RE1Q156NBEA": ("Residential Investment", "#f5a623"),
+    "A008RE1Q156NBEA": ("Non-residential Investment", "#f4595f"),
+    "A822RE1Q156NBEA": ("Government Expenditure", "#ffffff"),
+    "B020RE1Q156NBEA": ("Exports", "#5fae7d"),
+    "B021RE1Q156NBEA": ("Imports", "#8d86c9"),
 }
 QOQ = "A191RL1Q225SBEA"
 YOY = "A191RO1Q156NBEA"
-BLUE, RED = "#35a7d9", "#ef553b"
-CSS = """<style>
-.st-key-card_real,.st-key-card_share{background:#111;border:1px solid #2a2a2a;border-radius:12px;padding:22px}
-.st-key-card_real h3,.st-key-card_real p,.st-key-card_share h3,.st-key-card_share p{color:#eee}
-.note{text-align:right;color:#999;font-style:italic;font-size:14px;border-top:1px solid #262626;padding-top:12px}
-.leg{display:flex;flex-wrap:wrap;gap:22px;color:#eee}
-.leg i{display:inline-block;width:15px;height:15px;margin-right:8px;vertical-align:-2px}
-</style>"""
 
 
 def api_key():
@@ -65,77 +58,6 @@ def fred(series_id, _key):
     return df.dropna(subset=["value"])[["date", "value"]]
 
 
-def recessions(usrec):
-    bands, start = [], None
-    for date, value in zip(usrec["date"], usrec["value"]):
-        if value == 1 and start is None:
-            start = date
-        elif value != 1 and start is not None:
-            bands.append((start, date))
-            start = None
-    if start is not None:
-        bands.append((start, usrec["date"].iloc[-1]))
-    return pd.DataFrame(bands, columns=["from", "to"])
-
-
-def window(span, first, last):
-    if span == "YTD":
-        return pd.Timestamp(year=last.year, month=1, day=1)
-    if span == "All":
-        return first
-    return max(first, last - pd.DateOffset(years=int(span[:-1])))
-
-
-def quarter(d):
-    return f"Q{d.quarter} {d.year}"
-
-
-def header(title, key, first, last):
-    st.subheader(title)
-    c1, c2, c3 = st.columns([2, 1, 2], vertical_alignment="center")
-    c1.markdown(f"Latest Release: **{LATEST}**  \nNext Release: **{NEXT}**")
-    c2.selectbox("Country", ["USD"], key=key + "_country", label_visibility="collapsed")
-    span = c3.selectbox("Date range", ["All", "YTD", "2y", "3y", "5y", "10y"], key=key + "_range",
-                        format_func=lambda s: f"{quarter(window(s, first, last))} - {quarter(last)} ({s})",
-                        label_visibility="collapsed")
-    return window(span, first, last)
-
-
-def legend(unit, items):
-    keys = "".join(f'<span><i style="background:{c}"></i>{n}</span>' for n, c in items)
-    st.markdown(f'<div class="note">{unit}</div><div class="leg">{keys}</div>', unsafe_allow_html=True)
-
-
-def x_axis(start, end):
-    pad = pd.Timedelta(days=50)
-    return alt.X("date:T", title=None, axis=alt.Axis(grid=False),
-                 scale=alt.Scale(domain=[(start - pad).isoformat(), (end + pad).isoformat()]))
-
-
-def y_axis(**extra):
-    return alt.Y("value:Q", title="Percent", axis=alt.Axis(labelExpr="datum.label + '%'"), **extra)
-
-
-def shading(bands, start, end):
-    inside = bands[(bands["to"] > start) & (bands["from"] < end)].copy()
-    inside["from"] = inside["from"].clip(lower=start)
-    return (alt.Chart(inside).mark_rect(color="#8b8f98", opacity=0.18, clip=True)
-            .encode(x=alt.X("from:T", title=None), x2="to:T"))
-
-
-def show(chart):
-    chart = (chart.properties(height=420, background="#111111")
-             .configure_view(strokeWidth=0)
-             .configure_axis(labelColor="#aaaaaa", titleColor="#aaaaaa", gridColor="#262626",
-                             domain=False, ticks=False))
-    st.altair_chart(chart, theme=None, use_container_width=True)
-
-
-TIPS = [alt.Tooltip("date:T", format="%b %Y"), "series:N", alt.Tooltip("value:Q", format=".1f")]
-
-
-QOQ_NAME = "US Real GDP (SAAR, % change from preceding period)"
-YOY_NAME = "US Real GDP (SA, YoY)"
 GDP_RELEASE_ID = 53  # FRED release "Gross Domestic Product"
 
 
@@ -155,101 +77,71 @@ def gdp_release_dates(_key):
             text(min((d for d in days if d > today), default=None)))
 
 
+def growth_style():
+    """The card stylesheet of the GDP Growth Rate page, read from that page so the two always match."""
+    source = (ROOT / "pages" / "27_Real_GDP_Growth_Rate.py").read_text(encoding="utf-8")
+    style = re.search(r'CARD = r""".*?(<style>.*?</style>)', source, re.S).group(1)
+    return style.replace("__PAGE_BG__", PAGE_BG)
+
+
 CARD = r"""<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<style>
-  html, body { background:transparent; margin:0; padding:0; color:#e4e4ea;
-      font-family:Roboto,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif; }
-  .card { background:#111; border:1px solid #2a2a2a; padding:14px 16px 16px; border-radius:12px; box-sizing:border-box; }
-  .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;
-         padding-bottom:10px; border-bottom:1px solid #222228; }
-  .ttl { font-size:20px; font-weight:700; color:#fff; letter-spacing:.2px; }
-  .ico { display:inline-block; width:18px; height:18px; border-radius:50%; border:0; padding:0; margin-left:10px;
-         font:700 12px/18px Roboto,sans-serif; text-align:center; color:#232428; vertical-align:middle; cursor:help; }
-  .i1 { background:#e5a11c; } .i2 { background:#f8605f; }
-  .ref { background:#222227; color:#e6e6e8; font-size:13px; cursor:pointer; }
-  .ref:hover { background:#3d4ccc; color:#fff; }
-  .pills { display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:flex-end; }
-  .rel { text-align:right; font-size:11px; color:#9ca3af; line-height:1.5; white-space:nowrap; }
-  .rel b { color:#e5e7eb; font-weight:600; }
-  .pill { background:#222227; color:#e5e7eb; font:11.5px Roboto,sans-serif; height:30px; box-sizing:border-box; padding:0 10px;
-          border:1px solid #34343c; border-radius:4px; min-width:130px; display:flex; align-items:center;
-          justify-content:space-between; gap:12px; cursor:pointer; }
-  .pill:hover, .pill.open { background:#2f2f37; }
-  .rwrap { position:relative; }
-  .rp { display:none; position:absolute; right:0; top:calc(100% + 6px); width:290px; background:#101010;
-        border:1px solid #34343c; border-radius:6px; padding:14px; z-index:70; box-shadow:0 8px 24px rgba(0,0,0,.45); }
-  .rp.open { display:block; }
-  .rp label { display:block; font-size:11px; color:#9ca3af; margin:0 0 4px; text-transform:uppercase; }
-  .rp .row { display:flex; gap:10px; margin-bottom:12px; } .rp .row > div { flex:1; }
-  .rp select { color-scheme:dark; width:100%; background:#222227; color:#fff; border:1px solid #34343c;
-               border-radius:3px; padding:7px 6px; font-size:13px; }
-  .presets { display:flex; flex-wrap:wrap; gap:6px; }
-  .presets button { background:#222227; color:#e5e7eb; border:1px solid #34343c; border-radius:4px;
-                    padding:4px 11px; font-size:12px; cursor:pointer; }
-  .presets button:hover { background:#3d4ccc; border-color:#3d4ccc; color:#fff; }
-  .src { text-align:right; font-size:10.5px; font-style:italic; color:#8e9099; margin:6px 0 2px; }
-  .lgd { display:flex; flex-wrap:wrap; gap:20px; align-items:center; margin:8px 0 4px 4px; font-size:12px; color:#e6e6e8; }
-  .lgd span { display:inline-flex; align-items:center; gap:7px; }
-  .lgd .kb { width:11px; height:11px; display:inline-block; }
-  .lgd .kd { width:9px; height:9px; border-radius:50%; display:inline-block; }
-  .lgd .note { margin-left:auto; color:#c9c9d0; }
-  .box { position:relative; height:420px; width:100%; margin-top:4px; }
-</style></head><body><div class="card">
+__STYLE__</head>
+<body class="inf-body"><div class="inf-card">
   <div class="top">
-    <div><span class="ttl">US - Real GDP</span><button class="ico i1" id="i1">i</button><button class="ico i2" id="i2">?</button><button class="ico ref" id="ref" title="Refresh from FRED">&#8635;</button></div>
-    <div class="pills">
-      <div class="rel">Latest Release: <b id="relL"></b><br>Next Release: <b id="relN"></b></div>
-      <div class="pill" style="cursor:default">Country: <b>USD</b></div>
+    <div><span class="ttl" id="ttl"></span><span class="ico i1" tabindex="0">i<div class="tip"><div class="tipbox" id="tip1"></div></div></span><span class="ico i2" tabindex="0">?<div class="tip"><div class="tipbox" id="tip2"></div></div></span><button type="button" class="fetchbtn" id="ref" title="Refresh from FRED">&#8635;</button></div>
+    <div class="pills"><div class="rel">Latest Release: <b id="relL"></b><br>Next Release: <b id="relN"></b></div><div class="pill"><small>Country:</small> <select><option>USD</option></select></div>
       <div class="rwrap">
-        <button class="pill" id="rangeBtn"><span id="rangeTxt"></span><span>&#9660;</span></button>
+        <button class="pill" id="rangeBtn" type="button"><span id="rangeTxt"></span><span class="caret">&#9660;</span></button>
         <div class="rp" id="rp">
-          <div class="row"><div><label>From</label><select id="selFrom"></select></div>
-                           <div><label>To</label><select id="selTo"></select></div></div>
+          <div class="row"><div><label for="selFrom">From</label><select id="selFrom"></select></div>
+                           <div><label for="selTo">To</label><select id="selTo"></select></div></div>
           <label>Quick ranges</label>
           <div class="presets" id="presets">
-            <button data-n="ytd">YTD</button><button data-n="8">2Y</button><button data-n="12">3Y</button>
-            <button data-n="20">5Y</button><button data-n="40">10Y</button><button data-n="0">All</button></div>
+            <button type="button" data-n="4">1Y</button><button type="button" data-n="8">2Y</button>
+            <button type="button" data-n="12">3Y</button><button type="button" data-n="20">5Y</button>
+            <button type="button" data-n="40">10Y</button><button type="button" data-n="0">All</button></div>
         </div>
-      </div>
-    </div>
+      </div></div>
   </div>
-  <div class="src">% change. Bars: quarter on quarter, annualized (SAAR), left axis. Line: year on year, right axis. Source: FRED</div>
-  <div class="box"><canvas id="c"></canvas></div>
-  <div class="lgd" style="justify-content:center">
-    <span><i class="kb" style="background:#35a7d9"></i>__QOQ_NAME__</span>
-    <span><i class="kd" style="background:#ef553b"></i>__YOY_NAME__</span>
-  </div>
+  <div class="src" id="src"></div>
+  <div class="lgd" id="lgd"></div>
+  <div class="chart-container"><canvas id="c"></canvas></div>
 </div>
 <script>
 const D = __PAYLOAD__;
 const $ = id => document.getElementById(id);
-const N = D.labels.length;
-let s = 0, e = N - 1, view = { labels:[], qoq:[], yoy:[], rec:[] };
+const N = D.labels.length, GROWTH = D.kind === 'growth';
+let s = Math.max(0, N - 12), e = N - 1, view = { labels:[], series:[], rec:[] };
 const fmt = v => v === null ? '' : Number(v).toFixed(1) + '%';
+$('ttl').textContent = D.title; $('src').textContent = D.unit;
 $('relL').textContent = D.latest; $('relN').textContent = D.next;
-$('i1').title = 'Real GDP of the United States from FRED. Bars: annualized change from the previous quarter. Dots: change from a year earlier.';
-$('i2').title = 'Latest ' + D.labels[N - 1] + ': quarterly annualized ' + fmt(D.qoq[N - 1]) + ', year on year ' + fmt(D.yoy[N - 1]);
+$('lgd').innerHTML = D.series.map((c, i) => '<span><i class="' + (GROWTH && i ? 'kd' : 'kb') + '" style="background:' + c.color + '"></i>' + c.name + '</span>').join('') +
+  '<span class="note">' + D.note + '</span>';
+$('tip1').innerHTML = '<h4>' + D.title + '</h4><p>' + D.about + '</p>';
+$('tip2').innerHTML = '<h4>Latest: ' + D.labels[N - 1] + '</h4><p>' + D.series.map(c => c.name + ': ' + fmt(c.data[N - 1])).join('<br>') + '</p>';
 
 const recession = { id:'recession', beforeDatasetsDraw(ch) {
+  if (!GROWTH || view.labels.length <= 30) return;
   const x = ch.scales.x, a = ch.chartArea, w = a.width / view.labels.length, ctx = ch.ctx;
   ctx.save(); ctx.fillStyle = 'rgba(139,143,152,.18)';
   view.rec.forEach((r, i) => { if (r) ctx.fillRect(x.getPixelForValue(i) - w / 2, a.top, w, a.height); });
   ctx.restore(); } };
 
-// bar value inside the end of each bar, year-on-year value above its dot; the two never overlap
+// same value labels as the GDP Growth Rate chart: actual inside the bar, second value above its dot
 const values = { id:'values', afterDatasetsDraw(ch) {
-  if (view.labels.length > 30) return;
+  if (!GROWTH || view.labels.length > 30) return;
   const ctx = ch.ctx, ys = ch.scales.y, zero = ys.getPixelForValue(0);
   ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ch.getDatasetMeta(0).data.forEach((bar, i) => {
-    const v = view.qoq[i], f = view.yoy[i];
-    const size = Math.max(9, Math.min(12, bar.width * 0.3));
+    const v = view.series[0][i], f = view.series[1][i];
+    const size = Math.max(10, Math.min(12, bar.width * 0.3));
     const dir = v !== null && v < 0 ? -1 : 1;
     const top = Math.min(zero, bar.y), bottom = Math.max(zero, bar.y);
     let dotY = null, fy = null;
     if (f !== null) {
-      dotY = ch.scales.y1.getPixelForValue(f); fy = dotY - 13;
+      dotY = ys.getPixelForValue(f); fy = dotY - 13;
       ctx.font = '500 ' + size + 'px Roboto, sans-serif'; ctx.fillStyle = '#e6e6e8';
       ctx.fillText(fmt(f), bar.x, fy);
     }
@@ -263,45 +155,44 @@ const values = { id:'values', afterDatasetsDraw(ch) {
   });
   ctx.restore(); } };
 
-const bars = { type:'bar', label:'__QOQ_NAME__', data:[], backgroundColor:'#35a7d9', borderWidth:0, order:2, yAxisID:'y',
-               barPercentage:0.84, categoryPercentage:1.0, maxBarThickness:90 };
-const line = { type:'line', label:'__YOY_NAME__', data:[], borderColor:'#ef553b', backgroundColor:'#ef553b',
-               borderWidth:2.5, pointRadius:0, pointHoverRadius:5, pointBorderWidth:0, order:1, yAxisID:'y1' };
-// both axes are symmetric and the right one is 2.5 times tighter, so they share one zero line
-const step = m => { const p = Math.pow(10, Math.floor(Math.log10(m))); return [1, 2, 5, 10].map(k => k * p).find(v => v >= m); };
-const axis = (position, grid) => ({ position, min:-1, max:1, border:{ display:false },
-  grid:{ display:grid, color:'#2a2a30', drawTicks:false },
-  title:{ display:true, text:'Percent', color:'#9ca3af', font:{ size:11.5 } },
-  ticks:{ color:'#9ca3af', font:{ size:11.5 }, padding:8, callback:v => v },
-  afterBuildTicks:a => { const d = step(a.max / 4), n = Math.floor(a.max / d);
-    a.ticks = Array.from({ length:2 * n + 1 }, (_, i) => ({ value:(i - n) * d })); } });
+const bar = c => ({ type:'bar', label:c.name, data:[], backgroundColor:c.color, borderWidth:0, order:2,
+                    barPercentage:0.84, categoryPercentage:1.0, maxBarThickness:90 });
+const datasets = GROWTH
+  ? [bar(D.series[0]), { type:'line', label:D.series[1].name, data:[], borderColor:D.series[1].color,
+      backgroundColor:D.series[1].color, borderWidth:2.5, pointBorderWidth:0, order:1,
+      pointRadius:() => view.labels.length > 30 ? 0 : 5, pointHoverRadius:6 }]
+  : D.series.map(bar);
+const axis = extra => Object.assign({ beginAtZero:true, grace:'6%', stacked:!GROWTH, grid:{ display:false }, border:{ display:false },
+  title:{ display:true, text:D.axis, color:'#9ca3af', font:{ size:10.5 } },
+  ticks:{ color:'#9ca3af', font:{ size:11.5 }, padding:8, includeBounds:false, callback:v => Number(v).toLocaleString(undefined, {maximumFractionDigits:1}) + '%' } }, extra);
+const scales = { x:{ stacked:!GROWTH, grid:{ display:false }, border:{ color:'#a9a7ae' },
+                     ticks:{ color:'#9ca3af', font:{ size:11.5 }, maxRotation:0, maxTicksLimit:16 } },
+                 y:axis({}) };
+if (GROWTH) scales.y1 = axis({ position:'right', display:false, title:{ display:false } });
 const chart = new Chart($('c'), {
-  data:{ labels:[], datasets:[bars, line] },
-  options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:8 } },
-    interaction:{ mode:'index', intersect:false },
-    scales:{
-      x:{ grid:{ display:false }, border:{ display:false },
-          ticks:{ color:'#9ca3af', font:{ size:11.5 }, maxRotation:0 } },
-      y:axis('left', true), y1:axis('right', false) },
+  data:{ labels:[], datasets },
+  options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
+    interaction:{ mode:'index', intersect:false }, scales,
     plugins:{ legend:{ display:false },
       tooltip:{ backgroundColor:'#101010', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12,
-        callbacks:{ label:c => c.dataset.label + ': ' + Number(c.raw).toFixed(2) + '%' } } } },
+        callbacks:{ label:c => c.dataset.label + ': ' + Math.abs(c.raw).toFixed(GROWTH ? 2 : 1) * (GROWTH && c.raw < 0 ? -1 : 1) + '%' } } } },
   plugins:[recession, values]
 });
 
 function apply() {
   const cut = a => a.slice(s, e + 1);
-  view = { labels:cut(D.labels), qoq:cut(D.qoq), yoy:cut(D.yoy), rec:cut(D.rec) };
-  const many = view.labels.length > 30;        // long ranges: one label per year, no point markers
+  view = { labels:cut(D.labels), series:D.series.map(c => cut(c.data)), rec:cut(D.rec || []) };
   chart.data.labels = view.labels;
-  bars.data = view.qoq; line.data = view.yoy; line.pointRadius = many ? 0 : 4;
-  const top = Math.max(1, ...view.qoq.map(v => Math.abs(v || 0)), ...view.yoy.map(v => 2.5 * Math.abs(v || 0))) * 1.1;
-  const o = chart.options.scales;
-  o.y.min = -top; o.y.max = top; o.y1.min = -top / 2.5; o.y1.max = top / 2.5;
-  const every = Math.max(1, Math.ceil(view.labels.length / 96));   // years between labels on long ranges
-  o.x.ticks.autoSkip = !many;
-  o.x.ticks.callback = (v, i) => { const l = view.labels[i];
-    return !many ? l : (l.startsWith('Q1') && +l.slice(-4) % every === 0 ? l.slice(-4) : ''); };
+  D.series.forEach((c, i) => { chart.data.datasets[i].data = c.name === 'Imports' ? view.series[i].map(v => -v) : view.series[i]; });
+  if (GROWTH) {
+    // short ranges: dots on the one axis, as on the Growth Rate page; long ranges: a line on its own right axis
+    const many = view.labels.length > 30, line = chart.data.datasets[1], o = chart.options.scales;
+    line.showLine = many; line.yAxisID = many ? 'y1' : 'y';
+    o.y1.display = many;
+    const top = Math.max(1, ...view.series[0].map(v => Math.abs(v || 0)), ...view.series[1].map(v => 2.5 * Math.abs(v || 0))) * 1.1;
+    o.y.min = many ? -top : undefined; o.y.max = many ? top : undefined;
+    o.y1.min = -top / 2.5; o.y1.max = top / 2.5;
+  }
   chart.update('none');
   $('selFrom').value = s; $('selTo').value = e;
   $('rangeTxt').textContent = D.labels[s] + ' - ' + D.labels[e];
@@ -311,64 +202,83 @@ $('selFrom').onchange = ev => { s = +ev.target.value; if (s > e) e = s; apply();
 $('selTo').onchange = ev => { e = +ev.target.value; if (e < s) s = e; apply(); };
 $('presets').onclick = ev => {
   const b = ev.target.closest('button'); if (!b) return;
-  e = N - 1;
-  if (b.dataset.n === 'ytd') s = D.labels.findIndex(l => l.slice(-4) === D.labels[N - 1].slice(-4));
-  else { const k = +b.dataset.n; s = k ? Math.max(0, N - k) : 0; }
-  apply();
+  const k = +b.dataset.n; e = N - 1; s = k ? Math.max(0, N - k) : 0; apply();
 };
 $('rangeBtn').onclick = ev => { ev.stopPropagation(); $('rp').classList.toggle('open'); $('rangeBtn').classList.toggle('open'); };
 document.addEventListener('click', ev => { if (!ev.target.closest('.rwrap')) { $('rp').classList.remove('open'); $('rangeBtn').classList.remove('open'); } });
 $('ref').onclick = () => { const b = window.parent.document.querySelector('.st-key-usa_gdp_refresh button'); if (b) b.click(); };
 apply();
-const fit = () => { const f = window.frameElement; if (f) f.style.height = Math.max(560, document.querySelector('.card').offsetHeight + 4) + 'px'; };
-new ResizeObserver(fit).observe(document.querySelector('.card'));
+const fit = () => { const f = window.frameElement; if (f) f.style.height = Math.max(560, document.querySelector('.inf-card').offsetHeight + 4) + 'px'; };
+new ResizeObserver(fit).observe(document.querySelector('.inf-card'));
 </script></body></html>"""
 
 
-def real_gdp_chart(key, usrec):
-    qoq = fred(QOQ, key).set_index("date")["value"]
-    yoy = fred(YOY, key).set_index("date")["value"]
-    data = pd.concat({"qoq": qoq, "yoy": yoy}, axis=1).sort_index().loc["1980-01-01":]
+def draw(payload, style):
+    html = CARD.replace("__STYLE__", style).replace("__PAYLOAD__", json.dumps(payload))
+    st.components.v1.html(html, height=580, scrolling=False)
+
+
+def quarters(index):
+    return [f"Q{d.quarter} {d.year}" for d in index]
+
+
+def numbers(column):
+    return [None if pd.isna(v) else round(float(v), 2) for v in column]
+
+
+def growth_chart(key, style, release):
+    data = pd.concat({"qoq": fred(QOQ, key).set_index("date")["value"],
+                      "yoy": fred(YOY, key).set_index("date")["value"]}, axis=1).sort_index().loc["1980-01-01":]
+    usrec = fred("USREC", key)
     hit = set(usrec.loc[usrec["value"] == 1, "date"].dt.to_period("Q"))
-    clean = lambda column: [None if pd.isna(v) else round(float(v), 2) for v in data[column]]
-    latest, following = gdp_release_dates(key)
-    payload = {"labels": [f"Q{d.quarter} {d.year}" for d in data.index], "qoq": clean("qoq"), "yoy": clean("yoy"),
-               "rec": [d.to_period("Q") in hit for d in data.index], "latest": latest, "next": following}
-    html = CARD.replace("__QOQ_NAME__", QOQ_NAME).replace("__YOY_NAME__", YOY_NAME)
-    st.components.v1.html(html.replace("__PAYLOAD__", json.dumps(payload)), height=580, scrolling=False)
+    draw({"kind": "growth", "title": "Gross Domestic Product (GDP) Growth Rate", **release,
+          "unit": "% change, quarter on quarter, annualized (SAAR), and year on year",
+          "note": "Blue bar = quarter on quarter, orange = year on year", "axis": "Year on year | Quarter on quarter",
+          "about": "US real GDP from FRED. Bars: annualized change from the previous quarter. "
+                   "Orange: change from the same quarter a year earlier.",
+          "labels": quarters(data.index), "rec": [d.to_period("Q") in hit for d in data.index],
+          "series": [{"name": "Quarter on quarter (SAAR)", "color": "#1a73e8", "data": numbers(data["qoq"])},
+                     {"name": "Year on year", "color": "#f5a623", "data": numbers(data["yoy"])}]}, style)
 
 
-def components_chart(key, bands):
-    data = pd.concat([fred(sid, key).assign(series=name) for sid, (name, _) in SHARES.items()])
-    first, last = data["date"].min(), data["date"].max()
-    start = header("US - GDP by Component", "share", first, last)
-    data = data[data["date"] >= start]
-    items = list(SHARES.values())
-    legend("% of GDP (FRED)", items + [("Recession", "#555")])
-    colour = alt.Color("series:N", legend=None,
-                       scale=alt.Scale(domain=[n for n, _ in items], range=[c for _, c in items]))
-    lines = alt.Chart(data).mark_line(strokeWidth=2.5, clip=True).encode(
-        x=x_axis(start, last), y=y_axis(), color=colour, tooltip=TIPS)
-    show(alt.layer(shading(bands, start, last), lines))
+def component_chart(key, style, release):
+    data = pd.concat({name: fred(sid, key).set_index("date")["value"] for sid, (name, _) in SHARES.items()},
+                     axis=1).sort_index().dropna()
+    draw({"kind": "share", "title": "Gross Domestic Product (GDP) by Component", **release,
+          "unit": "% of GDP", "note": "Imports are subtracted, so they sit below zero", "axis": "% of GDP",
+          "about": "Each component of US GDP as a share of GDP, from FRED. The change in inventories is not shown.",
+          "labels": quarters(data.index),
+          "series": [{"name": name, "color": colour, "data": numbers(data[name])} for name, colour in SHARES.values()]},
+         style)
+
+
+# page width and spacing of the GDP Growth Rate page (the app adds the logo heading itself)
+PAGE_CSS = f"""<style>
+html body [data-testid='stMainBlockContainer'] {{ max-width:1500px !important; width:calc(100% - 3rem) !important;
+    margin:3rem auto 1rem auto !important; padding:0 !important; }}
+html body [data-testid='stHeader'] {{ display:none !important; }}
+html body [data-testid='stMainBlockContainer'] [data-testid='stVerticalBlock'] {{ gap:0 !important; }}
+html body [data-testid='stApp'], html body [data-testid='stMain'] {{ background:{PAGE_BG} !important; }}
+html body iframe {{ background:{PAGE_BG} !important; border:0 !important; color-scheme:dark; margin-bottom:16px; }}
+.st-key-usa_gdp_refresh {{ display:none !important; }}
+</style>"""
 
 
 def main():
-    st.markdown(CSS, unsafe_allow_html=True)
-    st.title("USA Economy")
+    st.markdown(PAGE_CSS, unsafe_allow_html=True)
     key = api_key()
     if not key:
         st.error("FRED_API_KEY was not found. Add FRED_API_KEY=your_key to the .env file in the app folder.")
         return
-    st.markdown("<style>.st-key-usa_gdp_refresh{display:none}</style>", unsafe_allow_html=True)
     if st.button("Refresh from FRED", key="usa_gdp_refresh"):
         fred.clear()
         gdp_release_dates.clear()
     try:
-        usrec = fred("USREC", key)
-        bands = recessions(usrec)
-        real_gdp_chart(key, usrec)
-        with st.container(key="card_share"):
-            components_chart(key, bands)
+        latest, following = gdp_release_dates(key)
+        release = {"latest": latest, "next": following}
+        style = growth_style()
+        growth_chart(key, style, release)
+        component_chart(key, style, release)
     except RuntimeError as problem:
         st.error(str(problem))
 
