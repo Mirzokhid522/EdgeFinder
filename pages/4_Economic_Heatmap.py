@@ -1922,7 +1922,7 @@ def tickers():
 
 PRICE_CACHE = HERE / "price_cache.csv"          # daily closes kept on disk, survives refreshes and restarts
 PRICE_STATE = HERE / "price_cache_state.json"   # when Yahoo was last asked, and whether it answered
-PRICE_REFRESH_SECONDS = 86400    # once a day: the midnight run
+PRICE_REFRESH_SECONDS = 86400    # the PC job updates them at 10:00, 15:00, 17:00
 PRICE_COOLDOWN_SECONDS = 900                    # after a refused download, leave Yahoo alone this long
 
 

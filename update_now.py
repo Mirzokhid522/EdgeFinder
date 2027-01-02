@@ -1,4 +1,4 @@
-﻿"""Updates prices, then 2-year yields, then retail sentiment, then scores, and pushes the new data.
+"""Updates prices, then 2-year yields, then retail sentiment, then scores, and pushes the new data.
 Run from the EdgeFinder-pc folder:  python update_now.py"""
 import json, os, subprocess, sys, time
 from datetime import datetime
@@ -46,15 +46,18 @@ def git(*args):
 
 if not (ROOT / "pc_prices.py").exists():
     sys.exit("Run this from the EdgeFinder-pc folder.")
+import pc_lock
+pc_lock.take()
 if git("pull", "--rebase", "--autostash"):
     sys.exit("git pull failed, nothing was updated.")
+pc_lock.release()
 
-step("1. Prices (technicals)", ["pc_prices.py"], 10)
 yield_page = "pages/9_Yield_Spread_Analysis.py"
-step("2. Two-year yields (Edge)", [yield_page, "--update", "--browser", "edge"], 12)
+step("1. Two-year yields (Edge)", [yield_page, "--update", "--browser", "edge"], 12)
 if stale_yields():
-    step("2. Two-year yields, retry in Chrome", [yield_page, *stale_yields(), "--update", "--browser", "chrome"], 12)
-step("3. Retail sentiment", ["-c", "import release_check as r; r.sentiment()"], 10)
+    step("1. Two-year yields, retry in Chrome", [yield_page, *stale_yields(), "--update", "--browser", "chrome"], 12)
+step("2. Retail sentiment", ["-c", "import release_check as r; r.sentiment()"], 10)
+step("3. Prices (technicals)", ["pc_prices.py"], 10)
 step("4. Currency scores", ["score_snapshot.py"], 10)
 
 print("\n=== RESULT ===")
@@ -76,6 +79,7 @@ files = []
 for f in wanted:
     if (ROOT / f).is_file() and (not f.endswith(".json") or read(f)):
         files.append(f)
+pc_lock.take()
 git("add", "--", *files)
 if git("diff", "--cached", "--quiet", "--", *files):
     if git("commit", "-m", "Update prices, 2Y yields and retail sentiment", "-m",

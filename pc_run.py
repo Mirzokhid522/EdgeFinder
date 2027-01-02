@@ -6,7 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 JOBS = {"releases": [["release_check.py"]],
-        "midnight": [["update_now.py"], ["release_check.py", "--now"]]}   # sentiment, prices, yields; then coming dates
+        "market": [["update_now.py"]],                  # yields, sentiment, prices: 10:00, 15:00, 17:00
+        "midnight": [["release_check.py", "--now"]]}    # coming release dates
 
 job = sys.argv[1]
 python = Path(sys.executable).with_name("python.exe")
@@ -16,7 +17,7 @@ if log.exists() and log.stat().st_size > 2_000_000:
     log.unlink()
 with log.open("a", encoding="utf-8") as out:
     for args in JOBS[job]:
-        if job == "midnight":
+        if job != "releases":
             out.write(f"--- {datetime.now():%d %b %H:%M} {args[0]}\n")
             out.flush()
         subprocess.run([python, "-u", *args], cwd=ROOT, stdout=out, stderr=subprocess.STDOUT,

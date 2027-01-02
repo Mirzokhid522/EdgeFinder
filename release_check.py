@@ -106,11 +106,14 @@ def publish():
     def git(*args):
         return subprocess.run(["git", *args], cwd=ROOT).returncode
 
+    import pc_lock
+    pc_lock.take()                  # one job at a time talks to git
     git("add", "-u", "--", "*.json", "*.csv")
     if git("diff", "--cached", "--quiet"):
         git("commit", "-m", "Update data")
     if git("pull", "--rebase", "--autostash", "-X", "theirs") or git("push"):
         print("Push failed: it is tried again after the next fetch.")
+    pc_lock.release()
 
 
 # dashboard page -> (release title must match, must not match)
