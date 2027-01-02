@@ -1,51 +1,5 @@
 {
- "USD": [
-  {
-   "title": "EIA Natural Gas Stocks Change",
-   "time": "2026-12-31T15:30:00",
-   "period": "2026-12-25",
-   "forecast": -92.0,
-   "previous": -101.0,
-   "forecast_text": "-92Bcf",
-   "previous_text": "-101Bcf"
-  },
-  {
-   "title": "4-Week Bill Auction",
-   "time": "2026-12-31T16:30:00",
-   "period": "",
-   "forecast": null,
-   "previous": 4.165,
-   "forecast_text": "",
-   "previous_text": "4.165%"
-  },
-  {
-   "title": "8-Week Bill Auction",
-   "time": "2026-12-31T16:30:00",
-   "period": "",
-   "forecast": null,
-   "previous": 4.295,
-   "forecast_text": "",
-   "previous_text": "4.295%"
-  },
-  {
-   "title": "15-Year Mortgage Rate",
-   "time": "2026-12-31T17:00:00",
-   "period": "2026-12-31",
-   "forecast": null,
-   "previous": 6.59,
-   "forecast_text": "",
-   "previous_text": "6.59%"
-  },
-  {
-   "title": "30-Year Mortgage Rate",
-   "time": "2026-12-31T17:00:00",
-   "period": "2026-12-31",
-   "forecast": null,
-   "previous": 7.21,
-   "forecast_text": "",
-   "previous_text": "7.21%"
-  }
- ],
+ "USD": [],
  "EUR": [
   {
    "title": "S&P Global Manufacturing PMI Final",
@@ -853,15 +807,6 @@
    "previous_text": "2.779%"
   },
   {
-   "title": "3-Month Bill Auction",
-   "time": "2027-01-05T03:35:00",
-   "period": "",
-   "forecast": null,
-   "previous": 1.4357,
-   "forecast_text": "",
-   "previous_text": "1.4357%"
-  },
-  {
    "title": "S&P Global Composite PMI Final",
    "time": "2027-01-06T00:30:00",
    "period": "2026-12-01",
@@ -878,15 +823,6 @@
    "previous": 50.9,
    "forecast_text": "52.7",
    "previous_text": "50.9"
-  },
-  {
-   "title": "BoJ JGB Purchase",
-   "time": "2027-01-06T03:35:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
   },
   {
    "title": "Consumer Confidence",
@@ -959,15 +895,6 @@
    "previous": 4.0,
    "forecast_text": "3.8%",
    "previous_text": "4%"
-  },
-  {
-   "title": "3-Month Bill Auction",
-   "time": "2027-01-08T03:35:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
   },
   {
    "title": "Coincident Index Prel",
@@ -1069,24 +996,6 @@
    "previous_text": "46.2%"
   },
   {
-   "title": "BoJ JGB Purchase",
-   "time": "2027-01-14T03:35:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
-  },
-  {
-   "title": "3-Month Bill Auction",
-   "time": "2027-01-15T03:35:00",
-   "period": "",
-   "forecast": null,
-   "previous": null,
-   "forecast_text": "",
-   "previous_text": ""
-  },
-  {
    "title": "Machinery Orders MoM",
    "time": "2027-01-17T23:50:00",
    "period": "2026-11-01",
@@ -1141,15 +1050,6 @@
    "previous_text": "1.1%"
   },
   {
-   "title": "20-Year JGB Auction",
-   "time": "2027-01-19T03:35:00",
-   "period": "",
-   "forecast": null,
-   "previous": 3.506,
-   "forecast_text": "",
-   "previous_text": "3.506%"
-  },
-  {
    "title": "52-Week Bill Auction",
    "time": "2027-01-19T03:35:00",
    "period": "",
@@ -1157,6 +1057,15 @@
    "previous": 1.6999,
    "forecast_text": "",
    "previous_text": "1.6999%"
+  },
+  {
+   "title": "20-Year JGB Auction",
+   "time": "2027-01-19T03:35:00",
+   "period": "",
+   "forecast": null,
+   "previous": 3.506,
+   "forecast_text": "",
+   "previous_text": "3.506%"
   },
   {
    "title": "BoJ JGB Purchase",
@@ -2270,6 +2179,51 @@
    "previous": 6.1,
    "forecast_text": "",
    "previous_text": "6.1%"
+  },
+  {
+   "title": "Wholesale Sales MoM Prel",
+   "time": "2027-01-27T00:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "BoC Interest Rate Decision",
+   "time": "2027-01-27T14:45:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "BoC Monetary Policy Report",
+   "time": "2027-01-27T14:45:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "BoC Rate Statement",
+   "time": "2027-01-27T14:45:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "BoC Press Conference",
+   "time": "2027-01-27T15:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
   }
  ],
  "CHF": [
@@ -2371,6 +2325,15 @@
    "previous": 1.8,
    "forecast_text": "",
    "previous_text": "1.8%"
+  },
+  {
+   "title": "Balance of Trade",
+   "time": "2027-01-28T07:00:00",
+   "period": "2026-12-01",
+   "forecast": 4.0,
+   "previous": 3.1,
+   "forecast_text": "CHF 4B",
+   "previous_text": "CHF3.1B"
   }
  ]
 }

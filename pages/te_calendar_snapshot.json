@@ -1,5 +1,5 @@
 {
- "read": "2027-01-01T11:48:15",
+ "read": "2027-01-02T11:44:47",
  "events": {
   "USD": {
    "Fed Bowman Speech|None": {
@@ -1114,30 +1114,30 @@
    },
    "4-Week Bill Auction|None": {
     "title": "4-Week Bill Auction",
-    "time": "2026-12-31T16:30:00",
+    "time": "2026-12-31T15:00:00",
     "country": "US",
-    "actual": null,
+    "actual": 4.18,
     "month": null,
     "forecast": null,
     "refdate": null,
     "previous": 4.165,
     "texts": [
-     "",
+     "4.180%",
      "",
      "4.165%"
     ]
    },
    "8-Week Bill Auction|None": {
     "title": "8-Week Bill Auction",
-    "time": "2026-12-31T16:30:00",
+    "time": "2026-12-31T15:00:00",
     "country": "US",
-    "actual": null,
+    "actual": 4.29,
     "month": null,
     "forecast": null,
     "refdate": null,
     "previous": 4.295,
     "texts": [
-     "",
+     "4.290%",
      "",
      "4.295%"
     ]
@@ -2976,13 +2976,13 @@
     "title": "EIA Natural Gas Stocks Change",
     "time": "2026-12-31T15:30:00",
     "country": "US",
-    "actual": null,
+    "actual": -79.0,
     "month": 12,
     "forecast": -92.0,
     "refdate": "2026-12-25",
     "previous": -101.0,
     "texts": [
-     "",
+     "-79Bcf",
      "-92Bcf",
      "-101Bcf"
     ]
@@ -2991,13 +2991,13 @@
     "title": "15-Year Mortgage Rate",
     "time": "2026-12-31T17:00:00",
     "country": "US",
-    "actual": null,
+    "actual": 6.63,
     "month": 12,
     "forecast": null,
     "refdate": "2026-12-31",
     "previous": 6.59,
     "texts": [
-     "",
+     "6.63%",
      "",
      "6.59%"
     ]
@@ -3006,13 +3006,13 @@
     "title": "30-Year Mortgage Rate",
     "time": "2026-12-31T17:00:00",
     "country": "US",
-    "actual": null,
+    "actual": 7.25,
     "month": 12,
     "forecast": null,
     "refdate": "2026-12-31",
     "previous": 7.21,
     "texts": [
-     "",
+     "7.25%",
      "",
      "7.21%"
     ]
@@ -3021,13 +3021,13 @@
     "title": "Fed Balance Sheet",
     "time": "2026-12-31T21:30:00",
     "country": "US",
-    "actual": null,
+    "actual": 6.751,
     "month": 12,
     "forecast": null,
     "refdate": "2026-12-30",
     "previous": 6.758,
     "texts": [
-     "",
+     "$6.751T",
      "",
      "$6.758T"
     ]
@@ -3036,13 +3036,13 @@
     "title": "Reserve Balances with Fed Banks",
     "time": "2026-12-31T21:30:00",
     "country": "US",
-    "actual": null,
+    "actual": 2.954,
     "month": 12,
     "forecast": null,
     "refdate": "2026-12-30",
     "previous": 3.006,
     "texts": [
-     "",
+     "$2.954T",
      "",
      "$3.006T"
     ]
@@ -9191,6 +9191,81 @@
      "",
      ""
     ]
+   },
+   "BoC Interest Rate Decision|None": {
+    "title": "BoC Interest Rate Decision",
+    "time": "2027-01-27T14:45:00",
+    "country": "CA",
+    "actual": null,
+    "month": null,
+    "forecast": null,
+    "refdate": null,
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "BoC Monetary Policy Report|None": {
+    "title": "BoC Monetary Policy Report",
+    "time": "2027-01-27T14:45:00",
+    "country": "CA",
+    "actual": null,
+    "month": null,
+    "forecast": null,
+    "refdate": null,
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "BoC Rate Statement|None": {
+    "title": "BoC Rate Statement",
+    "time": "2027-01-27T14:45:00",
+    "country": "CA",
+    "actual": null,
+    "month": null,
+    "forecast": null,
+    "refdate": null,
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "BoC Press Conference|None": {
+    "title": "BoC Press Conference",
+    "time": "2027-01-27T15:30:00",
+    "country": "CA",
+    "actual": null,
+    "month": null,
+    "forecast": null,
+    "refdate": null,
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
+   },
+   "Wholesale Sales MoM Prel|2026-12-01": {
+    "title": "Wholesale Sales MoM Prel",
+    "time": "2027-01-27T00:00:00",
+    "country": "CA",
+    "actual": null,
+    "month": 12,
+    "forecast": null,
+    "refdate": "2026-12-01",
+    "previous": null,
+    "texts": [
+     "",
+     "",
+     ""
+    ]
    }
   },
   "NZD": {
@@ -10034,6 +10109,21 @@
      "1.2%",
      "-0.4%",
      "-0.3%"
+    ]
+   },
+   "Balance of Trade|2026-12-01": {
+    "title": "Balance of Trade",
+    "time": "2027-01-28T07:00:00",
+    "country": "CH",
+    "actual": null,
+    "month": 12,
+    "forecast": 4.0,
+    "refdate": "2026-12-01",
+    "previous": 3.1,
+    "texts": [
+     "",
+     "CHF 4B",
+     "CHF3.1B"
     ]
    }
   }

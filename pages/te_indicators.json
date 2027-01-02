@@ -145,7 +145,7 @@
     "actual_text": "5.7%",
     "forecast_text": "5.9%",
     "previous_text": "6.3%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Export Prices MoM",
@@ -265,7 +265,7 @@
     "actual_text": "3.8%",
     "forecast_text": "3.7%",
     "previous_text": "3.9%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Core PCE Price Index YoY",
@@ -363,7 +363,7 @@
     "actual_text": "0%",
     "forecast_text": "0%",
     "previous_text": "0.3%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Retail Sales Control Group MoM",
@@ -603,7 +603,7 @@
     "actual_text": "92.2",
     "forecast_text": "101.6",
     "previous_text": "102.4",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Richmond Fed Manufacturing Index",
@@ -639,7 +639,7 @@
     "actual_text": "4.3%",
     "forecast_text": "4.3%",
     "previous_text": "2.2%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Personal Income MoM",
@@ -735,7 +735,7 @@
     "actual_text": "55.4",
     "forecast_text": "55",
     "previous_text": "55.5",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Goods Trade Balance Adv",
@@ -1185,14 +1185,14 @@
    },
    {
     "title": "EIA Natural Gas Stocks Change",
-    "time": "2026-12-23T20:00:00",
-    "period": "2026-12-18",
-    "actual": -101.0,
-    "forecast": -102.0,
-    "previous": -55.0,
-    "actual_text": "-101Bcf",
-    "forecast_text": "-102Bcf",
-    "previous_text": "-55Bcf",
+    "time": "2026-12-31T15:30:00",
+    "period": "2026-12-25",
+    "actual": -79.0,
+    "forecast": -92.0,
+    "previous": -101.0,
+    "actual_text": "-79Bcf",
+    "forecast_text": "-92Bcf",
+    "previous_text": "-101Bcf",
     "scored": false
    },
    {
@@ -1209,50 +1209,50 @@
    },
    {
     "title": "15-Year Mortgage Rate",
-    "time": "2026-12-24T20:00:00",
-    "period": "2026-12-24",
-    "actual": 6.59,
+    "time": "2026-12-31T17:00:00",
+    "period": "2026-12-31",
+    "actual": 6.63,
     "forecast": null,
-    "previous": 6.55,
-    "actual_text": "6.59%",
+    "previous": 6.59,
+    "actual_text": "6.63%",
     "forecast_text": "",
-    "previous_text": "6.55%",
+    "previous_text": "6.59%",
     "scored": false
    },
    {
     "title": "30-Year Mortgage Rate",
-    "time": "2026-12-24T20:00:00",
-    "period": "2026-12-24",
-    "actual": 7.21,
+    "time": "2026-12-31T17:00:00",
+    "period": "2026-12-31",
+    "actual": 7.25,
     "forecast": null,
-    "previous": 7.15,
-    "actual_text": "7.21%",
+    "previous": 7.21,
+    "actual_text": "7.25%",
     "forecast_text": "",
-    "previous_text": "7.15%",
+    "previous_text": "7.21%",
     "scored": false
    },
    {
     "title": "Fed Balance Sheet",
-    "time": "2026-12-28T21:30:00",
-    "period": "2026-12-23",
-    "actual": 0.048,
+    "time": "2026-12-31T21:30:00",
+    "period": "2026-12-30",
+    "actual": 6.751,
     "forecast": null,
-    "previous": 6.75,
-    "actual_text": "$0.048T",
+    "previous": 6.758,
+    "actual_text": "$6.751T",
     "forecast_text": "",
-    "previous_text": "$6.750T",
+    "previous_text": "$6.758T",
     "scored": false
    },
    {
     "title": "Reserve Balances with Fed Banks",
-    "time": "2026-12-28T21:30:00",
-    "period": "2026-12-23",
-    "actual": 3.006,
+    "time": "2026-12-31T21:30:00",
+    "period": "2026-12-30",
+    "actual": 2.954,
     "forecast": null,
-    "previous": 2.919,
-    "actual_text": "$3.006T",
+    "previous": 3.006,
+    "actual_text": "$2.954T",
     "forecast_text": "",
-    "previous_text": "$2.919T",
+    "previous_text": "$3.006T",
     "scored": false
    },
    {
@@ -1533,7 +1533,7 @@
     "actual_text": "52.1",
     "forecast_text": "52.9",
     "previous_text": "53.0",
-    "scored": true
+    "scored": false
    },
    {
     "title": "S&P Global Services PMI Flash",
@@ -1545,7 +1545,7 @@
     "actual_text": "50.9",
     "forecast_text": "51.5",
     "previous_text": "51.4",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Current Account",
@@ -1581,7 +1581,7 @@
     "actual_text": "-16.1",
     "forecast_text": "-17",
     "previous_text": "-16.9",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Retail Sales MoM",
@@ -1593,7 +1593,7 @@
     "actual_text": "0.4%",
     "forecast_text": "0.4%",
     "previous_text": "-0.7%",
-    "scored": true
+    "scored": false
    }
   ],
   "Inflation": [
@@ -1643,7 +1643,7 @@
     "actual_text": "3.7%",
     "forecast_text": "3.7%",
     "previous_text": "4%",
-    "scored": true
+    "scored": false
    }
   ],
   "Jobs market": [
@@ -1759,7 +1759,7 @@
     "actual_text": "4.7%",
     "forecast_text": "4.6%",
     "previous_text": "4.6%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Average Earnings incl. Bonus (3Mo/Yr)",
@@ -1833,7 +1833,7 @@
     "actual_text": "3.6%",
     "forecast_text": "3.7%",
     "previous_text": "3.6%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Core Inflation Rate YoY",
@@ -1941,7 +1941,7 @@
     "actual_text": "5.0%",
     "forecast_text": "4.9%",
     "previous_text": "5.1%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Retail Price Index MoM",
@@ -1991,7 +1991,7 @@
     "actual_text": "51.5",
     "forecast_text": "52.9",
     "previous_text": "53.0",
-    "scored": true
+    "scored": false
    },
    {
     "title": "S&P Global Services PMI Flash",
@@ -2003,7 +2003,7 @@
     "actual_text": "50.5",
     "forecast_text": "53",
     "previous_text": "53.3",
-    "scored": true
+    "scored": false
    },
    {
     "title": "S&P Global Composite PMI Flash",
@@ -2027,7 +2027,7 @@
     "actual_text": "-22",
     "forecast_text": "-21",
     "previous_text": "-22",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Retail Sales MoM",
@@ -2039,7 +2039,7 @@
     "actual_text": "0.3%",
     "forecast_text": "-0.3%",
     "previous_text": "0.6%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Retail Sales YoY",
@@ -2099,7 +2099,7 @@
     "actual_text": "0.6%",
     "forecast_text": "0.7%",
     "previous_text": "0.5%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "GDP Growth Rate YoY Final",
@@ -2381,7 +2381,7 @@
     "actual_text": "54.8",
     "forecast_text": "53.5",
     "previous_text": "53.6",
-    "scored": true
+    "scored": false
    },
    {
     "title": "S&P Global Services PMI Flash",
@@ -2393,7 +2393,7 @@
     "actual_text": "52.7",
     "forecast_text": "51.1",
     "previous_text": "50.9",
-    "scored": true
+    "scored": false
    },
    {
     "title": "S&P Global Composite PMI Flash",
@@ -2479,7 +2479,7 @@
     "actual_text": "2.5%",
     "forecast_text": "2.4%",
     "previous_text": "2.3%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Core Inflation Rate YoY",
@@ -2527,7 +2527,7 @@
     "actual_text": "3.7%",
     "forecast_text": "4%",
     "previous_text": "4.2%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Tokyo Core CPI YoY",
@@ -2735,7 +2735,7 @@
     "actual_text": "2.5%",
     "forecast_text": "2.4%",
     "previous_text": "2.4%",
-    "scored": true
+    "scored": false
    }
   ]
  },
@@ -2751,7 +2751,7 @@
     "actual_text": "6.7%",
     "forecast_text": "0.5%",
     "previous_text": "-2.7%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Westpac Consumer Confidence Index",
@@ -2775,7 +2775,7 @@
     "actual_text": "45.7",
     "forecast_text": "48.9",
     "previous_text": "49.1",
-    "scored": true
+    "scored": false
    },
    {
     "title": "S&P Global Services PMI Flash",
@@ -2787,7 +2787,7 @@
     "actual_text": "42.4",
     "forecast_text": "46.6",
     "previous_text": "46.3",
-    "scored": true
+    "scored": false
    },
    {
     "title": "S&P Global Composite PMI Flash",
@@ -2863,7 +2863,7 @@
     "actual_text": "4.8%",
     "forecast_text": "4.9%",
     "previous_text": "4.9%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Part Time Employment Chg",
@@ -2949,7 +2949,7 @@
     "actual_text": "0.1%",
     "forecast_text": "0.5%",
     "previous_text": "0.5%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "",
@@ -2977,7 +2977,7 @@
     "actual_text": "2.4%",
     "forecast_text": "2.6%",
     "previous_text": "3.1%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Core Inflation Rate YoY",
@@ -3061,7 +3061,7 @@
     "actual_text": "8.6%",
     "forecast_text": "11.0%",
     "previous_text": "12.7%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "New Housing Price Index MoM",
@@ -3111,7 +3111,7 @@
     "actual_text": "-1%",
     "forecast_text": "-1.5%",
     "previous_text": "0.8%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Retail Sales MoM Prel",
@@ -3171,7 +3171,7 @@
     "actual_text": "-1%",
     "forecast_text": "-1.5%",
     "previous_text": "0.8%",
-    "scored": true
+    "scored": false
    }
   ],
   "Other indicators": [
@@ -3359,7 +3359,7 @@
     "actual_text": "51",
     "forecast_text": "51.5",
     "previous_text": "51.6",
-    "scored": true
+    "scored": false
    },
    {
     "title": "Current Account",
@@ -3395,7 +3395,7 @@
     "actual_text": "0.3%",
     "forecast_text": "0.5%",
     "previous_text": "0%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "GDP Growth Rate YoY",
@@ -3419,7 +3419,7 @@
     "actual_text": "95.1",
     "forecast_text": "99.4",
     "previous_text": "100.2",
-    "scored": true
+    "scored": false
    },
    {
     "title": "ANZ Business Confidence",
@@ -3443,7 +3443,7 @@
     "actual_text": "2.2%",
     "forecast_text": "0.5%",
     "previous_text": "-0.4%",
-    "scored": true
+    "scored": false
    }
   ],
   "Inflation": [
@@ -3609,7 +3609,7 @@
     "actual_text": "1.2%",
     "forecast_text": "-0.4%",
     "previous_text": "-0.3%",
-    "scored": true
+    "scored": false
    },
    {
     "title": "KOF Leading Indicators",
