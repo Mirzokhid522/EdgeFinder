@@ -252,17 +252,46 @@ def component_chart(key, style, release):
          style)
 
 
-# ---------------------------------------------------------------- CPI (FRED, seasonally adjusted)
-CPI_RELEASE_ID = 10  # FRED release "Consumer Price Index"
+# ---------------------------------------------------------------- the monthly sections
 CPI_ITEMS = [
     ("CPI", "CPIAUCSL"), ("Food & Beverage", "CPIFABSL"), ("Energy", "CPIENGSL"), ("Core CPI", "CPILFESL"),
     ("Apparel", "CPIAPPSL"), ("Used Cars and Trucks", "CUSR0000SETA02"), ("New Vehicles", "CUSR0000SETA01"),
     ("Shelter", "CUSR0000SAH1"), ("Transportation Services", "CUSR0000SAS4"),
     ("Medical Care Services", "CUSR0000SAM2"), ("Recreation", "CPIRECSL"), ("Education & Communication", "CPIEDUSL"),
 ]
+PCE_ITEMS = [
+    ("PCE", "PCEPI"), ("Core PCE", "PCEPILFE"), ("Goods", "DGDSRG3M086SBEA"), ("Durable Goods", "DDURRG3M086SBEA"),
+    ("Nondurable Goods", "DNDGRG3M086SBEA"), ("Services", "DSERRG3M086SBEA"), ("Food", "DFXARG3M086SBEA"),
+    ("Energy", "DNRGRG3M086SBEA"),
+]
+RETAIL_ITEMS = [
+    ("Total", "RSAFS"), ("Motor Vehicles & Parts", "RSMVPD"), ("Furniture", "RSFHFS"), ("Electronics & Appliances", "RSEAS"),
+    ("Building Materials", "RSBMGESD"), ("Food & Beverage Stores", "RSDBS"), ("Health & Personal Care", "RSHPCS"),
+    ("Gasoline Stations", "RSGASS"), ("Clothing", "RSCCAS"), ("Sporting Goods & Hobby", "RSSGHBMS"),
+    ("General Merchandise", "RSGMS"), ("Miscellaneous", "RSMSR"), ("Nonstore Retailers", "RSNSR"),
+    ("Food Services & Drinking", "RSFSDP"),
+]
+JOBLESS_GROUPS = [
+    ("Total", "UNRATE"), ("Men", "LNS14000001"), ("Women", "LNS14000002"), ("Age 16-19", "LNS14000012"),
+    ("White", "LNS14000003"), ("Black", "LNS14000006"), ("Asian", "LNS14032183"), ("Hispanic", "LNS14000009"),
+    ("No High School Diploma", "LNS14027659"), ("High School Graduate", "LNS14027660"),
+    ("Some College", "LNS14027689"), ("Bachelor Degree and Higher", "LNS14027662"),
+]
+PAYROLL_INDUSTRIES = [
+    ("Total", "PAYEMS"), ("Private", "USPRIV"), ("Government", "USGOVT"), ("Mining & Logging", "USMINE"),
+    ("Construction", "USCONS"), ("Manufacturing", "MANEMP"), ("Trade & Transport", "USTPU"), ("Information", "USINFO"),
+    ("Financial", "USFIRE"), ("Professional & Business", "USPBS"), ("Education & Health", "USEHS"),
+    ("Leisure & Hospitality", "USLAH"), ("Other Services", "USSERV"),
+]
+# menu name -> FRED release id (for the Latest / Next release dates)
+SECTIONS = {"GDP": GDP_RELEASE_ID, "CPI": 10, "PCE": 54, "Retail Sales": 9, "Unemployment Rate": 50,
+            "Nonfarm Payrolls": 50}
+SERIES_IDS = sorted({sid for group in (CPI_ITEMS, PCE_ITEMS, RETAIL_ITEMS, JOBLESS_GROUPS, PAYROLL_INDUSTRIES)
+                     for _, sid in group} | {"CPILFESL", "RSFSXMV", "U6RATE", "USREC"})
 
 # header of the GDP card, reused so every chart on the page has the same design
 HEADER = CARD.split('  <div class="chart-container">')[0]
+BOX = '  <div class="chart-container"><canvas id="c"></canvas></div>'
 
 COMMON_JS = r"""
 const D = __PAYLOAD__;
@@ -273,15 +302,19 @@ $('tip1').innerHTML = '<h4>' + D.title + '</h4><p>' + D.about + '</p>';
 $('ref').onclick = () => { const b = window.parent.document.querySelector('.st-key-usa_gdp_refresh button'); if (b) b.click(); };
 const fit = () => { const f = window.frameElement; if (f) f.style.height = Math.max(560, document.querySelector('.inf-card').offsetHeight + 4) + 'px'; };
 new ResizeObserver(fit).observe(document.querySelector('.inf-card'));
+const show = v => v === null || v === undefined ? 'n/a' : Number(v).toFixed(D.decimals) + D.suffix;
 const tick = { color:'#9ca3af', font:{ size:11.5 } };
 const tooltip = { backgroundColor:'#101010', borderColor:'#2f2f38', borderWidth:1, cornerRadius:4, padding:12,
-  callbacks:{ label:c => c.dataset.label + ': ' + Number(c.raw).toFixed(2) + '%' } };
+  callbacks:{ label:c => c.dataset.label + ': ' + show(c.raw) } };
+const yAxis = () => ({ beginAtZero:true, grace:'8%', border:{ display:false }, grid:{ display:false },
+  title:{ display:true, text:D.axis, color:'#9ca3af', font:{ size:10.5 } },
+  ticks:Object.assign({ padding:8, includeBounds:false, callback:v => +v.toFixed(2) + D.suffix }, tick) });
 // clickable legend: a switched-off series turns grey
-function legend(series, marker, toggle) {
+function legend(series, toggle) {
   $('lgd').innerHTML = '';
   series.forEach((c, i) => {
     const el = document.createElement('span'); el.style.cursor = 'pointer';
-    el.innerHTML = '<i class="' + marker(i) + '" style="background:' + c.color + '"></i>' + c.name;
+    el.innerHTML = '<i class="kb" style="background:' + c.color + '"></i>' + c.name;
     el.style.opacity = c.hidden ? .35 : 1;
     el.onclick = () => { c.hidden = !c.hidden; el.style.opacity = c.hidden ? .35 : 1; toggle(i, c.hidden); };
     $('lgd').appendChild(el);
@@ -295,13 +328,12 @@ let s = D.span ? Math.max(0, N - D.span) : 0, e = N - 1, view = { rec:[] };
 $('presets').innerHTML = [['6m', 6], ['YTD', 'ytd'], ['1y', 12], ['2y', 24], ['3y', 36], ['5y', 60], ['10y', 120], ['All', 0]]
   .map(p => '<button type="button" data-n="' + p[1] + '">' + p[0] + '</button>').join('');
 $('tip2').innerHTML = '<h4>Latest: ' + D.labels[N - 1] + '</h4><p>' +
-  D.series.map(c => c.name + ': ' + (c.data[N - 1] === null ? 'n/a' : c.data[N - 1].toFixed(2) + '%')).join('<br>') + '</p>';
+  D.series.map(c => c.name + ': ' + show(c.data[N - 1])).join('<br>') + '</p>';
 const shade = { id:'shade', beforeDatasetsDraw(ch) {
   const x = ch.scales.x, a = ch.chartArea, w = a.width / Math.max(1, view.rec.length), ctx = ch.ctx;
   ctx.save(); ctx.fillStyle = 'rgba(139,143,152,.18)';
   view.rec.forEach((r, i) => { if (r) ctx.fillRect(x.getPixelForValue(i) - w / 2, a.top, w + .5, a.height); });
   ctx.restore(); } };
-// values on the bars of short ranges, as on the GDP chart
 const values = { id:'values', afterDatasetsDraw(ch) {
   if (LINE || ch.data.labels.length > 12) return;
   const ctx = ch.ctx; ctx.save(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -310,7 +342,7 @@ const values = { id:'values', afterDatasetsDraw(ch) {
     if (!ch.isDatasetVisible(d)) return;
     ch.getDatasetMeta(d).data.forEach((bar, i) => {
       const v = set.data[i]; if (v === null) return;
-      ctx.fillText(v.toFixed(2), bar.x, bar.y + (v < 0 ? 8 : -8));
+      ctx.fillText(v.toFixed(D.decimals), bar.x, bar.y + (v < 0 ? 8 : -8));
     }); });
   ctx.restore(); } };
 const chart = new Chart($('c'), {
@@ -320,14 +352,10 @@ const chart = new Chart($('c'), {
          barPercentage:0.84, categoryPercentage:0.9, maxBarThickness:90 })) },
   options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
     interaction:{ mode:'index', intersect:false },
-    scales:{
-      x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ maxRotation:0 }, tick) },
-      y:{ beginAtZero:true, grace:'8%', border:{ display:false }, grid:{ display:false },
-          title:{ display:true, text:'Percent', color:'#9ca3af', font:{ size:10.5 } },
-          ticks:Object.assign({ padding:8, includeBounds:false, callback:v => +v.toFixed(2) + '%' }, tick) } },
+    scales:{ x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ maxRotation:0 }, tick) }, y:yAxis() },
     plugins:{ legend:{ display:false }, tooltip } }
 });
-legend(D.series, () => 'kb', (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
+legend(D.series, (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
 function apply() {
   const cut = a => a.slice(s, e + 1), labels = cut(D.labels), long = labels.length > 36;
   view = { rec:cut(D.rec) };
@@ -358,22 +386,21 @@ apply();
 ITEMS_JS = r"""
 document.querySelector('.rwrap').style.display = 'none';   // months are switched on and off in the legend
 const last = D.series[D.series.length - 1];
-$('tip2').innerHTML = '<h4>' + last.name + '</h4><p>' +
-  D.labels.map((l, i) => l + ': ' + (last.data[i] === null ? 'n/a' : last.data[i].toFixed(2) + '%')).join('<br>') + '</p>';
+$('tip2').innerHTML = '<h4>' + last.name + '</h4><p>' + D.labels.map((l, i) => l + ': ' + show(last.data[i])).join('<br>') + '</p>';
 const values = { id:'values', afterDatasetsDraw(ch) {
   const ctx = ch.ctx; ctx.save(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ch.data.datasets.forEach((set, d) => {
     if (!ch.isDatasetVisible(d)) return;
     ch.getDatasetMeta(d).data.forEach((bar, i) => {
       const v = set.data[i]; if (v === null) return;
-      ctx.font = '700 ' + Math.max(9, Math.min(11, bar.width * 0.36)) + 'px Roboto, sans-serif';
-      ctx.fillText(v.toFixed(2), bar.x, bar.y + (v < 0 ? 8 : -8));
+      ctx.font = '700 ' + Math.max(8.5, Math.min(11, bar.width * 0.36)) + 'px Roboto, sans-serif';
+      ctx.fillText(v.toFixed(D.decimals), bar.x, bar.y + (v < 0 ? 8 : -8));
     }); });
   ctx.restore(); } };
-// long item names are broken into short lines under their columns
+// long names are broken into short lines under their columns
 const wrap = name => name.split(' ').reduce((lines, word) => {
   const lastLine = lines[lines.length - 1];
-  if (lastLine && (lastLine + ' ' + word).length <= 14) lines[lines.length - 1] = lastLine + ' ' + word;
+  if (lastLine && (lastLine + ' ' + word).length <= 12) lines[lines.length - 1] = lastLine + ' ' + word;
   else lines.push(word);
   return lines; }, []);
 const chart = new Chart($('c'), {
@@ -382,20 +409,17 @@ const chart = new Chart($('c'), {
          backgroundColor:c.color, borderWidth:0, barPercentage:0.9, categoryPercentage:0.84, maxBarThickness:90 })) },
   options:{ responsive:true, maintainAspectRatio:false, animation:false, layout:{ padding:{ top:24, right:6 } },
     interaction:{ mode:'index', intersect:false },
-    scales:{
-      x:{ grid:{ display:false }, border:{ color:'#a9a7ae' }, ticks:Object.assign({ autoSkip:false, maxRotation:0 }, tick) },
-      y:{ beginAtZero:true, grace:'8%', border:{ display:false }, grid:{ display:false },
-          title:{ display:true, text:'Percent', color:'#9ca3af', font:{ size:10.5 } },
-          ticks:Object.assign({ padding:8, includeBounds:false, callback:v => +v.toFixed(2) + '%' }, tick) } },
+    scales:{ x:{ grid:{ display:false }, border:{ color:'#a9a7ae' },
+                 ticks:{ color:'#9ca3af', font:{ size:10.5 }, autoSkip:false, maxRotation:0 } }, y:yAxis() },
     plugins:{ legend:{ display:false }, tooltip:Object.assign({}, tooltip, {
       callbacks:Object.assign({ title:i => D.labels[i[0].dataIndex] }, tooltip.callbacks) }) } }
 });
-legend(D.series, () => 'kb', (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
+legend(D.series, (i, hidden) => { chart.setDatasetVisibility(i, !hidden); chart.update('none'); });
 """
 
 
-def card(style, payload, containers, script):
-    html = (HEADER.replace("__STYLE__", style) + containers + "\n</div>\n<script>" + COMMON_JS + script
+def card(style, payload, script):
+    html = (HEADER.replace("__STYLE__", style) + BOX + "\n</div>\n<script>" + COMMON_JS + script
             + "</script></body></html>")
     st.components.v1.html(html.replace("__PAYLOAD__", json.dumps(payload)), height=580, scrolling=False)
 
@@ -410,40 +434,88 @@ def change(index, months, annualise=False):
     return ((ratio ** (12 / months) if annualise else ratio) - 1) * 100
 
 
-def cpi_trend(key, style, release):
-    cpi, core = monthly("CPIAUCSL", key), monthly("CPILFESL", key)
-    data = pd.concat({
-        "yoy": change(cpi, 12), "core_yoy": change(core, 12), "core_6m": change(core, 6, True),
-        "core_3m": change(core, 3, True), "mom": change(cpi, 1), "core_mom": change(core, 1)}, axis=1).loc["2000-01-01":]
+def trend(key, style, release, title, about, kind, series, span=0, unit="Percent, seasonally adjusted",
+          axis="Percent", suffix="%", decimals=2, start="2000-01-01"):
+    """One line or bar card over time. series is a list of (name, colour, monthly pandas Series)."""
+    data = pd.concat({name: values for name, _, values in series}, axis=1).loc[start:].dropna(how="all")
     usrec = fred("USREC", key)
     hit = set(usrec.loc[usrec["value"] == 1, "date"].dt.to_period("M"))
-    line = lambda name, colour, column: {"name": name, "color": colour, "data": numbers(data[column])}
-    shared = {**release, "unit": "Percent, seasonally adjusted. Source: FRED",
-              "labels": [f"{d:%b %Y}" for d in data.index], "rec": [d.to_period("M") in hit for d in data.index]}
-    box = '  <div class="chart-container"><canvas id="c"></canvas></div>'
-    card(style, {**shared, "type": "line", "span": 0, "title": "US - CPI (Annualized Percent Change)",
-                 "about": "US consumer prices from FRED: year on year and annualized changes. "
-                          "Lines join across October 2025, when no CPI was published.",
-                 "series": [line("CPI (SA, YoY)", "#f7b83d", "yoy"), line("Core CPI (SA, YoY)", "#c9c9d6", "core_yoy"),
-                            line("Core CPI (SA, 6-Month Annualized)", "#ea5a3d", "core_6m"),
-                            line("Core CPI (SA, 3-Month Annualized)", "#3daedb", "core_3m")]}, box, TREND_JS)
-    card(style, {**shared, "type": "bar", "span": 12, "title": "US - CPI (Month on Month)",
-                 "about": "Change in US consumer prices from the month before.",
-                 "series": [line("CPI (SA, MoM)", "#1a73e8", "mom"), line("Core CPI (SA, MoM)", "#f5a623", "core_mom")]},
-         box, TREND_JS)
+    card(style, {"title": title, "about": about, **release, "type": kind, "span": span, "unit": unit + ". Source: FRED",
+                 "axis": axis, "suffix": suffix, "decimals": decimals,
+                 "labels": [f"{d:%b %Y}" for d in data.index], "rec": [d.to_period("M") in hit for d in data.index],
+                 "series": [{"name": name, "color": colour, "data": numbers(data[name])} for name, colour, _ in series]},
+         TREND_JS)
 
 
-def cpi_items(key, style, release, months, title):
-    """months = 12 for year on year, 1 for month on month. Shows the last three published months."""
-    data = pd.DataFrame({name: change(monthly(sid, key), months) for name, sid in CPI_ITEMS}).dropna(how="all")
+def items(key, style, release, title, about, groups, transform, unit="Percent, seasonally adjusted",
+          axis="Percent", suffix="%", decimals=2):
+    """Columns for each group, for the last three published months."""
+    data = pd.DataFrame({name: transform(monthly(sid, key)) for name, sid in groups}).dropna(how="all")
     recent = data.tail(3)
     colours = ["#8e9099", "#f5a623", "#1a73e8"][-len(recent):]
     series = [{"name": f"{day:%Y-%m}", "color": colour, "hidden": i < len(recent) - 2, "data": numbers(recent.loc[day])}
               for i, (day, colour) in enumerate(zip(recent.index, colours))]
-    card(style, {"title": title, **release, "unit": "Percent, seasonally adjusted. Source: FRED",
-                 "about": "Change in each part of the US consumer price index. Click a month in the legend to show it.",
-                 "labels": [name for name, _ in CPI_ITEMS], "series": series},
-         '  <div class="chart-container"><canvas id="c"></canvas></div>', ITEMS_JS)
+    card(style, {"title": title, "about": about + " Click a month in the legend to show it.", **release,
+                 "unit": unit + ". Source: FRED", "axis": axis, "suffix": suffix, "decimals": decimals,
+                 "labels": [name for name, _ in groups], "series": series}, ITEMS_JS)
+
+
+OVER_YEAR, OVER_MONTH = (lambda s: change(s, 12)), (lambda s: change(s, 1))
+GOLD, GREY, RED, SKY, BLUE, ORANGE = "#f7b83d", "#c9c9d6", "#ea5a3d", "#3daedb", "#1a73e8", "#f5a623"
+
+
+def prices(key, style, release, name, total_id, core_id, groups):
+    """CPI and PCE share one layout."""
+    total, core = monthly(total_id, key), monthly(core_id, key)
+    trend(key, style, release, f"US - {name} (Annualized Percent Change)",
+          "Year on year and annualized changes. Lines join across months that were not published.", "line",
+          [(f"{name} (SA, YoY)", GOLD, change(total, 12)), (f"Core {name} (SA, YoY)", GREY, change(core, 12)),
+           (f"Core {name} (SA, 6-Month Annualized)", RED, change(core, 6, True)),
+           (f"Core {name} (SA, 3-Month Annualized)", SKY, change(core, 3, True))])
+    trend(key, style, release, f"US - {name} (Month on Month)", "Change from the month before.", "bar",
+          [(f"{name} (SA, MoM)", BLUE, change(total, 1)), (f"Core {name} (SA, MoM)", ORANGE, change(core, 1))], span=12)
+    items(key, style, release, f"US - {name} Items (YoY)", "Change from a year earlier.", groups, OVER_YEAR)
+    items(key, style, release, f"US - {name} Items (MoM)", "Change from the month before.", groups, OVER_MONTH)
+
+
+def retail(key, style, release):
+    total, core = monthly("RSAFS", key), monthly("RSFSXMV", key)
+    unit = "Percent, seasonally adjusted, not adjusted for inflation"
+    trend(key, style, release, "US - Retail Sales (Annualized Percent Change)", "Year on year and annualized changes.",
+          "line", [("Retail Sales (YoY)", GOLD, change(total, 12)), ("Ex Motor Vehicles (YoY)", GREY, change(core, 12)),
+                   ("Ex Motor Vehicles (6-Month Annualized)", RED, change(core, 6, True)),
+                   ("Ex Motor Vehicles (3-Month Annualized)", SKY, change(core, 3, True))], unit=unit)
+    trend(key, style, release, "US - Retail Sales (Month on Month)", "Change from the month before.", "bar",
+          [("Retail Sales (MoM)", BLUE, change(total, 1)), ("Ex Motor Vehicles (MoM)", ORANGE, change(core, 1))],
+          span=12, unit=unit)
+    items(key, style, release, "US - Retail Sales by Category (YoY)", "Change from a year earlier.",
+          RETAIL_ITEMS, OVER_YEAR, unit=unit)
+    items(key, style, release, "US - Retail Sales by Category (MoM)", "Change from the month before.",
+          RETAIL_ITEMS, OVER_MONTH, unit=unit)
+
+
+def unemployment(key, style, release):
+    rate, wide = monthly("UNRATE", key), monthly("U6RATE", key)
+    trend(key, style, release, "US - Unemployment Rate", "U-3 is the headline rate. U-6 adds underemployed people.",
+          "line", [("Unemployment Rate (U-3)", GOLD, rate), ("Underemployment Rate (U-6)", SKY, wide)], decimals=1)
+    trend(key, style, release, "US - Unemployment Rate (Monthly)", "The headline rate, month by month.", "bar",
+          [("Unemployment Rate (U-3)", BLUE, rate)], span=12, decimals=1)
+    items(key, style, release, "US - Unemployment Rate by Group", "Unemployment rate of each group.",
+          JOBLESS_GROUPS, lambda s: s, decimals=1)
+
+
+def payrolls(key, style, release):
+    total, private = monthly("PAYEMS", key).diff(), monthly("USPRIV", key).diff()
+    jobs = {"unit": "Change in jobs, thousands, seasonally adjusted", "axis": "Thousands of jobs",
+            "suffix": "K", "decimals": 0}
+    trend(key, style, release, "US - Nonfarm Payrolls (Average Change)", "Average monthly job gains.", "line",
+          [("3-Month Average", SKY, total.rolling(3, min_periods=2).mean()),
+           ("6-Month Average", RED, total.rolling(6, min_periods=4).mean()),
+           ("12-Month Average", GOLD, total.rolling(12, min_periods=9).mean())], span=60, **jobs)
+    trend(key, style, release, "US - Nonfarm Payrolls (Monthly Change)", "Jobs added or lost each month.", "bar",
+          [("Nonfarm Payrolls", BLUE, total), ("Private Payrolls", ORANGE, private)], span=12, **jobs)
+    items(key, style, release, "US - Payrolls by Industry", "Monthly change in jobs in each industry.",
+          PAYROLL_INDUSTRIES, lambda s: s.diff(), **jobs)
 
 
 # page width and spacing of the GDP Growth Rate page (the app adds the logo heading itself)
@@ -455,7 +527,7 @@ html body [data-testid='stMainBlockContainer'] [data-testid='stVerticalBlock'] {
 html body [data-testid='stApp'], html body [data-testid='stMain'] {{ background:{PAGE_BG} !important; }}
 html body iframe {{ background:{PAGE_BG} !important; border:0 !important; color-scheme:dark; margin-bottom:16px; }}
 .st-key-usa_gdp_refresh {{ display:none !important; }}
-.st-key-usa_section {{ margin:6px 0 12px; }}
+.st-key-usa_section {{ max-width:280px; margin:6px 0 12px; }}
 </style>"""
 
 
@@ -468,19 +540,24 @@ def main():
     if st.button("Refresh from FRED", key="usa_gdp_refresh"):
         fred.clear()
         gdp_release_dates.clear()
-    section = st.segmented_control("Section", ["GDP", "CPI"], default="GDP", key="usa_section",
-                                   label_visibility="collapsed") or "GDP"
+    section = st.selectbox("Section", list(SECTIONS), key="usa_section", label_visibility="collapsed")
     try:
-        latest, following = gdp_release_dates(key, GDP_RELEASE_ID if section == "GDP" else CPI_RELEASE_ID)
+        latest, following = gdp_release_dates(key, SECTIONS[section])
         release = {"latest": latest, "next": following}
         style = growth_style()
         if section == "GDP":
             growth_chart(key, style, release)
             component_chart(key, style, release)
+        elif section == "CPI":
+            prices(key, style, release, "CPI", "CPIAUCSL", "CPILFESL", CPI_ITEMS)
+        elif section == "PCE":
+            prices(key, style, release, "PCE", "PCEPI", "PCEPILFE", PCE_ITEMS)
+        elif section == "Retail Sales":
+            retail(key, style, release)
+        elif section == "Unemployment Rate":
+            unemployment(key, style, release)
         else:
-            cpi_trend(key, style, release)
-            cpi_items(key, style, release, 12, "US - CPI Items (YoY)")
-            cpi_items(key, style, release, 1, "US - CPI Items (MoM)")
+            payrolls(key, style, release)
     except RuntimeError as problem:
         st.error(str(problem))
 
