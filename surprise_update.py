@@ -181,6 +181,8 @@ def add_page():
 
 
 def publish():
+    import pc_lock
+    pc_lock.take()
     files = [p.relative_to(ROOT).as_posix() for p in (OUT,) if p.exists()]
     run("git", "add", "--", *files)
     if run("git", "diff", "--cached", "--quiet", "--", *files):
@@ -199,5 +201,4 @@ if __name__ == "__main__":
     install()
     missed = fetch()
     publish()
-    schedule()
     print("Done." if not missed else "Done, but these failed: " + ", ".join(missed))
