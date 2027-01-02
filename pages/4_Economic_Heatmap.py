@@ -798,14 +798,14 @@ TE_PICK_RANGE = True                                 # True: the window clicks T
 TE_RANGE = "This Week"                               # the date range clicked on the page, so the week's releases are listed
 TE_DEBUG = HERE / "te_calendar_debug.html"           # the page Chrome saw when no rows could be read from it
 TE_STATE = HERE / "te_scrape_state.json"             # when each currency was last read
-TE_REFRESH_MINUTES = 180                             # routine re-read (new forecasts, changed dates)
+TE_REFRESH_MINUTES = 1440    # otherwise only after a release
 TE_RETRY_MINUTES = 5                                 # after a release time, look again this often until the figure shows
 TE_RETRY_HOURS = 2                                   # ... for this long
 TE_DAYS_BACK, TE_DAYS_AHEAD = 7, 14                  # calendar range: last week through the next two weeks
 TE_PROFILE = HERE / "chrome_profile_te"              # keeps the browser's cookies, so a bot check is passed only once
 TE_MANUAL = False                                    # False: clicking a symbol opens Chrome, scrolls, saves and closes it by itself
 TE_CLOSE_AFTER = True                                # True: the Chrome window is closed as soon as the rows are read
-TE_HOLD_SECONDS = 20                                 # each page stays open this long after it is read
+TE_HOLD_SECONDS = 0     # close as soon as the rows are read
 TE_WAIT_SECONDS = 120                                 # how long to wait for a bot check / the table to appear
 TE_SHOW_BROWSER = False                              # False: Chrome, when needed at all, runs hidden. True: always a visible window
 TE_COUNTRY_SLUG = {"USD": "united-states", "EUR": "euro-area", "GBP": "united-kingdom", "JPY": "japan",
@@ -1922,7 +1922,7 @@ def tickers():
 
 PRICE_CACHE = HERE / "price_cache.csv"          # daily closes kept on disk, survives refreshes and restarts
 PRICE_STATE = HERE / "price_cache_state.json"   # when Yahoo was last asked, and whether it answered
-PRICE_REFRESH_SECONDS = 3600                    # ask Yahoo for new prices at most this often
+PRICE_REFRESH_SECONDS = 86400    # once a day: the midnight run
 PRICE_COOLDOWN_SECONDS = 900                    # after a refused download, leave Yahoo alone this long
 
 
@@ -2735,11 +2735,20 @@ def revised_span(shown, was, up):
     return f'<span class="rev t{"p" if up else "n"}" title="{escape(tip)}">{escape(shown)}</span>'
 
 
+def in_coming_week(stamp, now=None):
+    """True for a release up to this week's Sunday, Nairobi time. On Saturday and Sunday: up to next week's Sunday."""
+    zone = timezone(timedelta(hours=3))
+    today = (now or datetime.now(zone)).astimezone(zone).date()
+    end = today + timedelta(days=6 - today.weekday() + (7 if today.weekday() >= 5 else 0))
+    when = datetime.fromisoformat(str(stamp)[:19]).replace(tzinfo=timezone.utc)
+    return when.astimezone(zone).date() <= end
+
+
 def upcoming_event(ccy, column=None, info=None, title=None):
     """The next release of one row: a scored column, an info row (core CPI ...) or a calendar title."""
     since, found = (datetime.now(timezone.utc).date() - timedelta(days=1)).isoformat(), []
     for e in te_upcoming().get(ccy, []):
-        if str(e.get("time"))[:10] < since:
+        if str(e.get("time"))[:10] < since or not in_coming_week(e["time"]):
             continue
         if row_matches(ccy, e["title"], column, info, title):
             found.append(e)

@@ -646,7 +646,7 @@ MYFXBOOK_NAME = {"XAUUSD": "GOLD", "XAGUSD": "SILVER", "XTIUSD": "USOIL", "WTIUS
                  "GER30": "DAX", "GER40": "DAX", "DE30": "DAX", "DE40": "DAX", "UK100": "FTSE100"}
 MYFXBOOK_MIN_SYMBOLS = 5          # fewer than this means a blocked or half-loaded page
 NAIROBI = timezone(timedelta(hours=3))   # Kenya has no daylight saving
-REFRESH_HOURS = (10, 16)
+REFRESH_HOURS = (0,)      # sentiment: midnight
 RETRY_SECONDS = 900               # after a failed refresh, try again 15 minutes later
 SENTIMENT_MAX_AGE_DAYS = 4        # saved readings older than this are not used
 SENTIMENT_CACHE = HERE / "sentiment_cache.json"
@@ -871,7 +871,7 @@ def tickers():
 
 PRICE_CACHE = HERE / "price_cache.csv"
 PRICE_STATE = HERE / "price_cache_state.json"
-PRICE_REFRESH_SECONDS = 3600
+PRICE_REFRESH_SECONDS = 86400    # once a day: the midnight run
 PRICE_COOLDOWN_SECONDS = 900
 
 
