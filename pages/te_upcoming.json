@@ -1,5 +1,2643 @@
 {
- "USD": [],
+ "USD": [
+  {
+   "title": "Total Vehicle Sales",
+   "time": "2027-01-04T00:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 15.7,
+   "forecast_text": "",
+   "previous_text": "15.7M"
+  },
+  {
+   "title": "S&P Global Manufacturing PMI Final",
+   "time": "2027-01-04T14:45:00",
+   "period": "2026-12-01",
+   "forecast": 52.2,
+   "previous": 53.8,
+   "forecast_text": "52.2",
+   "previous_text": "53.8"
+  },
+  {
+   "title": "Construction Spending MoM",
+   "time": "2027-01-04T15:00:00",
+   "period": "2026-11-01",
+   "forecast": 0.5,
+   "previous": 1.7,
+   "forecast_text": "0.5%",
+   "previous_text": "1.7%"
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2027-01-04T16:30:00",
+   "period": "",
+   "forecast": 4.311,
+   "previous": 4.365,
+   "forecast_text": "4.311%",
+   "previous_text": "4.365%"
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2027-01-04T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.51,
+   "forecast_text": "",
+   "previous_text": "4.510%"
+  },
+  {
+   "title": "LMI Logistics Managers Index",
+   "time": "2027-01-05T11:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 70.4,
+   "forecast_text": "",
+   "previous_text": "70.4"
+  },
+  {
+   "title": "Redbook YoY",
+   "time": "2027-01-05T13:55:00",
+   "period": "2027-01-02",
+   "forecast": null,
+   "previous": 12.1,
+   "forecast_text": "",
+   "previous_text": "12.1%"
+  },
+  {
+   "title": "NY Fed Bill Purchases 4 to 12 months",
+   "time": "2027-01-05T14:20:00",
+   "period": "",
+   "forecast": 2.8,
+   "previous": null,
+   "forecast_text": "$2.8 billion",
+   "previous_text": ""
+  },
+  {
+   "title": "ISM Manufacturing PMI",
+   "time": "2027-01-05T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 55.1,
+   "previous": 55.4,
+   "forecast_text": "55.1",
+   "previous_text": "55.4"
+  },
+  {
+   "title": "JOLTs Job Openings",
+   "time": "2027-01-05T15:00:00",
+   "period": "2026-11-01",
+   "forecast": 7.75,
+   "previous": 7.739,
+   "forecast_text": "7.75M",
+   "previous_text": "7.739M"
+  },
+  {
+   "title": "ISM Manufacturing Employment",
+   "time": "2027-01-05T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 54.2,
+   "previous": 54.2,
+   "forecast_text": "54.2",
+   "previous_text": "54.2"
+  },
+  {
+   "title": "ISM Manufacturing New Orders",
+   "time": "2027-01-05T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 57.0,
+   "previous": 56.9,
+   "forecast_text": "57",
+   "previous_text": "56.9"
+  },
+  {
+   "title": "ISM Manufacturing Prices",
+   "time": "2027-01-05T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 69.5,
+   "previous": 70.2,
+   "forecast_text": "69.5",
+   "previous_text": "70.2"
+  },
+  {
+   "title": "JOLTs Job Quits",
+   "time": "2027-01-05T15:00:00",
+   "period": "2026-11-01",
+   "forecast": 3.3,
+   "previous": 3.3,
+   "forecast_text": "3.3M",
+   "previous_text": "3.300M"
+  },
+  {
+   "title": "6-Week Bill Auction",
+   "time": "2027-01-05T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.24,
+   "forecast_text": "",
+   "previous_text": "4.240%"
+  },
+  {
+   "title": "API Crude Oil Stock Change",
+   "time": "2027-01-05T21:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 8.5,
+   "forecast_text": "",
+   "previous_text": "8.5M"
+  },
+  {
+   "title": "MBA 30-Year Mortgage Rate",
+   "time": "2027-01-06T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Applications",
+   "time": "2027-01-06T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Market Index",
+   "time": "2027-01-06T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Refinance Index",
+   "time": "2027-01-06T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Purchase Index",
+   "time": "2027-01-06T12:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "ADP Employment Change",
+   "time": "2027-01-06T13:15:00",
+   "period": "2026-12-01",
+   "forecast": 45.0,
+   "previous": 76.0,
+   "forecast_text": "45K",
+   "previous_text": "76K"
+  },
+  {
+   "title": "S&P Global Composite PMI Final",
+   "time": "2027-01-06T14:45:00",
+   "period": "2026-12-01",
+   "forecast": 51.3,
+   "previous": 53.7,
+   "forecast_text": "51.3",
+   "previous_text": "53.7"
+  },
+  {
+   "title": "S&P Global Services PMI Final",
+   "time": "2027-01-06T14:45:00",
+   "period": "2026-12-01",
+   "forecast": 51.7,
+   "previous": 53.8,
+   "forecast_text": "51.7",
+   "previous_text": "53.8"
+  },
+  {
+   "title": "EIA Crude Oil Stocks Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 4.96,
+   "forecast_text": "",
+   "previous_text": "4.96M"
+  },
+  {
+   "title": "EIA Gasoline Stocks Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -0.463,
+   "forecast_text": "",
+   "previous_text": "-0.463M"
+  },
+  {
+   "title": "EIA Crude Oil Imports Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -0.335,
+   "forecast_text": "",
+   "previous_text": "-0.335M"
+  },
+  {
+   "title": "EIA Cushing Crude Oil Stocks Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -0.039,
+   "forecast_text": "",
+   "previous_text": "-0.039M"
+  },
+  {
+   "title": "EIA Distillate Fuel Production Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -0.028,
+   "forecast_text": "",
+   "previous_text": "-0.028M"
+  },
+  {
+   "title": "EIA Distillate Stocks Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 4.383,
+   "forecast_text": "",
+   "previous_text": "4.383M"
+  },
+  {
+   "title": "EIA Gasoline Production Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 0.096,
+   "forecast_text": "",
+   "previous_text": "0.096M"
+  },
+  {
+   "title": "EIA Heating Oil Stocks Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -0.785,
+   "forecast_text": "",
+   "previous_text": "-0.785M"
+  },
+  {
+   "title": "EIA Refinery Crude Runs Change",
+   "time": "2027-01-06T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -0.225,
+   "forecast_text": "",
+   "previous_text": "-0.225M"
+  },
+  {
+   "title": "17-Week Bill Auction",
+   "time": "2027-01-06T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.43,
+   "forecast_text": "",
+   "previous_text": "4.430%"
+  },
+  {
+   "title": "Challenger Job Cuts",
+   "time": "2027-01-07T10:30:00",
+   "period": "2026-12-01",
+   "forecast": 62.0,
+   "previous": 75.321,
+   "forecast_text": "62.0K",
+   "previous_text": "75.321K"
+  },
+  {
+   "title": "Balance of Trade",
+   "time": "2027-01-07T13:30:00",
+   "period": "2026-11-01",
+   "forecast": -117.5,
+   "previous": -120.3,
+   "forecast_text": "$-117.5B",
+   "previous_text": "$-120.3B"
+  },
+  {
+   "title": "Exports",
+   "time": "2027-01-07T13:30:00",
+   "period": "2026-11-01",
+   "forecast": 325.0,
+   "previous": 331.4,
+   "forecast_text": "$325.0B",
+   "previous_text": "$331.4B"
+  },
+  {
+   "title": "Imports",
+   "time": "2027-01-07T13:30:00",
+   "period": "2026-11-01",
+   "forecast": 458.3,
+   "previous": 451.6,
+   "forecast_text": "$458.3B",
+   "previous_text": "$451.6B"
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "time": "2027-01-07T13:30:00",
+   "period": "2027-01-02",
+   "forecast": 185.0,
+   "previous": 188.0,
+   "forecast_text": "185K",
+   "previous_text": "188K"
+  },
+  {
+   "title": "Continuing Jobless Claims",
+   "time": "2027-01-07T13:30:00",
+   "period": "2026-12-26",
+   "forecast": 1702.0,
+   "previous": 1637.0,
+   "forecast_text": "1702.0K",
+   "previous_text": "1637K"
+  },
+  {
+   "title": "Jobless Claims 4-week Average",
+   "time": "2027-01-07T13:30:00",
+   "period": "2027-01-02",
+   "forecast": 189.0,
+   "previous": 186.25,
+   "forecast_text": "189.0K",
+   "previous_text": "186.25K"
+  },
+  {
+   "title": "NY Fed Bill Purchases 4 to 12 months",
+   "time": "2027-01-07T14:20:00",
+   "period": "",
+   "forecast": 4.199,
+   "previous": null,
+   "forecast_text": "$4.199 billion",
+   "previous_text": ""
+  },
+  {
+   "title": "ISM Services PMI",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 55.3,
+   "previous": 55.8,
+   "forecast_text": "55.3",
+   "previous_text": "55.8"
+  },
+  {
+   "title": "Factory Orders MoM",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-11-01",
+   "forecast": -0.9,
+   "previous": 1.0,
+   "forecast_text": "-0.9%",
+   "previous_text": "1%"
+  },
+  {
+   "title": "Durable Goods Orders ex Defense MoM Final",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-11-01",
+   "forecast": -2.1,
+   "previous": 0.4,
+   "forecast_text": "-2.1%",
+   "previous_text": "0.4%"
+  },
+  {
+   "title": "Durable Goods Orders Ex Transp MoM Final",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-11-01",
+   "forecast": -0.2,
+   "previous": 0.5,
+   "forecast_text": "-0.2%",
+   "previous_text": "0.5%"
+  },
+  {
+   "title": "Factory Orders ex Transportation",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-11-01",
+   "forecast": -1.1,
+   "previous": 1.3,
+   "forecast_text": "-1.1%",
+   "previous_text": "1.3%"
+  },
+  {
+   "title": "ISM Services Business Activity",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 58.5,
+   "previous": 59.4,
+   "forecast_text": "58.5",
+   "previous_text": "59.4"
+  },
+  {
+   "title": "ISM Services Employment",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 49.0,
+   "previous": 48.9,
+   "forecast_text": "49",
+   "previous_text": "48.9"
+  },
+  {
+   "title": "ISM Services New Orders",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 59.5,
+   "previous": 61.9,
+   "forecast_text": "59.5",
+   "previous_text": "61.9"
+  },
+  {
+   "title": "ISM Services Prices",
+   "time": "2027-01-07T15:00:00",
+   "period": "2026-12-01",
+   "forecast": 68.0,
+   "previous": 68.5,
+   "forecast_text": "68",
+   "previous_text": "68.5"
+  },
+  {
+   "title": "EIA Natural Gas Stocks Change",
+   "time": "2027-01-07T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -79.0,
+   "forecast_text": "",
+   "previous_text": "-79Bcf"
+  },
+  {
+   "title": "4-Week Bill Auction",
+   "time": "2027-01-07T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.18,
+   "forecast_text": "",
+   "previous_text": "4.180%"
+  },
+  {
+   "title": "8-Week Bill Auction",
+   "time": "2027-01-07T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.29,
+   "forecast_text": "",
+   "previous_text": "4.290%"
+  },
+  {
+   "title": "15-Year Mortgage Rate",
+   "time": "2027-01-07T17:00:00",
+   "period": "2027-01-07",
+   "forecast": null,
+   "previous": 6.63,
+   "forecast_text": "",
+   "previous_text": "6.63%"
+  },
+  {
+   "title": "30-Year Mortgage Rate",
+   "time": "2027-01-07T17:00:00",
+   "period": "2027-01-07",
+   "forecast": null,
+   "previous": 7.25,
+   "forecast_text": "",
+   "previous_text": "7.25%"
+  },
+  {
+   "title": "Fed Balance Sheet",
+   "time": "2027-01-07T21:30:00",
+   "period": "2027-01-06",
+   "forecast": null,
+   "previous": 6.751,
+   "forecast_text": "",
+   "previous_text": "$6.751T"
+  },
+  {
+   "title": "Reserve Balances with Fed Banks",
+   "time": "2027-01-07T21:30:00",
+   "period": "2027-01-06",
+   "forecast": null,
+   "previous": 2.954,
+   "forecast_text": "",
+   "previous_text": "$2.954T"
+  },
+  {
+   "title": "Non Farm Payrolls",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 70.0,
+   "previous": -6.0,
+   "forecast_text": "70K",
+   "previous_text": "-6K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 4.1,
+   "previous": 4.0,
+   "forecast_text": "4.1%",
+   "previous_text": "4%"
+  },
+  {
+   "title": "Average Hourly Earnings MoM",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 0.3,
+   "previous": 0.2,
+   "forecast_text": "0.3%",
+   "previous_text": "0.2%"
+  },
+  {
+   "title": "Average Hourly Earnings YoY",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 3.0,
+   "previous": 3.0,
+   "forecast_text": "3.0%",
+   "previous_text": "3%"
+  },
+  {
+   "title": "Non Farm Payrolls Annual Revision",
+   "time": "2027-01-08T13:30:00",
+   "period": "",
+   "forecast": -79.0,
+   "previous": -911.0,
+   "forecast_text": "-79K",
+   "previous_text": "-911K"
+  },
+  {
+   "title": "Participation Rate",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 61.8,
+   "previous": 61.8,
+   "forecast_text": "61.8%",
+   "previous_text": "61.8%"
+  },
+  {
+   "title": "Average Weekly Hours",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 34.4,
+   "previous": 34.4,
+   "forecast_text": "34.4",
+   "previous_text": "34.4"
+  },
+  {
+   "title": "Government Payrolls",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 3.0,
+   "previous": -12.0,
+   "forecast_text": "3.0K",
+   "previous_text": "-12K"
+  },
+  {
+   "title": "Manufacturing Payrolls",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 8.0,
+   "previous": 13.0,
+   "forecast_text": "8.0K",
+   "previous_text": "13K"
+  },
+  {
+   "title": "Nonfarm Payrolls Private",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 60.0,
+   "previous": 6.0,
+   "forecast_text": "60K",
+   "previous_text": "6K"
+  },
+  {
+   "title": "U-6 Unemployment Rate",
+   "time": "2027-01-08T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 7.6,
+   "previous": 7.5,
+   "forecast_text": "7.6%",
+   "previous_text": "7.5%"
+  },
+  {
+   "title": "Used Car Prices MoM",
+   "time": "2027-01-08T14:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.1,
+   "forecast_text": "",
+   "previous_text": "0.1%"
+  },
+  {
+   "title": "Used Car Prices YoY",
+   "time": "2027-01-08T14:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.8,
+   "forecast_text": "",
+   "previous_text": "0.8%"
+  },
+  {
+   "title": "Michigan Consumer Sentiment Prel",
+   "time": "2027-01-08T15:00:00",
+   "period": "2027-01-01",
+   "forecast": 55.0,
+   "previous": 56.4,
+   "forecast_text": "55",
+   "previous_text": "56.4"
+  },
+  {
+   "title": "Michigan 5 Year Inflation Expectations Prel",
+   "time": "2027-01-08T15:00:00",
+   "period": "2027-01-01",
+   "forecast": 3.2,
+   "previous": 3.2,
+   "forecast_text": "3.2%",
+   "previous_text": "3.2%"
+  },
+  {
+   "title": "Michigan Consumer Expectations Prel",
+   "time": "2027-01-08T15:00:00",
+   "period": "2027-01-01",
+   "forecast": 59.0,
+   "previous": 58.7,
+   "forecast_text": "59",
+   "previous_text": "58.7"
+  },
+  {
+   "title": "Michigan Current Conditions Prel",
+   "time": "2027-01-08T15:00:00",
+   "period": "2027-01-01",
+   "forecast": 51.5,
+   "previous": 52.9,
+   "forecast_text": "51.5",
+   "previous_text": "52.9"
+  },
+  {
+   "title": "Michigan Inflation Expectations Prel",
+   "time": "2027-01-08T15:00:00",
+   "period": "2027-01-01",
+   "forecast": 3.4,
+   "previous": 3.5,
+   "forecast_text": "3.4%",
+   "previous_text": "3.5%"
+  },
+  {
+   "title": "Wholesale Inventories MoM",
+   "time": "2027-01-08T15:00:00",
+   "period": "2026-11-01",
+   "forecast": 0.2,
+   "previous": 1.1,
+   "forecast_text": "0.2%",
+   "previous_text": "1.1%"
+  },
+  {
+   "title": "Wholesale Sales MoM",
+   "time": "2027-01-08T15:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 1.1,
+   "forecast_text": "",
+   "previous_text": "1.1%"
+  },
+  {
+   "title": "Consumer Inflation Expectations",
+   "time": "2027-01-08T16:00:00",
+   "period": "2026-12-01",
+   "forecast": 3.4,
+   "previous": 3.5,
+   "forecast_text": "3.4%",
+   "previous_text": "3.5%"
+  },
+  {
+   "title": "Baker Hughes Oil Rig Count",
+   "time": "2027-01-08T18:00:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": 477.0,
+   "forecast_text": "",
+   "previous_text": "477"
+  },
+  {
+   "title": "Baker Hughes Total Rigs Count",
+   "time": "2027-01-08T18:00:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": 614.0,
+   "forecast_text": "",
+   "previous_text": "614"
+  },
+  {
+   "title": "Consumer Credit Change",
+   "time": "2027-01-08T20:00:00",
+   "period": "2026-11-01",
+   "forecast": 10.0,
+   "previous": 6.15,
+   "forecast_text": "$10B",
+   "previous_text": "$6.15B"
+  },
+  {
+   "title": "CB Employment Trends Index",
+   "time": "2027-01-11T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 109.12,
+   "forecast_text": "",
+   "previous_text": "109.12"
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2027-01-11T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2027-01-11T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "3-Year Note Auction",
+   "time": "2027-01-11T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.819,
+   "forecast_text": "",
+   "previous_text": "4.819%"
+  },
+  {
+   "title": "NFIB Business Optimism Index",
+   "time": "2027-01-12T11:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 95.2,
+   "forecast_text": "",
+   "previous_text": "95.2"
+  },
+  {
+   "title": "ADP Employment Change Weekly",
+   "time": "2027-01-12T13:15:00",
+   "period": "2026-12-26",
+   "forecast": null,
+   "previous": 4.75,
+   "forecast_text": "",
+   "previous_text": "4.75K"
+  },
+  {
+   "title": "Redbook YoY",
+   "time": "2027-01-12T13:55:00",
+   "period": "2027-01-09",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "NY Fed Bill Purchases 1 to 4 months",
+   "time": "2027-01-12T14:20:00",
+   "period": "",
+   "forecast": 4.199,
+   "previous": null,
+   "forecast_text": "$4.199 billion",
+   "previous_text": ""
+  },
+  {
+   "title": "Existing Home Sales",
+   "time": "2027-01-12T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 3.49,
+   "forecast_text": "",
+   "previous_text": "3.49M"
+  },
+  {
+   "title": "Existing Home Sales MoM",
+   "time": "2027-01-12T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -6.2,
+   "forecast_text": "",
+   "previous_text": "-6.2%"
+  },
+  {
+   "title": "RCM/TIPP Economic Optimism Index",
+   "time": "2027-01-12T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 45.4,
+   "forecast_text": "",
+   "previous_text": "45.4"
+  },
+  {
+   "title": "6-Week Bill Auction",
+   "time": "2027-01-12T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Short-Term Energy Outlook",
+   "time": "2027-01-12T17:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Quarterly Grain Stocks - Corn",
+   "time": "2027-01-12T17:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 2.095,
+   "forecast_text": "",
+   "previous_text": "2.095B"
+  },
+  {
+   "title": "Quarterly Grain Stocks - Soy",
+   "time": "2027-01-12T17:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.315,
+   "forecast_text": "",
+   "previous_text": "0.315B"
+  },
+  {
+   "title": "Quarterly Grain Stocks - Wheat",
+   "time": "2027-01-12T17:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.845,
+   "forecast_text": "",
+   "previous_text": "1.845B"
+  },
+  {
+   "title": "10-Year Note Auction",
+   "time": "2027-01-12T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.977,
+   "forecast_text": "",
+   "previous_text": "4.977%"
+  },
+  {
+   "title": "API Crude Oil Stock Change",
+   "time": "2027-01-12T21:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA 30-Year Mortgage Rate",
+   "time": "2027-01-13T12:00:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Applications",
+   "time": "2027-01-13T12:00:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Market Index",
+   "time": "2027-01-13T12:00:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Refinance Index",
+   "time": "2027-01-13T12:00:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Purchase Index",
+   "time": "2027-01-13T12:00:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Core Inflation Rate MoM",
+   "time": "2027-01-13T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.2,
+   "forecast_text": "",
+   "previous_text": "0.2%"
+  },
+  {
+   "title": "Core Inflation Rate YoY",
+   "time": "2027-01-13T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 2.9,
+   "forecast_text": "",
+   "previous_text": "2.9%"
+  },
+  {
+   "title": "Inflation Rate MoM",
+   "time": "2027-01-13T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.1,
+   "forecast_text": "",
+   "previous_text": "-0.1%"
+  },
+  {
+   "title": "Inflation Rate YoY",
+   "time": "2027-01-13T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 3.7,
+   "forecast_text": "",
+   "previous_text": "3.7%"
+  },
+  {
+   "title": "CPI",
+   "time": "2027-01-13T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 335.1,
+   "previous": 336.04,
+   "forecast_text": "335.1",
+   "previous_text": "336.04"
+  },
+  {
+   "title": "CPI s.a",
+   "time": "2027-01-13T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 338.2,
+   "previous": 337.196,
+   "forecast_text": "338.2",
+   "previous_text": "337.196"
+  },
+  {
+   "title": "Core CPI s.a",
+   "time": "2027-01-13T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 341.1,
+   "previous": 340.73,
+   "forecast_text": "341.1",
+   "previous_text": "340.73"
+  },
+  {
+   "title": "Real Earnings MoM",
+   "time": "2027-01-13T13:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 0.3,
+   "forecast_text": "",
+   "previous_text": "0.3%"
+  },
+  {
+   "title": "EIA Crude Oil Stocks Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Gasoline Stocks Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Crude Oil Imports Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Cushing Crude Oil Stocks Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Distillate Fuel Production Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Distillate Stocks Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Gasoline Production Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Heating Oil Stocks Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Refinery Crude Runs Change",
+   "time": "2027-01-13T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Cleveland CPI MoM",
+   "time": "2027-01-13T16:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.3,
+   "forecast_text": "",
+   "previous_text": "0.3%"
+  },
+  {
+   "title": "17-Week Bill Auction",
+   "time": "2027-01-13T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "30-Year Bond Auction",
+   "time": "2027-01-13T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 5.3,
+   "forecast_text": "",
+   "previous_text": "5.3%"
+  },
+  {
+   "title": "Monthly Budget Statement",
+   "time": "2027-01-13T19:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -183.0,
+   "forecast_text": "",
+   "previous_text": "$-183B"
+  },
+  {
+   "title": "PPI MoM",
+   "time": "2027-01-14T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.1,
+   "forecast_text": "",
+   "previous_text": "-0.1%"
+  },
+  {
+   "title": "Core PPI MoM",
+   "time": "2027-01-14T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.4,
+   "forecast_text": "",
+   "previous_text": "0.4%"
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "time": "2027-01-14T13:30:00",
+   "period": "2027-01-09",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Continuing Jobless Claims",
+   "time": "2027-01-14T13:30:00",
+   "period": "2027-01-02",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Core PPI YoY",
+   "time": "2027-01-14T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 4.9,
+   "forecast_text": "",
+   "previous_text": "4.9%"
+  },
+  {
+   "title": "Jobless Claims 4-week Average",
+   "time": "2027-01-14T13:30:00",
+   "period": "2027-01-09",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "PPI",
+   "time": "2027-01-14T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 160.2,
+   "previous": 159.731,
+   "forecast_text": "160.2",
+   "previous_text": "159.731"
+  },
+  {
+   "title": "PPI Ex Food, Energy and Trade MoM",
+   "time": "2027-01-14T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.4,
+   "forecast_text": "",
+   "previous_text": "0.4%"
+  },
+  {
+   "title": "PPI Ex Food, Energy and Trade YoY",
+   "time": "2027-01-14T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 4.9,
+   "forecast_text": "",
+   "previous_text": "4.9%"
+  },
+  {
+   "title": "PPI YoY",
+   "time": "2027-01-14T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 5.7,
+   "forecast_text": "",
+   "previous_text": "5.7%"
+  },
+  {
+   "title": "EIA Natural Gas Stocks Change",
+   "time": "2027-01-14T15:30:00",
+   "period": "2027-01-08",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "4-Week Bill Auction",
+   "time": "2027-01-14T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "8-Week Bill Auction",
+   "time": "2027-01-14T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "15-Year Mortgage Rate",
+   "time": "2027-01-14T17:00:00",
+   "period": "2027-01-14",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "30-Year Mortgage Rate",
+   "time": "2027-01-14T17:00:00",
+   "period": "2027-01-14",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Fed Balance Sheet",
+   "time": "2027-01-14T21:30:00",
+   "period": "2027-01-13",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Reserve Balances with Fed Banks",
+   "time": "2027-01-14T21:30:00",
+   "period": "2027-01-13",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Retail Sales MoM",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.0,
+   "forecast_text": "",
+   "previous_text": "0%"
+  },
+  {
+   "title": "Export Prices MoM",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.7,
+   "forecast_text": "",
+   "previous_text": "-0.7%"
+  },
+  {
+   "title": "Import Prices MoM",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.8,
+   "forecast_text": "",
+   "previous_text": "0.8%"
+  },
+  {
+   "title": "NY Empire State Manufacturing Index",
+   "time": "2027-01-15T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 15.9,
+   "forecast_text": "",
+   "previous_text": "15.90"
+  },
+  {
+   "title": "Retail Sales Control Group MoM",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.7,
+   "forecast_text": "",
+   "previous_text": "0.7%"
+  },
+  {
+   "title": "Retail Sales Ex Autos MoM",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.0,
+   "forecast_text": "",
+   "previous_text": "0%"
+  },
+  {
+   "title": "Export Prices YoY",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 11.9,
+   "forecast_text": "",
+   "previous_text": "11.9%"
+  },
+  {
+   "title": "Import Prices YoY",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 9.7,
+   "forecast_text": "",
+   "previous_text": "9.7%"
+  },
+  {
+   "title": "Retail Sales Ex Gas/Autos MoM",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.7,
+   "forecast_text": "",
+   "previous_text": "0.7%"
+  },
+  {
+   "title": "Retail Sales YoY",
+   "time": "2027-01-15T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 6.2,
+   "forecast_text": "",
+   "previous_text": "6.2%"
+  },
+  {
+   "title": "Industrial Production MoM",
+   "time": "2027-01-15T14:15:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.1,
+   "forecast_text": "",
+   "previous_text": "-0.1%"
+  },
+  {
+   "title": "Capacity Utilization",
+   "time": "2027-01-15T14:15:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 76.7,
+   "forecast_text": "",
+   "previous_text": "76.7%"
+  },
+  {
+   "title": "Industrial Production YoY",
+   "time": "2027-01-15T14:15:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.8,
+   "forecast_text": "",
+   "previous_text": "1.8%"
+  },
+  {
+   "title": "Manufacturing Production MoM",
+   "time": "2027-01-15T14:15:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.2,
+   "forecast_text": "",
+   "previous_text": "-0.2%"
+  },
+  {
+   "title": "Manufacturing Production YoY",
+   "time": "2027-01-15T14:15:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 2.0,
+   "forecast_text": "",
+   "previous_text": "2%"
+  },
+  {
+   "title": "Business Inventories MoM",
+   "time": "2027-01-15T15:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 0.7,
+   "forecast_text": "",
+   "previous_text": "0.7%"
+  },
+  {
+   "title": "Retail Inventories Ex Autos MoM",
+   "time": "2027-01-15T15:00:00",
+   "period": "2026-11-01",
+   "forecast": -0.3,
+   "previous": 0.5,
+   "forecast_text": "-0.3%",
+   "previous_text": "0.5%"
+  },
+  {
+   "title": "Baker Hughes Oil Rig Count",
+   "time": "2027-01-15T18:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Baker Hughes Total Rigs Count",
+   "time": "2027-01-15T18:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "ADP Employment Change Weekly",
+   "time": "2027-01-19T13:15:00",
+   "period": "2027-01-02",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "NY Fed Services Activity Index",
+   "time": "2027-01-19T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Redbook YoY",
+   "time": "2027-01-19T13:55:00",
+   "period": "2027-01-16",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "NAHB Housing Market Index",
+   "time": "2027-01-19T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 24.0,
+   "forecast_text": "",
+   "previous_text": "24"
+  },
+  {
+   "title": "Pending Home Sales MoM",
+   "time": "2027-01-19T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.6,
+   "forecast_text": "",
+   "previous_text": "-0.6%"
+  },
+  {
+   "title": "Pending Home Sales YoY",
+   "time": "2027-01-19T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -18.8,
+   "forecast_text": "",
+   "previous_text": "-18.8%"
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2027-01-19T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "52-Week Bill Auction",
+   "time": "2027-01-19T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.515,
+   "forecast_text": "",
+   "previous_text": "4.515%"
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2027-01-19T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "6-Week Bill Auction",
+   "time": "2027-01-19T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Net Long-term TIC Flows",
+   "time": "2027-01-19T21:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -13.7,
+   "forecast_text": "",
+   "previous_text": "$-13.7B"
+  },
+  {
+   "title": "Foreign Bond Investment",
+   "time": "2027-01-19T21:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -22.8,
+   "forecast_text": "",
+   "previous_text": "$-22.8B"
+  },
+  {
+   "title": "Overall Net Capital Flows",
+   "time": "2027-01-19T21:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 19.1,
+   "forecast_text": "",
+   "previous_text": "$19.1B"
+  },
+  {
+   "title": "MBA 30-Year Mortgage Rate",
+   "time": "2027-01-20T12:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Applications",
+   "time": "2027-01-20T12:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Market Index",
+   "time": "2027-01-20T12:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Refinance Index",
+   "time": "2027-01-20T12:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Purchase Index",
+   "time": "2027-01-20T12:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Building Permits Prel",
+   "time": "2027-01-20T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.214,
+   "forecast_text": "",
+   "previous_text": "1.214M"
+  },
+  {
+   "title": "Housing Starts",
+   "time": "2027-01-20T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.191,
+   "forecast_text": "",
+   "previous_text": "1.191M"
+  },
+  {
+   "title": "Building Permits MoM Prel",
+   "time": "2027-01-20T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -6.4,
+   "forecast_text": "",
+   "previous_text": "-6.4%"
+  },
+  {
+   "title": "Housing Starts MoM",
+   "time": "2027-01-20T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -7.1,
+   "forecast_text": "",
+   "previous_text": "-7.1%"
+  },
+  {
+   "title": "17-Week Bill Auction",
+   "time": "2027-01-20T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "20-Year Bond Auction",
+   "time": "2027-01-20T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "API Crude Oil Stock Change",
+   "time": "2027-01-20T21:30:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-16",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Philadelphia Fed Manufacturing Index",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 2.3,
+   "forecast_text": "",
+   "previous_text": "2.3"
+  },
+  {
+   "title": "Continuing Jobless Claims",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-09",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Jobless Claims 4-week Average",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-16",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Philly Fed Business Conditions",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 26.4,
+   "forecast_text": "",
+   "previous_text": "26.4"
+  },
+  {
+   "title": "Philly Fed CAPEX Index",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 35.1,
+   "forecast_text": "",
+   "previous_text": "35.10"
+  },
+  {
+   "title": "Philly Fed Employment",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 5.3,
+   "forecast_text": "",
+   "previous_text": "5.3"
+  },
+  {
+   "title": "Philly Fed New Orders",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 21.5,
+   "forecast_text": "",
+   "previous_text": "21.5"
+  },
+  {
+   "title": "Philly Fed Prices Paid",
+   "time": "2027-01-21T13:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 51.3,
+   "forecast_text": "",
+   "previous_text": "51.30"
+  },
+  {
+   "title": "CB Leading Index MoM",
+   "time": "2027-01-21T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Natural Gas Stocks Change",
+   "time": "2027-01-21T15:30:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "4-Week Bill Auction",
+   "time": "2027-01-21T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "8-Week Bill Auction",
+   "time": "2027-01-21T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Crude Oil Stocks Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Gasoline Stocks Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "15-Year Mortgage Rate",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-21",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "30-Year Mortgage Rate",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-21",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Crude Oil Imports Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Cushing Crude Oil Stocks Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Distillate Fuel Production Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Distillate Stocks Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Gasoline Production Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Heating Oil Stocks Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Refinery Crude Runs Change",
+   "time": "2027-01-21T17:00:00",
+   "period": "2027-01-15",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "10-Year TIPS Auction",
+   "time": "2027-01-21T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 2.903,
+   "forecast_text": "",
+   "previous_text": "2.903%"
+  },
+  {
+   "title": "Fed Balance Sheet",
+   "time": "2027-01-21T21:30:00",
+   "period": "2027-01-20",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Reserve Balances with Fed Banks",
+   "time": "2027-01-21T21:30:00",
+   "period": "2027-01-20",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P Global Composite PMI Flash",
+   "time": "2027-01-22T14:45:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P Global Manufacturing PMI Flash",
+   "time": "2027-01-22T14:45:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P Global Services PMI Flash",
+   "time": "2027-01-22T14:45:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Michigan Consumer Sentiment Final",
+   "time": "2027-01-22T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 56.4,
+   "forecast_text": "",
+   "previous_text": "56.4"
+  },
+  {
+   "title": "Michigan 5 Year Inflation Expectations Final",
+   "time": "2027-01-22T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 3.2,
+   "forecast_text": "",
+   "previous_text": "3.2%"
+  },
+  {
+   "title": "Michigan Consumer Expectations Final",
+   "time": "2027-01-22T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 58.7,
+   "forecast_text": "",
+   "previous_text": "58.7"
+  },
+  {
+   "title": "Michigan Current Conditions Final",
+   "time": "2027-01-22T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 52.9,
+   "forecast_text": "",
+   "previous_text": "52.9"
+  },
+  {
+   "title": "Michigan Inflation Expectations Final",
+   "time": "2027-01-22T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 3.5,
+   "forecast_text": "",
+   "previous_text": "3.5%"
+  },
+  {
+   "title": "Baker Hughes Oil Rig Count",
+   "time": "2027-01-22T18:00:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Baker Hughes Total Rigs Count",
+   "time": "2027-01-22T18:00:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Chicago Fed National Activity Index",
+   "time": "2027-01-25T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -0.15,
+   "forecast_text": "",
+   "previous_text": "-0.15"
+  },
+  {
+   "title": "Dallas Fed Manufacturing Index",
+   "time": "2027-01-25T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -1.9,
+   "forecast_text": "",
+   "previous_text": "-1.9"
+  },
+  {
+   "title": "3-Month Bill Auction",
+   "time": "2027-01-25T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "6-Month Bill Auction",
+   "time": "2027-01-25T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "2-Year Note Auction",
+   "time": "2027-01-25T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.864,
+   "forecast_text": "",
+   "previous_text": "4.864%"
+  },
+  {
+   "title": "ADP Employment Change Weekly",
+   "time": "2027-01-26T13:15:00",
+   "period": "2027-01-09",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Redbook YoY",
+   "time": "2027-01-26T13:55:00",
+   "period": "2027-01-23",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "S&P/Case-Shiller Home Price YoY",
+   "time": "2027-01-26T14:00:00",
+   "period": "2026-11-01",
+   "forecast": 2.2,
+   "previous": 2.4,
+   "forecast_text": "2.2%",
+   "previous_text": "2.4%"
+  },
+  {
+   "title": "House Price Index",
+   "time": "2027-01-26T14:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 441.9,
+   "forecast_text": "",
+   "previous_text": "441.9"
+  },
+  {
+   "title": "House Price Index MoM",
+   "time": "2027-01-26T14:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": -0.6,
+   "forecast_text": "",
+   "previous_text": "-0.6%"
+  },
+  {
+   "title": "House Price Index YoY",
+   "time": "2027-01-26T14:00:00",
+   "period": "2026-11-01",
+   "forecast": null,
+   "previous": 1.5,
+   "forecast_text": "",
+   "previous_text": "1.5%"
+  },
+  {
+   "title": "S&P/Case-Shiller Home Price MoM",
+   "time": "2027-01-26T14:00:00",
+   "period": "2026-11-01",
+   "forecast": -0.2,
+   "previous": -0.4,
+   "forecast_text": "-0.2%",
+   "previous_text": "-0.4%"
+  },
+  {
+   "title": "CB Consumer Confidence",
+   "time": "2027-01-26T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 92.2,
+   "forecast_text": "",
+   "previous_text": "92.2"
+  },
+  {
+   "title": "Richmond Fed Manufacturing Index",
+   "time": "2027-01-26T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 4.0,
+   "forecast_text": "",
+   "previous_text": "4"
+  },
+  {
+   "title": "Richmond Fed Manufacturing Shipments Index",
+   "time": "2027-01-26T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 7.0,
+   "forecast_text": "",
+   "previous_text": "7"
+  },
+  {
+   "title": "Richmond Fed Services Revenues Index",
+   "time": "2027-01-26T15:00:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -8.0,
+   "forecast_text": "",
+   "previous_text": "-8"
+  },
+  {
+   "title": "Dallas Fed Services Index",
+   "time": "2027-01-26T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": -3.5,
+   "forecast_text": "",
+   "previous_text": "-3.5"
+  },
+  {
+   "title": "Dallas Fed Services Revenues Index",
+   "time": "2027-01-26T15:30:00",
+   "period": "2027-01-01",
+   "forecast": null,
+   "previous": 3.0,
+   "forecast_text": "",
+   "previous_text": "3.0"
+  },
+  {
+   "title": "6-Week Bill Auction",
+   "time": "2027-01-26T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "5-Year Note Auction",
+   "time": "2027-01-26T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Money Supply",
+   "time": "2027-01-26T18:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 23.62,
+   "forecast_text": "",
+   "previous_text": "$23.62T"
+  },
+  {
+   "title": "API Crude Oil Stock Change",
+   "time": "2027-01-26T21:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Building Permits Final",
+   "time": "2027-01-27T00:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 1.214,
+   "forecast_text": "",
+   "previous_text": "1.214M"
+  },
+  {
+   "title": "Building Permits MoM Final",
+   "time": "2027-01-27T00:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -6.4,
+   "forecast_text": "",
+   "previous_text": "-6.4%"
+  },
+  {
+   "title": "MBA 30-Year Mortgage Rate",
+   "time": "2027-01-27T12:00:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Applications",
+   "time": "2027-01-27T12:00:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Market Index",
+   "time": "2027-01-27T12:00:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Mortgage Refinance Index",
+   "time": "2027-01-27T12:00:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "MBA Purchase Index",
+   "time": "2027-01-27T12:00:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Durable Goods Orders MoM",
+   "time": "2027-01-27T13:30:00",
+   "period": "2026-12-01",
+   "forecast": 0.4,
+   "previous": -1.6,
+   "forecast_text": "0.4%",
+   "previous_text": "-1.6%"
+  },
+  {
+   "title": "Durable Goods Orders Ex Transp MoM",
+   "time": "2027-01-27T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Goods Trade Balance Adv",
+   "time": "2027-01-27T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -162.7,
+   "forecast_text": "",
+   "previous_text": "$-162.7B"
+  },
+  {
+   "title": "Retail Inventories Ex Autos MoM Adv",
+   "time": "2027-01-27T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Wholesale Inventories MoM Adv",
+   "time": "2027-01-27T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Durable Goods Orders ex Defense MoM",
+   "time": "2027-01-27T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Non Defense Goods Orders Ex Air",
+   "time": "2027-01-27T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -1.5,
+   "forecast_text": "",
+   "previous_text": "-1.5%"
+  },
+  {
+   "title": "New Home Sales",
+   "time": "2027-01-27T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.655,
+   "forecast_text": "",
+   "previous_text": "0.655M"
+  },
+  {
+   "title": "New Home Sales MoM",
+   "time": "2027-01-27T15:00:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": -11.1,
+   "forecast_text": "",
+   "previous_text": "-11.1%"
+  },
+  {
+   "title": "EIA Crude Oil Stocks Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Gasoline Stocks Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Crude Oil Imports Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Cushing Crude Oil Stocks Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Distillate Fuel Production Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Distillate Stocks Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Gasoline Production Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Heating Oil Stocks Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "EIA Refinery Crude Runs Change",
+   "time": "2027-01-27T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "17-Week Bill Auction",
+   "time": "2027-01-27T16:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "2-Year FRN Auction",
+   "time": "2027-01-27T18:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 0.075,
+   "forecast_text": "",
+   "previous_text": "0.075%"
+  },
+  {
+   "title": "Fed Interest Rate Decision",
+   "time": "2027-01-27T19:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": 4.25,
+   "forecast_text": "",
+   "previous_text": "4.25%"
+  },
+  {
+   "title": "FOMC Statement",
+   "time": "2027-01-27T19:00:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Fed Press Conference",
+   "time": "2027-01-27T19:30:00",
+   "period": "",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Core PCE Price Index MoM",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.2,
+   "forecast_text": "",
+   "previous_text": "0.2%"
+  },
+  {
+   "title": "GDP Growth Rate QoQ Adv",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 4.3,
+   "forecast_text": "",
+   "previous_text": "4.3%"
+  },
+  {
+   "title": "Personal Income MoM",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.3,
+   "forecast_text": "",
+   "previous_text": "0.3%"
+  },
+  {
+   "title": "Personal Spending MoM",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.4,
+   "forecast_text": "",
+   "previous_text": "0.4%"
+  },
+  {
+   "title": "GDP Price Index QoQ Adv",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "time": "2027-01-28T13:30:00",
+   "period": "2027-01-23",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "PCE Price Index MoM",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.1,
+   "forecast_text": "",
+   "previous_text": "0.1%"
+  },
+  {
+   "title": "PCE Price Index YoY",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Continuing Jobless Claims",
+   "time": "2027-01-28T13:30:00",
+   "period": "2027-01-16",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "Core PCE Price Index YoY",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 3.4,
+   "forecast_text": "",
+   "previous_text": "3.4%"
+  },
+  {
+   "title": "Core PCE Prices QoQ Adv",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 2.6,
+   "forecast_text": "",
+   "previous_text": "2.6%"
+  },
+  {
+   "title": "GDP Sales QoQ Adv",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 2.4,
+   "forecast_text": "",
+   "previous_text": "2.4%"
+  },
+  {
+   "title": "Jobless Claims 4-week Average",
+   "time": "2027-01-28T13:30:00",
+   "period": "2027-01-23",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  },
+  {
+   "title": "PCE Prices QoQ Adv",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 2.2,
+   "forecast_text": "",
+   "previous_text": "2.2%"
+  },
+  {
+   "title": "Real Consumer Spending QoQ Adv",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 3.9,
+   "forecast_text": "",
+   "previous_text": "3.9%"
+  },
+  {
+   "title": "Real Personal Spending MoM",
+   "time": "2027-01-28T13:30:00",
+   "period": "2026-12-01",
+   "forecast": null,
+   "previous": 0.3,
+   "forecast_text": "",
+   "previous_text": "0.3%"
+  },
+  {
+   "title": "EIA Natural Gas Stocks Change",
+   "time": "2027-01-28T15:30:00",
+   "period": "2027-01-22",
+   "forecast": null,
+   "previous": null,
+   "forecast_text": "",
+   "previous_text": ""
+  }
+ ],
  "EUR": [
   {
    "title": "S&P Global Manufacturing PMI Final",

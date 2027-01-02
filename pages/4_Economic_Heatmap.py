@@ -810,7 +810,7 @@ TE_WAIT_SECONDS = 120                                 # how long to wait for a b
 TE_SHOW_BROWSER = False                              # False: Chrome, when needed at all, runs hidden. True: always a visible window
 TE_COUNTRY_SLUG = {"USD": "united-states", "EUR": "euro-area", "GBP": "united-kingdom", "JPY": "japan",
                    "AUD": "australia", "NZD": "new-zealand", "CAD": "canada", "CHF": "switzerland"}
-TE_OWN_PAGE = ("NZD", "EUR")   # these currencies always get their own country page opened (tradingeconomics.com/<country>/calendar)
+TE_OWN_PAGE = ("NZD", "EUR", "USD")   # these currencies always get their own country page opened (tradingeconomics.com/<country>/calendar)
                                 # as well, because the main calendar does not list their releases. Any other currency with
                                 # no rows on the main calendar gets its own page too.
 TE_CODES = {"USD": ("US",), "EUR": ("EU", "EA"), "GBP": ("GB", "UK"), "JPY": ("JP",), "AUD": ("AU",),
@@ -1222,7 +1222,10 @@ def scrape_te_events(currencies, manual=False, visible=False):
                 return any(str(e.get("country") or "").upper() in TE_CODES[ccy] for e in rows)
             if not manual:                            # countries the main calendar does not list
                 for ccy in currencies:
-                    if ccy in TE_OWN_PAGE or not has_rows(ccy):
+                    ahead = any(str(e.get("country") or "").upper() in TE_CODES[ccy]
+                                and str(e.get("time"))[:10] > date.today().isoformat()
+                                and (e.get("forecast") is not None or e.get("previous") is not None) for e in rows)
+                    if ccy in TE_OWN_PAGE or not has_rows(ccy) or not ahead:
                         try:
                             rows = rows + read(f"https://tradingeconomics.com/{TE_COUNTRY_SLUG[ccy]}/calendar")
                         except Exception as exc:
